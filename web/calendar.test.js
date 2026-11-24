@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { monthGrid, barsForMonth, listForMonth, needsRefresh, splitSegments, signalRows, evidenceLine, trustText, verdictHeader, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn, UPCOMING_DAYS } from './calendar.js';
+import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks } from './calendar.js';
 
 const A = { no: 77, name: 'A', sub_start: '2026-11-27', sub_end: '2026-11-30', flag_count: 2, is_spac: false };
 
@@ -39,7 +40,7 @@ test('listForMonth sorted by start date', () => {
   assert.deepEqual(listForMonth([A, b], 2026, 11).map(i => i.name), ['B', 'A']);
 });
 
-import { badgeInfo, staleHours } from './calendar.js';
+import { badgeInfo, staleHours, patternSummary } from './calendar.js';
 
 const base = { is_spac: false, inst_competition: 800, flag_count: 0, unknown_count: 0 };
 
@@ -58,6 +59,26 @@ test('badgeInfo: flags win', () => {
 test('badgeInfo: waiting and spac', () => {
   assert.deepEqual(badgeInfo({ ...base, inst_competition: null }), { text: '대기 중', tone: 'wait' });
   assert.deepEqual(badgeInfo({ ...base, is_spac: true }), { text: '스팩', tone: 'spac' });
+});
+
+test('badgeInfo: a pending demand forecast shows its KST schedule', () => {
+  const ipo = { ...base, inst_competition: null, demand_start: '2026-12-02', demand_end: '2026-12-08' };
+  assert.deepEqual(badgeInfo(ipo, '2026-11-24'), { text: '수요예측 12/2', tone: 'wait' });
+  for (const today of ['2026-12-02', '2026-12-05', '2026-12-08']) {
+    assert.deepEqual(badgeInfo(ipo, today), { text: '수요예측 중', tone: 'wait' });
+  }
+  assert.equal(badgeInfo(ipo, '2026-12-09').text, '대기 중');
+  assert.equal(badgeInfo(ipo).text, '대기 중');
+  assert.equal(badgeInfo({ ...ipo, inst_competition: 100 }, '2026-11-24').text, '신호 없음');
+});
+
+test('badgeInfo: missing or invalid demand dates fall back to waiting when needed', () => {
+  const ipo = { ...base, inst_competition: null, demand_start: '2026-12-02', demand_end: '2026-12-08' };
+  for (const demand_start of [null, '2026-12-2', '2027-02-30', '미정']) {
+    assert.equal(badgeInfo({ ...ipo, demand_start }, '2026-11-24').text, '대기 중');
+  }
+  assert.equal(badgeInfo({ ...ipo, demand_end: null }, '2026-11-24').text, '수요예측 12/2');
+  assert.equal(badgeInfo({ ...ipo, demand_end: '2026-12-32' }, '2026-12-05').text, '대기 중');
 });
 test('staleHours counts whole hours since update', () => {
   assert.equal(staleHours('2026-11-17T08:00:00+09:00', Date.parse('2026-11-18T00:00:00+09:00')), 16);
@@ -125,6 +146,15 @@ test('recordRows: nothing saved yet, or no ledger at all', () => {
   const none = model({ saved: 0, resolved: 0, pending: 0, warned: 0, caught: 0, strong_warned: 0, strong_caught: 0, n_down: 0 });
   assert.deepEqual(recordRows({ since: '2026-11-18', pre: none, post: none }).rows, []);
   assert.equal(recordRows(null), null);
+});
+
+test('recordRows: unresolved predictions produce a pending total and no score rows', () => {
+  const pre = model({ saved: 2, resolved: 0, pending: 2, warned: 0, caught: 0, n_down: 0 });
+  const post = model({ saved: 1, resolved: 0, pending: 1, warned: 0, caught: 0, n_down: 0 });
+  assert.deepEqual(recordRows({ pre, post }), { rows: [], early: true, waiting: 3 });
+  const mixed = recordRows({ pre: model(), post });
+  assert.equal(mixed.waiting, 0);
+  assert.deepEqual(mixed.rows.filter(([label]) => label.startsWith('청약 마감 후')), [['청약 마감 후 모델 결과 대기', '1개']]);
 });
 
 test('recordRows: enough declines drops the too-early note', () => {
@@ -745,13 +775,73 @@ test('trustText: the past hit record as a sentence', () => {
 });
 
 test('verdictHeader: warning box, no-warning line, waiting, spac and listed stocks', () => {
-  assert.deepEqual(verdictHeader(UCAST), { kind: 'warn', title: '강한 하락 경고', why: '기관 주문 56%⁠가 희망가 하단 아래, 의무보유확약 0.6%', trust: '과거 이 경고 10번 중 7번이 실제로 하락했어요', conflict: false, shift: null });
+  assert.deepEqual(verdictHeader(UCAST), { kind: 'warn', title: '강한 하락 경고', why: '기관 주문 56%⁠가 희망가 하단 아래, 의무보유확약 0.6%', trust: '과거 이 경고 10번 중 7번이 실제로 하락했어요', conflict: false, shift: null, predictionConflict: null });
   const calm = verdictHeader({ ...UCAST, warning: null, signals: [sig('lockup', '확약', 9, false, '5% 미만', 0.5)], prediction: {} });
-  assert.deepEqual(calm, { kind: 'ok', title: '하락 경고 없음', why: '', trust: null, conflict: false, shift: null });
+  assert.deepEqual(calm, { kind: 'ok', title: '하락 경고 없음', why: '', trust: null, conflict: false, shift: null, predictionConflict: null });
   assert.equal(verdictHeader({ ...UCAST, warning: null, prediction: { conflict: true } }).conflict, true);
-  assert.deepEqual(verdictHeader({ ...UCAST, inst_competition: null }), { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', why: '', trust: null, conflict: false, shift: null });
+  assert.deepEqual(verdictHeader({ ...UCAST, inst_competition: null }), { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', why: '', trust: null, conflict: false, shift: null, predictionConflict: null });
   assert.equal(verdictHeader({ ...UCAST, first_close: 21000 }), null);
   assert.equal(verdictHeader({ ...UCAST, is_spac: true }), null);
+});
+
+test('verdictHeader: a positive opening prediction with a larger error adds one warning note', () => {
+  const v = verdictHeader({ ...UCAST, prediction: { conflict: true, open: { return: 0.4047, mae: 0.4074 }, close: { return: 0.23, mae: 0.60 } } });
+  assert.equal(v.predictionConflict, '가격 예측은 +40%지만 오차(±41%p)가 커서 경고를 우선해요');
+  assert.equal(v.conflict, false);
+});
+
+test('verdictHeader: a positive closing prediction can disagree with a model-only warning', () => {
+  const prediction = { prob: { warn: true }, close: { return: 0.12, mae: 0.08 } };
+  const v = verdictHeader({ ...UCAST, warning: null, prediction });
+  assert.equal(v.kind, 'warn');
+  assert.equal(v.title, '하락 경고');
+  assert.equal(v.predictionConflict, '가격 예측은 +12%지만 하락 경고와 엇갈려요');
+  const post = verdictHeader({ ...UCAST, warning: null, prediction: { ...prediction, open_down: { warn: true } } });
+  assert.equal(post.predictionConflict, v.predictionConflict);
+});
+
+test('verdictHeader: a model-only warning still uses a warning box with no price forecast', () => {
+  const ipo = { ...UCAST, warning: null, signals: [], prediction: { prob: { warn: true } } };
+  const verdict = verdictHeader(ipo);
+  assert.equal(verdict.kind, 'warn');
+  assert.equal(verdict.title, badgeInfo(ipo).text);
+  assert.equal(verdict.predictionConflict, null);
+});
+
+test('verdictHeader: no prediction note for a non-positive opening forecast or no warning', () => {
+  const close = { return: 0.12, mae: 0.12 };
+  assert.equal(verdictHeader({ ...UCAST, prediction: { close } }).predictionConflict,
+    '가격 예측은 +12%지만 오차(±12%p)가 커서 경고를 우선해요');
+  for (const ret of [-0.2, 0]) {
+    assert.equal(verdictHeader({ ...UCAST, prediction: { open: { return: ret }, close } }).predictionConflict, null);
+  }
+  const v = verdictHeader({ ...UCAST, warning: null, prediction: { conflict: true, close, prob: { warn: true }, open_down: { warn: false } } });
+  assert.equal(v.predictionConflict, null);
+  assert.equal(v.conflict, true);
+});
+
+test('patternSummary: counts for risk and safe rows, a percentage of stocks in the heading', () => {
+  const patterns = [
+    { label: '안전 패턴', kind: 'safe', n: 83, close_down: 8 / 83 },
+    { label: '청약 전 패턴', kind: 'risk', phase: 'pre', n: 23, close_down: 17 / 23, open_down: 12 / 23 },
+    { label: '청약 후 패턴', kind: 'risk', phase: 'post', n: 10, close_down: 0.64, open_down: 0.24 },
+  ];
+  assert.deepEqual(patternSummary(patterns), {
+    title: '과거 패턴 3개 · 최대 74%가 공모가 아래 마감',
+    rows: [
+      { label: '청약 전 패턴', text: '23개 중 17개 공모가 아래 마감', kind: 'risk' },
+      { label: '청약 후 패턴', text: '10개 중 6개 공모가 아래 마감 · 시초가 아래 2개', kind: 'risk' },
+      { label: '안전 패턴', text: '83개 중 8개 공모가 아래 마감', kind: 'safe' },
+    ],
+  });
+});
+
+test('patternSummary: an unknown close rate stays a dash, and zero is a measured rate', () => {
+  const pattern = { label: '청약 후 패턴', kind: 'risk', phase: 'post', n: 10, close_down: null, open_down: 0 };
+  assert.deepEqual(patternSummary([pattern]), { title: '과거 패턴 1개',
+    rows: [{ label: '청약 후 패턴', text: '- · 시초가 아래 0개', kind: 'risk' }] });
+  assert.equal(patternSummary([{ ...pattern, close_down: 0 }]).title, '과거 패턴 1개 · 최대 0%가 공모가 아래 마감');
+  assert.equal(patternSummary([]), null);
 });
 
 test('verdictHeader: no warning but 2+ risk signals gives a grey caution box with the count in the title, never listing the signals', () => {
@@ -803,7 +893,7 @@ test('verdictHeader: no transition lines when both judgments agree, without an o
 test('factGrid: four cells with real values, sub text and unknowns', () => {
   assert.deepEqual(factGrid(UC2, '2026-11-19'), [
     { k: '공모가', v: '19,000원', s: '희망 19,000~23,000원', unknown: false, today: false },
-    { k: '최소 증거금', v: '95,000원', s: '10주 기준, 증거금 50%', unknown: false, today: false },
+    { k: '최소 증거금', v: '95,000원', s: '10주 기준, 증거금 50%', unknown: false, today: false, tip: 'deposit' },
     { k: '청약', v: '11/18~11/19', s: '오늘 마감', unknown: false, today: true },
     { k: '상장 · 환불', v: '11/30', s: '환불 11/23', unknown: false, today: false },
   ]);
@@ -814,7 +904,7 @@ test('factGrid: before the price is fixed, unknown values and the subscription s
   assert.equal(g[0].v, '19,000~23,000원'); assert.equal(g[0].s, '확정 전');
   assert.equal(g[1].v, '115,000원'); assert.equal(g[1].s, '10주 기준, 증거금 50%, 희망 상단 기준');
   assert.equal(g[2].s, '예정');
-  assert.equal(factGrid(UC2, '2026-11-25')[2].s, '마감됨');
+  assert.equal(factGrid(UC2, '2026-11-25')[2].s, '청약 마감');
   const u = factGrid({ no: 1, name: 'x', sub_start: '2026-11-18', sub_end: '2026-11-19' }, '2026-11-18');
   assert.deepEqual(u.map(x => [x.v, x.unknown]), [['확인 불가', true], ['확인 불가', true], ['11/18~11/19', false], ['미정', false]]);
   assert.equal(u[3].s, '환불일 확인 불가');
@@ -851,9 +941,9 @@ test('todayStrip 오늘: the first of listing today > last day > first day, with
     S(3, '상장주', { sub_start: '2026-11-10', sub_end: '2026-11-11', listing_date: STRIP_TODAY }),
   ], new Set(), STRIP_TODAY);
   const r = rows.find(x => x.k === '오늘');
-  assert.deepEqual([r.v, r.sub, r.more, r.no], ['상장주', '오늘 상장', '외 2건', 3]);
+  assert.deepEqual([r.v, r.sub, r.more, r.no], ['상장주', '상장', '외 2건', 3]);
   const one = todayStrip([S(1, '마감주', { sub_start: '2026-11-19', sub_end: STRIP_TODAY })], new Set(), STRIP_TODAY).find(x => x.k === '오늘');
-  assert.deepEqual([one.v, one.sub, one.more], ['마감주', '오늘 마감', '']);
+  assert.deepEqual([one.v, one.sub, one.more], ['마감주', '청약 마감', '']);
   assert.equal(todayStrip([S(1, 'x', { sub_start: '2026-11-25', sub_end: '2026-11-26' })], new Set(), STRIP_TODAY).find(x => x.k === '오늘'), undefined);   // no row without a stock
 });
 
@@ -911,7 +1001,7 @@ test('withdrawn: badge, bar tone, day status and verdict', () => {
   assert.deepEqual(badgeInfo(WD), { text: '철회', tone: 'done' });
   assert.equal(barTone(WD, '2026-11-20'), 'done');
   assert.equal(dayStatus({ ...WD, listing_date: '2026-11-20' }, '2026-11-20'), null);
-  assert.deepEqual(verdictHeader(WD), { kind: 'wait', title: '청약이 철회됐어요', why: '', trust: null, conflict: false, shift: null });
+  assert.deepEqual(verdictHeader(WD), { kind: 'wait', title: '청약이 철회됐어요', why: '', trust: null, conflict: false, shift: null, predictionConflict: null });
   assert.equal(factGrid(WD, '2026-11-20')[2].s, '철회됨');
 });
 
@@ -985,21 +1075,80 @@ test('countMarksIn: my listing marks inside a date range', () => {
 });
 
 import { GLOSSARY, offerInfoRows as offerRowsForTips } from './calendar.js';
-test('every tip key sent by offerInfoRows and resultGrid exists in GLOSSARY (catches a typo)', () => {
+test('every tip key sent by offerInfoRows, factGrid and resultGrid exists in GLOSSARY', () => {
   const rows = offerRowsForTips({ demand_start: '2026-11-09', demand_end: '2026-11-13', retail_competition: 12.3 });
   const cells = resultGrid({ final_price: 10000, open_price: 12000, first_close: 9000, listing_date: '2026-11-30' });
-  const tips = [...rows, ...cells].map(x => x.tip).filter(Boolean);
-  assert.deepEqual(tips.sort(), ['demand', 'open_price', 'retail_competition']);
+  const tips = [...rows, ...cells, ...factGrid({}, STRIP_TODAY)].map(x => x.tip).filter(Boolean);
+  assert.deepEqual(tips.sort(), ['demand', 'deposit', 'open_price', 'retail_competition']);
   for (const t of tips) assert.ok(GLOSSARY[t], t);
 });
 
-test('GLOSSARY: every hard term has a short plain sentence; self-explaining terms are left out', () => {
-  for (const k of ['price_position', 'inst_competition', 'lockup', 'below_band', 'float', 'mood', 'retail_competition', 'demand', 'open_price']) {
+test('GLOSSARY: every tappable term has a short plain explanation', () => {
+  for (const k of ['price_position', 'inst_competition', 'lockup', 'below_band', 'float', 'mood', 'retail_competition', 'demand', 'open_price',
+    'warning', 'patterns', 'average_error', 'spac', 'deposit']) {
     assert.ok(GLOSSARY[k], k);
     assert.ok(GLOSSARY[k].length <= 80, `${k} is ${GLOSSARY[k].length} chars`);
     assert.ok(GLOSSARY[k].endsWith('요.'), k);
   }
-  // The exact key list: a self-explaining term (verdict name, warning rule, offer price, deposit) added later fails here.
-  assert.deepEqual(Object.keys(GLOSSARY).sort(),
-    ['demand', 'float', 'inst_competition', 'lockup', 'mood', 'below_band', 'open_price', 'price_position', 'retail_competition'].sort());
+});
+
+test('signalRows: explain absent values while keeping the risk rule', () => {
+  const rows = signalRows({ signals: [sig('float', '유통가능물량', 20, false, '35% 이상'), sig('lockup', '확약', null, null, '5% 미만')] });
+  assert.equal(rows[0].rule, '5% 미만');
+  assert.equal(rows[0].reason, '공개 자료에서 값을 확인하지 못했어요');
+  assert.equal(rows[1].reason, null);
+});
+
+test('minimumDeposit: use the confirmed price or the top of the band, with a known deposit rate', () => {
+  const ipo = { final_price: 19000, band_high: 23000, retail_deposit_pct: 50 };
+  assert.equal(minimumDeposit(ipo), '95,000원');
+  assert.equal(minimumDeposit({ ...ipo, final_price: null }), '115,000원');
+  assert.equal(minimumDeposit({ ...ipo, retail_deposit_pct: null }), null);
+  assert.equal(minimumDeposit({ retail_deposit_pct: 50 }), null);
+  assert.equal(minimumDeposit({ ...ipo, retail_deposit_pct: 0 }), '0원');
+});
+
+test('filterListGroups: intersect both filters, keeping group order and counting only hidden list rows', () => {
+  const groups = { applied: [{ no: 1, underwriters: ['NH투자증권'] }], upcoming: [
+    { no: 2, is_spac: true, underwriters: ['NH투자증권'] }, { no: 3 }, { no: 4, underwriters: ['NH투자증권'] },
+  ], done: [{ no: 5, underwriters: ['NH투자증권'] }, { no: 6, underwriters: ['한국투자증권'] }] };
+  const mine = new Set(['NH투자증권']);
+  const opts = { mine: true, noSpac: true };
+  let result = filterListGroups(groups, opts, mine);
+  assert.deepEqual([nos(result.applied), nos(result.upcoming), nos(result.done), result.hidden], [[1], [4], [5], 3]);
+  result = filterListGroups(groups, opts, new Set());
+  assert.deepEqual([nos(result.upcoming), result.hidden], [[3, 4], 1]);
+  assert.deepEqual(filterListGroups(groups, { mine: false, noSpac: false }, mine), { ...groups, hidden: 0 });
+});
+
+test('list filter settings persist independently and safely fall back if storage is blocked', () => {
+  const data = new Map([['ipo-filter-mine', 'broken']]);
+  const storage = { setItem: (k, v) => data.set(k, v), getItem: k => data.get(k) };
+  assert.deepEqual(readListFilters(storage), { mine: false, noSpac: false });
+  saveListFilters(storage, { mine: true, noSpac: false });
+  assert.equal(data.get('ipo-filter-mine'), '1');
+  assert.equal(data.get('ipo-filter-nospac'), '0');
+  assert.deepEqual(readListFilters(storage), { mine: true, noSpac: false });
+  assert.deepEqual(readListFilters(), { mine: false, noSpac: false });
+  assert.doesNotThrow(() => saveListFilters(undefined, { mine: false, noSpac: true }));
+});
+
+test('dayAriaLabel: name the weekday from the ISO calendar date', () => {
+  assert.equal(dayAriaLabel('2026-11-23'), '23일 월요일');
+  assert.equal(dayAriaLabel('2026-11-24'), '24일 화요일');
+  assert.equal(dayAriaLabel('2026-11-29'), '29일 일요일');
+  assert.equal(dayAriaLabel(''), null);
+});
+
+test('predictionRangeLabel: express coverage as a frequency, marking rounded values', () => {
+  assert.equal(predictionRangeLabel(0.8), '예상 범위 (과거 10번 중 8번 이 안에 들어왔어요)');
+  assert.equal(predictionRangeLabel(0.804878), '예상 범위 (과거 10번 중 약 8번 이 안에 들어왔어요)');
+  assert.equal(predictionRangeLabel(null), '예상 범위');
+});
+
+test('splitSimilarStocks: keep the first five in order and offer the rest only when present', () => {
+  const items = Array.from({ length: 7 }, (_, index) => ({ no: index + 1 }));
+  assert.deepEqual(splitSimilarStocks(items), { first: items.slice(0, 5), more: items.slice(5) });
+  assert.deepEqual(splitSimilarStocks(items.slice(0, 3)), { first: items.slice(0, 3), more: [] });
+  assert.deepEqual(splitSimilarStocks(), { first: [], more: [] });
 });

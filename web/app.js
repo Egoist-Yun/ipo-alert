@@ -1,9 +1,10 @@
-import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, verdictHeader, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
+import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
+import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks } from './calendar.js';
 import { brokerLinks, showBrokerButtons, isAndroid, brokerAction, isNativeApp, normalizeBroker, readMyBrokers, saveMyBrokers, toggleMyBroker, myBrokerMatches } from './brokers.js';
 
 const $ = id => document.getElementById(id);
 const loadedAt = Date.now();
-const state = { ipos: [], accuracyNote: null, year: 0, month: 0, selected: null, ledger: null, routed: false, applied: new Set(), myBrokers: new Set(), hintNo: null, canApply: false, alarmOff: false, doneOpen: false, pastOpen: false, pastKey: '', push: { perm: null } };
+const state = { ipos: [], accuracyNote: null, year: 0, month: 0, selected: null, ledger: null, routed: false, applied: new Set(), myBrokers: new Set(), hintNo: null, canApply: false, alarmOff: false, doneOpen: false, pastOpen: false, pastKey: '', push: { perm: null }, load: 'idle', filters: null };
 
 function h(tag, props, ...kids) {
   const el = document.createElement(tag);
@@ -28,9 +29,6 @@ function kstToday() {
   const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date());
   return parts; // YYYY-MM-DD
 }
-
-const tone = ipo => badgeInfo(ipo).tone;
-const badgeText = ipo => badgeInfo(ipo).text;
 
 // Screens are chosen by the URL hash (#<no> detail, #record, none = list). Moves made inside the app push a history
 // entry marked {app: true}, so "← 달력" and the phone's back key return to the list exactly as it was left.
@@ -62,7 +60,7 @@ function renderCalendar() {
   if (past.count) {
     const n = countBarsIn(bars, past.from, past.to);
     const mine = countMarksIn(marks, past.from, past.to);   // my listing days hidden in the folded weeks
-    const fold = h('button', { class: `past${state.pastOpen ? ' open' : ''}`, type: 'button', 'aria-expanded': state.pastOpen ? 'true' : 'false',
+    const fold = h('button', { class: 'past', type: 'button', 'aria-expanded': String(state.pastOpen),
       onclick: () => { state.pastOpen = !state.pastOpen; renderCalendar(); $('weeks').querySelector('.past')?.focus(); } },
       h('span', {}, `${md(past.from)}~${md(past.to)} 지난 청약 `, h('b', {}, `${n}건`), mine ? ` · 내 종목 ${mine}` : ''));
     weeks.append(fold);
@@ -79,7 +77,9 @@ function renderCalendar() {
     const markSegs = marks.filter(m => week.includes(m.date)).map(m => ({ mark: m, c0: week.indexOf(m.date) }));
     const { items } = layoutWeek(barSegs, markSegs);
     const el = h('div', { class: 'week' },
-      week.map(d => h('div', { class: `day${d === today ? ' today' : ''}${d ? '' : ' empty'}` }, d ? Number(d.slice(8)) : '0')));
+      week.map(d => d
+        ? h('div', { class: `day${d === today ? ' today' : ''}`, role: 'img', 'aria-label': dayAriaLabel(d) }, Number(d.slice(8)))
+        : h('div', { class: 'day empty', 'aria-hidden': 'true' })));
     for (const { seg, lane, c0, c1 } of items) {
       const place = `grid-column:${c0 + 1} / ${c1 + 2};grid-row:${lane + 2}`;
       if (seg.mark) {
@@ -105,7 +105,7 @@ function renderCalendar() {
         class: `bar ${bt}${seg.b.withdrawn ? ' withdrawn' : ''}${contL}${contR}${state.selected === seg.b.no ? ' selected' : ''}`,
         type: 'button',
         style: place,
-        'aria-label': `${state.applied.has(ipo.no) ? '청약 신청함, ' : ''}${seg.b.withdrawn ? '청약 철회, ' : ''}${seg.b.name}, ${badgeText(ipo)}, 청약 ${md(ipo.sub_start)}~${md(ipo.sub_end)}`,
+        'aria-label': `${state.applied.has(ipo.no) ? '청약 신청함, ' : ''}${seg.b.withdrawn ? '청약 철회, ' : ''}${seg.b.name}, ${badgeInfo(ipo, today).text}, 청약 ${md(ipo.sub_start)}~${md(ipo.sub_end)}`,
         onclick: () => select(seg.b.no),
       }, label));
     }
@@ -122,21 +122,52 @@ function listRow(ipo, { big, applied } = {}) {
   const listed = ipo.first_close != null;
   // Applied rows: the stock name leads, the sell day (listing date) is the second line; the subscription period is left out.
   // A today/tomorrow note (오늘 마감, 내일 상장 ...) comes first; for applied rows a listing note takes the place of the date.
-  const ds = dayStatus(ipo, kstToday());
+  const today = kstToday();
+  const ds = dayStatus(ipo, today);
   const rest = ipo.withdrawn && big ? '청약 철회 · 상장 취소'
     : big ? `${ds && ds.endsWith('상장') ? '' : `${listingLabel(ipo)} · `}시초가 매도`
     : (listed || !ipo.listing_date ? sub : `${sub} · ${listingLabel(ipo)}`);
   const title = `${applied ? '✓ ' : ''}${ipo.name}`;
   const mine = !listed && !ipo.withdrawn ? myBrokerMatches(ipo, state.myBrokers).join(', ') : '';
+  const badge = badgeInfo(ipo, today);
+  const deposit = listed ? null : minimumDeposit(ipo);
+  const meta = deposit ? `${rest} · 최소 증거금 ${deposit}` : rest;
   return h('button', { class: 'row', type: 'button', onclick: () => select(ipo.no) },
     h('span', {}, h('span', { class: `name${big ? ' big' : ''}` }, title),
-      h('span', { class: 'meta' }, ds && h('span', { class: 'today' }, ds), ds && ' · ', segs(rest, mine))),
-    h('span', { class: `badge ${tone(ipo)}` }, badgeText(ipo)));
+      h('span', { class: 'meta' }, ds && h('span', { class: 'today' }, ds), ds && ' · ', segs(meta, mine))),
+    h('span', { class: `badge ${badge.tone}` }, badge.text));
+}
+
+function filterControls(hidden) {
+  const update = (filters, focusId) => {
+    state.filters = filters;
+    saveListFilters(localStore(), filters);
+    renderList();
+    $(focusId).focus();
+  };
+  const chip = (key, text) => h('button', {
+    class: 'filter-chip', id: `filter-${key}`, type: 'button', 'aria-pressed': String(state.filters[key]),
+    onclick: () => update({ ...state.filters, [key]: !state.filters[key] }, `filter-${key}`),
+  }, text);
+  return h('div', { class: 'list-filters' }, state.myBrokers.size > 0 && chip('mine', '내 증권사만'), chip('noSpac', '스팩 숨기기'),
+    hidden > 0 && h('span', { class: 'filter-count', role: 'status' }, `필터로 ${hidden}개 숨김`),
+    hidden > 0 && h('button', { class: 'filter-chip', type: 'button',
+      onclick: () => update({ mine: false, noSpac: false }, 'filter-noSpac'),
+    }, '필터 해제'));
 }
 
 function renderList() {
-  const g = groupForList(state.ipos, state.year, state.month, kstToday(), state.applied);
-  const parts = [];
+  const list = $('list');
+  if (state.load !== 'ready') {
+    const failed = state.load === 'failed';
+    $('list-status').textContent = failed ? '데이터를 불러오지 못했어요. 잠시 뒤 다시 열어주세요.' : '불러오는 중이에요';
+    list.replaceChildren(...(failed ? [h('button', { class: 'btn-medium retry', type: 'button', onclick: () => { list.focus(); loadIpos(); } }, '다시 불러오기')] : []));
+    return;
+  }
+  $('list-status').textContent = '';
+  const groups = groupForList(state.ipos, state.year, state.month, kstToday(), state.applied);
+  const g = filterListGroups(groups, state.filters, state.myBrokers);
+  const parts = [filterControls(g.hidden)];
   // The applied group is the first of the list (just below the calendar), whatever month is shown.
   if (g.applied.length) {
     parts.push(h('section', { class: 'group' }, h('h3', {}, `신청한 청약 · ${g.applied.length}개`), g.applied.map(i => listRow(i, { big: true }))));
@@ -147,13 +178,15 @@ function renderList() {
   if (g.done.length) {
     // Closed on every app start; opening it keeps it open only while the app stays open (month changes, back from a detail).
     const box = h('details', { class: 'drop', open: state.doneOpen },
-      h('summary', {}, h('span', {}, `청약 끝 · ${g.done.length}개`)),
+      h('summary', {}, h('span', {}, `청약 마감 · ${g.done.length}개`)),
       g.done.map(i => listRow(i, { applied: state.applied.has(i.no) })));
     box.addEventListener('toggle', () => { state.doneOpen = box.open; });
     parts.push(box);
   }
-  if (!g.upcoming.length && !g.done.length) parts.push(h('p', { class: 'msg' }, '30일 안에 청약이 없어요.'));
-  $('list').replaceChildren(...parts);
+  if (!g.applied.length && !g.upcoming.length && !g.done.length) {
+    parts.push(h('p', { class: 'msg' }, g.hidden ? '필터에 맞는 종목이 없어요.' : '30일 안에 청약이 없어요.'));
+  }
+  list.replaceChildren(...parts);
 }
 
 // A short message that fades in at the bottom and goes away by itself (extension: TDS lists a Toast but gives no spec here).
@@ -381,6 +414,7 @@ function renderDetail() {
       },
     }, name);
   });
+  if (ipo.is_spac) chips.unshift(h('span', { class: 'badge has-tip' }, term('스팩', 'spac')));
   if (ipo.market) chips.unshift(h('span', { class: 'badge' }, ipo.market));
   const nodes = [h('h1', { class: 'name' }, ipo.name),
     h('div', { class: 'chips' }, chips)];
@@ -409,13 +443,15 @@ function renderDetail() {
   } }, nodes));
 }
 
-// The conclusion comes first: a red box for a warning, a plain line otherwise.
+// Keep the explanation of a conflicting price prediction inside the warning.
 function verdictNodes(ipo) {
   const v = verdictHeader(ipo);
   if (!v) return [];
-  const box = h('div', { class: `verdict ${v.kind}` }, h('h2', {}, v.title),
+  const title = v.kind === 'warn' ? h('h2', { class: 'has-tip' }, term(v.title, 'warning')) : h('h2', {}, v.title);
+  const box = h('div', { class: `verdict ${v.kind}` }, title,
     v.why && h('p', { class: 'why' }, v.why), v.trust && h('p', { class: 'trust' }, v.trust),
-    v.shift && v.shift.map((t, i) => h('p', { class: i ? 'shift-note' : 'shift' }, t)));
+    v.shift && v.shift.map((t, i) => h('p', { class: i ? 'shift-note' : 'shift' }, t)),
+    v.predictionConflict && h('p', { class: 'trust' }, v.predictionConflict));
   // no warning, but the signals and the price prediction disagree
   return [box, v.conflict && h('p', { class: 'p' }, '예측은 오를 쪽을 보지만, 위험 신호가 많아요.')].filter(Boolean);
 }
@@ -444,27 +480,18 @@ function signalNodes(ipo) {
     h('thead', {}, h('tr', {}, h('th', {}, '신호'), h('th', {}, '이 종목'), h('th', {}, '위험 기준'))),
     h('tbody', {}, rows.map(r => h('tr', { class: GLOSSARY[r.key] ? 'has-tip' : null }, h('td', {}, term(r.label, r.key)),
       h('td', { class: r.tone === 'risk' ? 'hit' : r.tone === 'unknown' ? 'unk' : '' }, r.text),
-      h('td', { class: 'rule' }, r.rule)))));
-  return [h('section', { class: 'sec' }, h('h3', {}, '위험 신호 ', h('span', {}, `${rows.length}개 중 ${ipo.flag_count || 0}개`)), table)];
+      h('td', { class: 'rule' }, r.rule, r.reason && h('small', { class: 'signal-reason' }, r.reason))))));
+  return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, `${rows.length}개 중 ${ipo.flag_count || 0}개`)), table)];
 }
 
 function patternNodes(ipo) {
-  const list = ipo.patterns || [];
-  if (!list.length) return [];
-  const inner = [];
-  const risks = list.filter(p => p.kind === 'risk');
-  const safes = list.filter(p => p.kind === 'safe');
-  for (const p of risks) {
-    const rate = p.close_down != null ? `${(p.close_down * 100).toFixed(0)}%` : '-';
-    const open = p.phase === 'post' && p.open_down != null ? ` · 시초가 ${(p.open_down * 100).toFixed(0)}%` : '';
-    inner.push(kv(p.label, `하락 ${rate}${open} · ${p.n}개`, 'flag'));
-  }
-  for (const p of safes) {
-    inner.push(kv(p.label, `하락 ${(p.close_down * 100).toFixed(0)}% · ${p.n}개`));
-  }
-  const worst = Math.max(0, ...risks.map(p => p.close_down || 0));
-  const title = `과거 패턴 ${list.length}개${risks.length ? ` · 최대 하락 ${(worst * 100).toFixed(0)}%` : ''}`;
-  return [h('details', { class: 'drop' }, h('summary', {}, h('span', {}, title)), inner)];
+  const summary = patternSummary(ipo.patterns || []);
+  if (!summary) return [];
+  const rows = summary.rows.map(p => kv(p.label, p.text, p.kind === 'risk' ? 'flag' : ''));
+  const label = '과거 패턴';
+  // Opening the definition leaves the fold in its current state.
+  const help = h('span', { class: 'has-tip', onclick: ev => ev.preventDefault() }, term(label, 'patterns'));
+  return [h('details', { class: 'drop' }, h('summary', {}, h('span', {}, help, summary.title.slice(label.length))), rows)];
 }
 
 function probabilityNodes(ipo) {
@@ -477,14 +504,18 @@ function probabilityNodes(ipo) {
   }
   const nodes = [];
   if (p.prob) {
-    nodes.push(h('h4', {}, '청약 전 모델: 공모가 아래로 끝날 확률'));
+    nodes.push(h('h2', { class: 'model-heading' }, '청약 전 모델: 공모가 아래로 끝날 확률'));
     nodes.push(kv('첫날 종가 기준', `${(p.prob.p_down * 100).toFixed(0)}%`, p.prob.warn ? 'flag' : ''));
   }
   if (p.open_down) {
-    nodes.push(h('h4', {}, '청약 마감 후 참고: 시초가가 공모가 아래일 확률'));
+    nodes.push(h('h2', { class: 'model-heading' }, '청약 마감 후 참고: 시초가가 공모가 아래일 확률'));
     nodes.push(kv('일반청약 경쟁률 반영', `${(p.open_down.p_down * 100).toFixed(0)}%`, p.open_down.warn ? 'flag' : ''));
   }
   return nodes;
+}
+
+function averageErrorTerm(mae) {
+  return Number.isFinite(mae) ? [' (', h('span', { class: 'has-tip' }, term('평균 오차', 'average_error')), ` ±${(mae * 100).toFixed(0)}%p)`] : [];
 }
 
 function referenceNodes(ipo) {
@@ -494,19 +525,24 @@ function referenceNodes(ipo) {
   for (const [key, label] of [['open', '시초가 예상'], ['close', '첫날 종가 예상']]) {
     const e = p[key];
     if (!e) continue;
-    inner.push(kv(`${label}${e.uses_retail ? ' · 일반청약 반영' : ''} (±${(e.mae * 100).toFixed(0)}%p)`, `${won(e.price)} (${pct(e.return)})`, e.return < 0 ? 'flag' : '', key === 'open' ? 'open_price' : null));
-    if (e.price_low != null) inner.push(kv(`범위 · 과거 ${(e.range_coverage * 100).toFixed(0)}% 적중`, `${won(e.price_low)} ~ ${won(e.price_high)}`));
+    const title = key === 'open' ? h('span', { class: 'has-tip' }, term(label, 'open_price')) : label;
+    const name = h('span', {}, title, e.uses_retail ? ' · 일반청약 반영' : '', ...averageErrorTerm(e.mae));
+    inner.push(kv(name, `${won(e.price)} (${pct(e.return)})`, e.return < 0 ? 'flag' : ''));
+    if (e.price_low != null) inner.push(kv(predictionRangeLabel(e.range_coverage), `${won(e.price_low)} ~ ${won(e.price_high)}`));
   }
   if (p.knn) {
     const k = p.knn;
     inner.push(h('p', { class: 'p' }, `비슷했던 과거 공모주 ${k.n}개 중 ${k.down_count}개가 첫날 공모가 아래로 마감했어요.`));
     inner.push(kv('비슷한 종목의 가운데 절반 범위', `${won(k.price_low)} ~ ${won(k.price_high)}`));
     inner.push(kv('가운데 값', pct(k.median)));
-    for (const it of k.items) inner.push(kv(it.name, pct(it.return)));
+    const { first, more } = splitSimilarStocks(k.items || []);
+    const stockRow = it => kv(it.name, pct(it.return));
+    inner.push(...first.map(stockRow));
+    if (more.length) inner.push(h('details', { class: 'drop' }, h('summary', {}, h('span', {}, `나머지 ${more.length}개 보기`)), more.map(stockRow)));
   }
   const e = p.open || p.close;
-  const title = e ? `참고: 가격 예측 (오차 ±${(e.mae * 100).toFixed(0)}%p)` : '참고: 비슷했던 과거 공모주';
-  return [h('h4', {}, title), ...inner];
+  const title = e ? ['참고: 가격 예측', ...averageErrorTerm(e.mae)] : ['참고: 비슷했던 과거 공모주'];
+  return [h('h2', { class: 'model-heading' }, title), ...inner];
 }
 
 // Both model sections in one folded block.
@@ -518,11 +554,15 @@ function modelNodes(ipo) {
 function renderRecord() {
   const ledger = state.ledger;
   const r = recordRows(ledger);
-  if (!r) { $('record').replaceChildren(h('div', { class: 'panel' }, h('h4', {}, '실전 성적'), h('p', { class: 'p' }, '아직 기록이 없어요.')), ...pushPanelNodes()); return; }
-  const nodes = [h('h4', {}, `실전 성적 (${ledger.since.slice(5).replace('-', '/')} 이후 상장 전에 저장한 예측)`)];
-  if (!r.rows.length) nodes.push(h('p', { class: 'p' }, '아직 저장된 예측이 없어요.'));
-  for (const [label, value] of r.rows) nodes.push(kv(label, value));
-  if (r.early) nodes.push(h('p', { class: 'p' }, '아직 판단하기 일러요.'));
+  const nodes = [];
+  if (!r) nodes.push(h('p', { class: 'p' }, '아직 기록이 없어요.'));
+  else if (r.waiting) nodes.push(h('p', { class: 'p' }, `아직 판단하기 일러요 · 결과 대기 ${r.waiting}개`));
+  else if (!r.rows.length) nodes.push(h('p', { class: 'p' }, '아직 저장된 예측이 없어요.'));
+  else {
+    if (ledger.since) nodes.push(h('p', { class: 'record-since' }, `${md(ledger.since)} 이후 상장 전에 저장한 예측`));
+    for (const [label, value] of r.rows) nodes.push(kv(label, value));
+    if (r.early) nodes.push(h('p', { class: 'p' }, '아직 판단하기 일러요.'));
+  }
   $('record').replaceChildren(h('div', { class: 'panel' }, nodes), ...pushPanelNodes());
 }
 
@@ -532,7 +572,7 @@ const pusher = () => (isNativeApp(window) ? window.Capacitor?.Plugins?.PushNotif
 function pushPanelNodes() {
   const view = pusher() ? pushPanelState(state.push.perm) : null;
   if (!view) return [];
-  return [h('div', { class: 'panel' }, h('h4', {}, '앱 알림'), h('p', { class: 'p' }, view.text))];
+  return [h('div', { class: 'panel' }, h('h2', { class: 'model-heading' }, '앱 알림'), h('p', { class: 'p' }, view.text))];
 }
 
 async function initPush() {
@@ -622,6 +662,8 @@ function route() {
   state.hintNo = r.view === 'detail' && !state.myBrokers.size ? r.no : null;
   $('detail').hidden = r.view !== 'detail';
   $('record').hidden = r.view !== 'record';
+  $('topbar-title').hidden = r.view !== 'detail';
+  $('record-title').hidden = r.view !== 'record';
   const ipo = state.ipos.find(i => i.no === r.no);
   if (ipo && ipo.sub_start) {  // the list comes back on this stock's month
     state.year = Number(ipo.sub_start.slice(0, 4));
@@ -631,7 +673,7 @@ function route() {
   if (r.view === 'list') {
     closeSub();
   } else {
-    $('topbar-title').textContent = r.view === 'record' ? '실전 성적' : '공모주 상세정보';
+    if (ipo) $('topbar-title').textContent = ipo.name;
     if (r.view === 'detail') renderDetail(); else renderRecord();
     openSub(state.routed && !wasOpen);
   }
@@ -652,7 +694,7 @@ function reloadWhenStale() {
 document.addEventListener('visibilitychange', reloadWhenStale);
 window.addEventListener('pageshow', reloadWhenStale);
 
-async function init() {
+function init() {
   $('prev').addEventListener('click', () => shift(-1));
   $('next').addEventListener('click', () => shift(1));
   const LN = notifier();
@@ -663,6 +705,7 @@ async function init() {
   state.canApply = appliedAvailable(localStore());
   state.applied = state.canApply ? readApplied(localStore()) : new Set();
   state.myBrokers = state.canApply ? readMyBrokers(localStore()) : new Set();
+  state.filters = readListFilters(localStore());
   const bridge = alarmBridge();
   if (bridge) {
     syncNativeAlarms(bridge);
@@ -675,7 +718,14 @@ async function init() {
   $('back').addEventListener('click', goBack);
   // The bubble closes on a press outside the terms, Esc, and scrolling of the detail layer (it is #v-sub that scrolls, not the window).
   document.addEventListener('click', ev => { if (!ev.target.closest('#detail .panel')) closeTip(); });
-  document.addEventListener('keydown', ev => { if (ev.key === 'Escape') closeTip(); });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') closeTip();
+    if (state.view !== 'list' || (ev.key !== 'ArrowLeft' && ev.key !== 'ArrowRight')) return;
+    if (ev.defaultPrevented || ev.isComposing || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+    if (ev.target?.isContentEditable || ev.target?.closest?.('input, textarea, select, [role="textbox"]')) return;
+    ev.preventDefault();
+    shift(ev.key === 'ArrowLeft' ? -1 : 1);
+  });
   $('v-sub').addEventListener('scroll', closeTip, { passive: true });
   window.addEventListener('hashchange', closeTip);
   window.addEventListener('resize', closeTip);  // a turned or resized screen re-wraps the text under an open bubble
@@ -683,11 +733,19 @@ async function init() {
   const today = kstToday();
   state.year = Number(today.slice(0, 4));
   state.month = Number(today.slice(5, 7));
+  loadIpos();
+}
+
+async function loadIpos() {
+  if (state.load === 'loading' || state.load === 'ready') return;
+  state.load = 'loading';
+  renderList();
   try {
     const res = await fetch('ipos.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error(res.status);
     const data = await res.json();
-    state.ipos = data.ipos || [];
+    if (!Array.isArray(data?.ipos)) throw new Error('Invalid IPO data');
+    state.ipos = data.ipos;
     state.ledger = data.ledger || null;
     $('record-link').hidden = !state.ledger;
     const t = new Date(data.updated_at);
@@ -695,13 +753,15 @@ async function init() {
     const hrs = staleHours(data.updated_at, Date.now());
     if (hrs != null && hrs >= 14) $('stale').textContent = `데이터가 ${hrs}시간 전 기준이에요. 최신이 아닐 수 있어요.`;
   } catch (e) {
-    $('weeks').replaceChildren(h('p', { class: 'msg' }, '데이터를 불러오지 못했어요. 잠시 뒤 다시 열어주세요.'));
+    state.load = 'failed';
+    renderList();
     return;
   }
+  state.load = 'ready';
   window.addEventListener('hashchange', route);
   window.addEventListener('popstate', route);
   route();
-  if (!bridge) syncListingAlarms();
+  if (!alarmBridge()) syncListingAlarms();
   initPush();
 }
 

@@ -33,7 +33,10 @@
       <div id="weeks"></div>
     </section>
 
-    <section class="list" id="list" aria-label="이번 달 청약 목록"></section>
+    <section class="list" aria-label="이번 달 청약 목록">
+      <p id="list-status" class="msg list-status" role="status"></p>
+      <div id="list" tabindex="-1"></div>
+    </section>
     <a class="btn-medium record-link" id="record-link" href="#record" hidden>실전 성적 보기</a>
 
     <footer class="foot">
@@ -45,7 +48,8 @@
     <div class="sub-inner">
     <div class="topbar">
      <button class="back-btn" id="back" type="button" aria-label="달력으로 돌아가기"></button>
-     <h2 class="topbar-title" id="topbar-title"></h2>
+     <p class="topbar-title" id="topbar-title"></p>
+     <h1 class="topbar-title" id="record-title" hidden>실전 성적</h1>
     </div>
     <section class="detail" id="detail" aria-live="polite" hidden></section>
     <section class="record" id="record" aria-label="실전 성적" hidden></section>

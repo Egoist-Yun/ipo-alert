@@ -19,6 +19,14 @@ export function monthGrid(year, month) {
   return weeks;
 }
 
+const WEEKDAYS = ['일', '월', '화', '수', '목', '금', '토'];
+
+export function dayAriaLabel(iso) {
+  if (!validIsoDate(iso)) return null;
+  const day = new Date(`${iso}T00:00:00Z`);
+  return `${day.getUTCDate()}일 ${WEEKDAYS[day.getUTCDay()]}요일`;
+}
+
 function overlapping(ipos, year, month) {
   const [first, last] = bounds(year, month);
   return ipos.filter(i => i.sub_start && i.sub_end && i.sub_start <= last && i.sub_end >= first);
@@ -42,21 +50,31 @@ export function listForMonth(ipos, year, month) {
   return overlapping(ipos, year, month).sort((a, b) => a.sub_start.localeCompare(b.sub_start) || a.no - b.no);
 }
 
-export function badgeInfo(ipo) {
+function declineWarning(ipo) {
+  if (ipo.warning === 'strong' || ipo.warning === 'warn') return ipo.warning;
+  const p = ipo.prediction || {};
+  return (p.open_down ? p.open_down.warn : p.prob?.warn) ? 'warn' : null;
+}
+
+function demandBadgeText(ipo, todayIso) {
+  const { demand_start: start, demand_end: end } = ipo;
+  if (!validIsoDate(todayIso) || !validIsoDate(start)) return '대기 중';
+  if (start > todayIso) return `수요예측 ${monthDay(start)}`;
+  return validIsoDate(end) && todayIso <= end ? '수요예측 중' : '대기 중';
+}
+
+export function badgeInfo(ipo, todayIso) {
   if (ipo.withdrawn) return { text: '철회', tone: 'done' };  // the offering was called off: grey, nothing else applies
   if (ipo.is_spac) return { text: '스팩', tone: 'spac' };
   if (ipo.first_close != null && ipo.final_price) {  // already listed: what actually happened beats any signal
     const r = ipo.first_close / ipo.final_price - 1;
     return { text: `${r >= 0 ? '+' : ''}${(r * 100).toFixed(0)}%`, tone: 'done' };  // a result, not a warning: grey either way
   }
-  if (ipo.inst_competition == null) return { text: '대기 중', tone: 'wait' };
+  if (ipo.inst_competition == null) return { text: demandBadgeText(ipo, todayIso), tone: 'wait' };
   const flags = ipo.flag_count ?? 0;
   const unknown = ipo.unknown_count ?? 0;
-  if (ipo.warning === 'strong') return { text: '강한 하락 경고', tone: 'risk' };
-  if (ipo.warning === 'warn') return { text: '하락 경고', tone: 'risk' };
-  const p = ipo.prediction || {};
-  const warn = p.open_down ? p.open_down.warn : (p.prob && p.prob.warn);
-  if (warn) return { text: '하락 경고', tone: 'risk' };
+  const warning = declineWarning(ipo);
+  if (warning) return { text: warning === 'strong' ? '강한 하락 경고' : '하락 경고', tone: 'risk' };
   if (flags > 0) return { text: `신호 ${flags}개`, tone: 'wait' };  // signals without a warning: neutral (red/⚠ are for warnings only)
   if (unknown >= 2) return { text: `확인 불가 ${unknown}`, tone: 'wait' };
   return { text: unknown ? `신호 없음 · 확인 불가 ${unknown}` : '신호 없음', tone: '' };
@@ -93,16 +111,23 @@ export function recordRows(ledger) {
   if (!ledger) return null;
   const rows = [];
   let early = false;
+  let resolved = 0;
+  let pending = 0;
   for (const key of ['pre', 'post']) {
     const m = ledger[key];
     if (!m || !m.saved) continue;
     const label = RECORD_LABELS[key];
-    rows.push([label, `경고 ${m.warned}개 중 ${m.caught}개 적중 · 하락 ${m.n_down}개 중 ${m.caught}개 포착`]);
-    if (m.strong_warned) rows.push([`${label.split(' (')[0]} 강한 하락 경고`, `${m.strong_warned}개 중 ${m.strong_caught}개 적중`]);
+    const done = m.resolved ?? (m.saved - (m.pending ?? 0));
+    if (done > 0) {
+      rows.push([label, `경고 ${m.warned}개 중 ${m.caught}개 적중 · 하락 ${m.n_down}개 중 ${m.caught}개 포착`]);
+      if (m.strong_warned) rows.push([`${label.split(' (')[0]} 강한 하락 경고`, `${m.strong_warned}개 중 ${m.strong_caught}개 적중`]);
+    }
     if (m.pending) rows.push([`${label.split(' (')[0]} 결과 대기`, `${m.pending}개`]);
+    resolved += done;
+    pending += m.pending ?? 0;
     if (m.early) early = true;
   }
-  return { rows, early };
+  return resolved ? { rows, early, waiting: 0 } : { rows: [], early, waiting: pending };
 }
 
 // The one-line conclusion at the top of the detail panel. Listed stocks and spacs have none (they show the result / nothing).
@@ -147,6 +172,34 @@ export function groupForList(ipos, year, month, todayIso, applied) {
       .sort((a, b) => a.sub_start.localeCompare(b.sub_start) || a.no - b.no),
     done: rest.filter(i => !running(i)).sort((a, b) => b.sub_end.localeCompare(a.sub_end) || b.no - a.no),
   };
+}
+
+export function filterListGroups(groups, filters, myBrokers) {
+  const mine = filters.mine && myBrokers.size > 0;
+  const matches = ipo => (!filters.noSpac || !ipo.is_spac) && (!mine || myBrokerMatches(ipo, myBrokers).length > 0);
+  const applied = groups.applied.filter(matches);
+  const upcoming = groups.upcoming.filter(matches);
+  const done = groups.done.filter(matches);
+  const hidden = groups.applied.length - applied.length + groups.upcoming.length - upcoming.length + groups.done.length - done.length;
+  return { applied, upcoming, done, hidden };
+}
+
+const FILTER_MINE = 'ipo-filter-mine';
+const FILTER_NO_SPAC = 'ipo-filter-nospac';
+
+export function readListFilters(storage) {
+  try {
+    return { mine: storage.getItem(FILTER_MINE) === '1', noSpac: storage.getItem(FILTER_NO_SPAC) === '1' };
+  } catch (e) {
+    return { mine: false, noSpac: false };
+  }
+}
+
+export function saveListFilters(storage, filters) {
+  try {
+    storage.setItem(FILTER_MINE, filters.mine ? '1' : '0');
+    storage.setItem(FILTER_NO_SPAC, filters.noSpac ? '1' : '0');
+  } catch (e) { /* storage blocked: filters still work for this visit */ }
 }
 
 export function listingLabel(ipo) {
@@ -218,7 +271,7 @@ function alarmWarning(warning) {
 const DEADLINE_ID_OFFSET = 1_000_000;
 const MAX_ANDROID_ID = 2_147_483_647;
 
-function validAlarmDate(date) {
+function validIsoDate(date) {
   if (typeof date !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(date) || date.startsWith('0000')) return false;
   const day = new Date(`${date}T00:00:00Z`);
   return Number.isFinite(day.getTime()) && day.toISOString().slice(0, 10) === date;
@@ -229,13 +282,13 @@ export function nativeAlarms(ipos, applied, myBrokers, nowIso) {
   const now = Date.parse(nowIso);
   if (!Number.isFinite(now)) return [];
   const stocks = ipos.filter(i => Number.isInteger(i.no) && i.no > 0 && i.no <= MAX_ANDROID_ID);
-  const alarms = listingAlarms(stocks.filter(i => validAlarmDate(i.listing_date)), applied, nowIso);
+  const alarms = listingAlarms(stocks.filter(i => validIsoDate(i.listing_date)), applied, nowIso);
   const mine = new Set([...myBrokers].map(normalizeBroker).filter(Boolean));
   if (!mine.size) return alarms;
 
   for (const ipo of stocks) {
     if (applied.has(ipo.no) || ipo.withdrawn || ipo.first_close != null ||
-        ipo.no > MAX_ANDROID_ID - DEADLINE_ID_OFFSET || !validAlarmDate(ipo.sub_end)) continue;
+        ipo.no > MAX_ANDROID_ID - DEADLINE_ID_OFFSET || !validIsoDate(ipo.sub_end)) continue;
     const at = `${ipo.sub_end}T14:00:00+09:00`;
     if (Date.parse(at) <= now) continue;
     const brokers = myBrokerMatches(ipo, mine);
@@ -398,6 +451,7 @@ function signalText(s) {
 export function signalRows(ipo) {
   const rows = (ipo.signals || []).map((s, i) => ({
     key: s.key, label: s.label, text: signalText(s), rule: s.rule || UNKNOWN, severity: s.severity ?? null, i,
+    reason: s.value == null ? '공개 자료에서 값을 확인하지 못했어요' : null,
     tone: s.flag === true ? 'risk' : s.flag == null ? 'unknown' : 'ok',
   }));
   const order = { risk: 0, unknown: 1, ok: 2 };
@@ -430,8 +484,7 @@ export function trustText(w, strong) {
   return p != null ? `과거 이 경고의 ${Math.round(p * 100)}%가 실제로 하락했어요` : null;
 }
 
-// Plain-words help for the hard terms on the detail screen (keys: signal keys from ipo/signals.py, plus three offering terms).
-// Terms whose words explain themselves (verdict names, warning rule, offer price, deposit) are left out on purpose.
+// Plain-words help for terms on the detail screen.
 export const GLOSSARY = {
   inst_competition: '기관이 사겠다고 한 주식이 배정 물량의 몇 배인지예요. 높을수록 인기가 많고, 낮으면 첫날 공모가 아래로 떨어진 경우가 많았어요.',
   lockup: '상장 뒤 일정 기간 팔지 않겠다고 약속한 기관 주문 비율이에요. 낮으면 첫날 바로 팔 수 있는 물량이 많아 가격이 눌리기 쉬워요.',
@@ -442,6 +495,11 @@ export const GLOSSARY = {
   retail_competition: '개인이 신청한 주식이 배정 물량의 몇 배인지예요. 높으면 인기가 많다는 뜻이지만, 그만큼 받는 주식 수는 줄어요.',
   demand: '청약 전에 기관들이 원하는 가격과 수량을 써내는 절차예요. 이 결과로 공모가가 정해져요.',
   open_price: '상장 첫날 처음 거래된 가격이에요. 공모가보다 낮으면 손해를 보고 시작해요.',
+  warning: '첫날 가격이 공모가 아래일 가능성을 과거 공모주로 계산해요. 가능성이 모델의 기준 이상이면 경고를 표시해요.',
+  patterns: '기관 경쟁률이나 의무보유확약처럼 같은 조건을 가진 과거 공모주가 첫날 어떻게 거래됐는지 모아 본 결과예요.',
+  average_error: '과거 종목에서 예측 수익률과 실제 수익률이 평균적으로 얼마나 차이 났는지 보여줘요.',
+  spac: '다른 회사와 합병할 목적으로 만든 회사예요. 합병할 회사를 찾기 전에 먼저 상장해요.',
+  deposit: '청약을 신청할 때 미리 맡기는 돈이에요. 여기서는 10주를 신청할 때 필요한 금액을 보여줘요.',
 };
 
 // Whole phrases per level, so the Korean particles are always right ("경고" + 로, "없음" + 으로).
@@ -453,37 +511,81 @@ const CAUTION_FLAGS = 2;
 
 // After the subscription closes the judgment follows the open-price model and can differ from the pre-subscription one:
 // two lines say so (shown only when both are known and differ; data from before warning_pre existed shows nothing).
-function judgmentShift(ipo) {
+function judgmentShift(ipo, warning) {
   const od = (ipo.prediction || {}).open_down;
   if (!od || ipo.warning_pre === undefined) return null;
-  if ((ipo.warning || null) === (ipo.warning_pre || null)) return null;
+  if (warning === (ipo.warning_pre || null)) return null;
   const retail = ipo.retail_competition != null ? `일반청약 경쟁률 ${Math.round(ipo.retail_competition)}대 1을` : '일반청약 경쟁률을';
   const pre = ipo.warning_pre || 'none';
-  const now = ipo.warning || 'none';
+  const now = warning || 'none';
   return [`시초가가 공모가보다 낮을 확률 ${Math.round(od.p_down * 100)}% (경고\u00a0기준\u00a0${Math.round(od.threshold * 100)}%)`,   // non-breaking spaces keep the bracket in one piece
     `청약 전엔 ${BEFORE[pre]}, ${retail} 반영해 ${AFTER[now]} 바뀌었어요.`];
+}
+
+function predictionConflict(prediction) {
+  const point = prediction.open || prediction.close;
+  if (!point || !(point.return > 0)) return null;
+  const gain = (point.return * 100).toFixed(0);
+  if (point.mae >= point.return) {
+    return `가격 예측은 +${gain}%지만 오차(±${(point.mae * 100).toFixed(0)}%p)가 커서 경고를 우선해요`;
+  }
+  return `가격 예측은 +${gain}%지만 하락 경고와 엇갈려요`;
 }
 
 // The verdict header: kind 'warn' (red box), 'caution' (grey box: no warning but 2+ risk signals), 'ok' (plain line),
 // 'wait' (no demand forecast yet); null for listed stocks and spacs.
 export function verdictHeader(ipo) {
-  if (ipo.withdrawn) return { kind: 'wait', title: '청약이 철회됐어요', why: '', trust: null, conflict: false, shift: null };
+  if (ipo.withdrawn) return { kind: 'wait', title: '청약이 철회됐어요', why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
   if (ipo.is_spac || ipo.first_close != null) return null;
-  const conflict = !ipo.warning && !!(ipo.prediction || {}).conflict;
-  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', why: '', trust: null, conflict: false, shift: null };
-  const shift = judgmentShift(ipo);
-  if (ipo.warning) {
-    const p = ipo.prediction || {};
-    return { kind: 'warn', title: ipo.warning === 'strong' ? '강한 하락 경고' : '하락 경고', why: evidenceLine(ipo),
-      trust: trustText(p.open_down || p.prob || {}, ipo.warning === 'strong'), conflict: false, shift };
+  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
+  const p = ipo.prediction || {};
+  // The detail box follows the list badge when the warning comes only from the model.
+  const warning = declineWarning(ipo);
+  const shift = judgmentShift(ipo, warning);
+  if (warning) {
+    const strong = warning === 'strong';
+    return { kind: 'warn', title: strong ? '강한 하락 경고' : '하락 경고', why: evidenceLine(ipo),
+      trust: trustText(p.open_down || p.prob || {}, strong), conflict: false, shift, predictionConflict: predictionConflict(p) };
   }
   // no warning: the risk signals are not the reason for anything here, only counted
   const risks = signalRows(ipo).filter(r => r.tone === 'risk').length;
+  const conflict = !!p.conflict;
   if (risks >= CAUTION_FLAGS) {
-    return { kind: 'caution', title: `하락 경고는 아니에요 · 위험\u00a0신호\u00a0${risks}개`, why: '', trust: null, conflict, shift };
+    return { kind: 'caution', title: `하락 경고는 아니에요 · 위험\u00a0신호\u00a0${risks}개`, why: '', trust: null, conflict, shift, predictionConflict: null };
   }
   const why = shift || !risks ? '' : `위험 신호 ${risks}개, 모델 기준으로는 경고 아님`;
-  return { kind: 'ok', title: '하락 경고 없음', why, trust: null, conflict, shift };
+  return { kind: 'ok', title: '하락 경고 없음', why, trust: null, conflict, shift, predictionConflict: null };
+}
+
+export function patternSummary(patterns = []) {
+  if (!patterns.length) return null;
+  const risks = patterns.filter(p => p.kind === 'risk');
+  const safes = patterns.filter(p => p.kind === 'safe');
+  const rates = risks.map(p => p.close_down).filter(rate => rate != null);
+  const close = rates.length ? ` · 최대 ${(Math.max(...rates) * 100).toFixed(0)}%가 공모가 아래 마감` : '';
+  const rows = [...risks, ...safes].map(p => {
+    const closed = p.close_down == null ? '-' : `${p.n}개 중 ${Math.round(p.close_down * p.n)}개 공모가 아래 마감`;
+    const open = p.phase === 'post' && p.open_down != null ? ` · 시초가 아래 ${Math.round(p.open_down * p.n)}개` : '';
+    return { label: p.label, text: closed + open, kind: p.kind };
+  });
+  return { title: `과거 패턴 ${patterns.length}개${close}`, rows };
+}
+
+export function predictionRangeLabel(coverage) {
+  if (!Number.isFinite(coverage) || coverage < 0 || coverage > 1) return '예상 범위';
+  const hits = Math.round(coverage * 10);
+  const approx = hits / 10 === coverage ? '' : '약 ';
+  return `예상 범위 (과거 10번 중 ${approx}${hits}번 이 안에 들어왔어요)`;
+}
+
+export function splitSimilarStocks(items = []) {
+  return { first: items.slice(0, 5), more: items.slice(5) };
+}
+
+// Use the same 10-share assumption in the list and detail.
+export function minimumDeposit(ipo) {
+  const unit = ipo.final_price || ipo.band_high;
+  return unit && ipo.retail_deposit_pct != null ? `${fmtN(Math.round(10 * unit * ipo.retail_deposit_pct / 100))}원` : null;
 }
 
 // The four numbers needed to subscribe (stocks not yet listed). today: true marks the sub text for the "today" colour.
@@ -495,17 +597,15 @@ export function factGrid(ipo, todayIso) {
     : band ? { k: '공모가', v: band, s: '확정 전', unknown: false, today: false }
       : { k: '공모가', v: UNKNOWN, s: '', unknown: true, today: false };
 
-  const unit = ipo.final_price || ipo.band_high;
-  const deposit = unit && ipo.retail_deposit_pct != null
-    ? { k: '최소 증거금', v: `${fmtN(Math.round(10 * unit * ipo.retail_deposit_pct / 100))}원`,
-        s: `10주 기준, 증거금 ${ipo.retail_deposit_pct}%${ipo.final_price ? '' : ', 희망 상단 기준'}`, unknown: false, today: false }
-    : { k: '최소 증거금', v: UNKNOWN, s: '', unknown: true, today: false };
+  const minimum = minimumDeposit(ipo);
+  const deposit = { k: '최소 증거금', v: minimum || UNKNOWN, unknown: !minimum, today: false, tip: 'deposit',
+    s: minimum ? `10주 기준, 증거금 ${ipo.retail_deposit_pct}%${ipo.final_price ? '' : ', 희망 상단 기준'}` : '' };
 
   const ds = dayStatus(ipo, todayIso);
   let sub = '예정';
   if (ipo.withdrawn) sub = '철회됨';
   else if (ds) sub = ds;
-  else if (ipo.sub_end && ipo.sub_end < todayIso) sub = '마감됨';
+  else if (ipo.sub_end && ipo.sub_end < todayIso) sub = '청약 마감';
   else if (ipo.sub_start && ipo.sub_start <= todayIso) sub = '청약 중';
   const period = ipo.sub_start && ipo.sub_end ? `${monthDay(ipo.sub_start)}~${monthDay(ipo.sub_end)}` : null;
   const subscription = { k: '청약', v: period || UNKNOWN, s: period ? sub : '', unknown: !period, today: !!ds };
@@ -543,7 +643,7 @@ export function todayStrip(ipos, applied, todayIso) {
     if (i.sub_start === todayIso) return 1;
     return 0;
   };
-  const SUB = { 3: '오늘 상장', 2: '오늘 마감', 1: '오늘 청약 시작' };
+  const SUB = { 3: '상장', 2: '청약 마감', 1: '청약 시작' };
   const todays = live.filter(i => todayRank(i) > 0)
     .sort((a, b) => todayRank(b) - todayRank(a) || a.no - b.no);
   if (todays.length) {

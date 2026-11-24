@@ -79,12 +79,19 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .bar:focus-visible { box-shadow: inset 0 0 0 1px var(--focus-inner), inset 0 0 0 3px var(--focus-outer); }
 
 .list { margin-top: var(--space-xl); }
+.list-status { color: var(--muted); }
+.list-status:empty { padding: 0; }
+.list .retry { margin-top: 0; }
+.list-filters { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md); margin-bottom: var(--space-lg); }
+.filter-chip { min-height: 32px; padding: 0 var(--space-md); border-radius: 8px; background: var(--surface); color: var(--body); font-size: 0.8125rem; font-weight: 600; }
+.filter-chip[aria-pressed="true"] { background: var(--weak-bg); color: var(--weak-fg); }
+.filter-count { color: var(--muted); font-size: 0.8125rem; }
 .group { margin-bottom: var(--space-xl); }
 .group > h3 { margin-bottom: var(--space-md); color: var(--foreground); font-size: 1.0625rem; font-weight: 700; }
 .drop > summary { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: var(--space-md) 0; border-top: 1px solid var(--border); color: var(--foreground); font-size: 1rem; font-weight: 600; cursor: pointer; list-style: none; }
 .drop > summary::-webkit-details-marker { display: none; }
-.drop > summary::after { content: '▾'; color: var(--muted); }
-.drop[open] > summary::after { content: '▴'; }
+.drop > summary::after, .past::after { content: ''; flex: none; width: 8px; height: 8px; margin: 0 var(--space-xs); border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); }
+.drop[open] > summary::after, .past[aria-expanded="true"]::after { transform: rotate(-135deg); }
 .drop > summary:focus-visible { outline: none; box-shadow: 0 0 0 1px var(--focus-inner), 0 0 0 3px var(--focus-outer); }
 .row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); width: 100%; min-height: 56px; padding: var(--space-md) 0; border-top: 1px solid var(--border); text-align: left; }
 .row .name { display: block; color: var(--foreground); font-size: 1rem; font-weight: 600; }
@@ -93,7 +100,7 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .row .mine { color: var(--weak-fg); font-weight: 600; }
 .badge { flex: none; padding: 0 var(--space-md); border-radius: 6px; background: var(--weak-bg); color: var(--weak-fg); font-size: 0.75rem; font-weight: 600; line-height: 24px; }
 .badge.risk { background: var(--danger-weak); color: var(--danger); }
-.badge.wait, .badge.done { background: var(--surface); color: var(--body); }
+.row .badge:not(.risk) { background: var(--surface); color: var(--body); }
 
 /* Sub-screen header: a back chevron and the screen's name, pinned to the top while the screen scrolls (extension: not in TDS).
    Its top padding / negative margin keep the status-bar inset covered, so nothing shows through above it. */
@@ -158,8 +165,8 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .fact .s.today { color: var(--weak-fg); font-weight: 600; }
 /* signal table: signal | this stock | the rule that makes it a risk */
 .sec { margin-top: var(--space-md); padding-top: var(--space-lg); border-top: 1px solid var(--border); }
-.sec h3 { color: var(--foreground); font-size: 1rem; font-weight: 600; }
-.sec h3 span { color: var(--danger); }
+.sec h2 { color: var(--foreground); font-size: 1rem; font-weight: 600; text-wrap: balance; }
+.sec h2 span { color: var(--danger); }
 .sig { width: 100%; margin-top: var(--space-sm); border-collapse: collapse; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
 .sig th { padding: var(--space-sm) 0; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 0.75rem; font-weight: 400; text-align: right; }
 .term { padding: 0; font: inherit; color: inherit; text-align: inherit; cursor: pointer;
@@ -188,7 +195,8 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .sig td.hit { color: var(--danger); font-weight: 700; }
 .sig td.unk { color: var(--muted); }
 .sig td.rule { padding-left: 12px; color: var(--muted); white-space: nowrap; }
-.panel h4 { margin: var(--space-xl) 0 var(--space-sm); color: var(--foreground); font-size: 1rem; font-weight: 600; }
+.sig .signal-reason { display: block; margin-top: var(--space-xs); white-space: normal; }
+.panel .model-heading, .panel .record-since { margin: var(--space-xl) 0 var(--space-sm); color: var(--foreground); font-size: 1rem; font-weight: 600; text-wrap: balance; }
 .kv { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: var(--space-lg); row-gap: 2px; padding: var(--space-md) 0; border-top: 1px solid var(--border); font-size: 0.9375rem; }
 .kv .k { flex: 1 1 auto; color: var(--body); text-wrap: balance; }
 .kv .v { flex: 0 1 auto; margin-left: auto; color: var(--foreground); font-weight: 600; text-align: right; }  /* a value that does not fit moves whole to the next line, right-aligned */
@@ -222,7 +230,5 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 /* folded weeks that are already over, above the first open week of the current month */
 .past { display: flex; justify-content: space-between; align-items: center; width: 100%; min-height: 44px; padding: 0; border: 0; border-top: 1px solid var(--border); background: transparent; color: var(--body); font: inherit; font-size: 0.875rem; text-align: left; }
 .past b { color: var(--foreground); font-weight: 600; }
-.past::after { content: ''; width: 8px; height: 8px; margin-right: 4px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); }
-.past.open::after { transform: rotate(-135deg); }
 /* the FCM device token shown as text when the clipboard is not available: selectable, breaks anywhere */
 .token { user-select: all; word-break: break-all; font-size: 0.8125rem; color: var(--muted); }
