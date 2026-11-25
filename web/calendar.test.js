@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { monthGrid, barsForMonth, listForMonth, needsRefresh, splitSegments, signalRows, evidenceLine, trustText, verdictHeader, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn, UPCOMING_DAYS } from './calendar.js';
-import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks } from './calendar.js';
+import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, monthShiftFromKey } from './calendar.js';
 
 const A = { no: 77, name: 'A', sub_start: '2026-11-27', sub_end: '2026-11-30', flag_count: 2, is_spac: false };
 
@@ -53,8 +53,10 @@ test('badgeInfo: one unknown is stated next to "no signal"', () => {
 test('badgeInfo: mostly unknown is grey, never "no signal"', () => {
   assert.deepEqual(badgeInfo({ ...base, unknown_count: 4 }), { text: '확인 불가 4', tone: 'wait' });
 });
-test('badgeInfo: flags win', () => {
-  assert.deepEqual(badgeInfo({ ...base, flag_count: 3, unknown_count: 1 }), { text: '신호 3개', tone: 'wait' });
+test('badgeInfo: caution starts at two risk signals without a warning', () => {
+  assert.deepEqual(badgeInfo({ ...base, flag_count: 1, unknown_count: 1 }), { text: '신호 1개', tone: 'wait' });
+  assert.deepEqual(badgeInfo({ ...base, flag_count: 2, unknown_count: 1 }), { text: '신호 2개', tone: 'caution' });
+  assert.deepEqual(badgeInfo({ ...base, flag_count: 5, warning: 'warn' }), { text: '하락 경고', tone: 'risk' });
 });
 test('badgeInfo: waiting and spac', () => {
   assert.deepEqual(badgeInfo({ ...base, inst_competition: null }), { text: '대기 중', tone: 'wait' });
@@ -164,7 +166,7 @@ test('recordRows: enough declines drops the too-early note', () => {
 import { verdictInfo } from './calendar.js';
 
 test('badgeInfo: a listed stock shows its actual first-day return', () => {
-  assert.deepEqual(badgeInfo({ ...base, first_close: 6000, final_price: 10000, flag_count: 3 }), { text: '-40%', tone: 'done' });
+  assert.deepEqual(badgeInfo({ ...base, first_close: 6000, final_price: 10000, flag_count: 3 }), { text: '-40%', tone: 'loss' });
   assert.deepEqual(badgeInfo({ ...base, first_close: 16500, final_price: 10000 }), { text: '+65%', tone: 'done' });
   assert.deepEqual(badgeInfo({ ...base, first_close: 10000, final_price: 10000 }), { text: '+0%', tone: 'done' });
 });
@@ -439,8 +441,8 @@ test('badgeInfo: "risk" means a pre-listing decline warning only (strong, warn, 
   assert.equal(badgeInfo({ ...base, warning: 'strong' }).tone, 'risk');
   assert.equal(badgeInfo({ ...base, warning: 'warn' }).tone, 'risk');
   assert.equal(badgeInfo({ ...base, prediction: { prob: { warn: true } } }).tone, 'risk');
-  assert.equal(badgeInfo({ ...base, flag_count: 4 }).tone, 'wait');   // signals alone are not a warning
-  assert.equal(badgeInfo({ ...base, first_close: 5000, final_price: 10000, warning: 'strong' }).tone, 'done');  // listed: the result, not a warning
+  assert.equal(badgeInfo({ ...base, flag_count: 4 }).tone, 'caution');
+  assert.equal(badgeInfo({ ...base, first_close: 5000, final_price: 10000, warning: 'strong' }).tone, 'loss');
 });
 
 import { dayStatus } from './calendar.js';
@@ -906,7 +908,7 @@ test('factGrid: before the price is fixed, unknown values and the subscription s
   assert.equal(g[2].s, '예정');
   assert.equal(factGrid(UC2, '2026-11-25')[2].s, '청약 마감');
   const u = factGrid({ no: 1, name: 'x', sub_start: '2026-11-18', sub_end: '2026-11-19' }, '2026-11-18');
-  assert.deepEqual(u.map(x => [x.v, x.unknown]), [['확인 불가', true], ['확인 불가', true], ['11/18~11/19', false], ['미정', false]]);
+  assert.deepEqual(u.map(x => [x.v, x.unknown]), [['확인 불가', true], ['확인 불가', true], ['11/18~11/19', false], ['미정', true]]);
   assert.equal(u[3].s, '환불일 확인 불가');
 });
 
@@ -1138,6 +1140,22 @@ test('dayAriaLabel: name the weekday from the ISO calendar date', () => {
   assert.equal(dayAriaLabel('2026-11-24'), '24일 화요일');
   assert.equal(dayAriaLabel('2026-11-29'), '29일 일요일');
   assert.equal(dayAriaLabel(''), null);
+});
+
+test('monthShiftFromKey: only unmodified arrows on the calendar list move the month', () => {
+  const right = { key: 'ArrowRight' };
+  assert.equal(monthShiftFromKey(right, 'list'), 1);
+  assert.equal(monthShiftFromKey({ key: 'ArrowLeft' }, 'list'), -1);
+  assert.equal(monthShiftFromKey({ key: 'ArrowDown' }, 'list'), 0);
+  for (const view of ['detail', 'record', undefined]) assert.equal(monthShiftFromKey(right, view), 0);
+  for (const prop of ['altKey', 'ctrlKey', 'metaKey', 'shiftKey', 'isComposing', 'defaultPrevented']) {
+    assert.equal(monthShiftFromKey({ ...right, [prop]: true }, 'list'), 0, prop);
+  }
+  assert.equal(monthShiftFromKey({ ...right, target: { isContentEditable: true } }, 'list'), 0);
+  for (const tag of ['input', 'textarea', 'select', '[role="textbox"]']) {
+    const target = { closest: selector => selector.split(', ').includes(tag) ? target : null };
+    assert.equal(monthShiftFromKey({ ...right, target }, 'list'), 0, tag);
+  }
 });
 
 test('predictionRangeLabel: express coverage as a frequency, marking rounded values', () => {

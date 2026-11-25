@@ -1,5 +1,5 @@
 import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
-import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks } from './calendar.js';
+import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, monthShiftFromKey } from './calendar.js';
 import { brokerLinks, showBrokerButtons, isAndroid, brokerAction, isNativeApp, normalizeBroker, readMyBrokers, saveMyBrokers, toggleMyBroker, myBrokerMatches } from './brokers.js';
 
 const $ = id => document.getElementById(id);
@@ -107,7 +107,7 @@ function renderCalendar() {
         style: place,
         'aria-label': `${state.applied.has(ipo.no) ? '청약 신청함, ' : ''}${seg.b.withdrawn ? '청약 철회, ' : ''}${seg.b.name}, ${badgeInfo(ipo, today).text}, 청약 ${md(ipo.sub_start)}~${md(ipo.sub_end)}`,
         onclick: () => select(seg.b.no),
-      }, label));
+      }, h('span', { class: 'bar-label' }, label)));
     }
     weeks.append(el);
   }
@@ -134,7 +134,7 @@ function listRow(ipo, { big, applied } = {}) {
   const meta = deposit ? `${rest} · 최소 증거금 ${deposit}` : rest;
   return h('button', { class: 'row', type: 'button', onclick: () => select(ipo.no) },
     h('span', {}, h('span', { class: `name${big ? ' big' : ''}` }, title),
-      h('span', { class: 'meta' }, ds && h('span', { class: 'today' }, ds), ds && ' · ', segs(meta, mine))),
+      h('span', { class: 'meta' }, ds && h('span', { class: ds === '오늘 마감' ? 'deadline' : 'today' }, ds), ds && ' · ', segs(meta, mine))),
     h('span', { class: `badge ${badge.tone}` }, badge.text));
 }
 
@@ -149,11 +149,13 @@ function filterControls(hidden) {
     class: 'filter-chip', id: `filter-${key}`, type: 'button', 'aria-pressed': String(state.filters[key]),
     onclick: () => update({ ...state.filters, [key]: !state.filters[key] }, `filter-${key}`),
   }, text);
-  return h('div', { class: 'list-filters' }, state.myBrokers.size > 0 && chip('mine', '내 증권사만'), chip('noSpac', '스팩 숨기기'),
-    hidden > 0 && h('span', { class: 'filter-count', role: 'status' }, `필터로 ${hidden}개 숨김`),
-    hidden > 0 && h('button', { class: 'filter-chip', type: 'button',
+  const chips = h('div', { class: 'list-filters' }, state.myBrokers.size > 0 && chip('mine', '내 증권사만'), chip('noSpac', '스팩 숨기기'));
+  const feedback = hidden > 0 && h('div', { class: 'filter-feedback' },
+    h('span', { class: 'filter-count', role: 'status' }, `필터로 ${hidden}개 숨김`),
+    h('button', { class: 'filter-chip', type: 'button',
       onclick: () => update({ mine: false, noSpac: false }, 'filter-noSpac'),
     }, '필터 해제'));
+  return { chips, feedback };
 }
 
 function renderList() {
@@ -167,17 +169,18 @@ function renderList() {
   $('list-status').textContent = '';
   const groups = groupForList(state.ipos, state.year, state.month, kstToday(), state.applied);
   const g = filterListGroups(groups, state.filters, state.myBrokers);
-  const parts = [filterControls(g.hidden)];
+  const parts = [];
   // The applied group is the first of the list (just below the calendar), whatever month is shown.
   if (g.applied.length) {
     parts.push(h('section', { class: 'group' }, h('h3', {}, `신청한 청약 · ${g.applied.length}개`), g.applied.map(i => listRow(i, { big: true }))));
   }
-  if (g.upcoming.length) {
-    parts.push(h('section', { class: 'group' }, h('h3', {}, `다가오는 청약 · ${g.upcoming.length}개`), g.upcoming.map(i => listRow(i))));
-  }
+  const filters = filterControls(g.hidden);
+  parts.push(h('section', { class: 'group' },
+    h('div', { class: 'group-head' }, h('h3', {}, `다가오는 청약 · ${g.upcoming.length}개`), filters.chips),
+    filters.feedback, g.upcoming.map(i => listRow(i))));
   if (g.done.length) {
     // Closed on every app start; opening it keeps it open only while the app stays open (month changes, back from a detail).
-    const box = h('details', { class: 'drop', open: state.doneOpen },
+    const box = h('details', { class: 'drop done-group', open: state.doneOpen },
       h('summary', {}, h('span', {}, `청약 마감 · ${g.done.length}개`)),
       g.done.map(i => listRow(i, { applied: state.applied.has(i.no) })));
     box.addEventListener('toggle', () => { state.doneOpen = box.open; });
@@ -392,10 +395,31 @@ function toggleTip(holder) {
   btn.setAttribute('aria-expanded', 'true');
 }
 
+let nameObserver;
+
+function watchStockName(heading) {
+  nameObserver?.disconnect();
+  nameObserver = null;
+  if (!heading) return;
+  const title = $('topbar-title');
+  if (typeof IntersectionObserver !== 'function') {
+    title.classList.add('visible');
+    return;
+  }
+  const topbar = title.parentElement;
+  const update = () => title.classList.toggle('visible', heading.getBoundingClientRect().bottom <= topbar.getBoundingClientRect().bottom);
+  // The sticky bar covers part of the scroll viewport, so count that area as out of view.
+  const observer = new IntersectionObserver(() => { if (nameObserver === observer) update(); },
+    { root: $('v-sub'), rootMargin: `-${topbar.offsetHeight}px 0px 0px` });
+  nameObserver = observer;
+  update();
+  observer.observe(heading);
+}
+
 function renderDetail() {
   const box = $('detail');
   const ipo = state.ipos.find(i => i.no === state.selected);
-  if (!ipo) { box.replaceChildren(); return; }
+  if (!ipo) { watchStockName(null); box.replaceChildren(); return; }
 
   const listed = ipo.first_close != null;
   const brokers = (ipo.underwriters || []).filter(Boolean);
@@ -416,8 +440,8 @@ function renderDetail() {
   });
   if (ipo.is_spac) chips.unshift(h('span', { class: 'badge has-tip' }, term('스팩', 'spac')));
   if (ipo.market) chips.unshift(h('span', { class: 'badge' }, ipo.market));
-  const nodes = [h('h1', { class: 'name' }, ipo.name),
-    h('div', { class: 'chips' }, chips)];
+  const heading = h('h1', { class: 'name' }, ipo.name);
+  const nodes = [heading, h('div', { class: 'chips' }, chips)];
   if (state.canApply && state.hintNo === ipo.no && !listed && !ipo.withdrawn && brokers.length) {
     const hint = state.myBrokers.size ? '목록에 파란 글자로 표시돼요' : '계좌 있는 증권사를 눌러 두면 목록에 표시돼요';
     nodes.push(h('p', { class: 'broker-hint' }, hint));
@@ -441,6 +465,7 @@ function renderDetail() {
     const holder = ev.target.closest('.has-tip');
     if (holder) toggleTip(holder); else closeTip();
   } }, nodes));
+  watchStockName(heading);
 }
 
 // Keep the explanation of a conflicting price prediction inside the warning.
@@ -466,10 +491,11 @@ function breakAtTilde(text) {
 function factNodes(cells, kind) {
   return [h('section', { class: `facts ${kind}` }, cells.map(c => {
     const tip = c.tip && GLOSSARY[c.tip] ? c.tip : null;
+    const status = c.today && c.s === '오늘 마감' ? ' deadline' : c.today || c.s === '청약 중' ? ' today' : '';
     return h('div', { class: `fact${tip ? ' has-tip' : ''}` },
     h('p', { class: 'k' }, term(c.k, tip)),
-    h('p', { class: `v${c.unknown ? ' unknown' : ''}` }, breakAtTilde(c.v)),
-    c.s && h('p', { class: `s${c.today ? ' today' : ''}` }, c.s)); }))];
+    h('p', { class: `v${c.unknown ? ' unknown' : ''}${c.v.endsWith('원') ? ' numeric' : ''}` }, breakAtTilde(c.v)),
+    c.s && h('p', { class: `s${status}${kind === 'result' ? ' numeric' : ''}` }, c.s)); }))];
 }
 
 // The risk signals as a 3-column table: signal | this stock | the rule that makes it a risk.
@@ -479,7 +505,7 @@ function signalNodes(ipo) {
   const table = h('table', { class: 'sig' },
     h('thead', {}, h('tr', {}, h('th', {}, '신호'), h('th', {}, '이 종목'), h('th', {}, '위험 기준'))),
     h('tbody', {}, rows.map(r => h('tr', { class: GLOSSARY[r.key] ? 'has-tip' : null }, h('td', {}, term(r.label, r.key)),
-      h('td', { class: r.tone === 'risk' ? 'hit' : r.tone === 'unknown' ? 'unk' : '' }, r.text),
+      h('td', { class: `${r.tone === 'risk' ? 'hit' : r.tone === 'unknown' ? 'unk' : ''}${/[원%]$/.test(r.text) ? ' numeric' : ''}` }, r.text),
       h('td', { class: 'rule' }, r.rule, r.reason && h('small', { class: 'signal-reason' }, r.reason))))));
   return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, `${rows.length}개 중 ${ipo.flag_count || 0}개`)), table)];
 }
@@ -488,10 +514,8 @@ function patternNodes(ipo) {
   const summary = patternSummary(ipo.patterns || []);
   if (!summary) return [];
   const rows = summary.rows.map(p => kv(p.label, p.text, p.kind === 'risk' ? 'flag' : ''));
-  const label = '과거 패턴';
-  // Opening the definition leaves the fold in its current state.
-  const help = h('span', { class: 'has-tip', onclick: ev => ev.preventDefault() }, term(label, 'patterns'));
-  return [h('details', { class: 'drop' }, h('summary', {}, h('span', {}, help, summary.title.slice(label.length))), rows)];
+  const help = h('p', { class: 'p pattern-help' }, h('span', { class: 'has-tip' }, term('과거 패턴', 'patterns')));
+  return [h('details', { class: 'drop' }, h('summary', {}, h('span', {}, summary.title)), help, rows)];
 }
 
 function probabilityNodes(ipo) {
@@ -602,7 +626,7 @@ function renderStrip() {
   box.hidden = !rows.length;
   box.replaceChildren(...rows.map(r => {
     const value = h('span', { class: `v${r.muted ? ' muted' : ''}` }, r.v,
-      (r.sub || r.more) && h('small', {}, [r.sub && h('span', { class: r.risk ? 'risk' : 'now' }, r.sub), r.sub && r.more && ' · ', r.more]));
+      (r.sub || r.more) && h('small', {}, [r.sub && h('span', { class: r.risk ? 'risk' : r.sub.endsWith('마감') ? 'deadline' : 'now' }, r.sub), r.sub && r.more && ' · ', r.more]));
     const inner = [h('span', { class: 'k' }, r.k), value];
     return r.no == null ? h('div', { class: 'trow' }, inner)
       : h('button', { class: 'trow', type: 'button', onclick: () => select(r.no) }, inner);
@@ -664,6 +688,7 @@ function route() {
   $('record').hidden = r.view !== 'record';
   $('topbar-title').hidden = r.view !== 'detail';
   $('record-title').hidden = r.view !== 'record';
+  if (r.view !== 'detail') watchStockName(null);
   const ipo = state.ipos.find(i => i.no === r.no);
   if (ipo && ipo.sub_start) {  // the list comes back on this stock's month
     state.year = Number(ipo.sub_start.slice(0, 4));
@@ -674,8 +699,8 @@ function route() {
     closeSub();
   } else {
     if (ipo) $('topbar-title').textContent = ipo.name;
-    if (r.view === 'detail') renderDetail(); else renderRecord();
     openSub(state.routed && !wasOpen);
+    if (r.view === 'detail') renderDetail(); else renderRecord();
   }
   state.routed = true;
 }
@@ -720,15 +745,17 @@ function init() {
   document.addEventListener('click', ev => { if (!ev.target.closest('#detail .panel')) closeTip(); });
   document.addEventListener('keydown', ev => {
     if (ev.key === 'Escape') closeTip();
-    if (state.view !== 'list' || (ev.key !== 'ArrowLeft' && ev.key !== 'ArrowRight')) return;
-    if (ev.defaultPrevented || ev.isComposing || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
-    if (ev.target?.isContentEditable || ev.target?.closest?.('input, textarea, select, [role="textbox"]')) return;
+    const delta = monthShiftFromKey(ev, state.view);
+    if (!delta) return;
     ev.preventDefault();
-    shift(ev.key === 'ArrowLeft' ? -1 : 1);
+    shift(delta);
   });
   $('v-sub').addEventListener('scroll', closeTip, { passive: true });
   window.addEventListener('hashchange', closeTip);
-  window.addEventListener('resize', closeTip);  // a turned or resized screen re-wraps the text under an open bubble
+  window.addEventListener('resize', () => {
+    closeTip();
+    if (state.view === 'detail') watchStockName($('detail').querySelector('h1'));
+  });
   $('record-link').addEventListener('click', ev => { ev.preventDefault(); go('record'); });
   const today = kstToday();
   state.year = Number(today.slice(0, 4));

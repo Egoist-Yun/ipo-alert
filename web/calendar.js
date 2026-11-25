@@ -68,14 +68,14 @@ export function badgeInfo(ipo, todayIso) {
   if (ipo.is_spac) return { text: '스팩', tone: 'spac' };
   if (ipo.first_close != null && ipo.final_price) {  // already listed: what actually happened beats any signal
     const r = ipo.first_close / ipo.final_price - 1;
-    return { text: `${r >= 0 ? '+' : ''}${(r * 100).toFixed(0)}%`, tone: 'done' };  // a result, not a warning: grey either way
+    return { text: `${r >= 0 ? '+' : ''}${(r * 100).toFixed(0)}%`, tone: r < 0 ? 'loss' : 'done' };  // losses use danger text on grey
   }
   if (ipo.inst_competition == null) return { text: demandBadgeText(ipo, todayIso), tone: 'wait' };
   const flags = ipo.flag_count ?? 0;
   const unknown = ipo.unknown_count ?? 0;
   const warning = declineWarning(ipo);
   if (warning) return { text: warning === 'strong' ? '강한 하락 경고' : '하락 경고', tone: 'risk' };
-  if (flags > 0) return { text: `신호 ${flags}개`, tone: 'wait' };  // signals without a warning: neutral (red/⚠ are for warnings only)
+  if (flags > 0) return { text: `신호 ${flags}개`, tone: flags >= CAUTION_FLAGS ? 'caution' : 'wait' };  // 2+ signals use danger text on grey
   if (unknown >= 2) return { text: `확인 불가 ${unknown}`, tone: 'wait' };
   return { text: unknown ? `신호 없음 · 확인 불가 ${unknown}` : '신호 없음', tone: '' };
 }
@@ -152,6 +152,13 @@ export function parseRoute(hash, ipos) {
     if ((ipos || []).some(i => i.no === no)) return { view: 'detail', no };
   }
   return { view: 'list', no: null };
+}
+
+export function monthShiftFromKey(ev, view) {
+  if (view !== 'list' || (ev.key !== 'ArrowLeft' && ev.key !== 'ArrowRight')) return 0;
+  if (ev.defaultPrevented || ev.isComposing || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return 0;
+  if (ev.target?.isContentEditable || ev.target?.closest?.('input, textarea, select, [role="textbox"]')) return 0;
+  return ev.key === 'ArrowLeft' ? -1 : 1;
 }
 
 // The list screen's groups. `applied` (the user marked a subscription and the stock has not listed yet) ignores the shown month.
@@ -611,7 +618,7 @@ export function factGrid(ipo, todayIso) {
   const subscription = { k: '청약', v: period || UNKNOWN, s: period ? sub : '', unknown: !period, today: !!ds };
 
   const listing = { k: '상장 · 환불', v: ipo.listing_date ? monthDay(ipo.listing_date) : '미정',
-    s: ipo.refund_date ? `환불 ${monthDay(ipo.refund_date)}` : '환불일 확인 불가', unknown: false, today: false };
+    s: ipo.refund_date ? `환불 ${monthDay(ipo.refund_date)}` : '환불일 확인 불가', unknown: !ipo.listing_date, today: false };
   return [price, deposit, subscription, listing];
 }
 
