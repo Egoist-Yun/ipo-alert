@@ -435,16 +435,17 @@ Preserve state clarity and reduced-motion compatibility. Label any exact animati
 
 Three deviations from the sourced TDS values, recorded here so they are not mistaken for verified TDS. **Contrast:** for web accessibility (WCAG AA, 4.5:1 for text) the web app uses grey600 `#6b7684` for muted text instead of grey500 `#8b95a1`, and red700 `#d22030` for danger text instead of red600 `#e42939`; both are neighbouring steps of the same Toss palette, not new colours. **Toast:** a short message that fades in at the bottom and removes itself after about three seconds is used for confirmations; TDS lists a Toast component but publishes no specification, and the "Don't invent toasts" rule below would otherwise forbid it, so it is marked as an extension (tokens only, no shadow). **Press feedback:** the pressed state also dims to opacity 0.8 (the TDS button spec says the fill is unchanged); the 0.8 comes from measuring a Toss app screen recording at 30fps and is approximate, not an official value.
 
-List badges for waiting, completed, SPAC and no-signal states use `--surface` and `--body` to keep informational states neutral.
+List warning badges use `--danger` text on `--danger-weak`. Two or more risk signals without a warning and negative first-day returns use `--danger` text on `--surface`. Non-negative returns, waiting, withdrawn, SPAC and zero or one risk signal use `--body` on `--surface`.
 
-- **List filters.** The 32px minimum-height toggle chips use `--surface` and `--body` when off and `--weak-bg` and `--weak-fg` when on. A hidden count and a clear action make it easy to restore the full list.
+- **List filters.** The 32px minimum-height toggle chips sit to the right of the upcoming group heading and wrap below it as space narrows. They use `--surface` and `--body` when off and `--weak-bg` and `--weak-fg` when on. A hidden count and a clear action make it easy to restore the full list.
 - **Retry.** The `다시 불러오기` action reuses the weak `btn-medium` button so the user can retry loading the calendar from the error message.
 
 Detail-screen layout extensions follow the order of conclusion, action, numbers and evidence.
 
-- **Verdict box.** A warning uses a `--danger-weak` background block (radius 14px, 16px padding) with a 24px bold `--danger` verdict. With no warning and 2+ risk signals, `.verdict.caution` uses `--surface` to make the count visible while keeping the warning color distinctive. Other verdicts use a plain line.
-- **Number grid:** two equal columns of name (13px `--muted`), value (19px 700, tabular numbers) and note (13px), separated from the rest by a top rule only, no cards.
-- **Signal table:** three columns (signal, this stock, risk rule); a risk value is `--danger` 700, an unknown value `--muted`, the rule column `--muted` and never wrapped.
+- **Sticky top bar.** The stock name appears in the top bar after its page heading scrolls behind it. Detail and record content begin one `--space-lg` below the bar.
+- **Verdict box.** A warning uses a `--danger-weak` background block (radius 14px, 16px padding) with a 26px bold `--danger` verdict. With no warning and 2+ risk signals, `.verdict.caution` uses `--surface` to make the count visible while keeping the warning color distinctive. Other verdicts use a plain line.
+- **Number grid.** Two equal columns show the name at 13px in `--muted`, value at 20px/700 and note at 13px. Money and percentage values use tabular figures. Missing values and undetermined dates use muted text. A top rule separates the grid from the rest of the screen.
+- **Signal table.** The three fixed columns hold the signal, the stock value and the risk rule. Risk values use `--danger` at 700. Unknown values and rules use `--muted`, and rules can wrap on narrow screens.
 - **Glossary bubble.** `.tip` uses a `0 4px 16px rgba(0, 0, 0, 0.18)` shadow to distinguish the floating definition from the content it covers.
 - **Broker chips.** `.broker-chip` buttons use badge styling and `aria-pressed`, with blue for selected brokers, so users can mark brokers where they have an account from the detail screen.
 
