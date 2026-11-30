@@ -1,0 +1,5962 @@
+{
+  "schema": "model_a_subscription_threshold_sweep_v1",
+  "target": "target_01",
+  "allocation_krw": 1000000,
+  "threshold_pct": [
+    null,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95
+  ],
+  "selection_objective": "maximum_same_allocation_profit_then_higher_threshold_then_all_subscribe",
+  "freeze_cutoff_kst": "2026-03-11T00:00:00+09:00",
+  "source_sha256": {
+    "ipo-step-07-model-a-subscription-risk.json": "d5d1dc71accf07ed36baeff9e23c18a0ad6073a92cdbecc92fdcf267dc29f91c",
+    "evaluate_model_a_subscription_thresholds.py": "5b711cc489d67e4a7a5740d7f83ea3a1f1b47e3d1219dee1600efce2b8c77330"
+  },
+  "calibration": {
+    "count": 18,
+    "losses": 4,
+    "thresholds": [
+      {
+        "threshold_pct": null,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 5,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 18,
+            "avoided_losses": 4,
+            "losses_taken": 0,
+            "skipped_gains": 13,
+            "skipped_flat": 1,
+            "loss_recall_wilson_95": [
+              0.5101091635454027,
+              1.0
+            ],
+            "loss_avoided_krw": 844623.5878457343,
+            "profit_missed_krw": 11069303.48282322,
+            "total_profit_krw": 1e-20,
+            "delta_vs_all_krw": -10224679.894977486,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -10605929.894977486,
+              -7224679.894977486
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 17,
+            "avoided_losses": 4,
+            "losses_taken": 0,
+            "skipped_gains": 12,
+            "skipped_flat": 1,
+            "loss_recall_wilson_95": [
+              0.5101091635454027,
+              1.0
+            ],
+            "loss_avoided_krw": 844623.5878457343,
+            "profit_missed_krw": 11009928.48282322,
+            "total_profit_krw": 59375.0,
+            "delta_vs_all_krw": -10165304.894977486,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -10546554.894977486,
+              -7165304.894977486
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 10,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 18,
+            "avoided_losses": 4,
+            "losses_taken": 0,
+            "skipped_gains": 13,
+            "skipped_flat": 1,
+            "loss_recall_wilson_95": [
+              0.5101091635454027,
+              1.0
+            ],
+            "loss_avoided_krw": 844623.5878457343,
+            "profit_missed_krw": 11069303.48282322,
+            "total_profit_krw": 1e-20,
+            "delta_vs_all_krw": -10224679.894977486,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -10605929.894977486,
+              -7224679.894977486
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 10,
+            "avoided_losses": 2,
+            "losses_taken": 2,
+            "skipped_gains": 8,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.15003898915214947,
+              0.8499610108478506
+            ],
+            "loss_avoided_krw": 463373.5878457343,
+            "profit_missed_krw": 6655502.6455026455,
+            "total_profit_krw": 4032550.837320574,
+            "delta_vs_all_krw": -6192129.057656911,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -6480208.527855586,
+              -4130224.295752149
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 15,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 12,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 10,
+            "skipped_flat": 1,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 9921292.119186856,
+            "total_profit_krw": 478681.8934376881,
+            "delta_vs_all_krw": -9745998.001539797,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -9921292.119186856,
+              -6745998.0015397975
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 6,
+            "avoided_losses": 2,
+            "losses_taken": 2,
+            "skipped_gains": 4,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.15003898915214947,
+              0.8499610108478506
+            ],
+            "loss_avoided_krw": 463373.5878457343,
+            "profit_missed_krw": 3843015.873015873,
+            "total_profit_krw": 6845037.609807347,
+            "delta_vs_all_krw": -3379642.285170139,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -3667721.7553688143,
+              -1317737.5232653767
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 20,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 9,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 7,
+            "skipped_flat": 1,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 5826477.3043720415,
+            "total_profit_krw": 4573496.708252503,
+            "delta_vs_all_krw": -5651183.186724982,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -5826477.3043720415,
+              -3589278.4248202206
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 4,
+            "avoided_losses": 2,
+            "losses_taken": 2,
+            "skipped_gains": 2,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.15003898915214947,
+              0.8499610108478506
+            ],
+            "loss_avoided_krw": 463373.5878457343,
+            "profit_missed_krw": 1031111.1111111111,
+            "total_profit_krw": 9656942.37171211,
+            "delta_vs_all_krw": -567737.5232653768,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -855816.9934640523,
+              413373.5878457343
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 25,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 3,
+            "avoided_losses": 2,
+            "losses_taken": 2,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.15003898915214947,
+              0.8499610108478506
+            ],
+            "loss_avoided_krw": 463373.5878457343,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10638053.48282322,
+            "delta_vs_all_krw": 413373.5878457343,
+            "leave_one_cutoff_delta_bounds_krw": [
+              125294.11764705883,
+              463373.5878457343
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 30,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 35,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 40,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 45,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 50,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 55,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 60,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 65,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 70,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 75,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 80,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 85,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 2,
+            "avoided_losses": 1,
+            "losses_taken": 3,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.04558726080970055,
+              0.6993581574175981
+            ],
+            "loss_avoided_krw": 175294.11764705883,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10349974.012624545,
+            "delta_vs_all_krw": 125294.11764705883,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              175294.11764705883
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 90,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 1,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10174679.894977486,
+            "delta_vs_all_krw": -50000.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              0.0
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      },
+      {
+        "threshold_pct": 95,
+        "rules": {
+          "all_subscribe": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": null,
+            "return_mae": null
+          },
+          "historical_frequency": {
+            "skipped": 0,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 0,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 0.0,
+            "total_profit_krw": 10224679.894977486,
+            "delta_vs_all_krw": 0.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              0.0,
+              0.0
+            ],
+            "brier": 0.1934543754570358,
+            "return_mae": 0.7696190645330873
+          },
+          "model_a": {
+            "skipped": 1,
+            "avoided_losses": 0,
+            "losses_taken": 4,
+            "skipped_gains": 1,
+            "skipped_flat": 0,
+            "loss_recall_wilson_95": [
+              0.0,
+              0.4898908364545973
+            ],
+            "loss_avoided_krw": 0.0,
+            "profit_missed_krw": 50000.0,
+            "total_profit_krw": 10174679.894977486,
+            "delta_vs_all_krw": -50000.0,
+            "leave_one_cutoff_delta_bounds_krw": [
+              -50000.0,
+              0.0
+            ],
+            "brier": 0.18577674829269122,
+            "return_mae": 0.6642608113765921
+          }
+        }
+      }
+    ],
+    "selected_thresholds_pct": {
+      "model_a": 25,
+      "historical_frequency": null
+    },
+    "rows": [
+      {
+        "stock_code": "450330",
+        "cutoff_kst": "2024-06-24T00:00:00+09:00",
+        "label_public_by_kst": "2024-08-06T00:00:00+09:00",
+        "actual_return": 0.725,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 1.054951923076923,
+            "loss_probability": 0.125
+          },
+          "model_a": {
+            "return": 0.8775781660987187,
+            "loss_probability": 0.07309001792770137
+          }
+        }
+      },
+      {
+        "stock_code": "460940",
+        "cutoff_kst": "2024-07-22T00:00:00+09:00",
+        "label_public_by_kst": "2024-08-06T00:00:00+09:00",
+        "actual_return": 0.36363636363636365,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 1.054951923076923,
+            "loss_probability": 0.125
+          },
+          "model_a": {
+            "return": 0.8699573133682692,
+            "loss_probability": 0.07546797633654416
+          }
+        }
+      },
+      {
+        "stock_code": "336680",
+        "cutoff_kst": "2024-10-23T00:00:00+09:00",
+        "label_public_by_kst": "2024-12-03T00:00:00+09:00",
+        "actual_return": -0.16,
+        "actual_loss": true,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.9684134615384615,
+            "loss_probability": 0.11538461538461539
+          },
+          "model_a": {
+            "return": 0.7666558254758995,
+            "loss_probability": 0.07821542344618918
+          }
+        }
+      },
+      {
+        "stock_code": "475580",
+        "cutoff_kst": "2024-10-23T00:00:00+09:00",
+        "label_public_by_kst": "2024-12-03T00:00:00+09:00",
+        "actual_return": -0.22125,
+        "actual_loss": true,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.9684134615384615,
+            "loss_probability": 0.11538461538461539
+          },
+          "model_a": {
+            "return": 0.8632921303188978,
+            "loss_probability": 0.063115156877121
+          }
+        }
+      },
+      {
+        "stock_code": "473980",
+        "cutoff_kst": "2024-11-04T00:00:00+09:00",
+        "label_public_by_kst": "2024-12-03T00:00:00+09:00",
+        "actual_return": -0.28807947019867547,
+        "actual_loss": true,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.9684134615384615,
+            "loss_probability": 0.11538461538461539
+          },
+          "model_a": {
+            "return": 0.22250140763459392,
+            "loss_probability": 0.2961513839927648
+          }
+        }
+      },
+      {
+        "stock_code": "459100",
+        "cutoff_kst": "2024-11-07T00:00:00+09:00",
+        "label_public_by_kst": "2024-12-03T00:00:00+09:00",
+        "actual_return": 0.059375,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.9684134615384615,
+            "loss_probability": 0.11538461538461539
+          },
+          "model_a": {
+            "return": 0.9966069723585922,
+            "loss_probability": 0.048244144953677945
+          }
+        }
+      },
+      {
+        "stock_code": "096250",
+        "cutoff_kst": "2025-01-15T00:00:00+09:00",
+        "label_public_by_kst": "2025-02-04T00:00:00+09:00",
+        "actual_return": -0.17529411764705882,
+        "actual_loss": true,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.7480769230769231,
+            "loss_probability": 0.2
+          },
+          "model_a": {
+            "return": -0.4000408094792911,
+            "loss_probability": 0.8630154547323242
+          }
+        }
+      },
+      {
+        "stock_code": "452450",
+        "cutoff_kst": "2025-01-20T00:00:00+09:00",
+        "label_public_by_kst": "2025-04-08T00:00:00+09:00",
+        "actual_return": 0.0,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.7480769230769231,
+            "loss_probability": 0.2
+          },
+          "model_a": {
+            "return": 0.834214040956899,
+            "loss_probability": 0.07483571815212745
+          }
+        }
+      },
+      {
+        "stock_code": "212710",
+        "cutoff_kst": "2025-02-03T00:00:00+09:00",
+        "label_public_by_kst": "2025-03-05T00:00:00+09:00",
+        "actual_return": 0.2657894736842105,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.7480769230769231,
+            "loss_probability": 0.2
+          },
+          "model_a": {
+            "return": 0.8176704123842466,
+            "loss_probability": 0.0993209373209932
+          }
+        }
+      },
+      {
+        "stock_code": "240550",
+        "cutoff_kst": "2025-02-03T00:00:00+09:00",
+        "label_public_by_kst": "2025-03-05T00:00:00+09:00",
+        "actual_return": 0.40285714285714286,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.7480769230769231,
+            "loss_probability": 0.2
+          },
+          "model_a": {
+            "return": 0.6663513647150578,
+            "loss_probability": 0.12720810347893316
+          }
+        }
+      },
+      {
+        "stock_code": "475830",
+        "cutoff_kst": "2025-02-04T00:00:00+09:00",
+        "label_public_by_kst": "2025-03-05T00:00:00+09:00",
+        "actual_return": 0.05,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.725,
+            "loss_probability": 0.22580645161290322
+          },
+          "model_a": {
+            "return": -0.5504564755251955,
+            "loss_probability": 0.9589628684003682
+          }
+        }
+      },
+      {
+        "stock_code": "489500",
+        "cutoff_kst": "2025-02-13T00:00:00+09:00",
+        "label_public_by_kst": "2025-03-05T00:00:00+09:00",
+        "actual_return": 2.0619047619047617,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.725,
+            "loss_probability": 0.22580645161290322
+          },
+          "model_a": {
+            "return": 0.7232029274860374,
+            "loss_probability": 0.1528724098893044
+          }
+        }
+      },
+      {
+        "stock_code": "393970",
+        "cutoff_kst": "2025-02-20T00:00:00+09:00",
+        "label_public_by_kst": "2025-04-08T00:00:00+09:00",
+        "actual_return": 0.9811111111111112,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.725,
+            "loss_probability": 0.22580645161290322
+          },
+          "model_a": {
+            "return": 0.4627580959163114,
+            "loss_probability": 0.20122764513836186
+          }
+        }
+      },
+      {
+        "stock_code": "098070",
+        "cutoff_kst": "2025-03-06T00:00:00+09:00",
+        "label_public_by_kst": "2025-04-08T00:00:00+09:00",
+        "actual_return": 1.3148148148148149,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.58,
+            "loss_probability": 0.2
+          },
+          "model_a": {
+            "return": 0.6989145570727833,
+            "loss_probability": 0.12173852154909547
+          }
+        }
+      },
+      {
+        "stock_code": "481070",
+        "cutoff_kst": "2025-03-25T00:00:00+09:00",
+        "label_public_by_kst": "2025-05-08T00:00:00+09:00",
+        "actual_return": 0.75,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.58,
+            "loss_probability": 0.2
+          },
+          "model_a": {
+            "return": 0.6328613666773242,
+            "loss_probability": 0.15911962006625696
+          }
+        }
+      },
+      {
+        "stock_code": "081180",
+        "cutoff_kst": "2025-04-17T00:00:00+09:00",
+        "label_public_by_kst": "2025-05-08T00:00:00+09:00",
+        "actual_return": 0.3466666666666667,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.6525,
+            "loss_probability": 0.18421052631578946
+          },
+          "model_a": {
+            "return": 0.7889137164447573,
+            "loss_probability": 0.1170573565467649
+          }
+        }
+      },
+      {
+        "stock_code": "136150",
+        "cutoff_kst": "2025-04-24T00:00:00+09:00",
+        "label_public_by_kst": "2025-06-03T00:00:00+09:00",
+        "actual_return": 0.7481481481481481,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.6525,
+            "loss_probability": 0.18421052631578946
+          },
+          "model_a": {
+            "return": 0.8079648623474407,
+            "loss_probability": 0.10664469432708581
+          }
+        }
+      },
+      {
+        "stock_code": "0011A0",
+        "cutoff_kst": "2026-02-23T00:00:00+09:00",
+        "label_public_by_kst": "2026-03-09T17:27:00+09:00",
+        "actual_return": 3.0,
+        "actual_loss": false,
+        "predictions": {
+          "historical_frequency": {
+            "return": 0.725,
+            "loss_probability": 0.17073170731707318
+          },
+          "model_a": {
+            "return": 0.7281651905665185,
+            "loss_probability": 0.09313784099178891
+          }
+        }
+      }
+    ]
+  },
+  "chronological_check": {
+    "reused_final_holdout": {
+      "count": 21,
+      "losses": 8,
+      "rules": {
+        "all_subscribe": {
+          "skipped": 0,
+          "avoided_losses": 0,
+          "losses_taken": 8,
+          "skipped_gains": 0,
+          "skipped_flat": 0,
+          "loss_recall_wilson_95": [
+            0.0,
+            0.32440756488388023
+          ],
+          "loss_avoided_krw": 0.0,
+          "profit_missed_krw": 0.0,
+          "total_profit_krw": 21692575.62241555,
+          "delta_vs_all_krw": 0.0,
+          "leave_one_cutoff_delta_bounds_krw": [
+            0.0,
+            0.0
+          ],
+          "brier": null,
+          "return_mae": null
+        },
+        "model_a": {
+          "skipped": 5,
+          "avoided_losses": 5,
+          "losses_taken": 3,
+          "skipped_gains": 0,
+          "skipped_flat": 0,
+          "loss_recall_wilson_95": [
+            0.30574239460262737,
+            0.8631557141764026
+          ],
+          "loss_avoided_krw": 344670.4031186056,
+          "profit_missed_krw": 0.0,
+          "total_profit_krw": 22037246.025534157,
+          "delta_vs_all_krw": 344670.4031186056,
+          "leave_one_cutoff_delta_bounds_krw": [
+            194670.40311860558,
+            344670.4031186056
+          ],
+          "brier": 0.21946734059458778,
+          "return_mae": 0.802662049925418
+        },
+        "historical_frequency": {
+          "skipped": 0,
+          "avoided_losses": 0,
+          "losses_taken": 8,
+          "skipped_gains": 0,
+          "skipped_flat": 0,
+          "loss_recall_wilson_95": [
+            0.0,
+            0.32440756488388023
+          ],
+          "loss_avoided_krw": 0.0,
+          "profit_missed_krw": 0.0,
+          "total_profit_krw": 21692575.62241555,
+          "delta_vs_all_krw": 0.0,
+          "leave_one_cutoff_delta_bounds_krw": [
+            0.0,
+            0.0
+          ],
+          "brier": 0.28360460823954603,
+          "return_mae": 1.0184411153597654
+        }
+      }
+    },
+    "additional_cases_at_or_after_freeze": {
+      "count": 5,
+      "losses": 1,
+      "rules": {
+        "all_subscribe": {
+          "skipped": 0,
+          "avoided_losses": 0,
+          "losses_taken": 1,
+          "skipped_gains": 0,
+          "skipped_flat": 0,
+          "loss_recall_wilson_95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "loss_avoided_krw": 0.0,
+          "profit_missed_krw": 0.0,
+          "total_profit_krw": 2337019.098591855,
+          "delta_vs_all_krw": 0.0,
+          "leave_one_cutoff_delta_bounds_krw": [
+            0.0,
+            0.0
+          ],
+          "brier": null,
+          "return_mae": null
+        },
+        "model_a": {
+          "skipped": 2,
+          "avoided_losses": 1,
+          "losses_taken": 0,
+          "skipped_gains": 1,
+          "skipped_flat": 0,
+          "loss_recall_wilson_95": [
+            0.20654931437723745,
+            1.0
+          ],
+          "loss_avoided_krw": 163535.91160220993,
+          "profit_missed_krw": 239837.39837398374,
+          "total_profit_krw": 2260717.6118200812,
+          "delta_vs_all_krw": -76301.4867717738,
+          "leave_one_cutoff_delta_bounds_krw": [
+            -239837.39837398374,
+            163535.91160220993
+          ],
+          "brier": 0.09152812190205385,
+          "return_mae": 0.39090005309017534
+        },
+        "historical_frequency": {
+          "skipped": 0,
+          "avoided_losses": 0,
+          "losses_taken": 1,
+          "skipped_gains": 0,
+          "skipped_flat": 0,
+          "loss_recall_wilson_95": [
+            0.0,
+            0.7934506856227626
+          ],
+          "loss_avoided_krw": 0.0,
+          "profit_missed_krw": 0.0,
+          "total_profit_krw": 2337019.098591855,
+          "delta_vs_all_krw": 0.0,
+          "leave_one_cutoff_delta_bounds_krw": [
+            0.0,
+            0.0
+          ],
+          "brier": 0.1613845321795565,
+          "return_mae": 0.48415991346282045
+        }
+      }
+    }
+  },
+  "exploratory": {
+    "reused_final_holdout": {
+      "count": 21,
+      "losses": 8,
+      "thresholds": [
+        {
+          "threshold_pct": null,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 5,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 21,
+              "avoided_losses": 8,
+              "losses_taken": 0,
+              "skipped_gains": 13,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.6755924351161198,
+                1.0
+              ],
+              "loss_avoided_krw": 711239.6671878697,
+              "profit_missed_krw": 22403815.28960342,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -21692575.62241555,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -21842575.62241555,
+                -18684388.487912625
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 20,
+              "avoided_losses": 8,
+              "losses_taken": 0,
+              "skipped_gains": 12,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.6755924351161198,
+                1.0
+              ],
+              "loss_avoided_krw": 711239.6671878697,
+              "profit_missed_krw": 19403815.28960342,
+              "total_profit_krw": 3000000.0,
+              "delta_vs_all_krw": -18692575.62241555,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -18842575.62241555,
+                -15684388.487912627
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 10,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 21,
+              "avoided_losses": 8,
+              "losses_taken": 0,
+              "skipped_gains": 13,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.6755924351161198,
+                1.0
+              ],
+              "loss_avoided_krw": 711239.6671878697,
+              "profit_missed_krw": 22403815.28960342,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -21692575.62241555,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -21842575.62241555,
+                -18684388.487912625
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 16,
+              "avoided_losses": 8,
+              "losses_taken": 0,
+              "skipped_gains": 8,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.6755924351161198,
+                1.0
+              ],
+              "loss_avoided_krw": 711239.6671878697,
+              "profit_missed_krw": 11788518.086806217,
+              "total_profit_krw": 10615297.202797202,
+              "delta_vs_all_krw": -11077278.419618348,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -11227278.419618348,
+                -8069091.285115424
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 15,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 21,
+              "avoided_losses": 8,
+              "losses_taken": 0,
+              "skipped_gains": 13,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.6755924351161198,
+                1.0
+              ],
+              "loss_avoided_krw": 711239.6671878697,
+              "profit_missed_krw": 22403815.28960342,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -21692575.62241555,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -21842575.62241555,
+                -18684388.487912625
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 10,
+              "avoided_losses": 7,
+              "losses_taken": 1,
+              "skipped_gains": 3,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.5291118177871464,
+                0.9775825085499433
+              ],
+              "loss_avoided_krw": 569194.2126424151,
+              "profit_missed_krw": 5013372.0930232555,
+              "total_profit_krw": 17248397.74203471,
+              "delta_vs_all_krw": -4444177.880380841,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -4594177.880380841,
+                -1444177.8803808407
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 20,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 5,
+              "avoided_losses": 5,
+              "losses_taken": 3,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.30574239460262737,
+                0.8631557141764026
+              ],
+              "loss_avoided_krw": 344670.4031186056,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 22037246.025534157,
+              "delta_vs_all_krw": 344670.4031186056,
+              "leave_one_cutoff_delta_bounds_krw": [
+                194670.40311860558,
+                344670.4031186056
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 25,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 5,
+              "avoided_losses": 5,
+              "losses_taken": 3,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.30574239460262737,
+                0.8631557141764026
+              ],
+              "loss_avoided_krw": 344670.4031186056,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 22037246.025534157,
+              "delta_vs_all_krw": 344670.4031186056,
+              "leave_one_cutoff_delta_bounds_krw": [
+                194670.40311860558,
+                344670.4031186056
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 30,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 3,
+              "avoided_losses": 3,
+              "losses_taken": 5,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.13684428582359742,
+                0.6942576053973727
+              ],
+              "loss_avoided_krw": 272780.1592161666,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21965355.781631716,
+              "delta_vs_all_krw": 272780.1592161666,
+              "leave_one_cutoff_delta_bounds_krw": [
+                122780.15921616656,
+                272780.1592161666
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 35,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 7,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.02241749145005667,
+                0.4708881822128535
+              ],
+              "loss_avoided_krw": 108695.65217391304,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21801271.274589464,
+              "delta_vs_all_krw": 108695.65217391304,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                108695.65217391304
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 40,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 7,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.02241749145005667,
+                0.4708881822128535
+              ],
+              "loss_avoided_krw": 108695.65217391304,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21801271.274589464,
+              "delta_vs_all_krw": 108695.65217391304,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                108695.65217391304
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 45,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 50,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 55,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 60,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 65,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 70,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 75,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 80,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 85,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 90,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        },
+        {
+          "threshold_pct": 95,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.28360460823954603,
+              "return_mae": 1.0184411153597654
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 8,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.32440756488388023
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 21692575.62241555,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21946734059458778,
+              "return_mae": 0.802662049925418
+            }
+          }
+        }
+      ]
+    },
+    "additional_model_a_cases": {
+      "count": 22,
+      "losses": 4,
+      "thresholds": [
+        {
+          "threshold_pct": null,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 5,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 22,
+              "avoided_losses": 4,
+              "losses_taken": 0,
+              "skipped_gains": 18,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.5101091635454027,
+                1.0
+              ],
+              "loss_avoided_krw": 465591.88766276266,
+              "profit_missed_krw": 14830185.581371767,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -14364593.693709005,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -14536901.386016699,
+                -12351435.798972163
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 22,
+              "avoided_losses": 4,
+              "losses_taken": 0,
+              "skipped_gains": 18,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.5101091635454027,
+                1.0
+              ],
+              "loss_avoided_krw": 465591.88766276266,
+              "profit_missed_krw": 14830185.581371767,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -14364593.693709005,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -14536901.386016699,
+                -12351435.798972163
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 10,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 22,
+              "avoided_losses": 4,
+              "losses_taken": 0,
+              "skipped_gains": 18,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.5101091635454027,
+                1.0
+              ],
+              "loss_avoided_krw": 465591.88766276266,
+              "profit_missed_krw": 14830185.581371767,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -14364593.693709005,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -14536901.386016699,
+                -12351435.798972163
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 15,
+              "avoided_losses": 3,
+              "losses_taken": 1,
+              "skipped_gains": 12,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.30064184258240184,
+                0.9544127391902995
+              ],
+              "loss_avoided_krw": 356896.23548884963,
+              "profit_missed_krw": 7239837.138334864,
+              "total_profit_krw": 7481652.7908629915,
+              "delta_vs_all_krw": -6882940.902846014,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -7055248.595153706,
+                -5422940.902846014
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 15,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 17,
+              "avoided_losses": 3,
+              "losses_taken": 1,
+              "skipped_gains": 14,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.30064184258240184,
+                0.9544127391902995
+              ],
+              "loss_avoided_krw": 356896.23548884963,
+              "profit_missed_krw": 12803790.114093948,
+              "total_profit_krw": 1917699.8151039071,
+              "delta_vs_all_krw": -12446893.878605098,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -12619201.570912791,
+                -10433735.983868256
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 8,
+              "avoided_losses": 3,
+              "losses_taken": 1,
+              "skipped_gains": 5,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.30064184258240184,
+                0.9544127391902995
+              ],
+              "loss_avoided_krw": 356896.23548884963,
+              "profit_missed_krw": 2896527.572084121,
+              "total_profit_krw": 11824962.357113734,
+              "delta_vs_all_krw": -2539631.3365952717,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -2711939.0289029637,
+                -1474114.095215961
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 20,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 6,
+              "avoided_losses": 2,
+              "losses_taken": 2,
+              "skipped_gains": 4,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.15003898915214947,
+                0.8499610108478506
+              ],
+              "loss_avoided_krw": 193360.32388663967,
+              "profit_missed_krw": 4056244.1783100464,
+              "total_profit_krw": 10501709.839285599,
+              "delta_vs_all_krw": -3862883.854423407,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -4035191.546731099,
+                -2112883.854423407
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 7,
+              "avoided_losses": 2,
+              "losses_taken": 2,
+              "skipped_gains": 5,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.15003898915214947,
+                0.8499610108478506
+              ],
+              "loss_avoided_krw": 335843.6039099023,
+              "profit_missed_krw": 2896527.572084121,
+              "total_profit_krw": 11803909.725534787,
+              "delta_vs_all_krw": -2560683.968174219,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -2732991.660481911,
+                -1495166.7267949085
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 25,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 6,
+              "avoided_losses": 2,
+              "losses_taken": 2,
+              "skipped_gains": 4,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.15003898915214947,
+                0.8499610108478506
+              ],
+              "loss_avoided_krw": 335843.6039099023,
+              "profit_missed_krw": 2613670.429226978,
+              "total_profit_krw": 12086766.86839193,
+              "delta_vs_all_krw": -2277826.825317076,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -2450134.5176247684,
+                -1212309.5839377658
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 30,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 5,
+              "avoided_losses": 2,
+              "losses_taken": 2,
+              "skipped_gains": 3,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.15003898915214947,
+                0.8499610108478506
+              ],
+              "loss_avoided_krw": 335843.6039099023,
+              "profit_missed_krw": 2087354.6397532942,
+              "total_profit_krw": 12613082.657865614,
+              "delta_vs_all_krw": -1751511.035843392,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -1923818.7281510842,
+                -685993.7944640815
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 35,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 5,
+              "avoided_losses": 2,
+              "losses_taken": 2,
+              "skipped_gains": 3,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.15003898915214947,
+                0.8499610108478506
+              ],
+              "loss_avoided_krw": 335843.6039099023,
+              "profit_missed_krw": 2087354.6397532942,
+              "total_profit_krw": 12613082.657865614,
+              "delta_vs_all_krw": -1751511.035843392,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -1923818.7281510842,
+                -685993.7944640815
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 40,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 3,
+              "avoided_losses": 2,
+              "losses_taken": 2,
+              "skipped_gains": 1,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.15003898915214947,
+                0.8499610108478506
+              ],
+              "loss_avoided_krw": 335843.6039099023,
+              "profit_missed_krw": 782000.0,
+              "total_profit_krw": 13918437.297618907,
+              "delta_vs_all_krw": -446156.3960900977,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -618464.0883977901,
+                335843.6039099023
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 45,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 2,
+              "avoided_losses": 2,
+              "losses_taken": 2,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.15003898915214947,
+                0.8499610108478506
+              ],
+              "loss_avoided_krw": 335843.6039099023,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14700437.297618907,
+              "delta_vs_all_krw": 335843.6039099023,
+              "leave_one_cutoff_delta_bounds_krw": [
+                163535.91160220993,
+                335843.6039099023
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 50,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 3,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14536901.386016699,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 55,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 3,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14536901.386016699,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 60,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 3,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14536901.386016699,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 65,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 3,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14536901.386016699,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 70,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 3,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.04558726080970055,
+                0.6993581574175981
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14536901.386016699,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 75,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 80,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 85,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 90,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        },
+        {
+          "threshold_pct": 95,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.14984518395979746,
+              "return_mae": 0.5505663136452112
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 4,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.0,
+                0.4898908364545973
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 14364593.693709005,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.12033438710916332,
+              "return_mae": 0.4294638287007398
+            }
+          }
+        }
+      ]
+    },
+    "combined": {
+      "count": 43,
+      "losses": 12,
+      "thresholds": [
+        {
+          "threshold_pct": null,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 5,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 43,
+              "avoided_losses": 12,
+              "losses_taken": 0,
+              "skipped_gains": 31,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.7575059933447592,
+                1.0
+              ],
+              "loss_avoided_krw": 1176831.5548506323,
+              "profit_missed_krw": 37234000.87097519,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -36057169.31612456,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -36229477.00843225,
+                -33048982.181621633
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 42,
+              "avoided_losses": 12,
+              "losses_taken": 0,
+              "skipped_gains": 30,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.7575059933447592,
+                1.0
+              ],
+              "loss_avoided_krw": 1176831.5548506323,
+              "profit_missed_krw": 34234000.87097519,
+              "total_profit_krw": 3000000.0,
+              "delta_vs_all_krw": -33057169.316124555,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -33229477.008432247,
+                -30048982.181621633
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 10,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 43,
+              "avoided_losses": 12,
+              "losses_taken": 0,
+              "skipped_gains": 31,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.7575059933447592,
+                1.0
+              ],
+              "loss_avoided_krw": 1176831.5548506323,
+              "profit_missed_krw": 37234000.87097519,
+              "total_profit_krw": 1e-20,
+              "delta_vs_all_krw": -36057169.31612456,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -36229477.00843225,
+                -33048982.181621633
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 31,
+              "avoided_losses": 11,
+              "losses_taken": 1,
+              "skipped_gains": 20,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.646120088858883,
+                0.9851349055950829
+              ],
+              "loss_avoided_krw": 1068135.9026767192,
+              "profit_missed_krw": 19028355.225141082,
+              "total_profit_krw": 18096949.993660193,
+              "delta_vs_all_krw": -17960219.32246436,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -18132527.014772054,
+                -14952032.187961439
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 15,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 38,
+              "avoided_losses": 11,
+              "losses_taken": 1,
+              "skipped_gains": 27,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.646120088858883,
+                0.9851349055950829
+              ],
+              "loss_avoided_krw": 1068135.9026767192,
+              "profit_missed_krw": 35207605.40369737,
+              "total_profit_krw": 1917699.8151039071,
+              "delta_vs_all_krw": -34139469.50102065,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -34311777.19332834,
+                -31131282.366517726
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 18,
+              "avoided_losses": 10,
+              "losses_taken": 2,
+              "skipped_gains": 8,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.5519691377470266,
+                0.9530348578161463
+              ],
+              "loss_avoided_krw": 926090.4481312648,
+              "profit_missed_krw": 7909899.665107377,
+              "total_profit_krw": 29073360.099148445,
+              "delta_vs_all_krw": -6983809.216976113,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -7156116.909283805,
+                -3983809.216976112
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 20,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 6,
+              "avoided_losses": 2,
+              "losses_taken": 10,
+              "skipped_gains": 4,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.04696514218385378,
+                0.4480308622529734
+              ],
+              "loss_avoided_krw": 193360.32388663967,
+              "profit_missed_krw": 4056244.1783100464,
+              "total_profit_krw": 32194285.461701147,
+              "delta_vs_all_krw": -3862883.854423407,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -4035191.546731099,
+                -2112883.854423407
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 12,
+              "avoided_losses": 7,
+              "losses_taken": 5,
+              "skipped_gains": 5,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.31951131254954973,
+                0.8067396863412435
+              ],
+              "loss_avoided_krw": 680514.0070285079,
+              "profit_missed_krw": 2896527.572084121,
+              "total_profit_krw": 33841155.75106894,
+              "delta_vs_all_krw": -2216013.5650556134,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -2388321.2573633054,
+                -1150496.323676303
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 25,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 11,
+              "avoided_losses": 7,
+              "losses_taken": 5,
+              "skipped_gains": 4,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.31951131254954973,
+                0.8067396863412435
+              ],
+              "loss_avoided_krw": 680514.0070285079,
+              "profit_missed_krw": 2613670.429226978,
+              "total_profit_krw": 34124012.893926084,
+              "delta_vs_all_krw": -1933156.4221984704,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -2105464.1145061627,
+                -867639.1808191601
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 30,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 8,
+              "avoided_losses": 5,
+              "losses_taken": 7,
+              "skipped_gains": 3,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.19326031365875665,
+                0.6804886874504503
+              ],
+              "loss_avoided_krw": 608623.7631260689,
+              "profit_missed_krw": 2087354.6397532942,
+              "total_profit_krw": 34578438.43949733,
+              "delta_vs_all_krw": -1478730.8766272252,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -1651038.5689349177,
+                -413213.63524791494
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 35,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 6,
+              "avoided_losses": 3,
+              "losses_taken": 9,
+              "skipped_gains": 3,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.08894166839405471,
+                0.5323053349335657
+              ],
+              "loss_avoided_krw": 444539.2560838153,
+              "profit_missed_krw": 2087354.6397532942,
+              "total_profit_krw": 34414353.93245508,
+              "delta_vs_all_krw": -1642815.3836694788,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -1815123.075977171,
+                -577298.1422901684
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 40,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 4,
+              "avoided_losses": 3,
+              "losses_taken": 9,
+              "skipped_gains": 1,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.08894166839405471,
+                0.5323053349335657
+              ],
+              "loss_avoided_krw": 444539.2560838153,
+              "profit_missed_krw": 782000.0,
+              "total_profit_krw": 35719708.572208375,
+              "delta_vs_all_krw": -337460.7439161847,
+              "leave_one_cutoff_delta_bounds_krw": [
+                -509768.436223877,
+                444539.2560838153
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 45,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 2,
+              "avoided_losses": 2,
+              "losses_taken": 10,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.04696514218385378,
+                0.4480308622529734
+              ],
+              "loss_avoided_krw": 335843.6039099023,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36393012.92003446,
+              "delta_vs_all_krw": 335843.6039099023,
+              "leave_one_cutoff_delta_bounds_krw": [
+                163535.91160220993,
+                335843.6039099023
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 50,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 11,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.014865094404917095,
+                0.35387991114111694
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36229477.00843225,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 55,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 11,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.014865094404917095,
+                0.35387991114111694
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36229477.00843225,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 60,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 11,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.014865094404917095,
+                0.35387991114111694
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36229477.00843225,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 65,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 11,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.014865094404917095,
+                0.35387991114111694
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36229477.00843225,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 70,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 1,
+              "avoided_losses": 1,
+              "losses_taken": 11,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                0.014865094404917095,
+                0.35387991114111694
+              ],
+              "loss_avoided_krw": 172307.6923076923,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36229477.00843225,
+              "delta_vs_all_krw": 172307.6923076923,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                172307.6923076923
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 75,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 80,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 85,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 90,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        },
+        {
+          "threshold_pct": 95,
+          "rules": {
+            "all_subscribe": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": null,
+              "return_mae": null
+            },
+            "historical_frequency": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.21516955395688397,
+              "return_mae": 0.7790633098313888
+            },
+            "model_a": {
+              "skipped": 0,
+              "avoided_losses": 0,
+              "losses_taken": 12,
+              "skipped_gains": 0,
+              "skipped_flat": 0,
+              "loss_recall_wilson_95": [
+                2.7755575615628914e-17,
+                0.24249400665524085
+              ],
+              "loss_avoided_krw": 0.0,
+              "profit_missed_krw": 0.0,
+              "total_profit_krw": 36057169.31612456,
+              "delta_vs_all_krw": 0.0,
+              "leave_one_cutoff_delta_bounds_krw": [
+                0.0,
+                0.0
+              ],
+              "brier": 0.16874815509041713,
+              "return_mae": 0.611723425112792
+            }
+          }
+        }
+      ],
+      "best_whole_percent": {
+        "thresholds_pct": [
+          41,
+          42,
+          43,
+          44,
+          45,
+          46
+        ],
+        "delta_vs_all_krw": 335843.6039099023
+      }
+    }
+  }
+}
