@@ -12,6 +12,7 @@ from decimal import Decimal
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 
+from collect_ipo_krx_daily import BASE, ENDPOINTS
 from evaluate_model_a_baseline import DOCS, TARGETS, kst_timestamp
 
 FORECAST_TYPES = {
@@ -24,6 +25,7 @@ SCORE_LINKS = {
     "model_b_forward_score_v1": ("prediction_sha256", "model_b", "prediction_issued_at_kst"),
     "ipo_exit_shadow_score_v1": ("shadow_sha256", "exit_shadow", "shadow_issued_at_kst"),
 }
+SELL_COST_BPS = (0, 20)
 
 
 def artifact_paths(directory):
@@ -82,10 +84,44 @@ def forecast(target, scenario, variant, stats, field, training):
 
 def model_a_returns(offer_krw, open_krw, close_krw):
     prices = (offer_krw, open_krw, close_krw)
-    if any(type(price) is not int or price <= 0 for price in prices):
-        raise ValueError("Model A score requires three positive integer prices")
+    validate_prices(prices)
     offer, opening, closing = map(Decimal, prices)
     return dict(zip(TARGETS, map(float, (opening / offer - 1, closing / opening - 1, closing / offer - 1))))
+
+
+def validate_prices(prices):
+    if any(type(price) is not int or price <= 0 for price in prices):
+        raise ValueError("Score prices must be positive integers")
+
+
+def model_b_scoring(offer, opening, predictions):
+    validate_prices((offer, opening))
+    actual = float(Decimal(opening) / offer - 1)
+    loss = actual < 0
+    metrics = {
+        name: {"absolute_error": abs(forecast["return"] - actual),
+               "brier": (forecast["loss_probability"] - loss) ** 2}
+        for name, forecast in predictions.items()
+    }
+    return {"actual_return": actual, "actual_loss": loss, "metrics": metrics,
+            "four_minus_two_absolute_error": metrics["four_inputs"]["absolute_error"] - metrics["two_inputs"]["absolute_error"]}
+
+
+def exit_scoring(offer, opening, closing, decisions):
+    validate_prices((offer, opening, closing))
+    offer, opening, closing = map(Decimal, (offer, opening, closing))
+    changed = decisions["unguarded"] != decisions["range_guarded"]
+    scenarios = {}
+    for bps in SELL_COST_BPS:
+        net = 1 - Decimal(bps) / 10_000
+        prices = {"open": opening * net / offer - 1, "close": closing * net / offer - 1}
+        returns = {name: prices[action] for name, action in decisions.items()}
+        scenarios[str(bps)] = {
+            "returns_from_offer_price": {name: float(value) for name, value in returns.items()},
+            "range_guard_effect": float(returns["range_guarded"] - returns["unguarded"]) if changed else None,
+        }
+    return {"actual_open_to_close": float(closing / opening - 1), "decision_changed": changed,
+            "hypothetical_equal_sell_cost_bps": scenarios}
 
 
 def model_a_metrics(forecasts, actuals):
@@ -138,7 +174,7 @@ def build_record(ref, data, model, artifacts):
     }
 
 
-def attach_score(record, score_ref, score, stamp_key):
+def attach_score(record, score_ref, score, stamp_key, artifacts):
     if record["evaluation"] is not None:
         raise ValueError("Multiple scores refer to one forecast")
     if ((record["stock_code"], record["name"], record["scheduled_listing_date"], record["issued_at_kst"]) !=
@@ -161,30 +197,50 @@ def attach_score(record, score_ref, score, stamp_key):
     elif record["model"] == "model_b":
         if {score["target"]} != {entry["target"] for entry in record["forecasts"]}:
             raise ValueError("Model B score target differs")
-        outcome = {"offer_krw": score["offer_price_krw"], "open_krw": score["krx_open_krw"], "close_krw": None,
-                   "actual_returns": {score["target"]: score["actual_return"]}}
-        evaluation = {"metrics": score["metrics"], "candidate_minus_baseline_absolute_error":
-                      score["four_minus_two_absolute_error"]}
+        _, prediction = artifacts[record["sources"]["forecast"]["sha256"]]
+        offer = prediction["offer_price_krw"]
+        expected = model_b_scoring(offer, score["krx_open_krw"], prediction["predictions"])
+        if (score["offer_price_krw"] != offer or score["actual_loss"] is not expected["actual_loss"]
+                or any(score[key] != value for key, value in expected.items())):
+            raise ValueError("Model B score does not match the KRX prices and predictions")
+        outcome = {"offer_krw": offer, "open_krw": score["krx_open_krw"], "close_krw": None,
+                   "actual_returns": {score["target"]: expected["actual_return"]}}
+        evaluation = {"metrics": expected["metrics"], "candidate_minus_baseline_absolute_error":
+                      expected["four_minus_two_absolute_error"]}
     else:
         if score["prediction_sha256"] != record["sources"]["original_prediction"]["sha256"]:
             raise ValueError("Exit score original prediction differs")
         decisions = {entry["variant"]: entry["decision"] for entry in record["forecasts"]}
-        if score["decisions"] != decisions or score["decision_changed"] != (len(set(decisions.values())) > 1):
-            raise ValueError("Exit score decisions differ")
-        outcome = {"offer_krw": score["offer_krw"], "open_krw": score["open_krw"], "close_krw": score["close_krw"],
-                   "actual_returns": {"target_02": score["actual_open_to_close"]}}
-        evaluation = {"decision_changed": score["decision_changed"], "hypothetical_equal_sell_cost_bps":
-                      score["hypothetical_equal_sell_cost_bps"]}
-    prices = [outcome[key] for key in ("offer_krw", "open_krw", "close_krw") if outcome[key] is not None]
+        _, prediction = artifacts[record["sources"]["original_prediction"]["sha256"]]
+        _, shadow = artifacts[record["sources"]["forecast"]["sha256"]]
+        offer = prediction["offer_price_krw"]
+        expected = exit_scoring(offer, score["open_krw"], score["close_krw"], decisions)
+        if (score["offer_krw"] != offer or score["decisions"] != decisions
+                or score["decision_changed"] is not expected["decision_changed"]
+                or score["expected_open_to_close"] != shadow["expected_open_to_close_return"]
+                or score["outside_training_range"] != shadow["decisions"]["outside_training_range"]
+                or any(score[key] != value for key, value in expected.items())):
+            raise ValueError("Exit score does not match the KRX prices and saved rule decisions")
+        outcome = {"offer_krw": offer, "open_krw": score["open_krw"], "close_krw": score["close_krw"],
+                   "actual_returns": {"target_02": expected["actual_open_to_close"]}}
+        evaluation = {"decision_changed": expected["decision_changed"], "hypothetical_equal_sell_cost_bps":
+                      expected["hypothetical_equal_sell_cost_bps"]}
     krx = score["krx_evidence"]
     observed = kst_timestamp(krx["retrieved_at_kst"])
-    if (any(type(price) is not int or price <= 0 for price in prices)
-            or observed.date().isoformat() < score["listing_date"]
+    listing_day = date.fromisoformat(score["listing_date"])
+    market = score["market"]
+    if (market not in ENDPOINTS or krx["url"] != f"{BASE + ENDPOINTS[market]}?basDd={listing_day:%Y%m%d}"
+            or observed.date() < listing_day
             or observed > kst_timestamp(score["scored_at_kst"])
             or not re.fullmatch(r"[0-9a-f]{64}", krx["source_sha256"])):
         raise ValueError("Invalid KRX outcome evidence")
-    if record["model"] == "model_a" and observed.date().isoformat() == score["listing_date"] and observed.time() < time(15, 30):
-        raise ValueError("Model A KRX data was retrieved before the session closed")
+    earliest = time(9) if record["model"] == "model_b" else time(15, 30)
+    if observed.date() == listing_day and observed.time() < earliest:
+        raise ValueError("KRX data was retrieved before the required session boundary")
+    if record["model"] != "model_a":
+        _, evidence = artifacts[record["sources"]["evidence"]["sha256"]]
+        if evidence["kind"]["market"] != market:
+            raise ValueError("Score market differs from the registered KIND market")
     record.update(status="scored", outcome={**outcome, "krx_evidence": krx},
                   evaluation={**evaluation, "scored_at_kst": score["scored_at_kst"]})
     record["sources"]["score"] = score_ref
@@ -213,7 +269,7 @@ def export(directory):
             _, evidence = artifacts[record["sources"]["evidence"]["sha256"]]
             if evidence["kind_offer_price_krw"] != data["offer_krw"]:
                 raise ValueError("Model A score differs from the recorded offer price")
-        attach_score(record, ref, data, stamp)
+        attach_score(record, ref, data, stamp, artifacts)
     records = sorted(rows.values(), key=lambda row: (row["model"], row["stock_code"], row["cutoff_kst"]))
     if len(records) != len({(row["model"], row["stock_code"], row["cutoff_kst"]) for row in records}):
         raise ValueError("Duplicate model, stock and cutoff")

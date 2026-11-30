@@ -5,7 +5,6 @@ import hashlib
 import json
 import re
 from datetime import datetime, time
-from decimal import Decimal
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlencode
@@ -14,6 +13,7 @@ from audit_ipo_cohort import normalize
 from collect_ipo_cohort import KST
 from collect_ipo_krx_daily import BASE, ENDPOINTS, prices, provider_key, read_day
 from evaluate_model_a_baseline import kst_timestamp, make_samples, read_csv
+from export_ipo_forward_records import model_b_scoring
 from export_ipo_forward_records import write_immutable_json as write_score
 from record_model_b_forward_prediction import (
     REGISTRY,
@@ -71,21 +71,13 @@ def verified_quote(prediction, market, source, scored_at):
 def score(prediction, market, source, scored_at):
     quote = verified_quote(prediction, market, source, scored_at)
     listing_date = market_open(prediction).date().isoformat()
-    actual_return = float(Decimal(quote["open_krw"]) / prediction["offer_price_krw"] - 1)
-    loss = actual_return < 0
-    metrics = {
-        key: {"absolute_error": abs(forecast["return"] - actual_return),
-              "brier": (forecast["loss_probability"] - loss) ** 2}
-        for key, forecast in prediction["predictions"].items()
-    }
     return {
         "schema": "model_b_forward_score_v1", "target": prediction["target"],
         "stock_code": prediction["stock_code"], "name": prediction["name"], "market": market, "listing_date": listing_date,
         "scored_at_kst": scored_at.isoformat(), "prediction_issued_at_kst": prediction["issued_at_kst"],
         "offer_price_krw": prediction["offer_price_krw"], "krx_open_krw": quote["open_krw"],
         "krx_evidence": {key: quote[key] for key in ("url", "retrieved_at_kst", "source_sha256")},
-        "actual_return": actual_return, "actual_loss": loss, "metrics": metrics,
-        "four_minus_two_absolute_error": metrics["four_inputs"]["absolute_error"] - metrics["two_inputs"]["absolute_error"],
+        **model_b_scoring(prediction["offer_price_krw"], quote["open_krw"], prediction["predictions"]),
         "training_ipos": len(prediction["training_stock_codes"]),
         "retail_competition": prediction["retail_competition"],
         "training_retail_competition_range": prediction["training_retail_competition_range"],

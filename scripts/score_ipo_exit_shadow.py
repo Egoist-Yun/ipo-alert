@@ -4,7 +4,6 @@ import argparse
 import hashlib
 import json
 from datetime import datetime, time
-from decimal import Decimal
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
@@ -12,6 +11,7 @@ import record_ipo_exit_shadow as recorder
 from collect_ipo_cohort import KST
 from collect_ipo_krx_daily import provider_key, read_day
 from evaluate_model_a_baseline import kst_timestamp, make_samples, read_csv
+from export_ipo_forward_records import exit_scoring
 from record_model_b_forward_prediction import REGISTRY, ROOT, SOURCES, digest
 from score_model_b_forward_prediction import (
     market_open,
@@ -19,9 +19,6 @@ from score_model_b_forward_prediction import (
     verify_prediction,
     write_score,
 )
-
-SELL_COST_BPS = (0, 20)
-
 
 def market_close(prediction):
     return datetime.combine(market_open(prediction).date(), time(15, 30), KST)
@@ -58,29 +55,18 @@ def score(shadow, prediction, market, source, scored_at):
     if kst_timestamp(source["retrieved_at_kst"]) < close:
         raise ValueError("KRX response was retrieved before the listing session closed")
     quote = verified_quote(prediction, market, source, scored_at)
-    offer = Decimal(prediction["offer_price_krw"])
-    open_krw, close_krw = (Decimal(quote[key]) for key in ("open_krw", "close_krw"))
+    offer = prediction["offer_price_krw"]
+    open_krw, close_krw = (quote[key] for key in ("open_krw", "close_krw"))
     decisions = {key: shadow["decisions"][key] for key in ("unguarded", "range_guarded")}
-    changed = decisions["unguarded"] != decisions["range_guarded"]
-    scenarios = {}
-    for bps in SELL_COST_BPS:
-        net = 1 - Decimal(bps) / 10_000
-        exit_by_price = {"open": open_krw * net / offer - 1, "close": close_krw * net / offer - 1}
-        returns = {name: exit_by_price[action] for name, action in decisions.items()}
-        scenarios[str(bps)] = {
-            "returns_from_offer_price": {name: float(value) for name, value in returns.items()},
-            "range_guard_effect": float(returns["range_guarded"] - returns["unguarded"]) if changed else None,
-        }
     return {
         "schema": "ipo_exit_shadow_score_v1", "stock_code": prediction["stock_code"], "name": prediction["name"],
         "listing_date": close.date().isoformat(), "market": market, "scored_at_kst": scored_at.isoformat(),
-        "shadow_issued_at_kst": shadow["issued_at_kst"], "decisions": decisions, "decision_changed": changed,
+        "shadow_issued_at_kst": shadow["issued_at_kst"], "decisions": decisions,
         "outside_training_range": shadow["decisions"]["outside_training_range"],
-        "open_krw": int(open_krw), "close_krw": int(close_krw), "offer_krw": int(offer),
+        "open_krw": open_krw, "close_krw": close_krw, "offer_krw": offer,
         "expected_open_to_close": shadow["expected_open_to_close_return"],
-        "actual_open_to_close": float(close_krw / open_krw - 1),
         "krx_evidence": {key: quote[key] for key in ("url", "retrieved_at_kst", "source_sha256")},
-        "hypothetical_equal_sell_cost_bps": scenarios,
+        **exit_scoring(offer, open_krw, close_krw, decisions),
     }
 
 
