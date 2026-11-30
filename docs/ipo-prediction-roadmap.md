@@ -12,16 +12,16 @@
 | **STEP 02 · 데이터 수집 대상 및 독립변수 확정** | 설계 승인 완료 | 모델별 후보 변수와 입력 시점을 확정했다. 실제 확보율과 학습에 사용할 변수는 STEP 04~06에서 확인한다. [원본 STEP 02](../IPO_Prediction_Model_Codex.zip) |
 | **STEP 03 · Python 자동 수집 프로그램 개발** | 부분 구현 | KIND·DART·KRX의 수집과 KIS 장중 수집을 구현했다. 전체 수집의 단일 운영 경로, 저장소 연동, 실패 후 재수집은 확인이 남아 있다. [공식 데이터 대조와 장중 수집](ipo-step-04-preliminary.md) |
 | **STEP 04 · 데이터 전처리 및 탐색적 분석** | 진행 중 | 194종 KRX 시가·종가, 138종 청약 전 공시 입력, 6종 KIS 과거 분봉을 대조했다. C·D에 필요한 장중 수신 시각, 분봉 종료 의미, 입력의 가용성을 계속 검증한다. [자료와 검증 범위](ipo-step-04-preliminary.md) · [과거 분봉 대조](ipo-step-04-kis-history-audit.json) |
-| **STEP 05 · 머신러닝 모델 학습 및 비교** | A·B 예비 비교 완료 | A의 기준선과 후보, B의 두 입력과 네 입력을 시간순으로 비교했다. 현재 기록은 유캐스트 Model B와 매도 규칙 각 1건이며 둘 다 채점 대기다. C·D 학습은 해당 입력과 타깃의 검증 자료가 필요하다. [Model A 검증](ipo-step-05-model-a-documented-validation.md) · [Model B 비교](ipo-step-05-model-b-comparison.md) · [공통 기록](ipo-forward-records.json) |
+| **STEP 05 · 머신러닝 모델 학습 및 비교** | A·B 예비 비교 완료 | 청약 전 공모가와 기관 경쟁률로 Model A의 손실 확률을 추정하고, 과거 손실 빈도와 비교했다. B는 청약 종료 후 상장일 대응으로 검증한다. C·D 학습에는 장중 자료 확인이 필요하다. [Model A 검증](ipo-step-07-model-a-subscription-risk.md) · [Model B 비교](ipo-step-05-model-b-comparison.md) · [공통 기록](ipo-forward-records.json) |
 | **STEP 06 · 하이퍼파라미터 최적화** | 검증 구간 비교 완료 | 기존 검증 21종에서 A·B의 고정 설정과 후보를 비교했다. 수익률 설정 6개를 최종 평가 대상으로 고정하고 손실 확률 설정은 유지했다. 마지막 21종은 최종 평가용으로 보존했다. [후보 설정과 검증 결과](ipo-step-06-model-tuning.md) |
-| **STEP 07 · 백테스팅 및 SHAP 분석** | A·B 과거 최종 평가 완료 | 마지막 21종에서 공모가→종가의 A와 B 두 입력 후보가 개선 기준을 충족했다. 매도 규칙은 시초가 매도를 앞서지 못했다. 새 사전 예측과 실제 체결 조건의 대조가 남아 있다. [최종 평가](ipo-step-07-holdout.md) · [SHAP](ipo-step-07-exit-forecast-shap.md) |
+| **STEP 07 · 백테스팅 및 SHAP 분석** | A 청약 회피 43종 검증 완료 | 청약 회피 25% 규칙은 기존 21종에서 손익이 개선됐으나 추가 22종에서는 악화됐다. 기준선보다 Brier가 낮았으며 청약 회피 규칙의 운영 적용은 보류한다. [청약 손실 회피 결과](ipo-step-07-model-a-subscription-risk.md) · [이전 최종 평가](ipo-step-07-holdout.md) · [SHAP](ipo-step-07-exit-forecast-shap.md) |
 | **STEP 08 · Streamlit 대시보드 개발** | 로컬 구현 | A·B 예측, 매도 규칙, 채점 상태와 근거 파일을 조회한다. 실제 채점과 C·D 관측 데이터 연결은 후속 검증 범위다. [로컬 화면](../dashboard/README.md) |
 | **STEP 09 · 신규 IPO 데이터 갱신 및 예측 자동화** | 부분 구현 | 후속 공시 확인, 확인된 증거로 A·B 예측 저장, 상장 후 채점과 공통 JSON 갱신이 가능하다. 신규 공시부터 입력 근거를 확보하고 예측하는 전 과정은 확인이 남아 있다. [후속 종목 등록](ipo-step-05-model-b-forward.md#후속-종목-등록-및-예측) · [채점·갱신](ipo-forward-record-contract.md#step-09-자동-갱신) |
 | **STEP 10 · 성능 관리 및 재학습** | 집계 구현 | 표본 수, MAE, Brier와 매도 규칙 차이를 집계한다. Model B의 실시간 사전 예측 종합 비교는 채점이 끝난 신규 IPO 20종에서 진행한다. 재학습·교체 기준과 검증 절차는 후속 범위다. [성능 집계](ipo-forward-record-contract.md#step-10-성능-집계) |
 
 ## 다음 진행 순서
 
-1. **STEP 04·05·07 Model A 청약 손실 회피 검증.** 기존 최종 21종과 청약 전 공개 근거를 추가로 확인한 과거 IPO를 검증한다. 앞서 공개된 학습 결과로 확률과 기대 수익률을 추정하고, 고정 임계값으로 청약을 건너뛰었을 때 피할 손실과 놓칠 수익을 비교한다. [검증 계획](ipo-step-07-model-a-subscription-protocol.md)
+1. **STEP 04·05·07 Model A 청약 손실 회피 검증.** 기존 최종 21종과 추가 22종에서 손실 회피와 수익 기회비용을 확인했다. 손실 사례와 청약 전 공시 근거를 보강하고, 고정한 규칙을 추가 독립 표본에서 평가한다. 신규 20종은 과거 검증의 완료 조건에서 제외한다. [검증 결과](ipo-step-07-model-a-subscription-risk.md)
 2. **STEP 09·10 실시간 사전 예측 누적.** Model A 신호를 실제 청약 전에 보존하고 결과와 대조한다. B의 과거 두 입력·네 입력 비교는 별도 근거로 유지하고, 채점된 신규 IPO 20종이 쌓이면 B의 실시간 사전 예측을 종합 비교한다. [B 과거 비교](ipo-step-07-model-b-unused-history.md)
 3. **STEP 04·09 상장일 관측과 매도 판단을 병행.** 유캐스트와 후속 IPO는 공식 자료가 들어오는 대로 등록 설정에 따라 채점한다. 첫 5분 하락과 C·D 매도 판단에 필요한 장중 자료의 시각과 체결 근거를 확인한다. [유캐스트 오전 실측](ipo-step-04-ucast-opening-audit.json)
 
