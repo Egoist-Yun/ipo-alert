@@ -1,0 +1,60 @@
+{
+  "schema": "model_b_forward_prediction_v1",
+  "stock_code": "0175C0",
+  "name": "유캐스트",
+  "issued_at_kst": "2026-11-28T19:54:14.391037+09:00",
+  "cutoff_kst": "2026-11-30T00:00:00+09:00",
+  "target": "target_01",
+  "offer_price_krw": 19000,
+  "training_stock_codes": [
+    "440320",
+    "274400",
+    "378340",
+    "321370",
+    "432430",
+    "406820",
+    "172670",
+    "388870",
+    "429270",
+    "440110",
+    "448710",
+    "424960",
+    "430690",
+    "443250",
+    "416180",
+    "396470",
+    "445090",
+    "453860",
+    "360350",
+    "418620",
+    "437730",
+    "461030",
+    "450330",
+    "460940",
+    "336680",
+    "475580",
+    "473980",
+    "459100",
+    "0011A0",
+    "0082N0"
+  ],
+  "predictions": {
+    "two_inputs": {
+      "return": -0.11217989625929928,
+      "loss_probability": 0.6486495466394508,
+      "logistic_fallback": false
+    },
+    "four_inputs": {
+      "return": 0.5731899338091806,
+      "loss_probability": 0.5111698110041887,
+      "logistic_fallback": false
+    }
+  },
+  "retail_competition": 0.89,
+  "training_retail_competition_range": [
+    1.0,
+    2711.06
+  ],
+  "evidence_sha256": "74add252a945d0963c5e254c28baf0076595a95fd63af242b79bc25416565cbc",
+  "registry_sha256": "d6b39d448ccbb87055f1a42dc50c3daed544c5d3324d63bc801c0fd087969285"
+}

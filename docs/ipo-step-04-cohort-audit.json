@@ -1,0 +1,2317 @@
+{
+  "schema": "ipo_cohort_audit_v1",
+  "source_sha256": {
+    "sqlite": "5973a64d096c631b850f81b01a75571fbb94e4e49baaec576f0b0b3c757ffc48",
+    "ipo-step-04-kind-cohort.csv": "45cb328c132979a7a48f50e25cb19cf2f7502c78fb041a602defee47be6cd5cb",
+    "ipo-step-04-model-a-preliminary.json": "c401c4769d5ae0cf61f09580976213ac843d45920112f88d517f886430cd8d3e",
+    "ipo-step-04-label-publications.csv": "3402f0466c103665127ed67e539ad70dd8d9cd656043fba524ec75adf1a95052",
+    "history.json": "313c760f7873a4a27f02ed1aae8031c96410f3b4a10adae66ab26f8019c2633a",
+    "ipos.json": "3c6dfc601fa116eb78a56d9488af98c9d2ce26359ca569c57ced5d1ec811f56b"
+  },
+  "calendar_matches": [
+    {
+      "kind_process_id": "20220208000751",
+      "calendar_no": 1930,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220729000183",
+      "calendar_no": 1921,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220728000312",
+      "calendar_no": 1922,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220727000186",
+      "calendar_no": 1929,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220517000377",
+      "calendar_no": 1936,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221123000115",
+      "calendar_no": 1939,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221129000094",
+      "calendar_no": 1942,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221128000194",
+      "calendar_no": 1933,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20210525000414",
+      "calendar_no": 1928,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220729000179",
+      "calendar_no": 1934,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220504000069",
+      "calendar_no": 1937,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230126000098",
+      "calendar_no": 1941,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221130000082",
+      "calendar_no": 1952,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221122000021",
+      "calendar_no": 1940,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230130000089",
+      "calendar_no": 1950,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230125000081",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20221128000195",
+      "calendar_no": 1945,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220328000189",
+      "calendar_no": 1948,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230106000080",
+      "calendar_no": 1959,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230130000126",
+      "calendar_no": 1963,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230112000142",
+      "calendar_no": 1967,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230320000249",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230119000267",
+      "calendar_no": 1968,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230203000108",
+      "calendar_no": 1964,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230405000215",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230130000090",
+      "calendar_no": 1966,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230126000125",
+      "calendar_no": 1977,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230125000089",
+      "calendar_no": 1973,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000235",
+      "calendar_no": 1980,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230110000143",
+      "calendar_no": 1984,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221116000132",
+      "calendar_no": 1978,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": false,
+      "calendar_values_present": true,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230130000229",
+      "calendar_no": 1988,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230328000205",
+      "calendar_no": 1975,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230119000280",
+      "calendar_no": 1979,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000240",
+      "calendar_no": 1989,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230518000145",
+      "calendar_no": 1982,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000252",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20220331000037",
+      "calendar_no": 1981,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230106000076",
+      "calendar_no": 1985,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000241",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20221130000079",
+      "calendar_no": 1991,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230130000086",
+      "calendar_no": 1995,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230328000212",
+      "calendar_no": 1996,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000003",
+      "calendar_no": 1992,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221130000242",
+      "calendar_no": 1990,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230313000292",
+      "calendar_no": 2002,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230330000246",
+      "calendar_no": 1998,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000265",
+      "calendar_no": 1993,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230524000154",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230524000153",
+      "calendar_no": 2013,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230531000142",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230530000170",
+      "calendar_no": 2010,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000245",
+      "calendar_no": 2006,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230329000122",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230519000102",
+      "calendar_no": 2012,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000280",
+      "calendar_no": 2014,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230130000162",
+      "calendar_no": 2019,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000232",
+      "calendar_no": 2015,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230724000149",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20221129000091",
+      "calendar_no": 2027,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230131000250",
+      "calendar_no": 2020,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230125000088",
+      "calendar_no": 2029,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230727000250",
+      "calendar_no": 2028,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230531000158",
+      "calendar_no": 2030,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230523000357",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20221128000211",
+      "calendar_no": 2043,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230119000262",
+      "calendar_no": 2032,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230126000107",
+      "calendar_no": 2031,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230920000083",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20231017000076",
+      "calendar_no": 2040,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230126000124",
+      "calendar_no": 2036,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230329000271",
+      "calendar_no": 2055,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230728000169",
+      "calendar_no": 2057,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230530000096",
+      "calendar_no": 2048,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230718000147",
+      "calendar_no": 2047,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230717000122",
+      "calendar_no": 2051,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230731000293",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230727000178",
+      "calendar_no": 2056,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230328000221",
+      "calendar_no": 2046,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20231121000148",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230328000196",
+      "calendar_no": 2060,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000218",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230530000171",
+      "calendar_no": 2069,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230526000123",
+      "calendar_no": 2068,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20231130000150",
+      "calendar_no": 2072,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230530000169",
+      "calendar_no": 2082,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20220125000199",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20231106001281",
+      "calendar_no": 2077,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230725000062",
+      "calendar_no": 2075,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000397",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230531000148",
+      "calendar_no": 2064,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240123000037",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20231128000145",
+      "calendar_no": 2080,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000398",
+      "calendar_no": 2090,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20231128000060",
+      "calendar_no": 2094,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240123000014",
+      "calendar_no": 2093,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240124000160",
+      "calendar_no": 2091,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240130000034",
+      "calendar_no": 2089,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240129000014",
+      "calendar_no": 2092,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240122000367",
+      "calendar_no": 2097,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230728000171",
+      "calendar_no": 2096,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240131000164",
+      "calendar_no": 2098,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240124000181",
+      "calendar_no": 2105,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000076",
+      "calendar_no": 2113,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000077",
+      "calendar_no": 2102,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230911000159",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240130000178",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240131000009",
+      "calendar_no": 2100,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240129000013",
+      "calendar_no": 2116,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240131000003",
+      "calendar_no": 2109,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240130000176",
+      "calendar_no": 2104,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240125000073",
+      "calendar_no": 2099,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230323000129",
+      "calendar_no": 2114,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240130000175",
+      "calendar_no": 2118,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230927000048",
+      "calendar_no": 2124,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240131000181",
+      "calendar_no": 2106,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240131000102",
+      "calendar_no": 2128,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240531000078",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20230728000150",
+      "calendar_no": 2147,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240130000163",
+      "calendar_no": 2127,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000216",
+      "calendar_no": 2122,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000085",
+      "calendar_no": 2121,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240130000035",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20231130000146",
+      "calendar_no": 2146,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240126000220",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240710000174",
+      "calendar_no": 2139,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240517000201",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240528000123",
+      "calendar_no": 2148,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240726000244",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240108000170",
+      "calendar_no": 2158,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240130000102",
+      "calendar_no": 2150,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240125000387",
+      "calendar_no": 2156,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240329000378",
+      "calendar_no": 2155,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240130000037",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240729000220",
+      "calendar_no": 2160,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240513000077",
+      "calendar_no": 2157,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240325000231",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240521000203",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240531000121",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240531000079",
+      "calendar_no": 2164,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240828000359",
+      "calendar_no": 2161,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20221121000092",
+      "calendar_no": 2162,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240328000312",
+      "calendar_no": 2165,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240530000194",
+      "calendar_no": 2170,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20231214000275",
+      "calendar_no": 2173,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240131000015",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20221130000114",
+      "calendar_no": 2180,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240129000088",
+      "calendar_no": 2181,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240702000197",
+      "calendar_no": 2176,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240124000157",
+      "calendar_no": 2178,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240731000130",
+      "calendar_no": 2183,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240531000085",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240130000036",
+      "calendar_no": 2184,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240115000087",
+      "calendar_no": 2186,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240709000303",
+      "calendar_no": 2188,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240329000226",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240930000175",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20250106000326",
+      "calendar_no": 2194,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240530000098",
+      "calendar_no": 2196,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240523000181",
+      "calendar_no": 2193,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240328000230",
+      "calendar_no": 2200,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20241129000242",
+      "calendar_no": 2199,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240729000082",
+      "calendar_no": 2197,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250109000190",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240521000223",
+      "calendar_no": 2204,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20230404000201",
+      "calendar_no": 2207,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240528000091",
+      "calendar_no": 2206,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250120000139",
+      "calendar_no": 2211,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20240530000160",
+      "calendar_no": 2217,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250117000221",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20240527000390",
+      "calendar_no": 2209,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20241127000471",
+      "calendar_no": 2219,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250116000450",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20250131000143",
+      "calendar_no": 2227,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250327000213",
+      "calendar_no": 2225,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250116000217",
+      "calendar_no": 2235,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250324000194",
+      "calendar_no": 2226,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250701000153",
+      "calendar_no": 2228,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250508000175",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20250124000310",
+      "calendar_no": 2236,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250131000159",
+      "calendar_no": 2229,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250124000271",
+      "calendar_no": 2233,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250124000291",
+      "calendar_no": 2232,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250124000279",
+      "calendar_no": 2240,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250131000066",
+      "calendar_no": 2238,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250527000141",
+      "calendar_no": 2237,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250327000162",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20250114000444",
+      "calendar_no": 2247,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250326000590",
+      "calendar_no": 2231,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250131000208",
+      "calendar_no": 2258,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250123000556",
+      "calendar_no": 2252,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250327000318",
+      "calendar_no": 2248,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250321000279",
+      "calendar_no": 2255,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250326000483",
+      "calendar_no": 2267,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250728000549",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20250123000269",
+      "calendar_no": 2273,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250804000142",
+      "calendar_no": 2268,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250721000280",
+      "calendar_no": 2269,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250324000286",
+      "calendar_no": 2272,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250527000093",
+      "calendar_no": 2276,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250930000346",
+      "calendar_no": 2274,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250115000165",
+      "calendar_no": 2270,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250124000282",
+      "calendar_no": 2275,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250530000123",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20250827000564",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20250926000682",
+      "calendar_no": 2286,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250930000202",
+      "calendar_no": 2285,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250930000252",
+      "calendar_no": 2287,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250124000429",
+      "calendar_no": 2291,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250730000176",
+      "calendar_no": 2289,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250328000374",
+      "calendar_no": 2290,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250120000182",
+      "calendar_no": 2293,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20251127000242",
+      "calendar_no": 2296,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260120000416",
+      "calendar_no": 2301,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20251125000262",
+      "calendar_no": 2302,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250930000130",
+      "calendar_no": 2299,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260129000214",
+      "calendar_no": 2305,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20251114000430",
+      "calendar_no": 2303,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260123000294",
+      "calendar_no": 2304,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20251203000592",
+      "calendar_no": 2306,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260130000219",
+      "calendar_no": 2308,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260130000220",
+      "calendar_no": 2311,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20251002000228",
+      "calendar_no": 2294,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20251111000317",
+      "calendar_no": 2310,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250929000071",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20251128000485",
+      "calendar_no": 2307,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260130000275",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20260129000215",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20260126000290",
+      "calendar_no": 2324,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20250124000277",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20260128000383",
+      "calendar_no": 2322,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260127000269",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20260129000229",
+      "calendar_no": 2335,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260130000225",
+      "calendar_no": 2332,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260330000002",
+      "calendar_no": 2339,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260127000100",
+      "calendar_no": 2325,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260127000307",
+      "calendar_no": 2336,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260330000099",
+      "calendar_no": 2342,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260304000284",
+      "calendar_no": 2338,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260130000218",
+      "calendar_no": 2331,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": true,
+      "priority_for_official_verification": true
+    },
+    {
+      "kind_process_id": "20260114000254",
+      "calendar_no": null,
+      "match_count": 0,
+      "offer_price_matches": false,
+      "subscription_start_matches": false,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    },
+    {
+      "kind_process_id": "20260128000400",
+      "calendar_no": 2321,
+      "match_count": 1,
+      "offer_price_matches": true,
+      "subscription_start_matches": true,
+      "calendar_values_present": false,
+      "priority_for_official_verification": false
+    }
+  ],
+  "evaluation_windows": [
+    {
+      "stock_code": "440110",
+      "cutoff_kst": "2023-07-27T00:00:00+09:00",
+      "training_labels_public_by_cutoff": []
+    },
+    {
+      "stock_code": "454910",
+      "cutoff_kst": "2023-09-21T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110"
+      ]
+    },
+    {
+      "stock_code": "450080",
+      "cutoff_kst": "2023-11-08T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110"
+      ]
+    },
+    {
+      "stock_code": "443060",
+      "cutoff_kst": "2024-04-25T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "462870",
+      "cutoff_kst": "2024-07-02T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "475960",
+      "cutoff_kst": "2024-10-28T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "064400",
+      "cutoff_kst": "2025-01-21T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "475830",
+      "cutoff_kst": "2025-02-04T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "031210",
+      "cutoff_kst": "2025-03-05T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "483650",
+      "cutoff_kst": "2025-05-09T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "031210",
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "0009K0",
+      "cutoff_kst": "2025-11-21T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "031210",
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "279570",
+      "cutoff_kst": "2026-02-20T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "031210",
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "0011A0",
+      "cutoff_kst": "2026-02-23T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "031210",
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "0082N0",
+      "cutoff_kst": "2026-03-05T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "031210",
+        "440110",
+        "450080"
+      ]
+    },
+    {
+      "stock_code": "498150",
+      "cutoff_kst": "2026-11-12T00:00:00+09:00",
+      "training_labels_public_by_cutoff": [
+        "0011A0",
+        "0082N0",
+        "031210",
+        "279570",
+        "440110",
+        "450080"
+      ]
+    }
+  ]
+}

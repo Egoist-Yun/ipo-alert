@@ -1,0 +1,333 @@
+{
+  "schema": "ipo_ucast_opening_evidence_v1",
+  "capture_file": "ucast-0175C0-20261130-kis.jsonl",
+  "opening": {
+    "schema": "ipo_kis_open_audit_v1",
+    "stock_code": "0175C0",
+    "listing_date": "2026-11-30",
+    "capture_sha256": "2226689c78148008697579db5e4854aeaa85ca4f86e91f31f90dcb1e522f25df",
+    "capture_complete": true,
+    "terminal_status": "observation_completed",
+    "expected_slots": 27,
+    "slot_statuses": {
+      "ok": 27
+    },
+    "other_bar_labels": [
+      "090500",
+      "090600",
+      "090700"
+    ],
+    "model_c": {
+      "first_0900_bar": {
+        "requested_at_kst": "2026-11-30T09:00:15.000345+09:00",
+        "received_at_kst": "2026-11-30T09:00:15.346000+09:00",
+        "response_sha256": "f31cd94309c89441d5ed3b84243252bfb4270ab62e6adfc3c2a51bdc945c0a5e",
+        "bar": {
+          "open_krw": 14050,
+          "high_krw": 14500,
+          "low_krw": 14000,
+          "close_krw": 14360,
+          "volume": 312323
+        }
+      },
+      "krx_open_reference": null,
+      "open_matches_krx": null
+    },
+    "model_d": {
+      "cutoff_kst": "2026-11-30T09:05:00+09:00",
+      "bar_completion_verified": false,
+      "by_label": {
+        "090000": {
+          "first_received": {
+            "requested_at_kst": "2026-11-30T09:00:15.000345+09:00",
+            "received_at_kst": "2026-11-30T09:00:15.346000+09:00",
+            "response_sha256": "f31cd94309c89441d5ed3b84243252bfb4270ab62e6adfc3c2a51bdc945c0a5e",
+            "bar": {
+              "open_krw": 14050,
+              "high_krw": 14500,
+              "low_krw": 14000,
+              "close_krw": 14360,
+              "volume": 312323
+            }
+          },
+          "last_before_0905": {
+            "requested_at_kst": "2026-11-30T09:04:58.000364+09:00",
+            "received_at_kst": "2026-11-30T09:04:58.268000+09:00",
+            "response_sha256": "405ad6dac7d99c07db348edc7de3467ad5d289798f45abb9abed8b284ce123e2",
+            "bar": {
+              "open_krw": 14050,
+              "high_krw": 14650,
+              "low_krw": 13860,
+              "close_krw": 14140,
+              "volume": 569890
+            }
+          },
+          "first_at_or_after_0905": {
+            "requested_at_kst": "2026-11-30T09:05:01.000513+09:00",
+            "received_at_kst": "2026-11-30T09:05:01.284000+09:00",
+            "response_sha256": "049b52cc070ae5e86d1d4ab0f000d5f38f7ce02c0239123286eb4eee7b9e6333",
+            "bar": {
+              "open_krw": 14050,
+              "high_krw": 14650,
+              "low_krw": 13860,
+              "close_krw": 14140,
+              "volume": 569890
+            }
+          },
+          "first_revision_after_0905": null,
+          "invalid_bar_count": 0
+        },
+        "090100": {
+          "first_received": {
+            "requested_at_kst": "2026-11-30T09:01:01.000181+09:00",
+            "received_at_kst": "2026-11-30T09:01:01.270000+09:00",
+            "response_sha256": "7ac935fa64bfc44bc2c08d077b0c3f468a673aa7fa686d2f41374e2ad4230dde",
+            "bar": {
+              "open_krw": 14160,
+              "high_krw": 14170,
+              "low_krw": 14110,
+              "close_krw": 14170,
+              "volume": 1117
+            }
+          },
+          "last_before_0905": {
+            "requested_at_kst": "2026-11-30T09:04:58.000364+09:00",
+            "received_at_kst": "2026-11-30T09:04:58.268000+09:00",
+            "response_sha256": "405ad6dac7d99c07db348edc7de3467ad5d289798f45abb9abed8b284ce123e2",
+            "bar": {
+              "open_krw": 14160,
+              "high_krw": 14420,
+              "low_krw": 13910,
+              "close_krw": 14050,
+              "volume": 174028
+            }
+          },
+          "first_at_or_after_0905": {
+            "requested_at_kst": "2026-11-30T09:05:01.000513+09:00",
+            "received_at_kst": "2026-11-30T09:05:01.284000+09:00",
+            "response_sha256": "049b52cc070ae5e86d1d4ab0f000d5f38f7ce02c0239123286eb4eee7b9e6333",
+            "bar": {
+              "open_krw": 14160,
+              "high_krw": 14420,
+              "low_krw": 13910,
+              "close_krw": 14050,
+              "volume": 174028
+            }
+          },
+          "first_revision_after_0905": null,
+          "invalid_bar_count": 0
+        },
+        "090200": {
+          "first_received": {
+            "requested_at_kst": "2026-11-30T09:02:00.000542+09:00",
+            "received_at_kst": "2026-11-30T09:02:00.343000+09:00",
+            "response_sha256": "e3d31e5529474927bf4401a967c7829858e3667cb75f72f798e79b9eca6dee8c",
+            "bar": {
+              "open_krw": 14050,
+              "high_krw": 14100,
+              "low_krw": 14000,
+              "close_krw": 14000,
+              "volume": 362
+            }
+          },
+          "last_before_0905": {
+            "requested_at_kst": "2026-11-30T09:04:58.000364+09:00",
+            "received_at_kst": "2026-11-30T09:04:58.268000+09:00",
+            "response_sha256": "405ad6dac7d99c07db348edc7de3467ad5d289798f45abb9abed8b284ce123e2",
+            "bar": {
+              "open_krw": 14050,
+              "high_krw": 14150,
+              "low_krw": 13950,
+              "close_krw": 14100,
+              "volume": 77898
+            }
+          },
+          "first_at_or_after_0905": {
+            "requested_at_kst": "2026-11-30T09:05:01.000513+09:00",
+            "received_at_kst": "2026-11-30T09:05:01.284000+09:00",
+            "response_sha256": "049b52cc070ae5e86d1d4ab0f000d5f38f7ce02c0239123286eb4eee7b9e6333",
+            "bar": {
+              "open_krw": 14050,
+              "high_krw": 14150,
+              "low_krw": 13950,
+              "close_krw": 14100,
+              "volume": 77898
+            }
+          },
+          "first_revision_after_0905": null,
+          "invalid_bar_count": 0
+        },
+        "090300": {
+          "first_received": {
+            "requested_at_kst": "2026-11-30T09:03:00.000188+09:00",
+            "received_at_kst": "2026-11-30T09:03:00.339000+09:00",
+            "response_sha256": "c26bf2974c7827c901d012acf950d7696d2614d3c3adf970fd0171261c981396",
+            "bar": {
+              "open_krw": 14100,
+              "high_krw": 14100,
+              "low_krw": 14100,
+              "close_krw": 14100,
+              "volume": 102
+            }
+          },
+          "last_before_0905": {
+            "requested_at_kst": "2026-11-30T09:04:58.000364+09:00",
+            "received_at_kst": "2026-11-30T09:04:58.268000+09:00",
+            "response_sha256": "405ad6dac7d99c07db348edc7de3467ad5d289798f45abb9abed8b284ce123e2",
+            "bar": {
+              "open_krw": 14100,
+              "high_krw": 14870,
+              "low_krw": 14080,
+              "close_krw": 14600,
+              "volume": 233912
+            }
+          },
+          "first_at_or_after_0905": {
+            "requested_at_kst": "2026-11-30T09:05:01.000513+09:00",
+            "received_at_kst": "2026-11-30T09:05:01.284000+09:00",
+            "response_sha256": "049b52cc070ae5e86d1d4ab0f000d5f38f7ce02c0239123286eb4eee7b9e6333",
+            "bar": {
+              "open_krw": 14100,
+              "high_krw": 14870,
+              "low_krw": 14080,
+              "close_krw": 14600,
+              "volume": 233912
+            }
+          },
+          "first_revision_after_0905": null,
+          "invalid_bar_count": 0
+        },
+        "090400": {
+          "first_received": {
+            "requested_at_kst": "2026-11-30T09:04:00.000475+09:00",
+            "received_at_kst": "2026-11-30T09:04:00.324000+09:00",
+            "response_sha256": "767bb658d8a190e9b3a84cf06f95f05b8929ef619eb39191d5da01e125c66187",
+            "bar": {
+              "open_krw": 14600,
+              "high_krw": 14630,
+              "low_krw": 14580,
+              "close_krw": 14600,
+              "volume": 2193
+            }
+          },
+          "last_before_0905": {
+            "requested_at_kst": "2026-11-30T09:04:58.000364+09:00",
+            "received_at_kst": "2026-11-30T09:04:58.268000+09:00",
+            "response_sha256": "405ad6dac7d99c07db348edc7de3467ad5d289798f45abb9abed8b284ce123e2",
+            "bar": {
+              "open_krw": 14600,
+              "high_krw": 14730,
+              "low_krw": 14330,
+              "close_krw": 14560,
+              "volume": 129595
+            }
+          },
+          "first_at_or_after_0905": {
+            "requested_at_kst": "2026-11-30T09:05:01.000513+09:00",
+            "received_at_kst": "2026-11-30T09:05:01.284000+09:00",
+            "response_sha256": "049b52cc070ae5e86d1d4ab0f000d5f38f7ce02c0239123286eb4eee7b9e6333",
+            "bar": {
+              "open_krw": 14600,
+              "high_krw": 14730,
+              "low_krw": 14330,
+              "close_krw": 14570,
+              "volume": 131611
+            }
+          },
+          "first_revision_after_0905": {
+            "requested_at_kst": "2026-11-30T09:05:01.000513+09:00",
+            "received_at_kst": "2026-11-30T09:05:01.284000+09:00",
+            "response_sha256": "049b52cc070ae5e86d1d4ab0f000d5f38f7ce02c0239123286eb4eee7b9e6333",
+            "bar": {
+              "open_krw": 14600,
+              "high_krw": 14730,
+              "low_krw": 14330,
+              "close_krw": 14570,
+              "volume": 131611
+            }
+          },
+          "invalid_bar_count": 0
+        }
+      }
+    }
+  },
+  "five_bar_stability": {
+    "first_observed_version_stable_through_kst": "2026-11-30T09:07:00.385+09:00",
+    "version_first_received_kst": "2026-11-30T09:05:01.284000+09:00",
+    "successful_responses_with_same_ohlcv": 9,
+    "completion_verified": false
+  },
+  "trade_sources": [
+    {
+      "file": "0175C0-20261130-kis-target04-090500.json",
+      "sha256": "47d66ffc6b11224c46619510976d7309fefee366ae467b33b8b8f00facfb96a6",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090501.json",
+      "sha256": "d18cbe85a5d6256ef9f230037d56b3a6f76b12fcefb3c0b7828f9ceee5fe6493",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090502.json",
+      "sha256": "427a1192c83872ecb873994dbb0040aebb9504797e23016873aa1a53c373f582",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090503.json",
+      "sha256": "72cf25cb420e97ec717f7fef386cf5c8214956aef4a5b1d8dc2ab00d8fc658f7",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090504.json",
+      "sha256": "da57580dea2d458baa35bb4c3519e377c689d7d0d36a1685f972cca2e041f04a",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090510.json",
+      "sha256": "9fa14b4097e321ebaceaecc5d20945af4476c98cd54357de4308cb6e760eb26d",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090530.json",
+      "sha256": "12fccee16031208fc3d9928db12d018f87bde5583d0193932940d754c6541825",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090600.json",
+      "sha256": "3231e0224bcf8a12d077f1fcfbc547c07669975edd81c15d01d25d7757fb36da",
+      "response_rows": 30
+    },
+    {
+      "file": "0175C0-20261130-kis-target04-090700.json",
+      "sha256": "cb4cac071bd968403c9d71823c05b4c4aa20678bf5634e0e7f5445d7b97df0d9",
+      "response_rows": 30
+    }
+  ],
+  "boundary_audit": {
+    "schema": "ipo_kis_target04_trade_audit_v1",
+    "stock_code": "0175C0",
+    "listing_date": "2026-11-30",
+    "capture_sha256": "47d66ffc6b11224c46619510976d7309fefee366ae467b33b8b8f00facfb96a6",
+    "capture_sha256s": [
+      "47d66ffc6b11224c46619510976d7309fefee366ae467b33b8b8f00facfb96a6",
+      "d18cbe85a5d6256ef9f230037d56b3a6f76b12fcefb3c0b7828f9ceee5fe6493",
+      "427a1192c83872ecb873994dbb0040aebb9504797e23016873aa1a53c373f582",
+      "72cf25cb420e97ec717f7fef386cf5c8214956aef4a5b1d8dc2ab00d8fc658f7",
+      "da57580dea2d458baa35bb4c3519e377c689d7d0d36a1685f972cca2e041f04a",
+      "9fa14b4097e321ebaceaecc5d20945af4476c98cd54357de4308cb6e760eb26d",
+      "12fccee16031208fc3d9928db12d018f87bde5583d0193932940d754c6541825",
+      "3231e0224bcf8a12d077f1fcfbc547c07669975edd81c15d01d25d7757fb36da",
+      "cb4cac071bd968403c9d71823c05b4c4aa20678bf5634e0e7f5445d7b97df0d9"
+    ],
+    "supplied_ready_at_kst": "2026-11-30T09:05:01.284000+09:00",
+    "first_eligible_trade_second_kst": "2026-11-30T09:05:02+09:00",
+    "status": "boundary_coverage_unverified",
+    "coverage": {
+      "preceding_trade_second_kst": "2026-11-30T09:05:01+09:00",
+      "observed_trade_second_kst": "2026-11-30T09:05:02+09:00",
+      "uncovered_volume_shares": 3282
+    },
+    "candidate": null
+  }
+}

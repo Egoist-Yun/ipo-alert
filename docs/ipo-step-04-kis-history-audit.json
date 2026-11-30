@@ -1,0 +1,175 @@
+{
+  "schema": "ipo_kis_historical_open_audit_v1",
+  "source_sha256": {
+    "kis_report": "49263e9d79189cccddecb5c2436cdfb6adf611c1aa5ddd80c66b0380eb213c05",
+    "frozen_sqlite": "5973a64d096c631b850f81b01a75571fbb94e4e49baaec576f0b0b3c757ffc48",
+    "official_krx_batch": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be"
+  },
+  "rows": [
+    {
+      "stock_code": "0009K0",
+      "name": "에임드바이오",
+      "listing_date": "2025-12-04",
+      "kis_sha256": "5bed94371ed07771a412a896982e8333f271dd0875672635ac4b91ebb6b825a9",
+      "krx_reference": {
+        "open_krw": 44000,
+        "close_krw": 44000,
+        "sources": [
+          "frozen_sqlite",
+          "official_batch"
+        ]
+      },
+      "valid_first_five_labels": 5,
+      "opening_label_prices": {
+        "090000": 44000,
+        "090100": 42800
+      },
+      "krx_open_matches": {
+        "090000": true,
+        "090100": false
+      },
+      "boundary_price_candidates": {
+        "090400_close": 43850,
+        "090500_open": 43875
+      },
+      "boundary_prices_equal": false
+    },
+    {
+      "stock_code": "279570",
+      "name": "케이뱅크",
+      "listing_date": "2026-03-05",
+      "kis_sha256": "705d89df06ee8db57a37d0dd8176cffecca256fac37b6303f166b4c2c3d7642e",
+      "krx_reference": {
+        "open_krw": 9000,
+        "close_krw": 8330,
+        "sources": [
+          "frozen_sqlite"
+        ]
+      },
+      "valid_first_five_labels": 5,
+      "opening_label_prices": {
+        "090000": 9000,
+        "090100": 9000
+      },
+      "krx_open_matches": {
+        "090000": true,
+        "090100": true
+      },
+      "boundary_price_candidates": {
+        "090400_close": 9000,
+        "090500_open": 8990
+      },
+      "boundary_prices_equal": false
+    },
+    {
+      "stock_code": "0011A0",
+      "name": "액스비스",
+      "listing_date": "2026-03-09",
+      "kis_sha256": "fc831f688e718eb041222558e8549bf6e10e880a9001c0993ed6482d685fe886",
+      "krx_reference": {
+        "open_krw": 46000,
+        "close_krw": 46000,
+        "sources": [
+          "frozen_sqlite",
+          "official_batch"
+        ]
+      },
+      "valid_first_five_labels": 5,
+      "opening_label_prices": {
+        "090000": 46000,
+        "090100": 46000
+      },
+      "krx_open_matches": {
+        "090000": true,
+        "090100": true
+      },
+      "boundary_price_candidates": {
+        "090400_close": 46000,
+        "090500_open": 46000
+      },
+      "boundary_prices_equal": true
+    },
+    {
+      "stock_code": "0082N0",
+      "name": "카나프테라퓨틱스",
+      "listing_date": "2026-03-16",
+      "kis_sha256": "dc6b7c412ee142ba414f2c1266df7fa77ce1f81641721b8dce0ef59d6f6e4112",
+      "krx_reference": {
+        "open_krw": 68100,
+        "close_krw": 50600,
+        "sources": [
+          "frozen_sqlite",
+          "official_batch"
+        ]
+      },
+      "valid_first_five_labels": 5,
+      "opening_label_prices": {
+        "090000": 68100,
+        "090100": 59400
+      },
+      "krx_open_matches": {
+        "090000": true,
+        "090100": false
+      },
+      "boundary_price_candidates": {
+        "090400_close": 58300,
+        "090500_open": 58500
+      },
+      "boundary_prices_equal": false
+    },
+    {
+      "stock_code": "475040",
+      "name": "스트라드비젼",
+      "listing_date": "2026-06-30",
+      "kis_sha256": "b3b2b7c2e70d7da028cfc23258ad623aa53189dde1ce5a4f3115a2e9d2bb8a36",
+      "krx_reference": {
+        "open_krw": 11020,
+        "close_krw": 7200,
+        "sources": [
+          "official_batch"
+        ]
+      },
+      "valid_first_five_labels": 5,
+      "opening_label_prices": {
+        "090000": 11020,
+        "090100": 9950
+      },
+      "krx_open_matches": {
+        "090000": true,
+        "090100": false
+      },
+      "boundary_price_candidates": {
+        "090400_close": 8920,
+        "090500_open": 8900
+      },
+      "boundary_prices_equal": false
+    },
+    {
+      "stock_code": "498150",
+      "name": "엠비디",
+      "listing_date": "2026-11-24",
+      "kis_sha256": "11b1e120c4ea310c34da70aca7e159307a5b064d121cacd700b7b0a62a8f36fd",
+      "krx_reference": {
+        "open_krw": 5930,
+        "close_krw": 4230,
+        "sources": [
+          "frozen_sqlite"
+        ]
+      },
+      "valid_first_five_labels": 5,
+      "opening_label_prices": {
+        "090000": 5930,
+        "090100": 5990
+      },
+      "krx_open_matches": {
+        "090000": true,
+        "090100": false
+      },
+      "boundary_price_candidates": {
+        "090400_close": 6010,
+        "090500_open": 6010
+      },
+      "boundary_prices_equal": true
+    }
+  ]
+}

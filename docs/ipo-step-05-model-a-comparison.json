@@ -1,0 +1,2062 @@
+{
+  "schema": "model_a_input_comparison_v1",
+  "sample_count": 138,
+  "source_sha256": {
+    "ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "ipo-step-05-price-publications.csv": "7c064b06853a817e497e0439c4f5290a13363f7314dbba6e5d43c62fcb43d194"
+  },
+  "settings": {
+    "numpy": "2.5.2",
+    "minimum_history": 20,
+    "ridge_alpha": 1.0,
+    "logistic_alpha": 3.0,
+    "probability_clip": 0.02
+  },
+  "validation_start_kst": "2025-07-14T00:00:00+09:00",
+  "validation_end_exclusive_kst": "2026-03-11T00:00:00+09:00",
+  "scenarios": {
+    "documented_publication": {
+      "metrics": {
+        "target_01": {
+          "validation_ipos": 21,
+          "paired_scores": 0,
+          "max_training_ipos": 3,
+          "metrics": null
+        },
+        "target_02": {
+          "validation_ipos": 21,
+          "paired_scores": 0,
+          "max_training_ipos": 3,
+          "metrics": null
+        },
+        "target_03": {
+          "validation_ipos": 21,
+          "paired_scores": 0,
+          "max_training_ipos": 3,
+          "metrics": null
+        }
+      },
+      "predictions": {
+        "target_01": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 3
+          }
+        ],
+        "target_02": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 3
+          }
+        ],
+        "target_03": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 3
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 3
+          }
+        ]
+      }
+    },
+    "feed_schedule_18_10": {
+      "metrics": {
+        "target_01": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 114,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.1034830146081007,
+              "candidate": 1.0215726525642583,
+              "candidate_minus_baseline": -0.08191036204384242,
+              "leave_one_cutoff_delta_bounds": [
+                -0.09641594658488176,
+                -0.06760614592022732
+              ]
+            },
+            "brier": {
+              "baseline": 0.05526564986396177,
+              "candidate": 0.046214775950890165,
+              "candidate_minus_baseline": -0.00905087391307161,
+              "leave_one_cutoff_delta_bounds": [
+                -0.01134096631343993,
+                -0.003975825694461046
+              ]
+            }
+          }
+        },
+        "target_02": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 114,
+          "scored_losses": 13,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.1895509537979811,
+              "candidate": 0.1819608433234728,
+              "candidate_minus_baseline": -0.007590110474508304,
+              "leave_one_cutoff_delta_bounds": [
+                -0.010478301072340218,
+                -0.004842677836327499
+              ]
+            },
+            "brier": {
+              "baseline": 0.2537281081933938,
+              "candidate": 0.24523060128926402,
+              "candidate_minus_baseline": -0.008497506904129771,
+              "leave_one_cutoff_delta_bounds": [
+                -0.013850623050927446,
+                -0.0035109289983256894
+              ]
+            }
+          }
+        },
+        "target_03": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 114,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.1449612729941407,
+              "candidate": 1.0993906848840809,
+              "candidate_minus_baseline": -0.04557058811005971,
+              "leave_one_cutoff_delta_bounds": [
+                -0.06375840504158185,
+                -0.019954133118597662
+              ]
+            },
+            "brier": {
+              "baseline": 0.10274587835697459,
+              "candidate": 0.08646800991192241,
+              "candidate_minus_baseline": -0.016277868445052183,
+              "leave_one_cutoff_delta_bounds": [
+                -0.020856892755164315,
+                -0.009951596997193028
+              ]
+            }
+          }
+        }
+      },
+      "predictions": {
+        "target_01": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.7,
+            "actual_loss": false,
+            "baseline_return": 0.49829545454545454,
+            "candidate_return": 0.4462537066404223,
+            "baseline_loss_probability": 0.15306122448979592,
+            "candidate_loss_probability": 0.193408007436138,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 1.042857142857143,
+            "actual_loss": false,
+            "baseline_return": 0.49829545454545454,
+            "candidate_return": 0.6856801796695327,
+            "baseline_loss_probability": 0.15306122448979592,
+            "candidate_loss_probability": 0.11261464657929383,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.6964285714285714,
+            "actual_loss": false,
+            "baseline_return": 0.49829545454545454,
+            "candidate_return": 0.7103836701708774,
+            "baseline_loss_probability": 0.15306122448979592,
+            "candidate_loss_probability": 0.10865187810148487,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 98,
+            "actual_return": 1.4099378881987579,
+            "actual_loss": false,
+            "baseline_return": 0.5095833333333333,
+            "candidate_return": 0.6804940099085262,
+            "baseline_loss_probability": 0.15,
+            "candidate_loss_probability": 0.11490406852213224,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 1.0792207792207793,
+            "actual_loss": false,
+            "baseline_return": 0.515,
+            "candidate_return": 0.650739222422076,
+            "baseline_loss_probability": 0.1485148514851485,
+            "candidate_loss_probability": 0.10181197750947202,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 0.7,
+            "actual_loss": false,
+            "baseline_return": 0.515,
+            "candidate_return": 0.45454647192719916,
+            "baseline_loss_probability": 0.1485148514851485,
+            "candidate_loss_probability": 0.18290521584279715,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 100,
+            "actual_return": -0.22666666666666666,
+            "actual_loss": true,
+            "baseline_return": 0.5238636363636364,
+            "candidate_return": 0.281295789004807,
+            "baseline_loss_probability": 0.14705882352941177,
+            "candidate_loss_probability": 0.2145340158646282,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 103,
+            "actual_return": 0.9696969696969697,
+            "actual_loss": false,
+            "baseline_return": 0.5327272727272727,
+            "candidate_return": 0.7340791479248479,
+            "baseline_loss_probability": 0.1523809523809524,
+            "candidate_loss_probability": 0.10077893140836955,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 1.4725274725274726,
+            "actual_loss": false,
+            "baseline_return": 0.5441414141414141,
+            "candidate_return": 0.7935310150036723,
+            "baseline_loss_probability": 0.1509433962264151,
+            "candidate_loss_probability": 0.0855881805470191,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 2.421768707482993,
+            "actual_loss": false,
+            "baseline_return": 0.5441414141414141,
+            "candidate_return": 0.6961574632985004,
+            "baseline_loss_probability": 0.1509433962264151,
+            "candidate_loss_probability": 0.10828254772152263,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 1.158450704225352,
+            "actual_loss": false,
+            "baseline_return": 0.5555555555555556,
+            "candidate_return": 0.41676651992722297,
+            "baseline_loss_probability": 0.14953271028037382,
+            "candidate_loss_probability": 0.21365889803449836,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.5555555555555556,
+            "candidate_return": 0.60870311832619,
+            "baseline_loss_probability": 0.14953271028037382,
+            "candidate_loss_probability": 0.1335192797053015,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 2.375,
+            "actual_loss": false,
+            "baseline_return": 0.5555555555555556,
+            "candidate_return": 0.6545431825217469,
+            "baseline_loss_probability": 0.14953271028037382,
+            "candidate_loss_probability": 0.11765937899853808,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 106,
+            "actual_return": 1.512396694214876,
+            "actual_loss": false,
+            "baseline_return": 0.5677777777777777,
+            "candidate_return": 0.35957644900083363,
+            "baseline_loss_probability": 0.14814814814814814,
+            "candidate_loss_probability": 0.24227845115490645,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 109,
+            "actual_return": 2.4375,
+            "actual_loss": false,
+            "baseline_return": 0.6666666666666666,
+            "candidate_return": 0.890918251380602,
+            "baseline_loss_probability": 0.14414414414414414,
+            "candidate_loss_probability": 0.0740290787859974,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 110,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.6799999999999999,
+            "candidate_return": 0.6598547091150628,
+            "baseline_loss_probability": 0.14285714285714285,
+            "candidate_loss_probability": 0.11301663577320159,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 0.5966666666666667,
+            "actual_loss": false,
+            "baseline_return": 0.6933333333333334,
+            "candidate_return": 0.8016878239461755,
+            "baseline_loss_probability": 0.1415929203539823,
+            "candidate_loss_probability": 0.09689916677403318,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 1.353846153846154,
+            "actual_loss": false,
+            "baseline_return": 0.6933333333333334,
+            "candidate_return": 0.6437748645289838,
+            "baseline_loss_probability": 0.1415929203539823,
+            "candidate_loss_probability": 0.1295812498295739,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.6948809523809524,
+            "candidate_return": 0.8562554377442992,
+            "baseline_loss_probability": 0.13793103448275862,
+            "candidate_loss_probability": 0.08439575584703844,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 2.6058823529411765,
+            "actual_loss": false,
+            "baseline_return": 0.6948809523809524,
+            "candidate_return": 0.969107297453977,
+            "baseline_loss_probability": 0.13793103448275862,
+            "candidate_loss_probability": 0.06764464565210011,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 2.405,
+            "actual_loss": false,
+            "baseline_return": 0.6948809523809524,
+            "candidate_return": 0.7170168262618417,
+            "baseline_loss_probability": 0.13793103448275862,
+            "candidate_loss_probability": 0.11522759882055414,
+            "logistic_fallback": false
+          }
+        ],
+        "target_02": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": -0.18474264705882354,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.19506902246406047,
+            "baseline_loss_probability": 0.7551020408163265,
+            "candidate_loss_probability": 0.8525995457876462,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": -0.2902097902097902,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.16772410182072142,
+            "baseline_loss_probability": 0.7551020408163265,
+            "candidate_loss_probability": 0.7916599386680483,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": -0.26105263157894737,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.1703605451664078,
+            "baseline_loss_probability": 0.7551020408163265,
+            "candidate_loss_probability": 0.7962812345015666,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 98,
+            "actual_return": -0.19974226804123713,
+            "actual_loss": true,
+            "baseline_return": -0.18056375025257626,
+            "candidate_return": -0.1772836100774655,
+            "baseline_loss_probability": 0.76,
+            "candidate_loss_probability": 0.8137232544858256,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 0.03935040599625234,
+            "actual_loss": false,
+            "baseline_return": -0.18316831683168316,
+            "candidate_return": -0.12434973964490847,
+            "baseline_loss_probability": 0.7623762376237624,
+            "candidate_loss_probability": 0.6877415667771958,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": -0.11764705882352941,
+            "actual_loss": true,
+            "baseline_return": -0.18316831683168316,
+            "candidate_return": -0.1929897462329035,
+            "baseline_loss_probability": 0.7623762376237624,
+            "candidate_loss_probability": 0.8529410317354243,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 100,
+            "actual_return": -0.029310344827586206,
+            "actual_loss": true,
+            "baseline_return": -0.18358415841584158,
+            "candidate_return": -0.12104539517771716,
+            "baseline_loss_probability": 0.7647058823529411,
+            "candidate_loss_probability": 0.7048939544154282,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 103,
+            "actual_return": -0.07884615384615384,
+            "actual_loss": true,
+            "baseline_return": -0.17795918367346938,
+            "candidate_return": -0.16801185141602157,
+            "baseline_loss_probability": 0.7619047619047619,
+            "candidate_loss_probability": 0.7955516723009767,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 0.37777777777777777,
+            "actual_loss": false,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.14727196786839086,
+            "baseline_loss_probability": 0.7641509433962265,
+            "candidate_loss_probability": 0.7465390768414065,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 0.16898608349900596,
+            "actual_loss": false,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.16975120936737773,
+            "baseline_loss_probability": 0.7641509433962265,
+            "candidate_loss_probability": 0.807374954449842,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": -0.3458401305057096,
+            "actual_loss": true,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.22757884598528377,
+            "baseline_loss_probability": 0.7570093457943925,
+            "candidate_loss_probability": 0.9148058967077292,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 0.0,
+            "actual_loss": false,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.18395714484972084,
+            "baseline_loss_probability": 0.7570093457943925,
+            "candidate_loss_probability": 0.8423560799308363,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": -0.5768518518518518,
+            "actual_loss": true,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.1663004273662916,
+            "baseline_loss_probability": 0.7570093457943925,
+            "candidate_loss_probability": 0.8046425819904044,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 106,
+            "actual_return": -0.13421052631578947,
+            "actual_loss": true,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.2203207603056594,
+            "baseline_loss_probability": 0.75,
+            "candidate_loss_probability": 0.9059425041985241,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 109,
+            "actual_return": -0.2756363636363636,
+            "actual_loss": true,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.13651752367656025,
+            "baseline_loss_probability": 0.7477477477477478,
+            "candidate_loss_probability": 0.7058404478990784,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 110,
+            "actual_return": 0.0,
+            "actual_loss": false,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.13818664279526016,
+            "baseline_loss_probability": 0.75,
+            "candidate_loss_probability": 0.7242973342635055,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": -0.2638830897703549,
+            "actual_loss": true,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.1713416863149952,
+            "baseline_loss_probability": 0.7522123893805309,
+            "candidate_loss_probability": 0.7917553854393523,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 0.4596949891067538,
+            "actual_loss": false,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.17329890829995928,
+            "baseline_loss_probability": 0.7522123893805309,
+            "candidate_loss_probability": 0.8058119209406842,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 0.0,
+            "actual_loss": false,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.1538932460030423,
+            "baseline_loss_probability": 0.7413793103448276,
+            "candidate_loss_probability": 0.7470645933926289,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 0.10929853181076672,
+            "actual_loss": false,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.1447024491120591,
+            "baseline_loss_probability": 0.7413793103448276,
+            "candidate_loss_probability": 0.7155469014443397,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": -0.25697503671071953,
+            "actual_loss": true,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.17510585296007505,
+            "baseline_loss_probability": 0.7413793103448276,
+            "candidate_loss_probability": 0.8049301920521894,
+            "logistic_fallback": false
+          }
+        ],
+        "target_03": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.3859375,
+            "actual_loss": false,
+            "baseline_return": 0.3029861111111111,
+            "candidate_return": 0.16413440985105102,
+            "baseline_loss_probability": 0.30612244897959184,
+            "candidate_loss_probability": 0.3644432253953319,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.45,
+            "actual_loss": false,
+            "baseline_return": 0.3029861111111111,
+            "candidate_return": 0.40295098557746795,
+            "baseline_loss_probability": 0.30612244897959184,
+            "candidate_loss_probability": 0.26150892444166185,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.25357142857142856,
+            "actual_loss": false,
+            "baseline_return": 0.3029861111111111,
+            "candidate_return": 0.4190017756768453,
+            "baseline_loss_probability": 0.30612244897959184,
+            "candidate_loss_probability": 0.2549313890374544,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 98,
+            "actual_return": 0.9285714285714286,
+            "actual_loss": false,
+            "baseline_return": 0.3135416666666667,
+            "candidate_return": 0.3825699651183866,
+            "baseline_loss_probability": 0.3,
+            "candidate_loss_probability": 0.2607676670018505,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 1.161038961038961,
+            "actual_loss": false,
+            "baseline_return": 0.30875,
+            "candidate_return": 0.44547022989225243,
+            "baseline_loss_probability": 0.297029702970297,
+            "candidate_loss_probability": 0.2511435167326391,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 0.5,
+            "actual_loss": false,
+            "baseline_return": 0.30875,
+            "candidate_return": 0.17383391742600401,
+            "baseline_loss_probability": 0.297029702970297,
+            "candidate_loss_probability": 0.3464797779403055,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 100,
+            "actual_return": -0.24933333333333332,
+            "actual_loss": true,
+            "baseline_return": 0.3135416666666667,
+            "candidate_return": 0.1262008338851752,
+            "baseline_loss_probability": 0.29411764705882354,
+            "candidate_loss_probability": 0.403789803180509,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 103,
+            "actual_return": 0.8143939393939394,
+            "actual_loss": false,
+            "baseline_return": 0.31833333333333336,
+            "candidate_return": 0.44273329978007714,
+            "baseline_loss_probability": 0.29523809523809524,
+            "candidate_loss_probability": 0.23441169625445166,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 2.4065934065934065,
+            "actual_loss": false,
+            "baseline_return": 0.32455128205128203,
+            "candidate_return": 0.5293941729910892,
+            "baseline_loss_probability": 0.29245283018867924,
+            "candidate_loss_probability": 0.21197147763549157,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.32455128205128203,
+            "candidate_return": 0.40823268262607654,
+            "baseline_loss_probability": 0.29245283018867924,
+            "candidate_loss_probability": 0.24437358615578667,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 0.4119718309859155,
+            "actual_loss": false,
+            "baseline_return": 0.33076923076923076,
+            "candidate_return": 0.09434043029159894,
+            "baseline_loss_probability": 0.2897196261682243,
+            "candidate_loss_probability": 0.36668135437896143,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.33076923076923076,
+            "candidate_return": 0.3127706857680615,
+            "baseline_loss_probability": 0.2897196261682243,
+            "candidate_loss_probability": 0.27687573835162554,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 0.428125,
+            "actual_loss": false,
+            "baseline_return": 0.33076923076923076,
+            "candidate_return": 0.3793919441723962,
+            "baseline_loss_probability": 0.2897196261682243,
+            "candidate_loss_probability": 0.2574493091887775,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 106,
+            "actual_return": 1.175206611570248,
+            "actual_loss": false,
+            "baseline_return": 0.33076923076923076,
+            "candidate_return": 0.06003353206330134,
+            "baseline_loss_probability": 0.28703703703703703,
+            "candidate_loss_probability": 0.39710562623588175,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 109,
+            "actual_return": 1.49,
+            "actual_loss": false,
+            "baseline_return": 0.3330769230769231,
+            "candidate_return": 0.6327747742273109,
+            "baseline_loss_probability": 0.27927927927927926,
+            "candidate_loss_probability": 0.1896705620307467,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 110,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.33453846153846156,
+            "candidate_return": 0.4304849593345493,
+            "baseline_loss_probability": 0.2767857142857143,
+            "candidate_loss_probability": 0.25382161560194666,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 0.17533333333333334,
+            "actual_loss": false,
+            "baseline_return": 0.336,
+            "candidate_return": 0.4929835939780436,
+            "baseline_loss_probability": 0.2743362831858407,
+            "candidate_loss_probability": 0.21907624227013744,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 2.4358974358974357,
+            "actual_loss": false,
+            "baseline_return": 0.336,
+            "candidate_return": 0.35891047501519735,
+            "baseline_loss_probability": 0.2743362831858407,
+            "candidate_loss_probability": 0.2667577029275281,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.33845454545454545,
+            "candidate_return": 0.5705902630190307,
+            "baseline_loss_probability": 0.2672413793103448,
+            "candidate_loss_probability": 0.20047131500571413,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.33845454545454545,
+            "candidate_return": 0.6841726489479585,
+            "baseline_loss_probability": 0.2672413793103448,
+            "candidate_loss_probability": 0.17369737717828626,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 1.53,
+            "actual_loss": false,
+            "baseline_return": 0.33845454545454545,
+            "candidate_return": 0.4163571303524608,
+            "baseline_loss_probability": 0.2672413793103448,
+            "candidate_loss_probability": 0.24175025591862054,
+            "logistic_fallback": false
+          }
+        ]
+      }
+    },
+    "feed_plus_3_calendar_days": {
+      "metrics": {
+        "target_01": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 114,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.1086519660270522,
+              "candidate": 1.0233082126221267,
+              "candidate_minus_baseline": -0.08534375340492542,
+              "leave_one_cutoff_delta_bounds": [
+                -0.10003654957969932,
+                -0.07140094689826641
+              ]
+            },
+            "brier": {
+              "baseline": 0.055403244748367546,
+              "candidate": 0.04627184099466353,
+              "candidate_minus_baseline": -0.009131403753704019,
+              "leave_one_cutoff_delta_bounds": [
+                -0.011437172707316343,
+                -0.004060382027125075
+              ]
+            }
+          }
+        },
+        "target_02": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 114,
+          "scored_losses": 13,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.19034682094257585,
+              "candidate": 0.1824879329710731,
+              "candidate_minus_baseline": -0.007858887971502746,
+              "leave_one_cutoff_delta_bounds": [
+                -0.010676774890808274,
+                -0.005124894208171663
+              ]
+            },
+            "brier": {
+              "baseline": 0.2537055848069183,
+              "candidate": 0.2455150329155028,
+              "candidate_minus_baseline": -0.008190551891415498,
+              "leave_one_cutoff_delta_bounds": [
+                -0.013551567607288534,
+                -0.0031886262349757034
+              ]
+            }
+          }
+        },
+        "target_03": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 114,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.1462022681101358,
+              "candidate": 1.1008080484397749,
+              "candidate_minus_baseline": -0.04539421967036081,
+              "leave_one_cutoff_delta_bounds": [
+                -0.06313628151034385,
+                -0.01975919957998309
+              ]
+            },
+            "brier": {
+              "baseline": 0.10326775026060711,
+              "candidate": 0.08676668364226787,
+              "candidate_minus_baseline": -0.016501066618339225,
+              "leave_one_cutoff_delta_bounds": [
+                -0.0211361398294284,
+                -0.01018595507914442
+              ]
+            }
+          }
+        }
+      },
+      "predictions": {
+        "target_01": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.7,
+            "actual_loss": false,
+            "baseline_return": 0.49829545454545454,
+            "candidate_return": 0.4462537066404223,
+            "baseline_loss_probability": 0.15306122448979592,
+            "candidate_loss_probability": 0.193408007436138,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 1.042857142857143,
+            "actual_loss": false,
+            "baseline_return": 0.49829545454545454,
+            "candidate_return": 0.6856801796695327,
+            "baseline_loss_probability": 0.15306122448979592,
+            "candidate_loss_probability": 0.11261464657929383,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.6964285714285714,
+            "actual_loss": false,
+            "baseline_return": 0.49829545454545454,
+            "candidate_return": 0.7103836701708774,
+            "baseline_loss_probability": 0.15306122448979592,
+            "candidate_loss_probability": 0.10865187810148487,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 97,
+            "actual_return": 1.4099378881987579,
+            "actual_loss": false,
+            "baseline_return": 0.5041666666666667,
+            "candidate_return": 0.6759255496964385,
+            "baseline_loss_probability": 0.15151515151515152,
+            "candidate_loss_probability": 0.11637960402399543,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 1.0792207792207793,
+            "actual_loss": false,
+            "baseline_return": 0.515,
+            "candidate_return": 0.650739222422076,
+            "baseline_loss_probability": 0.1485148514851485,
+            "candidate_loss_probability": 0.10181197750947202,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 0.7,
+            "actual_loss": false,
+            "baseline_return": 0.515,
+            "candidate_return": 0.45454647192719916,
+            "baseline_loss_probability": 0.1485148514851485,
+            "candidate_loss_probability": 0.18290521584279715,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 100,
+            "actual_return": -0.22666666666666666,
+            "actual_loss": true,
+            "baseline_return": 0.5238636363636364,
+            "candidate_return": 0.281295789004807,
+            "baseline_loss_probability": 0.14705882352941177,
+            "candidate_loss_probability": 0.2145340158646282,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 103,
+            "actual_return": 0.9696969696969697,
+            "actual_loss": false,
+            "baseline_return": 0.5327272727272727,
+            "candidate_return": 0.7340791479248479,
+            "baseline_loss_probability": 0.1523809523809524,
+            "candidate_loss_probability": 0.10077893140836955,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 1.4725274725274726,
+            "actual_loss": false,
+            "baseline_return": 0.5441414141414141,
+            "candidate_return": 0.7935310150036723,
+            "baseline_loss_probability": 0.1509433962264151,
+            "candidate_loss_probability": 0.0855881805470191,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 2.421768707482993,
+            "actual_loss": false,
+            "baseline_return": 0.5441414141414141,
+            "candidate_return": 0.6961574632985004,
+            "baseline_loss_probability": 0.1509433962264151,
+            "candidate_loss_probability": 0.10828254772152263,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 1.158450704225352,
+            "actual_loss": false,
+            "baseline_return": 0.5441414141414141,
+            "candidate_return": 0.41834713693183967,
+            "baseline_loss_probability": 0.1509433962264151,
+            "candidate_loss_probability": 0.21304072056275997,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.5441414141414141,
+            "candidate_return": 0.6050718178958827,
+            "baseline_loss_probability": 0.1509433962264151,
+            "candidate_loss_probability": 0.13430095156204347,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 2.375,
+            "actual_loss": false,
+            "baseline_return": 0.5441414141414141,
+            "candidate_return": 0.6491943269467624,
+            "baseline_loss_probability": 0.1509433962264151,
+            "candidate_loss_probability": 0.1186863797146673,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 1.512396694214876,
+            "actual_loss": false,
+            "baseline_return": 0.5555555555555556,
+            "candidate_return": 0.34704338546500296,
+            "baseline_loss_probability": 0.14953271028037382,
+            "candidate_loss_probability": 0.2436062535370073,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 108,
+            "actual_return": 2.4375,
+            "actual_loss": false,
+            "baseline_return": 0.6233333333333333,
+            "candidate_return": 0.8782217253417222,
+            "baseline_loss_probability": 0.14545454545454545,
+            "candidate_loss_probability": 0.07500632299177798,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 109,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.6666666666666666,
+            "candidate_return": 0.6606055366872998,
+            "baseline_loss_probability": 0.14414414414414414,
+            "candidate_loss_probability": 0.11247558424051869,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 0.5966666666666667,
+            "actual_loss": false,
+            "baseline_return": 0.6933333333333334,
+            "candidate_return": 0.8016878239461755,
+            "baseline_loss_probability": 0.1415929203539823,
+            "candidate_loss_probability": 0.09689916677403318,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 1.353846153846154,
+            "actual_loss": false,
+            "baseline_return": 0.6933333333333334,
+            "candidate_return": 0.6437748645289838,
+            "baseline_loss_probability": 0.1415929203539823,
+            "candidate_loss_probability": 0.1295812498295739,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.6948809523809524,
+            "candidate_return": 0.8562554377442992,
+            "baseline_loss_probability": 0.13793103448275862,
+            "candidate_loss_probability": 0.08439575584703844,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 2.6058823529411765,
+            "actual_loss": false,
+            "baseline_return": 0.6948809523809524,
+            "candidate_return": 0.969107297453977,
+            "baseline_loss_probability": 0.13793103448275862,
+            "candidate_loss_probability": 0.06764464565210011,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 2.405,
+            "actual_loss": false,
+            "baseline_return": 0.6948809523809524,
+            "candidate_return": 0.7170168262618417,
+            "baseline_loss_probability": 0.13793103448275862,
+            "candidate_loss_probability": 0.11522759882055414,
+            "logistic_fallback": false
+          }
+        ],
+        "target_02": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": -0.18474264705882354,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.19506902246406047,
+            "baseline_loss_probability": 0.7551020408163265,
+            "candidate_loss_probability": 0.8525995457876462,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": -0.2902097902097902,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.16772410182072142,
+            "baseline_loss_probability": 0.7551020408163265,
+            "candidate_loss_probability": 0.7916599386680483,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": -0.26105263157894737,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.1703605451664078,
+            "baseline_loss_probability": 0.7551020408163265,
+            "candidate_loss_probability": 0.7962812345015666,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 97,
+            "actual_return": -0.19974226804123713,
+            "actual_loss": true,
+            "baseline_return": -0.17795918367346938,
+            "candidate_return": -0.17540554300983494,
+            "baseline_loss_probability": 0.7575757575757576,
+            "candidate_loss_probability": 0.8108789391067395,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 0.03935040599625234,
+            "actual_loss": false,
+            "baseline_return": -0.18316831683168316,
+            "candidate_return": -0.12434973964490847,
+            "baseline_loss_probability": 0.7623762376237624,
+            "candidate_loss_probability": 0.6877415667771958,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": -0.11764705882352941,
+            "actual_loss": true,
+            "baseline_return": -0.18316831683168316,
+            "candidate_return": -0.1929897462329035,
+            "baseline_loss_probability": 0.7623762376237624,
+            "candidate_loss_probability": 0.8529410317354243,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 100,
+            "actual_return": -0.029310344827586206,
+            "actual_loss": true,
+            "baseline_return": -0.18358415841584158,
+            "candidate_return": -0.12104539517771716,
+            "baseline_loss_probability": 0.7647058823529411,
+            "candidate_loss_probability": 0.7048939544154282,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 103,
+            "actual_return": -0.07884615384615384,
+            "actual_loss": true,
+            "baseline_return": -0.17795918367346938,
+            "candidate_return": -0.16801185141602157,
+            "baseline_loss_probability": 0.7619047619047619,
+            "candidate_loss_probability": 0.7955516723009767,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 0.37777777777777777,
+            "actual_loss": false,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.14727196786839086,
+            "baseline_loss_probability": 0.7641509433962265,
+            "candidate_loss_probability": 0.7465390768414065,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 0.16898608349900596,
+            "actual_loss": false,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.16975120936737773,
+            "baseline_loss_probability": 0.7641509433962265,
+            "candidate_loss_probability": 0.807374954449842,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": -0.3458401305057096,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.22628807443518717,
+            "baseline_loss_probability": 0.7641509433962265,
+            "candidate_loss_probability": 0.915726846158163,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 0.0,
+            "actual_loss": false,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.1867032244326571,
+            "baseline_loss_probability": 0.7641509433962265,
+            "candidate_loss_probability": 0.8473061265885782,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": -0.5768518518518518,
+            "actual_loss": true,
+            "baseline_return": -0.17662665066026412,
+            "candidate_return": -0.1703201536842163,
+            "baseline_loss_probability": 0.7641509433962265,
+            "candidate_loss_probability": 0.8115414715227066,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": -0.13421052631578947,
+            "actual_loss": true,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.22379296806166665,
+            "baseline_loss_probability": 0.7570093457943925,
+            "candidate_loss_probability": 0.9125576526604452,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 108,
+            "actual_return": -0.2756363636363636,
+            "actual_loss": true,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.13072820451179556,
+            "baseline_loss_probability": 0.7454545454545455,
+            "candidate_loss_probability": 0.7035468509703117,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 109,
+            "actual_return": 0.0,
+            "actual_loss": false,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.13809880659135595,
+            "baseline_loss_probability": 0.7477477477477478,
+            "candidate_loss_probability": 0.7237389250163098,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": -0.2638830897703549,
+            "actual_loss": true,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.1713416863149952,
+            "baseline_loss_probability": 0.7522123893805309,
+            "candidate_loss_probability": 0.7917553854393523,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 0.4596949891067538,
+            "actual_loss": false,
+            "baseline_return": -0.17529411764705882,
+            "candidate_return": -0.17329890829995928,
+            "baseline_loss_probability": 0.7522123893805309,
+            "candidate_loss_probability": 0.8058119209406842,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 0.0,
+            "actual_loss": false,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.1538932460030423,
+            "baseline_loss_probability": 0.7413793103448276,
+            "candidate_loss_probability": 0.7470645933926289,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 0.10929853181076672,
+            "actual_loss": false,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.1447024491120591,
+            "baseline_loss_probability": 0.7413793103448276,
+            "candidate_loss_probability": 0.7155469014443397,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": -0.25697503671071953,
+            "actual_loss": true,
+            "baseline_return": -0.17014705882352943,
+            "candidate_return": -0.17510585296007505,
+            "baseline_loss_probability": 0.7413793103448276,
+            "candidate_loss_probability": 0.8049301920521894,
+            "logistic_fallback": false
+          }
+        ],
+        "target_03": [
+          {
+            "stock_code": "484120",
+            "cutoff_kst": "2025-07-14T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.3859375,
+            "actual_loss": false,
+            "baseline_return": 0.3029861111111111,
+            "candidate_return": 0.16413440985105102,
+            "baseline_loss_probability": 0.30612244897959184,
+            "candidate_loss_probability": 0.3644432253953319,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "380550",
+            "cutoff_kst": "2025-07-15T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.45,
+            "actual_loss": false,
+            "baseline_return": 0.3029861111111111,
+            "candidate_return": 0.40295098557746795,
+            "baseline_loss_probability": 0.30612244897959184,
+            "candidate_loss_probability": 0.26150892444166185,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "468530",
+            "cutoff_kst": "2025-07-18T00:00:00+09:00",
+            "training_ipos": 96,
+            "actual_return": 0.25357142857142856,
+            "actual_loss": false,
+            "baseline_return": 0.3029861111111111,
+            "candidate_return": 0.4190017756768453,
+            "baseline_loss_probability": 0.30612244897959184,
+            "candidate_loss_probability": 0.2549313890374544,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "309710",
+            "cutoff_kst": "2025-07-28T00:00:00+09:00",
+            "training_ipos": 97,
+            "actual_return": 0.9285714285714286,
+            "actual_loss": false,
+            "baseline_return": 0.30875,
+            "candidate_return": 0.3819589186078787,
+            "baseline_loss_probability": 0.30303030303030304,
+            "candidate_loss_probability": 0.26432584497543266,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "484590",
+            "cutoff_kst": "2025-08-05T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 1.161038961038961,
+            "actual_loss": false,
+            "baseline_return": 0.30875,
+            "candidate_return": 0.44547022989225243,
+            "baseline_loss_probability": 0.297029702970297,
+            "candidate_loss_probability": 0.2511435167326391,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0008Z0",
+            "cutoff_kst": "2025-08-07T00:00:00+09:00",
+            "training_ipos": 99,
+            "actual_return": 0.5,
+            "actual_loss": false,
+            "baseline_return": 0.30875,
+            "candidate_return": 0.17383391742600401,
+            "baseline_loss_probability": 0.297029702970297,
+            "candidate_loss_probability": 0.3464797779403055,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "318060",
+            "cutoff_kst": "2025-08-11T00:00:00+09:00",
+            "training_ipos": 100,
+            "actual_return": -0.24933333333333332,
+            "actual_loss": true,
+            "baseline_return": 0.3135416666666667,
+            "candidate_return": 0.1262008338851752,
+            "baseline_loss_probability": 0.29411764705882354,
+            "candidate_loss_probability": 0.403789803180509,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "488280",
+            "cutoff_kst": "2025-09-10T00:00:00+09:00",
+            "training_ipos": 103,
+            "actual_return": 0.8143939393939394,
+            "actual_loss": false,
+            "baseline_return": 0.31833333333333336,
+            "candidate_return": 0.44273329978007714,
+            "baseline_loss_probability": 0.29523809523809524,
+            "candidate_loss_probability": 0.23441169625445166,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "486990",
+            "cutoff_kst": "2025-10-23T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 2.4065934065934065,
+            "actual_loss": false,
+            "baseline_return": 0.32455128205128203,
+            "candidate_return": 0.5293941729910892,
+            "baseline_loss_probability": 0.29245283018867924,
+            "candidate_loss_probability": 0.21197147763549157,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "469610",
+            "cutoff_kst": "2025-10-27T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.32455128205128203,
+            "candidate_return": 0.40823268262607654,
+            "baseline_loss_probability": 0.29245283018867924,
+            "candidate_loss_probability": 0.24437358615578667,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "061090",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 0.4119718309859155,
+            "actual_loss": false,
+            "baseline_return": 0.32455128205128203,
+            "candidate_return": 0.09739209443487307,
+            "baseline_loss_probability": 0.29245283018867924,
+            "candidate_loss_probability": 0.36557984655589476,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "494120",
+            "cutoff_kst": "2025-11-04T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.32455128205128203,
+            "candidate_return": 0.30539973404873483,
+            "baseline_loss_probability": 0.29245283018867924,
+            "candidate_loss_probability": 0.278570569972846,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015G0",
+            "cutoff_kst": "2025-11-06T00:00:00+09:00",
+            "training_ipos": 104,
+            "actual_return": 0.428125,
+            "actual_loss": false,
+            "baseline_return": 0.32455128205128203,
+            "candidate_return": 0.36830329572605225,
+            "baseline_loss_probability": 0.29245283018867924,
+            "candidate_loss_probability": 0.25981143707819493,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "388210",
+            "cutoff_kst": "2025-11-10T00:00:00+09:00",
+            "training_ipos": 105,
+            "actual_return": 1.175206611570248,
+            "actual_loss": false,
+            "baseline_return": 0.33076923076923076,
+            "candidate_return": 0.04558454812395421,
+            "baseline_loss_probability": 0.2897196261682243,
+            "candidate_loss_probability": 0.40017228713455394,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0015N0",
+            "cutoff_kst": "2025-11-18T00:00:00+09:00",
+            "training_ipos": 108,
+            "actual_return": 1.49,
+            "actual_loss": false,
+            "baseline_return": 0.33192307692307693,
+            "candidate_return": 0.6326851715127519,
+            "baseline_loss_probability": 0.2818181818181818,
+            "candidate_loss_probability": 0.19197304417010527,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0009K0",
+            "cutoff_kst": "2025-11-21T00:00:00+09:00",
+            "training_ipos": 109,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.3330769230769231,
+            "candidate_return": 0.4312778938517855,
+            "baseline_loss_probability": 0.27927927927927926,
+            "candidate_loss_probability": 0.2532762198978108,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "464490",
+            "cutoff_kst": "2025-12-02T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 0.17533333333333334,
+            "actual_loss": false,
+            "baseline_return": 0.336,
+            "candidate_return": 0.4929835939780436,
+            "baseline_loss_probability": 0.2743362831858407,
+            "candidate_loss_probability": 0.21907624227013744,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0007C0",
+            "cutoff_kst": "2025-12-04T00:00:00+09:00",
+            "training_ipos": 111,
+            "actual_return": 2.4358974358974357,
+            "actual_loss": false,
+            "baseline_return": 0.336,
+            "candidate_return": 0.35891047501519735,
+            "baseline_loss_probability": 0.2743362831858407,
+            "candidate_loss_probability": 0.2667577029275281,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0011A0",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.33845454545454545,
+            "candidate_return": 0.5705902630190307,
+            "baseline_loss_probability": 0.2672413793103448,
+            "candidate_loss_probability": 0.20047131500571413,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "458350",
+            "cutoff_kst": "2026-02-23T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 3.0,
+            "actual_loss": false,
+            "baseline_return": 0.33845454545454545,
+            "candidate_return": 0.6841726489479585,
+            "baseline_loss_probability": 0.2672413793103448,
+            "candidate_loss_probability": 0.17369737717828626,
+            "logistic_fallback": false
+          },
+          {
+            "stock_code": "0082N0",
+            "cutoff_kst": "2026-03-05T00:00:00+09:00",
+            "training_ipos": 114,
+            "actual_return": 1.53,
+            "actual_loss": false,
+            "baseline_return": 0.33845454545454545,
+            "candidate_return": 0.4163571303524608,
+            "baseline_loss_probability": 0.2672413793103448,
+            "candidate_loss_probability": 0.24175025591862054,
+            "logistic_fallback": false
+          }
+        ]
+      }
+    }
+  }
+}

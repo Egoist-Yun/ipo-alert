@@ -1,0 +1,460 @@
+{
+  "schema": "model_a_preliminary_v1",
+  "source_sha256": {
+    "sqlite": "5973a64d096c631b850f81b01a75571fbb94e4e49baaec576f0b0b3c757ffc48",
+    "timing_csv": {
+      "ipo-step-04-model-a-pilots.csv": "1bfb6a0f1fb15bd364b3f7b8bf80e97dd67dd3cc915018013eb7e92442ff2262",
+      "ipo-step-04-model-a-timing.csv": "0acb00ed86545c9dcb50a159dc3157abc337f497ca6c60403c47a53d5c4f58c6"
+    }
+  },
+  "feature_columns": [
+    "offer_price_krw",
+    "institutional_competition"
+  ],
+  "features": [
+    {
+      "stock_code": "440110",
+      "cutoff_kst": "2023-07-27T00:00:00+09:00",
+      "public_by_kst": "2023-07-26T16:23:00+09:00",
+      "values": {
+        "offer_price_krw": "31000",
+        "institutional_competition": "362.90"
+      },
+      "evidence": {
+        "receipt_no": "20230726000460",
+        "published_minute_kst": "2023-07-26T16:22:00+09:00",
+        "offer_location": "20230726000460.xml:35:2:2",
+        "competition_location": "20230726000460.xml:41:5:8",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230726000460",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainK.do?mdayCnt=0&selectDate=2023.07.26&currentPage=1&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230726000460"
+      }
+    },
+    {
+      "stock_code": "454910",
+      "cutoff_kst": "2023-09-21T00:00:00+09:00",
+      "public_by_kst": "2023-09-19T16:41:00+09:00",
+      "values": {
+        "offer_price_krw": "26000",
+        "institutional_competition": "272.03"
+      },
+      "evidence": {
+        "receipt_no": "20230919000270",
+        "published_minute_kst": "2023-09-19T16:40:00+09:00",
+        "offer_location": "20230919000270.xml:37:2:2",
+        "competition_location": "20230919000270.xml:39:5:8",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230919000270",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.09.19&currentPage=2&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2023-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2023-12-31"
+      }
+    },
+    {
+      "stock_code": "450080",
+      "cutoff_kst": "2023-11-08T00:00:00+09:00",
+      "public_by_kst": "2023-11-07T17:02:00+09:00",
+      "values": {
+        "offer_price_krw": "36200",
+        "institutional_competition": "17.2"
+      },
+      "evidence": {
+        "receipt_no": "20231107000256",
+        "published_minute_kst": "2023-11-07T17:01:00+09:00",
+        "offer_location": "20231107000256.xml:29:2:2",
+        "competition_location": "20231107000256.xml:31:5:8",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20231107000256",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.07&currentPage=1&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2023-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2023-12-31"
+      }
+    },
+    {
+      "stock_code": "443060",
+      "cutoff_kst": "2024-04-25T00:00:00+09:00",
+      "public_by_kst": "2024-04-24T14:10:00+09:00",
+      "values": {
+        "offer_price_krw": "83400",
+        "institutional_competition": "201.13"
+      },
+      "evidence": {
+        "receipt_no": "20240424000222",
+        "published_minute_kst": "2024-04-24T14:09:00+09:00",
+        "offer_location": "20240424000222.xml:86:3:2",
+        "competition_location": "20240424000222.xml:59:5:8",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240424000222",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.04.24&currentPage=4&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2024-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2024-12-31"
+      }
+    },
+    {
+      "stock_code": "462870",
+      "cutoff_kst": "2024-07-02T00:00:00+09:00",
+      "public_by_kst": "2024-07-01T17:05:00+09:00",
+      "values": {
+        "offer_price_krw": "60000",
+        "institutional_competition": "225.94"
+      },
+      "evidence": {
+        "receipt_no": "20240701000541",
+        "published_minute_kst": "2024-07-01T17:04:00+09:00",
+        "offer_location": "20240701000541.xml:37:2:2",
+        "competition_location": "20240701000541.xml:40:5:8",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240701000541",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.07.01&currentPage=2&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2024-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2024-12-31"
+      }
+    },
+    {
+      "stock_code": "475960",
+      "cutoff_kst": "2024-10-28T00:00:00+09:00",
+      "public_by_kst": "2024-10-25T14:35:00+09:00",
+      "values": {
+        "offer_price_krw": "16000",
+        "institutional_competition": "967.71"
+      },
+      "evidence": {
+        "receipt_no": "20241025000261",
+        "published_minute_kst": "2024-10-25T14:34:00+09:00",
+        "offer_location": "20241025000261.xml:35:2:2",
+        "competition_location": "20241025000261.xml:40:5:8",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241025000261",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.25&currentPage=3&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2024-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2024-12-31"
+      }
+    },
+    {
+      "stock_code": "064400",
+      "cutoff_kst": "2025-01-21T00:00:00+09:00",
+      "public_by_kst": "2025-01-17T17:57:00+09:00",
+      "values": {
+        "offer_price_krw": "61900",
+        "institutional_competition": "114.38"
+      },
+      "evidence": {
+        "receipt_no": "20250117000576",
+        "published_minute_kst": "2025-01-17T17:56:00+09:00",
+        "offer_location": "20250117000576.xml:53:2:2",
+        "competition_location": "20250117000576.xml:56:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250117000576",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.01.17&currentPage=1&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2024-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2024-12-31"
+      }
+    },
+    {
+      "stock_code": "475830",
+      "cutoff_kst": "2025-02-04T00:00:00+09:00",
+      "public_by_kst": "2025-02-03T15:22:00+09:00",
+      "values": {
+        "offer_price_krw": "20000",
+        "institutional_competition": "16.93"
+      },
+      "evidence": {
+        "receipt_no": "20250203000196",
+        "published_minute_kst": "2025-02-03T15:21:00+09:00",
+        "offer_location": "20250203000196.xml:50:2:2",
+        "competition_location": "20250203000196.xml:54:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250203000196",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.02.03&currentPage=4&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2024-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2024-12-31"
+      }
+    },
+    {
+      "stock_code": "031210",
+      "cutoff_kst": "2025-03-05T00:00:00+09:00",
+      "public_by_kst": "2025-03-04T11:07:00+09:00",
+      "values": {
+        "offer_price_krw": "26000",
+        "institutional_competition": "240.78"
+      },
+      "evidence": {
+        "receipt_no": "20250304000154",
+        "published_minute_kst": "2025-03-04T11:06:00+09:00",
+        "offer_location": "20250304000154.xml:39:3:2",
+        "competition_location": "20250304000154.xml:42:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250304000154",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.03.04&currentPage=7&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2025-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2025-12-31"
+      }
+    },
+    {
+      "stock_code": "483650",
+      "cutoff_kst": "2025-05-09T00:00:00+09:00",
+      "public_by_kst": "2025-05-08T16:54:00+09:00",
+      "values": {
+        "offer_price_krw": "66300",
+        "institutional_competition": "1140.88"
+      },
+      "evidence": {
+        "receipt_no": "20250508000634",
+        "published_minute_kst": "2025-05-08T16:53:00+09:00",
+        "offer_location": "20250508000634.xml:41:3:2",
+        "competition_location": "20250508000634.xml:44:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250508000634",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.08&currentPage=2&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2025-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2025-12-31"
+      }
+    },
+    {
+      "stock_code": "0009K0",
+      "cutoff_kst": "2025-11-21T00:00:00+09:00",
+      "public_by_kst": "2025-11-20T15:56:00+09:00",
+      "values": {
+        "offer_price_krw": "11000",
+        "institutional_competition": "671.98"
+      },
+      "evidence": {
+        "receipt_no": "20251120000438",
+        "published_minute_kst": "2025-11-20T15:55:00+09:00",
+        "offer_location": "20251120000438.xml:39:3:2",
+        "competition_location": "20251120000438.xml:42:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251120000438",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.20&currentPage=2&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2025-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2025-12-31"
+      }
+    },
+    {
+      "stock_code": "279570",
+      "cutoff_kst": "2026-02-20T00:00:00+09:00",
+      "public_by_kst": "2026-02-12T17:09:00+09:00",
+      "values": {
+        "offer_price_krw": "8300",
+        "institutional_competition": "198.53"
+      },
+      "evidence": {
+        "receipt_no": "20260212001569",
+        "published_minute_kst": "2026-02-12T17:08:00+09:00",
+        "offer_location": "20260212001569.xml:53:3:2",
+        "competition_location": "20260212001569.xml:56:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260212001569",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.12&currentPage=3&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2026-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2026-12-31"
+      }
+    },
+    {
+      "stock_code": "0011A0",
+      "cutoff_kst": "2026-02-23T00:00:00+09:00",
+      "public_by_kst": "2026-02-19T15:41:00+09:00",
+      "values": {
+        "offer_price_krw": "11500",
+        "institutional_competition": "1124.21"
+      },
+      "evidence": {
+        "receipt_no": "20260219002071",
+        "published_minute_kst": "2026-02-19T15:40:00+09:00",
+        "offer_location": "20260219002071.xml:55:3:2",
+        "competition_location": "20260219002071.xml:59:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260219002071",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.19&currentPage=4&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcomdetail.do?bzProcsNo=20250804000142&method=searchProgComDetailMain"
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "cutoff_kst": "2026-03-05T00:00:00+09:00",
+      "public_by_kst": "2026-03-04T15:38:00+09:00",
+      "values": {
+        "offer_price_krw": "20000",
+        "institutional_competition": "962.10"
+      },
+      "evidence": {
+        "receipt_no": "20260304001111",
+        "published_minute_kst": "2026-03-04T15:37:00+09:00",
+        "offer_location": "20260304001111.xml:52:3:2",
+        "competition_location": "20260304001111.xml:56:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260304001111",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.04&currentPage=5&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2026-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2026-12-31"
+      }
+    },
+    {
+      "stock_code": "498150",
+      "cutoff_kst": "2026-11-12T00:00:00+09:00",
+      "public_by_kst": "2026-11-10T15:14:00+09:00",
+      "values": {
+        "offer_price_krw": "7000",
+        "institutional_competition": "187.10"
+      },
+      "evidence": {
+        "receipt_no": "20261110000253",
+        "published_minute_kst": "2026-11-10T15:13:00+09:00",
+        "offer_location": "20261110000253.xml:53:3:2",
+        "competition_location": "20261110000253.xml:58:6:11",
+        "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000253",
+        "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.11.10&currentPage=3&maxResults=100&series=desc&sort=time",
+        "schedule_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?currentPageSize=100&forward=pubofrprogcom_sub&fromDate=2026-01-01&method=searchPubofrProgComSub&orderMode=1&orderStat=D&pageIndex=1&toDate=2026-12-31"
+      }
+    }
+  ],
+  "labels": [
+    {
+      "stock_code": "440110",
+      "listing_date": "2023-08-07",
+      "observed_at": "2026-11-27T03:28:11.918482+09:00",
+      "returns": {
+        "target_01": -0.15161290322580645,
+        "target_02": 0.049429657794676896,
+        "target_03": -0.10967741935483866
+      }
+    },
+    {
+      "stock_code": "454910",
+      "listing_date": "2023-10-05",
+      "observed_at": "2026-11-27T03:33:50.525297+09:00",
+      "returns": {
+        "target_01": 1.273076923076923,
+        "target_02": -0.1302876480541455,
+        "target_03": 0.976923076923077
+      }
+    },
+    {
+      "stock_code": "450080",
+      "listing_date": "2023-11-17",
+      "observed_at": "2026-11-27T03:33:50.526541+09:00",
+      "returns": {
+        "target_01": 0.18784530386740328,
+        "target_02": 0.3302325581395349,
+        "target_03": 0.580110497237569
+      }
+    },
+    {
+      "stock_code": "443060",
+      "listing_date": "2024-05-08",
+      "observed_at": "2026-11-27T03:33:50.529439+09:00",
+      "returns": {
+        "target_01": 0.4376498800959232,
+        "target_02": 0.3669724770642202,
+        "target_03": 0.9652278177458034
+      }
+    },
+    {
+      "stock_code": "462870",
+      "listing_date": "2024-07-11",
+      "observed_at": "2026-11-27T03:33:50.530544+09:00",
+      "returns": {
+        "target_01": 0.3316666666666668,
+        "target_02": -0.11138923654568211,
+        "target_03": 0.18333333333333335
+      }
+    },
+    {
+      "stock_code": "475960",
+      "listing_date": "2024-11-07",
+      "observed_at": "2026-11-27T03:28:11.922372+09:00",
+      "returns": {
+        "target_01": -0.234375,
+        "target_02": -0.1779591836734694,
+        "target_03": -0.370625
+      }
+    },
+    {
+      "stock_code": "064400",
+      "listing_date": "2025-02-05",
+      "observed_at": "2026-11-27T03:33:50.531462+09:00",
+      "returns": {
+        "target_01": -0.022617124394184174,
+        "target_02": -0.07768595041322313,
+        "target_03": -0.09854604200323103
+      }
+    },
+    {
+      "stock_code": "475830",
+      "listing_date": "2025-02-14",
+      "observed_at": "2026-11-27T03:28:11.923834+09:00",
+      "returns": {
+        "target_01": 0.050000000000000044,
+        "target_02": 0.03809523809523818,
+        "target_03": 0.09000000000000008
+      }
+    },
+    {
+      "stock_code": "031210",
+      "listing_date": "2025-03-14",
+      "observed_at": "2026-11-27T03:33:50.532571+09:00",
+      "returns": {
+        "target_01": 0.07884615384615379,
+        "target_02": 0.14081996434937616,
+        "target_03": 0.23076923076923084
+      }
+    },
+    {
+      "stock_code": "483650",
+      "listing_date": "2025-05-22",
+      "observed_at": "2026-11-27T03:33:50.533993+09:00",
+      "returns": {
+        "target_01": 0.7797888386123679,
+        "target_02": -0.06694915254237288,
+        "target_03": 0.660633484162896
+      }
+    },
+    {
+      "stock_code": "0009K0",
+      "listing_date": "2025-12-04",
+      "observed_at": "2026-11-27T03:28:11.924945+09:00",
+      "returns": {
+        "target_01": 3.0,
+        "target_02": 0.0,
+        "target_03": 3.0
+      }
+    },
+    {
+      "stock_code": "279570",
+      "listing_date": "2026-03-05",
+      "observed_at": "2026-11-27T03:33:50.535041+09:00",
+      "returns": {
+        "target_01": 0.0843373493975903,
+        "target_02": -0.07444444444444442,
+        "target_03": 0.0036144578313253017
+      }
+    },
+    {
+      "stock_code": "0011A0",
+      "listing_date": "2026-03-09",
+      "observed_at": "2026-11-27T03:28:11.925998+09:00",
+      "returns": {
+        "target_01": 3.0,
+        "target_02": 0.0,
+        "target_03": 3.0
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "listing_date": "2026-03-16",
+      "observed_at": "2026-11-27T03:28:11.927343+09:00",
+      "returns": {
+        "target_01": 2.405,
+        "target_02": -0.25697503671071953,
+        "target_03": 1.5299999999999998
+      }
+    },
+    {
+      "stock_code": "498150",
+      "listing_date": "2026-11-24",
+      "observed_at": "2026-11-27T03:27:16.391305+09:00",
+      "returns": {
+        "target_01": -0.1528571428571428,
+        "target_02": -0.28667790893760536,
+        "target_03": -0.3957142857142857
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "stock_code": "378340",
+      "reason": "identity_unverified"
+    },
+    {
+      "stock_code": "445680",
+      "reason": "target_missing"
+    },
+    {
+      "stock_code": "278470",
+      "reason": "target_missing"
+    },
+    {
+      "stock_code": "462350",
+      "reason": "target_missing"
+    },
+    {
+      "stock_code": "475040",
+      "reason": "identity_unverified"
+    }
+  ]
+}

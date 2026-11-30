@@ -1,0 +1,189 @@
+{
+  "schema": "model_a_forward_intake_v1",
+  "captured_at_kst": "2026-11-27T17:38:30+09:00",
+  "prior_sample_max_subscription_date": "2026-11-06",
+  "forward_start_date": "2026-11-28",
+  "schedule_horizon": "2026-12-31",
+  "frozen_source_sha256": {
+    "docs/ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "docs/ipo-step-05-price-publications.csv": "7c064b06853a817e497e0439c4f5290a13363f7314dbba6e5d43c62fcb43d194",
+    "docs/ipo-step-05-model-a-comparison.json": "68f9ada08e84e44fb0ffe440dcae605de3318783785c9d9676f6698802f3a1b0",
+    "scripts/evaluate_model_a_baseline.py": "3018564e96c71c44adce19c21831d3b6d19561e9bc1d54ec82490a6506cda1fe",
+    "scripts/compare_model_a_inputs.py": "2501732bb8b8debac0d777622aa7e10765213ef30c5e24069563be6da320db14",
+    "ipo/config.py": "19cdcdb942ba27e3936a913d1dd913baa7635165229290cc5d28bf61061e8fdb",
+    "scripts/record_model_a_forward_prediction.py": "b1205a534364bd3c4ed1c9a246a78bb8005318d4ae5b39ec5317dcf369fbd077"
+  },
+  "counts": {
+    "retrospective_only": 3,
+    "excluded_spac": 2,
+    "awaiting_verified_inputs": 2
+  },
+  "rows": [
+    {
+      "kind_process_id": "20260114000254",
+      "name": "하나에어로",
+      "status": "retrospective_only",
+      "demand_forecast_schedule": "2026-11-02 ~ 2026-11-06",
+      "subscription_start": "2026-11-10",
+      "subscription_end": "2026-11-11",
+      "cutoff_kst": "2026-11-10T00:00:00+09:00",
+      "kind_scheduled_listing_date": "2026-11-20",
+      "kind_offer_price_krw": 5700,
+      "broker": "IBK투자증권(주)",
+      "kind_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "kind_page_sha256": "880a76f4e21e4708d2951279593bcaed395e119a5bd0095827dcae456f375504",
+      "kind_retrieved_at_kst": "2026-11-27T17:38:30+09:00"
+    },
+    {
+      "kind_process_id": "20260128000400",
+      "name": "엠비디",
+      "status": "retrospective_only",
+      "demand_forecast_schedule": "2026-11-02 ~ 2026-11-06",
+      "subscription_start": "2026-11-12",
+      "subscription_end": "2026-11-13",
+      "cutoff_kst": "2026-11-12T00:00:00+09:00",
+      "kind_scheduled_listing_date": "2026-11-24",
+      "kind_offer_price_krw": 7000,
+      "broker": "하나증권주식회사",
+      "kind_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "kind_page_sha256": "880a76f4e21e4708d2951279593bcaed395e119a5bd0095827dcae456f375504",
+      "kind_retrieved_at_kst": "2026-11-27T17:38:30+09:00"
+    },
+    {
+      "kind_process_id": "20260318000614",
+      "name": "유캐스트",
+      "status": "retrospective_only",
+      "demand_forecast_schedule": "2026-11-09 ~ 2026-11-13",
+      "subscription_start": "2026-11-18",
+      "subscription_end": "2026-11-19",
+      "cutoff_kst": "2026-11-18T00:00:00+09:00",
+      "kind_scheduled_listing_date": "2026-11-30",
+      "kind_offer_price_krw": 19000,
+      "broker": "유진투자증권(주)",
+      "kind_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "kind_page_sha256": "880a76f4e21e4708d2951279593bcaed395e119a5bd0095827dcae456f375504",
+      "kind_retrieved_at_kst": "2026-11-27T17:38:30+09:00"
+    },
+    {
+      "kind_process_id": "20260806000110",
+      "name": "신영스팩12호",
+      "status": "excluded_spac",
+      "demand_forecast_schedule": "2026-11-19 ~ 2026-11-20",
+      "subscription_start": "2026-11-24",
+      "subscription_end": "2026-11-25",
+      "cutoff_kst": "2026-11-24T00:00:00+09:00",
+      "kind_scheduled_listing_date": "2026-12-03",
+      "kind_offer_price_krw": 2000,
+      "broker": "신영증권(주)",
+      "kind_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "kind_page_sha256": "880a76f4e21e4708d2951279593bcaed395e119a5bd0095827dcae456f375504",
+      "kind_retrieved_at_kst": "2026-11-27T17:38:30+09:00"
+    },
+    {
+      "kind_process_id": "20260730000119",
+      "name": "우리투자제1호스팩",
+      "status": "excluded_spac",
+      "demand_forecast_schedule": "2026-11-25 ~ 2026-11-26",
+      "subscription_start": "2026-12-02",
+      "subscription_end": "2026-12-03",
+      "cutoff_kst": "2026-12-02T00:00:00+09:00",
+      "kind_scheduled_listing_date": "2026-12-14",
+      "kind_offer_price_krw": null,
+      "broker": "주식회사 우리투자증권",
+      "kind_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "kind_page_sha256": "880a76f4e21e4708d2951279593bcaed395e119a5bd0095827dcae456f375504",
+      "kind_retrieved_at_kst": "2026-11-27T17:38:30+09:00"
+    },
+    {
+      "kind_process_id": "20260127000410",
+      "name": "이노보테라퓨틱스",
+      "status": "awaiting_verified_inputs",
+      "demand_forecast_schedule": "2026-11-26 ~ 2026-12-02",
+      "subscription_start": "2026-12-07",
+      "subscription_end": "2026-12-08",
+      "cutoff_kst": "2026-12-07T00:00:00+09:00",
+      "kind_scheduled_listing_date": "2026-12-16",
+      "kind_offer_price_krw": null,
+      "broker": "한국투자증권(주)",
+      "kind_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "kind_page_sha256": "880a76f4e21e4708d2951279593bcaed395e119a5bd0095827dcae456f375504",
+      "kind_retrieved_at_kst": "2026-11-27T17:38:30+09:00",
+      "opendart_check": {
+        "corp_code": "01783687",
+        "query": {
+          "corp_code": "01783687",
+          "bgn_de": "20261001",
+          "end_de": "20261127",
+          "pblntf_detail_ty": "C001",
+          "page_count": 100
+        },
+        "retrieved_at_kst": "2026-11-27T17:38:31+09:00",
+        "sha256": "db95f21d2203217dd4580e7a2b0176afeaa22489e52d474a9d80352d02089d31",
+        "equity_filing_receipts": [
+          {
+            "rcept_no": "20261021000153",
+            "rcept_dt": "20261021",
+            "report_nm": "[첨부추가]증권신고서(지분증권)"
+          },
+          {
+            "rcept_no": "20261109000160",
+            "rcept_dt": "20261109",
+            "report_nm": "[기재정정]증권신고서(지분증권)"
+          }
+        ],
+        "has_confirmed_issuance_conditions": false
+      }
+    },
+    {
+      "kind_process_id": "20260123000196",
+      "name": "씨아이에스케미칼",
+      "status": "awaiting_verified_inputs",
+      "demand_forecast_schedule": "2026-11-30 ~ 2026-12-04",
+      "subscription_start": "2026-12-10",
+      "subscription_end": "2026-12-11",
+      "cutoff_kst": "2026-12-10T00:00:00+09:00",
+      "kind_scheduled_listing_date": "2026-12-22",
+      "kind_offer_price_krw": null,
+      "broker": "KB증권(주)",
+      "kind_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "kind_page_sha256": "880a76f4e21e4708d2951279593bcaed395e119a5bd0095827dcae456f375504",
+      "kind_retrieved_at_kst": "2026-11-27T17:38:30+09:00",
+      "opendart_check": {
+        "corp_code": "01077540",
+        "query": {
+          "corp_code": "01077540",
+          "bgn_de": "20261001",
+          "end_de": "20261127",
+          "pblntf_detail_ty": "C001",
+          "page_count": 100
+        },
+        "retrieved_at_kst": "2026-11-27T17:38:31+09:00",
+        "sha256": "4325de7add7c4e445cb511dce4573d74da6824d07f8fb0f62c0de57ad5fe51cd",
+        "equity_filing_receipts": [
+          {
+            "rcept_no": "20261127001324",
+            "rcept_dt": "20261127",
+            "report_nm": "[기재정정]증권신고서(지분증권)"
+          },
+          {
+            "rcept_no": "20261111000341",
+            "rcept_dt": "20261111",
+            "report_nm": "[기재정정]증권신고서(지분증권)"
+          },
+          {
+            "rcept_no": "20261019000343",
+            "rcept_dt": "20261019",
+            "report_nm": "[첨부추가]증권신고서(지분증권)"
+          },
+          {
+            "rcept_no": "20261105000234",
+            "rcept_dt": "20261105",
+            "report_nm": "[기재정정]증권신고서(지분증권)"
+          }
+        ],
+        "has_confirmed_issuance_conditions": false
+      }
+    }
+  ],
+  "protocol_frozen_at_kst": "2026-11-27T17:40:16+09:00"
+}

@@ -1,0 +1,2822 @@
+{
+  "schema": "ipo_exit_timing_benchmark_v1",
+  "source_sha256": {
+    "ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "ipo-step-07-model-ab-error-slices.json": "12d8b97bf45014377783e5f74c9fbc066b255501ab1f200cc84cc2c6663eae17",
+    "ipo-step-07-model-b-input-ablation.json": "bd93ecc74ce61956ac52c87b7a4ef8d962a5a103e4f1dfc3bbfeb8ffaea73013"
+  },
+  "validation_start_a_cutoff_kst": "2025-07-14T00:00:00+09:00",
+  "holdout_start_a_cutoff_kst": "2026-03-11T00:00:00+09:00",
+  "execution_assumption": "observed_open_and_close_with_hypothetical_sell_side_costs",
+  "weighting": "equal_offer_value_per_ipo",
+  "sample_count": 21,
+  "cases": [
+    {
+      "stock_code": "484120",
+      "name": "도우인시스",
+      "listing_date": "2025-07-23",
+      "offer_krw": 32000,
+      "open_krw": 54400,
+      "close_krw": 44350,
+      "model_a_cutoff_kst": "2025-07-14T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-07-23T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1872432224671974,
+        "model_b_two_inputs": -0.18724322246719746,
+        "model_b_retail": -0.22022682901099175,
+        "model_b_final_lockup": -0.10848410675951703,
+        "model_b_four_inputs": -0.1386894658203648
+      }
+    },
+    {
+      "stock_code": "380550",
+      "name": "뉴로핏",
+      "listing_date": "2025-07-25",
+      "offer_krw": 14000,
+      "open_krw": 28600,
+      "close_krw": 20300,
+      "model_a_cutoff_kst": "2025-07-15T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-07-25T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18375421819310767,
+        "model_b_two_inputs": -0.18375421819310772,
+        "model_b_retail": -0.21998512065868664,
+        "model_b_final_lockup": -0.2146700901513936,
+        "model_b_four_inputs": -0.23151261459841618
+      }
+    },
+    {
+      "stock_code": "468530",
+      "name": "프로티나",
+      "listing_date": "2025-07-29",
+      "offer_krw": 14000,
+      "open_krw": 23750,
+      "close_krw": 17550,
+      "model_a_cutoff_kst": "2025-07-18T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-07-29T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1880006114947558,
+        "model_b_two_inputs": -0.18800061149475591,
+        "model_b_retail": -0.218107994317331,
+        "model_b_final_lockup": -0.25869421408815174,
+        "model_b_four_inputs": -0.2669964834933127
+      }
+    },
+    {
+      "stock_code": "309710",
+      "name": "아이티켐",
+      "listing_date": "2025-08-07",
+      "offer_krw": 16100,
+      "open_krw": 38800,
+      "close_krw": 31050,
+      "model_a_cutoff_kst": "2025-07-28T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-08-07T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18945699444009628,
+        "model_b_two_inputs": -0.18945699444009634,
+        "model_b_retail": -0.22511558325131795,
+        "model_b_final_lockup": -0.26745807595932813,
+        "model_b_four_inputs": -0.2778213949043886
+      }
+    },
+    {
+      "stock_code": "484590",
+      "name": "삼양컴텍",
+      "listing_date": "2025-08-18",
+      "offer_krw": 7700,
+      "open_krw": 16010,
+      "close_krw": 16640,
+      "model_a_cutoff_kst": "2025-08-05T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-08-18T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1414011018336105,
+        "model_b_two_inputs": -0.14140110183361054,
+        "model_b_retail": -0.17024198691670558,
+        "model_b_final_lockup": -0.31969653127251046,
+        "model_b_four_inputs": -0.3148442357190395
+      }
+    },
+    {
+      "stock_code": "0008Z0",
+      "name": "에스엔시스",
+      "listing_date": "2025-08-19",
+      "offer_krw": 30000,
+      "open_krw": 51000,
+      "close_krw": 45000,
+      "model_a_cutoff_kst": "2025-08-07T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-08-19T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1832252304560801,
+        "model_b_two_inputs": -0.18322523045608022,
+        "model_b_retail": -0.24172495859089202,
+        "model_b_final_lockup": -0.2422510884648527,
+        "model_b_four_inputs": -0.2676757028290751
+      }
+    },
+    {
+      "stock_code": "318060",
+      "name": "그래피",
+      "listing_date": "2025-08-25",
+      "offer_krw": 15000,
+      "open_krw": 11600,
+      "close_krw": 11260,
+      "model_a_cutoff_kst": "2025-08-11T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-08-25T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1036570564193253,
+        "model_b_two_inputs": -0.10365705641932536,
+        "model_b_retail": -0.0935462433882987,
+        "model_b_final_lockup": 0.21022639536109752,
+        "model_b_four_inputs": 0.17672879210423806
+      }
+    },
+    {
+      "stock_code": "488280",
+      "name": "에스투더블유",
+      "listing_date": "2025-09-19",
+      "offer_krw": 13200,
+      "open_krw": 26000,
+      "close_krw": 23950,
+      "model_a_cutoff_kst": "2025-09-10T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-09-19T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18475175044696912,
+        "model_b_two_inputs": -0.1847517504469692,
+        "model_b_retail": -0.21848126728653608,
+        "model_b_final_lockup": -0.30013039170725486,
+        "model_b_four_inputs": -0.3048468078781665
+      }
+    },
+    {
+      "stock_code": "486990",
+      "name": "노타",
+      "listing_date": "2025-11-03",
+      "offer_krw": 9100,
+      "open_krw": 22500,
+      "close_krw": 31000,
+      "model_a_cutoff_kst": "2025-10-23T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-11-03T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1732777122862539,
+        "model_b_two_inputs": -0.17327771228625394,
+        "model_b_retail": -0.21373012245336911,
+        "model_b_final_lockup": -0.3308845333540869,
+        "model_b_four_inputs": -0.33391631402161304
+      }
+    },
+    {
+      "stock_code": "469610",
+      "name": "이노테크",
+      "listing_date": "2025-11-07",
+      "offer_krw": 14700,
+      "open_krw": 50300,
+      "close_krw": 58800,
+      "model_a_cutoff_kst": "2025-10-27T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-11-07T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18418480884849106,
+        "model_b_two_inputs": -0.18418480884849114,
+        "model_b_retail": -0.22908118501667044,
+        "model_b_final_lockup": -0.3132882671566215,
+        "model_b_four_inputs": -0.3219920766476811
+      }
+    },
+    {
+      "stock_code": "061090",
+      "name": "세나테크놀로지",
+      "listing_date": "2025-11-14",
+      "offer_krw": 56800,
+      "open_krw": 122600,
+      "close_krw": 80200,
+      "model_a_cutoff_kst": "2025-11-04T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-11-14T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.20864836918729615,
+        "model_b_two_inputs": -0.20864836918729626,
+        "model_b_retail": -0.25224023279413665,
+        "model_b_final_lockup": -0.2537670365438149,
+        "model_b_four_inputs": -0.2728071037054293
+      }
+    },
+    {
+      "stock_code": "494120",
+      "name": "큐리오시스",
+      "listing_date": "2025-11-13",
+      "offer_krw": 22000,
+      "open_krw": 88000,
+      "close_krw": 88000,
+      "model_a_cutoff_kst": "2025-11-04T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-11-13T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1910772535384464,
+        "model_b_two_inputs": -0.19107725353844646,
+        "model_b_retail": -0.24219578552459944,
+        "model_b_final_lockup": -0.30729162259810605,
+        "model_b_four_inputs": -0.32081847338509634
+      }
+    },
+    {
+      "stock_code": "0015G0",
+      "name": "그린광학",
+      "listing_date": "2025-11-17",
+      "offer_krw": 16000,
+      "open_krw": 54000,
+      "close_krw": 22850,
+      "model_a_cutoff_kst": "2025-11-06T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-11-17T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18127384612786607,
+        "model_b_two_inputs": -0.18127384612786618,
+        "model_b_retail": -0.21057366730342272,
+        "model_b_final_lockup": -0.31492141953398645,
+        "model_b_four_inputs": -0.315245815296088
+      }
+    },
+    {
+      "stock_code": "388210",
+      "name": "씨엠티엑스",
+      "listing_date": "2025-11-20",
+      "offer_krw": 60500,
+      "open_krw": 152000,
+      "close_krw": 131600,
+      "model_a_cutoff_kst": "2025-11-10T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-11-20T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.19907747755080615,
+        "model_b_two_inputs": -0.19907747755080626,
+        "model_b_retail": -0.27537635438354924,
+        "model_b_final_lockup": -0.2691233711567701,
+        "model_b_four_inputs": -0.30272844076515654
+      }
+    },
+    {
+      "stock_code": "0015N0",
+      "name": "아로마티카",
+      "listing_date": "2025-11-27",
+      "offer_krw": 8000,
+      "open_krw": 27500,
+      "close_krw": 19920,
+      "model_a_cutoff_kst": "2025-11-18T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-11-27T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.17427248017956584,
+        "model_b_two_inputs": -0.1742724801795659,
+        "model_b_retail": -0.2095236966886589,
+        "model_b_final_lockup": -0.3347499832283602,
+        "model_b_four_inputs": -0.3349172533035674
+      }
+    },
+    {
+      "stock_code": "0009K0",
+      "name": "에임드바이오",
+      "listing_date": "2025-12-04",
+      "offer_krw": 11000,
+      "open_krw": 44000,
+      "close_krw": 44000,
+      "model_a_cutoff_kst": "2025-11-21T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-12-04T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.15718558810867378,
+        "model_b_two_inputs": -0.15718558810867386,
+        "model_b_retail": -0.2058927144420301,
+        "model_b_final_lockup": -0.32567872584778146,
+        "model_b_four_inputs": -0.33145314612918614
+      }
+    },
+    {
+      "stock_code": "464490",
+      "name": "쿼드메디슨",
+      "listing_date": "2025-12-12",
+      "offer_krw": 15000,
+      "open_krw": 23950,
+      "close_krw": 17630,
+      "model_a_cutoff_kst": "2025-12-02T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-12-12T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18725857914336302,
+        "model_b_two_inputs": -0.18725857914336314,
+        "model_b_retail": -0.18664673400733,
+        "model_b_final_lockup": -0.29505557469612026,
+        "model_b_four_inputs": -0.28311669918936133
+      }
+    },
+    {
+      "stock_code": "0007C0",
+      "name": "아크릴",
+      "listing_date": "2025-12-16",
+      "offer_krw": 19500,
+      "open_krw": 45900,
+      "close_krw": 67000,
+      "model_a_cutoff_kst": "2025-12-04T00:00:00+09:00",
+      "model_b_cutoff_kst": "2025-12-16T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1769070924651317,
+        "model_b_two_inputs": -0.17690709246513178,
+        "model_b_retail": -0.21643878402661987,
+        "model_b_final_lockup": -0.30332016864200256,
+        "model_b_four_inputs": -0.30966093493558533
+      }
+    },
+    {
+      "stock_code": "0011A0",
+      "name": "액스비스",
+      "listing_date": "2026-03-09",
+      "offer_krw": 11500,
+      "open_krw": 46000,
+      "close_krw": 46000,
+      "model_a_cutoff_kst": "2026-02-23T00:00:00+09:00",
+      "model_b_cutoff_kst": "2026-03-09T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18098443792471103,
+        "model_b_two_inputs": -0.18098443792471106,
+        "model_b_retail": -0.22262887746372673,
+        "model_b_final_lockup": -0.3275600806163622,
+        "model_b_four_inputs": -0.3324831390417052
+      }
+    },
+    {
+      "stock_code": "458350",
+      "name": "에스팀",
+      "listing_date": "2026-03-06",
+      "offer_krw": 8500,
+      "open_krw": 30650,
+      "close_krw": 34000,
+      "model_a_cutoff_kst": "2026-02-23T00:00:00+09:00",
+      "model_b_cutoff_kst": "2026-03-06T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.18200803470385465,
+        "model_b_two_inputs": -0.1820080347038547,
+        "model_b_retail": -0.20042501455054842,
+        "model_b_final_lockup": -0.3265520183664731,
+        "model_b_four_inputs": -0.3202891678115039
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "name": "카나프테라퓨틱스",
+      "listing_date": "2026-03-16",
+      "offer_krw": 20000,
+      "open_krw": 68100,
+      "close_krw": 50600,
+      "model_a_cutoff_kst": "2026-03-05T00:00:00+09:00",
+      "model_b_cutoff_kst": "2026-03-16T00:00:00+09:00",
+      "forecasts": {
+        "model_a": -0.1860370846924489,
+        "model_b_two_inputs": -0.18279412014071314,
+        "model_b_retail": -0.22722918055164992,
+        "model_b_final_lockup": -0.2867936099909927,
+        "model_b_four_inputs": -0.2973969247748201
+      }
+    }
+  ],
+  "scenarios": {
+    "zero": {
+      "opening_cost_bps": 0,
+      "closing_cost_bps": 0,
+      "minimum_predicted_open_to_close_return": 0.0,
+      "summary": {
+        "always_open": {
+          "close_count": 0,
+          "mean_return": 1.6052625446019164,
+          "median_return": 1.4099378881987579,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "always_close": {
+          "close_count": 21,
+          "mean_return": 1.3951098829820363,
+          "median_return": 1.1610389610389609,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.21015266161988008,
+          "better_than_open_count": 5,
+          "worse_than_open_count": 13
+        },
+        "model_a": {
+          "close_count": 0,
+          "mean_return": 1.6052625446019164,
+          "median_return": 1.4099378881987579,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_two_inputs": {
+          "close_count": 0,
+          "mean_return": 1.6052625446019164,
+          "median_return": 1.4099378881987579,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_retail": {
+          "close_count": 0,
+          "mean_return": 1.6052625446019164,
+          "median_return": 1.4099378881987579,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_final_lockup": {
+          "close_count": 1,
+          "mean_return": 1.6041831795225514,
+          "median_return": 1.4099378881987579,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.001079365079365077,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        },
+        "model_b_four_inputs": {
+          "close_count": 1,
+          "mean_return": 1.6041831795225514,
+          "median_return": 1.4099378881987579,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.001079365079365077,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "actual": {
+            "open": 0.7,
+            "close": 0.38593750000000004
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "380550",
+          "actual": {
+            "open": 1.0428571428571427,
+            "close": 0.44999999999999996
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "468530",
+          "actual": {
+            "open": 0.6964285714285714,
+            "close": 0.25357142857142856
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "309710",
+          "actual": {
+            "open": 1.4099378881987579,
+            "close": 0.9285714285714286
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "484590",
+          "actual": {
+            "open": 1.0792207792207793,
+            "close": 1.1610389610389609
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "actual": {
+            "open": 0.7,
+            "close": 0.5
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "318060",
+          "actual": {
+            "open": -0.22666666666666668,
+            "close": -0.2493333333333333
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "close",
+            "model_b_four_inputs": "close"
+          }
+        },
+        {
+          "stock_code": "488280",
+          "actual": {
+            "open": 0.9696969696969697,
+            "close": 0.8143939393939394
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "486990",
+          "actual": {
+            "open": 1.4725274725274726,
+            "close": 2.4065934065934065
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "469610",
+          "actual": {
+            "open": 2.421768707482993,
+            "close": 3.0
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "061090",
+          "actual": {
+            "open": 1.158450704225352,
+            "close": 0.4119718309859155
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "494120",
+          "actual": {
+            "open": 3.0,
+            "close": 3.0
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "actual": {
+            "open": 2.375,
+            "close": 0.4281250000000001
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "388210",
+          "actual": {
+            "open": 1.512396694214876,
+            "close": 1.175206611570248
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "actual": {
+            "open": 2.4375,
+            "close": 1.4900000000000002
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "actual": {
+            "open": 3.0,
+            "close": 3.0
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "464490",
+          "actual": {
+            "open": 0.5966666666666667,
+            "close": 0.17533333333333334
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "actual": {
+            "open": 1.353846153846154,
+            "close": 2.4358974358974357
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "actual": {
+            "open": 3.0,
+            "close": 3.0
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "458350",
+          "actual": {
+            "open": 2.6058823529411765,
+            "close": 3.0
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "actual": {
+            "open": 2.405,
+            "close": 1.5299999999999998
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        }
+      ]
+    },
+    "common_20_bps": {
+      "opening_cost_bps": 20,
+      "closing_cost_bps": 20,
+      "minimum_predicted_open_to_close_return": 0.0,
+      "summary": {
+        "always_open": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "always_close": {
+          "close_count": 21,
+          "mean_return": 1.3903196632160724,
+          "median_return": 1.1567168831168835,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.20973235629664028,
+          "better_than_open_count": 5,
+          "worse_than_open_count": 13
+        },
+        "model_a": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_two_inputs": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_retail": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_final_lockup": {
+          "close_count": 1,
+          "mean_return": 1.5989748131635062,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0010772063492063462,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        },
+        "model_b_four_inputs": {
+          "close_count": 1,
+          "mean_return": 1.5989748131635062,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0010772063492063462,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "actual": {
+            "open": 0.6965999999999999,
+            "close": 0.3831656250000002
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "380550",
+          "actual": {
+            "open": 1.0387714285714287,
+            "close": 0.44710000000000005
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "468530",
+          "actual": {
+            "open": 0.6930357142857142,
+            "close": 0.25106428571428574
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "309710",
+          "actual": {
+            "open": 1.4051180124223603,
+            "close": 0.9247142857142858
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "484590",
+          "actual": {
+            "open": 1.0750623376623376,
+            "close": 1.1567168831168835
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "actual": {
+            "open": 0.6966000000000001,
+            "close": 0.4970000000000001
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "318060",
+          "actual": {
+            "open": -0.22821333333333338,
+            "close": -0.25083466666666665
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "close",
+            "model_b_four_inputs": "close"
+          }
+        },
+        {
+          "stock_code": "488280",
+          "actual": {
+            "open": 0.9657575757575758,
+            "close": 0.8107651515151515
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "486990",
+          "actual": {
+            "open": 1.4675824175824177,
+            "close": 2.3997802197802196
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "469610",
+          "actual": {
+            "open": 2.4149251700680274,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "061090",
+          "actual": {
+            "open": 1.1541338028169013,
+            "close": 0.4091478873239438
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "494120",
+          "actual": {
+            "open": 2.992,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "actual": {
+            "open": 2.36825,
+            "close": 0.42526874999999986
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "388210",
+          "actual": {
+            "open": 1.5073719008264463,
+            "close": 1.1708561983471073
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "actual": {
+            "open": 2.430625,
+            "close": 1.48502
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "actual": {
+            "open": 2.992,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "464490",
+          "actual": {
+            "open": 0.5934733333333333,
+            "close": 0.17298266666666673
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "actual": {
+            "open": 1.3491384615384612,
+            "close": 2.4290256410256412
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "actual": {
+            "open": 2.992,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "458350",
+          "actual": {
+            "open": 2.598670588235294,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "actual": {
+            "open": 2.39819,
+            "close": 1.52494
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        }
+      ]
+    },
+    "opening_extra_30_bps": {
+      "opening_cost_bps": 50,
+      "closing_cost_bps": 20,
+      "minimum_predicted_open_to_close_return": -0.0030060120240480437,
+      "summary": {
+        "always_open": {
+          "close_count": 0,
+          "mean_return": 1.592236231878907,
+          "median_return": 1.397888198757764,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "always_close": {
+          "close_count": 21,
+          "mean_return": 1.3903196632160724,
+          "median_return": 1.1567168831168835,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.20191656866283453,
+          "better_than_open_count": 8,
+          "worse_than_open_count": 13
+        },
+        "model_a": {
+          "close_count": 0,
+          "mean_return": 1.592236231878907,
+          "median_return": 1.397888198757764,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_two_inputs": {
+          "close_count": 0,
+          "mean_return": 1.592236231878907,
+          "median_return": 1.397888198757764,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_retail": {
+          "close_count": 0,
+          "mean_return": 1.592236231878907,
+          "median_return": 1.397888198757764,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_final_lockup": {
+          "close_count": 1,
+          "mean_return": 1.5912695017201768,
+          "median_return": 1.397888198757764,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0009667301587301563,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        },
+        "model_b_four_inputs": {
+          "close_count": 1,
+          "mean_return": 1.5912695017201768,
+          "median_return": 1.397888198757764,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0009667301587301563,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "actual": {
+            "open": 0.6915,
+            "close": 0.3831656250000002
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "380550",
+          "actual": {
+            "open": 1.0326428571428572,
+            "close": 0.44710000000000005
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "468530",
+          "actual": {
+            "open": 0.6879464285714285,
+            "close": 0.25106428571428574
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "309710",
+          "actual": {
+            "open": 1.397888198757764,
+            "close": 0.9247142857142858
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "484590",
+          "actual": {
+            "open": 1.0688246753246755,
+            "close": 1.1567168831168835
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "actual": {
+            "open": 0.6915,
+            "close": 0.4970000000000001
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "318060",
+          "actual": {
+            "open": -0.23053333333333337,
+            "close": -0.25083466666666665
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "close",
+            "model_b_four_inputs": "close"
+          }
+        },
+        {
+          "stock_code": "488280",
+          "actual": {
+            "open": 0.959848484848485,
+            "close": 0.8107651515151515
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "486990",
+          "actual": {
+            "open": 1.4601648351648353,
+            "close": 2.3997802197802196
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "469610",
+          "actual": {
+            "open": 2.4046598639455783,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "061090",
+          "actual": {
+            "open": 1.1476584507042253,
+            "close": 0.4091478873239438
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "494120",
+          "actual": {
+            "open": 2.98,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "actual": {
+            "open": 2.358125,
+            "close": 0.42526874999999986
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "388210",
+          "actual": {
+            "open": 1.4998347107438015,
+            "close": 1.1708561983471073
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "actual": {
+            "open": 2.4203125,
+            "close": 1.48502
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "actual": {
+            "open": 2.98,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "464490",
+          "actual": {
+            "open": 0.5886833333333332,
+            "close": 0.17298266666666673
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "actual": {
+            "open": 1.342076923076923,
+            "close": 2.4290256410256412
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "actual": {
+            "open": 2.98,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "458350",
+          "actual": {
+            "open": 2.587852941176471,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "actual": {
+            "open": 2.387975,
+            "close": 1.52494
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        }
+      ]
+    },
+    "closing_extra_30_bps": {
+      "opening_cost_bps": 20,
+      "closing_cost_bps": 50,
+      "minimum_predicted_open_to_close_return": 0.0030150753768845018,
+      "summary": {
+        "always_open": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "always_close": {
+          "close_count": 21,
+          "mean_return": 1.3831343335671262,
+          "median_return": 1.1502337662337663,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.2169176859455864,
+          "better_than_open_count": 5,
+          "worse_than_open_count": 16
+        },
+        "model_a": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_two_inputs": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_retail": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_final_lockup": {
+          "close_count": 1,
+          "mean_return": 1.5988675750682682,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0011844444444444376,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        },
+        "model_b_four_inputs": {
+          "close_count": 1,
+          "mean_return": 1.5988675750682682,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0011844444444444376,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "actual": {
+            "open": 0.6965999999999999,
+            "close": 0.37900781250000004
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "380550",
+          "actual": {
+            "open": 1.0387714285714287,
+            "close": 0.44275
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "468530",
+          "actual": {
+            "open": 0.6930357142857142,
+            "close": 0.2473035714285714
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "309710",
+          "actual": {
+            "open": 1.4051180124223603,
+            "close": 0.9189285714285715
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "484590",
+          "actual": {
+            "open": 1.0750623376623376,
+            "close": 1.1502337662337663
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "actual": {
+            "open": 0.6966000000000001,
+            "close": 0.49249999999999994
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "318060",
+          "actual": {
+            "open": -0.22821333333333338,
+            "close": -0.25308666666666657
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "close",
+            "model_b_four_inputs": "close"
+          }
+        },
+        {
+          "stock_code": "488280",
+          "actual": {
+            "open": 0.9657575757575758,
+            "close": 0.8053219696969698
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "486990",
+          "actual": {
+            "open": 1.4675824175824177,
+            "close": 2.3895604395604395
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "469610",
+          "actual": {
+            "open": 2.4149251700680274,
+            "close": 2.98
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "061090",
+          "actual": {
+            "open": 1.1541338028169013,
+            "close": 0.40491197183098593
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "494120",
+          "actual": {
+            "open": 2.992,
+            "close": 2.98
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "actual": {
+            "open": 2.36825,
+            "close": 0.42098437499999997
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "388210",
+          "actual": {
+            "open": 1.5073719008264463,
+            "close": 1.1643305785123967
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "actual": {
+            "open": 2.430625,
+            "close": 1.4775500000000004
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "actual": {
+            "open": 2.992,
+            "close": 2.98
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "464490",
+          "actual": {
+            "open": 0.5934733333333333,
+            "close": 0.1694566666666666
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "actual": {
+            "open": 1.3491384615384612,
+            "close": 2.4187179487179487
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "actual": {
+            "open": 2.992,
+            "close": 2.98
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "458350",
+          "actual": {
+            "open": 2.598670588235294,
+            "close": 2.98
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "actual": {
+            "open": 2.39819,
+            "close": 1.51735
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        }
+      ]
+    },
+    "opening_extra_100_bps": {
+      "opening_cost_bps": 120,
+      "closing_cost_bps": 20,
+      "minimum_predicted_open_to_close_return": -0.01002004008016033,
+      "summary": {
+        "always_open": {
+          "close_count": 0,
+          "mean_return": 1.5739993940666934,
+          "median_return": 1.3810186335403727,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "always_close": {
+          "close_count": 21,
+          "mean_return": 1.3903196632160724,
+          "median_return": 1.1567168831168835,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.18367973085062114,
+          "better_than_open_count": 8,
+          "worse_than_open_count": 13
+        },
+        "model_a": {
+          "close_count": 0,
+          "mean_return": 1.5739993940666934,
+          "median_return": 1.3810186335403727,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_two_inputs": {
+          "close_count": 0,
+          "mean_return": 1.5739993940666934,
+          "median_return": 1.3810186335403727,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_retail": {
+          "close_count": 0,
+          "mean_return": 1.5739993940666934,
+          "median_return": 1.3810186335403727,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_final_lockup": {
+          "close_count": 1,
+          "mean_return": 1.5732904416857412,
+          "median_return": 1.3810186335403727,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0007089523809523763,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        },
+        "model_b_four_inputs": {
+          "close_count": 1,
+          "mean_return": 1.5732904416857412,
+          "median_return": 1.3810186335403727,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0007089523809523763,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "actual": {
+            "open": 0.6796,
+            "close": 0.3831656250000002
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "380550",
+          "actual": {
+            "open": 1.0183428571428572,
+            "close": 0.44710000000000005
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "468530",
+          "actual": {
+            "open": 0.6760714285714287,
+            "close": 0.25106428571428574
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "309710",
+          "actual": {
+            "open": 1.3810186335403727,
+            "close": 0.9247142857142858
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "484590",
+          "actual": {
+            "open": 1.0542701298701296,
+            "close": 1.1567168831168835
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "actual": {
+            "open": 0.6796,
+            "close": 0.4970000000000001
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "318060",
+          "actual": {
+            "open": -0.23594666666666675,
+            "close": -0.25083466666666665
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "close",
+            "model_b_four_inputs": "close"
+          }
+        },
+        {
+          "stock_code": "488280",
+          "actual": {
+            "open": 0.946060606060606,
+            "close": 0.8107651515151515
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "486990",
+          "actual": {
+            "open": 1.442857142857143,
+            "close": 2.3997802197802196
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "469610",
+          "actual": {
+            "open": 2.3807074829931976,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "061090",
+          "actual": {
+            "open": 1.132549295774648,
+            "close": 0.4091478873239438
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "494120",
+          "actual": {
+            "open": 2.952,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "actual": {
+            "open": 2.3345,
+            "close": 0.42526874999999986
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "388210",
+          "actual": {
+            "open": 1.4822479338842975,
+            "close": 1.1708561983471073
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "actual": {
+            "open": 2.39625,
+            "close": 1.48502
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "actual": {
+            "open": 2.952,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "464490",
+          "actual": {
+            "open": 0.5775066666666666,
+            "close": 0.17298266666666673
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "actual": {
+            "open": 1.3255999999999997,
+            "close": 2.4290256410256412
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "actual": {
+            "open": 2.952,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "458350",
+          "actual": {
+            "open": 2.5626117647058826,
+            "close": 2.992
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "actual": {
+            "open": 2.3641400000000004,
+            "close": 1.52494
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        }
+      ]
+    },
+    "closing_extra_100_bps": {
+      "opening_cost_bps": 20,
+      "closing_cost_bps": 120,
+      "minimum_predicted_open_to_close_return": 0.010121457489878471,
+      "summary": {
+        "always_open": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "always_close": {
+          "close_count": 21,
+          "mean_return": 1.366368564386252,
+          "median_return": 1.1351064935064934,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.2336834551264607,
+          "better_than_open_count": 5,
+          "worse_than_open_count": 16
+        },
+        "model_a": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_two_inputs": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_retail": {
+          "close_count": 0,
+          "mean_return": 1.6000520195127126,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": 0.0,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 0
+        },
+        "model_b_final_lockup": {
+          "close_count": 1,
+          "mean_return": 1.598617352846046,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0014346666666666687,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        },
+        "model_b_four_inputs": {
+          "close_count": 1,
+          "mean_return": 1.598617352846046,
+          "median_return": 1.4051180124223603,
+          "loss_count": 1,
+          "mean_delta_vs_always_open": -0.0014346666666666687,
+          "better_than_open_count": 0,
+          "worse_than_open_count": 1
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "actual": {
+            "open": 0.6965999999999999,
+            "close": 0.36930625000000017
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "380550",
+          "actual": {
+            "open": 1.0387714285714287,
+            "close": 0.4326000000000001
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "468530",
+          "actual": {
+            "open": 0.6930357142857142,
+            "close": 0.23852857142857142
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "309710",
+          "actual": {
+            "open": 1.4051180124223603,
+            "close": 0.9054285714285715
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "484590",
+          "actual": {
+            "open": 1.0750623376623376,
+            "close": 1.1351064935064934
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "actual": {
+            "open": 0.6966000000000001,
+            "close": 0.482
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "318060",
+          "actual": {
+            "open": -0.22821333333333338,
+            "close": -0.2583413333333334
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "close",
+            "model_b_four_inputs": "close"
+          }
+        },
+        {
+          "stock_code": "488280",
+          "actual": {
+            "open": 0.9657575757575758,
+            "close": 0.792621212121212
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "486990",
+          "actual": {
+            "open": 1.4675824175824177,
+            "close": 2.3657142857142857
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "469610",
+          "actual": {
+            "open": 2.4149251700680274,
+            "close": 2.952
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "061090",
+          "actual": {
+            "open": 1.1541338028169013,
+            "close": 0.39502816901408466
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "494120",
+          "actual": {
+            "open": 2.992,
+            "close": 2.952
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "actual": {
+            "open": 2.36825,
+            "close": 0.41098750000000006
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "388210",
+          "actual": {
+            "open": 1.5073719008264463,
+            "close": 1.1491041322314048
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "actual": {
+            "open": 2.430625,
+            "close": 1.4601199999999999
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "actual": {
+            "open": 2.992,
+            "close": 2.952
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "464490",
+          "actual": {
+            "open": 0.5934733333333333,
+            "close": 0.16122933333333322
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "actual": {
+            "open": 1.3491384615384612,
+            "close": 2.3946666666666667
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "actual": {
+            "open": 2.992,
+            "close": 2.952
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "458350",
+          "actual": {
+            "open": 2.598670588235294,
+            "close": 2.952
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "actual": {
+            "open": 2.39819,
+            "close": 1.4996400000000003
+          },
+          "exit_by_rule": {
+            "always_open": "open",
+            "always_close": "close",
+            "model_a": "open",
+            "model_b_two_inputs": "open",
+            "model_b_retail": "open",
+            "model_b_final_lockup": "open",
+            "model_b_four_inputs": "open"
+          }
+        }
+      ]
+    }
+  }
+}

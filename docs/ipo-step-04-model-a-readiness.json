@@ -1,0 +1,823 @@
+{
+  "schema": "model_a_readiness_v1",
+  "source_sha256": {
+    "sqlite": "5973a64d096c631b850f81b01a75571fbb94e4e49baaec576f0b0b3c757ffc48",
+    "timing_csv": {
+      "ipo-step-04-model-a-pilots.csv": "1bfb6a0f1fb15bd364b3f7b8bf80e97dd67dd3cc915018013eb7e92442ff2262",
+      "ipo-step-04-model-a-timing.csv": "0acb00ed86545c9dcb50a159dc3157abc337f497ca6c60403c47a53d5c4f58c6"
+    },
+    "extra_timing_csv": "ecb37d541cfc845d2ae4ef8e8427b00496e2a90bdfc05844af0523703c080c65"
+  },
+  "requested_lockup_public_evidence_stock_codes": [
+    "0009K0",
+    "0011A0",
+    "0082N0",
+    "031210",
+    "279570",
+    "440110",
+    "443060",
+    "475830",
+    "483650"
+  ],
+  "additional_verified_disclosure_rows": [
+    {
+      "stock_code": "0009K0",
+      "field": "listing_float",
+      "value": "24.14",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20250929000504",
+      "location": [
+        "20250929000504.xml",
+        399,
+        2,
+        3
+      ],
+      "public_by_kst": null,
+      "dart_time_url": null,
+      "calculation": {
+        "listing_day_tradable_shares": 15485101,
+        "expected_post_offering_shares": 64156161,
+        "denominator_row": 7,
+        "denominator_column": 2,
+        "basis_table": 400
+      }
+    },
+    {
+      "stock_code": "0009K0",
+      "field": "requested_lockup",
+      "value": "74.22",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20251120000438",
+      "location": [
+        "20251120000438.xml",
+        50,
+        9,
+        9
+      ],
+      "public_by_kst": "2025-11-20T15:56:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.20&currentPage=2&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 3240623000,
+        "unlocked_shares": 835587000,
+        "unlocked_row": 8,
+        "unlocked_column": 9,
+        "domestic_table": 49,
+        "domestic_total_row": 10,
+        "domestic_unlocked_row": 9
+      }
+    },
+    {
+      "stock_code": "0011A0",
+      "field": "listing_float",
+      "value": "33.05",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_excluding_offering_lockups",
+      "receipt_no": "20260219002071",
+      "location": [
+        "20260219002071.xml",
+        655,
+        2,
+        3
+      ],
+      "public_by_kst": "2026-02-19T15:41:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.19&currentPage=4&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 3084347,
+        "expected_post_offering_shares": 9333740,
+        "denominator_row": 7,
+        "denominator_column": 2,
+        "basis_table": 656
+      }
+    },
+    {
+      "stock_code": "0011A0",
+      "field": "requested_lockup",
+      "value": "75.70",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20260219002071",
+      "location": [
+        "20260219002071.xml",
+        64,
+        10,
+        30
+      ],
+      "public_by_kst": "2026-02-19T15:41:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.19&currentPage=4&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 1939267000,
+        "unlocked_shares": 471230000,
+        "unlocked_row": 9,
+        "unlocked_column": 30
+      }
+    },
+    {
+      "stock_code": "0011A0",
+      "field": "requested_lockup",
+      "value": "75.70",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20260219002071",
+      "location": [
+        "20260219002071.xml",
+        312,
+        10,
+        30
+      ],
+      "public_by_kst": "2026-02-19T15:41:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.19&currentPage=4&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 1939267000,
+        "unlocked_shares": 471230000,
+        "unlocked_row": 9,
+        "unlocked_column": 30
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "field": "listing_float",
+      "value": "40.69",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20260105000155",
+      "location": [
+        "20260105000155.xml",
+        393,
+        2,
+        3
+      ],
+      "public_by_kst": null,
+      "dart_time_url": null,
+      "calculation": {
+        "listing_day_tradable_shares": 5275252,
+        "expected_post_offering_shares": 12966030,
+        "denominator_row": 6,
+        "denominator_column": 2,
+        "basis_table": 394
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "field": "listing_float",
+      "value": "40.69",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20260304001117",
+      "location": [
+        "20260304001117.xml",
+        178,
+        2,
+        3
+      ],
+      "public_by_kst": "2026-03-04T15:40:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.04&currentPage=5&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 5275252,
+        "expected_post_offering_shares": 12966030,
+        "denominator_row": 6,
+        "denominator_column": 2,
+        "basis_table": 179
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "field": "listing_float",
+      "value": "40.72",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20260304001117",
+      "location": [
+        "20260304001117.xml",
+        189,
+        2,
+        3
+      ],
+      "public_by_kst": "2026-03-04T15:40:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.04&currentPage=5&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 5275252,
+        "expected_post_offering_shares": 12956030,
+        "denominator_row": 6,
+        "denominator_column": 2,
+        "basis_table": 190
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "field": "requested_lockup",
+      "value": "76.10",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20260304001111",
+      "location": [
+        "20260304001111.xml",
+        63,
+        8,
+        9
+      ],
+      "public_by_kst": "2026-03-04T15:38:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.04&currentPage=5&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 1412369500,
+        "unlocked_shares": 337605000,
+        "unlocked_row": 7,
+        "unlocked_column": 9,
+        "domestic_table": 62,
+        "domestic_total_row": 8,
+        "domestic_unlocked_row": 7
+      }
+    },
+    {
+      "stock_code": "031210",
+      "field": "requested_lockup",
+      "value": "16.31",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20250304000154",
+      "location": [
+        "20250304000154.xml",
+        52,
+        9,
+        12
+      ],
+      "public_by_kst": "2025-03-04T11:07:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.03.04&currentPage=7&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 924656460,
+        "unlocked_shares": 773859460,
+        "unlocked_row": 8,
+        "unlocked_column": 12,
+        "domestic_table": 50,
+        "domestic_total_row": 10,
+        "domestic_unlocked_row": 9
+      }
+    },
+    {
+      "stock_code": "064400",
+      "field": "listing_float",
+      "value": "28.49",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20241205000577",
+      "location": [
+        "20241205000577.xml",
+        370,
+        2,
+        3
+      ],
+      "public_by_kst": null,
+      "dart_time_url": null,
+      "calculation": {
+        "listing_day_tradable_shares": 27600544,
+        "expected_post_offering_shares": 96885948,
+        "denominator_row": 4,
+        "denominator_column": 2,
+        "basis_table": 371
+      }
+    },
+    {
+      "stock_code": "279570",
+      "field": "requested_lockup",
+      "value": "12.39",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20260212001569",
+      "location": [
+        "20260212001569.xml",
+        65,
+        9,
+        9
+      ],
+      "public_by_kst": "2026-02-12T17:09:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.12&currentPage=3&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 6551458019,
+        "unlocked_shares": 5739829889,
+        "unlocked_row": 4,
+        "unlocked_column": 9,
+        "domestic_table": 64,
+        "domestic_total_row": 10,
+        "domestic_unlocked_row": 5
+      }
+    },
+    {
+      "stock_code": "440110",
+      "field": "requested_lockup",
+      "value": "21.88",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20230726000458",
+      "location": [
+        "20230726000458.xml",
+        46,
+        9,
+        15
+      ],
+      "public_by_kst": "2023-07-26T16:21:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainK.do?mdayCnt=0&selectDate=2023.07.26&currentPage=1&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 1574075000,
+        "unlocked_shares": 1229707000,
+        "unlocked_row": 8,
+        "unlocked_column": 15
+      }
+    },
+    {
+      "stock_code": "443060",
+      "field": "requested_lockup",
+      "value": "45.78",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20240424000217",
+      "location": [
+        "20240424000217.xml",
+        65,
+        9,
+        15
+      ],
+      "public_by_kst": "2024-04-24T14:06:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.04.24&currentPage=4&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 984511800,
+        "unlocked_shares": 533794800,
+        "unlocked_row": 8,
+        "unlocked_column": 15
+      }
+    },
+    {
+      "stock_code": "475830",
+      "field": "requested_lockup",
+      "value": "10.93",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20250203000294",
+      "location": [
+        "20250203000294.xml",
+        61,
+        8,
+        9
+      ],
+      "public_by_kst": "2025-02-03T16:24:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.02.03&currentPage=3&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 31747200,
+        "unlocked_shares": 28278200,
+        "unlocked_row": 7,
+        "unlocked_column": 9,
+        "domestic_table": 60,
+        "domestic_total_row": 8,
+        "domestic_unlocked_row": 7
+      }
+    },
+    {
+      "stock_code": "483650",
+      "field": "listing_float",
+      "value": "32.73",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20250508000654",
+      "location": [
+        "20250508000654.xml",
+        476,
+        2,
+        3
+      ],
+      "public_by_kst": "2025-05-08T17:02:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.08&currentPage=2&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 3949909,
+        "expected_post_offering_shares": 12069665,
+        "denominator_row": 7,
+        "denominator_column": 2,
+        "basis_table": 477
+      }
+    },
+    {
+      "stock_code": "483650",
+      "field": "requested_lockup",
+      "value": "24.24",
+      "unit": "percent",
+      "denominator": "institutional_applied_shares",
+      "basis": null,
+      "receipt_no": "20250508000634",
+      "location": [
+        "20250508000634.xml",
+        54,
+        9,
+        12
+      ],
+      "public_by_kst": "2025-05-08T16:54:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.08&currentPage=2&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "total_institutional_shares": 410372800,
+        "unlocked_shares": 310915500,
+        "unlocked_row": 8,
+        "unlocked_column": 12,
+        "domestic_table": 52,
+        "domestic_total_row": 10,
+        "domestic_unlocked_row": 9
+      }
+    },
+    {
+      "stock_code": "498150",
+      "field": "listing_float",
+      "value": "34.06",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20260828001853",
+      "location": [
+        "20260828001853.xml",
+        491,
+        3,
+        3
+      ],
+      "public_by_kst": null,
+      "dart_time_url": null,
+      "calculation": {
+        "listing_day_tradable_shares": 4878263,
+        "expected_post_offering_shares": 14322238,
+        "denominator_row": 10,
+        "denominator_column": 2,
+        "basis_table": 492
+      }
+    },
+    {
+      "stock_code": "498150",
+      "field": "listing_float",
+      "value": "32.90",
+      "unit": "percent",
+      "denominator": "expected_fully_diluted_shares",
+      "basis": "filing_estimate_fully_diluted",
+      "receipt_no": "20260828001853",
+      "location": [
+        "20260828001853.xml",
+        491,
+        3,
+        5
+      ],
+      "public_by_kst": null,
+      "dart_time_url": null,
+      "calculation": {
+        "listing_day_tradable_shares": 5054763,
+        "expected_fully_diluted_shares": 15363988,
+        "denominator_row": 10,
+        "denominator_column": 4,
+        "basis_table": 492
+      }
+    },
+    {
+      "stock_code": "498150",
+      "field": "listing_float",
+      "value": "34.06",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20261110000261",
+      "location": [
+        "20261110000261.xml",
+        198,
+        3,
+        3
+      ],
+      "public_by_kst": "2026-11-10T15:20:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.11.10&currentPage=3&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 4878263,
+        "expected_post_offering_shares": 14322238,
+        "denominator_row": 10,
+        "denominator_column": 2,
+        "basis_table": 199
+      }
+    },
+    {
+      "stock_code": "498150",
+      "field": "listing_float",
+      "value": "32.90",
+      "unit": "percent",
+      "denominator": "expected_fully_diluted_shares",
+      "basis": "filing_estimate_fully_diluted",
+      "receipt_no": "20261110000261",
+      "location": [
+        "20261110000261.xml",
+        198,
+        3,
+        5
+      ],
+      "public_by_kst": "2026-11-10T15:20:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.11.10&currentPage=3&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 5054763,
+        "expected_fully_diluted_shares": 15363988,
+        "denominator_row": 10,
+        "denominator_column": 4,
+        "basis_table": 199
+      }
+    },
+    {
+      "stock_code": "498150",
+      "field": "listing_float",
+      "value": "34.01",
+      "unit": "percent",
+      "denominator": "expected_post_offering_shares",
+      "basis": "filing_estimate_as_disclosed",
+      "receipt_no": "20261110000261",
+      "location": [
+        "20261110000261.xml",
+        208,
+        3,
+        3
+      ],
+      "public_by_kst": "2026-11-10T15:20:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.11.10&currentPage=3&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 4878263,
+        "expected_post_offering_shares": 14342238,
+        "denominator_row": 10,
+        "denominator_column": 2,
+        "basis_table": 209
+      }
+    },
+    {
+      "stock_code": "498150",
+      "field": "listing_float",
+      "value": "32.86",
+      "unit": "percent",
+      "denominator": "expected_fully_diluted_shares",
+      "basis": "filing_estimate_fully_diluted",
+      "receipt_no": "20261110000261",
+      "location": [
+        "20261110000261.xml",
+        208,
+        3,
+        5
+      ],
+      "public_by_kst": "2026-11-10T15:20:00+09:00",
+      "dart_time_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.11.10&currentPage=3&maxResults=100&series=desc&sort=time",
+      "calculation": {
+        "listing_day_tradable_shares": 5054763,
+        "expected_fully_diluted_shares": 15383988,
+        "denominator_row": 10,
+        "denominator_column": 4,
+        "basis_table": 209
+      }
+    }
+  ],
+  "market_rows": 20,
+  "market_rows_with_availability": 0,
+  "evaluation_windows": [
+    {
+      "cutoff_kst": "2023-07-27T00:00:00+09:00",
+      "test_stock_codes": [
+        "440110"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": []
+    },
+    {
+      "cutoff_kst": "2023-09-21T00:00:00+09:00",
+      "test_stock_codes": [
+        "454910"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "440110"
+      ]
+    },
+    {
+      "cutoff_kst": "2023-11-08T00:00:00+09:00",
+      "test_stock_codes": [
+        "450080"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "440110",
+        "454910"
+      ]
+    },
+    {
+      "cutoff_kst": "2024-04-25T00:00:00+09:00",
+      "test_stock_codes": [
+        "443060"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "440110",
+        "450080",
+        "454910"
+      ]
+    },
+    {
+      "cutoff_kst": "2024-07-02T00:00:00+09:00",
+      "test_stock_codes": [
+        "462870"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "440110",
+        "443060",
+        "450080",
+        "454910"
+      ]
+    },
+    {
+      "cutoff_kst": "2024-10-28T00:00:00+09:00",
+      "test_stock_codes": [
+        "475960"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870"
+      ]
+    },
+    {
+      "cutoff_kst": "2025-01-21T00:00:00+09:00",
+      "test_stock_codes": [
+        "064400"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475960"
+      ]
+    },
+    {
+      "cutoff_kst": "2025-02-04T00:00:00+09:00",
+      "test_stock_codes": [
+        "475830"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475960"
+      ]
+    },
+    {
+      "cutoff_kst": "2025-03-05T00:00:00+09:00",
+      "test_stock_codes": [
+        "031210"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "064400",
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475830",
+        "475960"
+      ]
+    },
+    {
+      "cutoff_kst": "2025-05-09T00:00:00+09:00",
+      "test_stock_codes": [
+        "483650"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "031210",
+        "064400",
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475830",
+        "475960"
+      ]
+    },
+    {
+      "cutoff_kst": "2025-11-21T00:00:00+09:00",
+      "test_stock_codes": [
+        "0009K0"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "031210",
+        "064400",
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475830",
+        "475960",
+        "483650"
+      ]
+    },
+    {
+      "cutoff_kst": "2026-02-20T00:00:00+09:00",
+      "test_stock_codes": [
+        "279570"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "0009K0",
+        "031210",
+        "064400",
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475830",
+        "475960",
+        "483650"
+      ]
+    },
+    {
+      "cutoff_kst": "2026-02-23T00:00:00+09:00",
+      "test_stock_codes": [
+        "0011A0"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "0009K0",
+        "031210",
+        "064400",
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475830",
+        "475960",
+        "483650"
+      ]
+    },
+    {
+      "cutoff_kst": "2026-03-05T00:00:00+09:00",
+      "test_stock_codes": [
+        "0082N0"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "0009K0",
+        "031210",
+        "064400",
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475830",
+        "475960",
+        "483650"
+      ]
+    },
+    {
+      "cutoff_kst": "2026-11-12T00:00:00+09:00",
+      "test_stock_codes": [
+        "498150"
+      ],
+      "observed_training_stock_codes": [],
+      "date_proxy_training_stock_codes": [
+        "0009K0",
+        "0011A0",
+        "0082N0",
+        "031210",
+        "064400",
+        "279570",
+        "440110",
+        "443060",
+        "450080",
+        "454910",
+        "462870",
+        "475830",
+        "475960",
+        "483650"
+      ]
+    }
+  ]
+}

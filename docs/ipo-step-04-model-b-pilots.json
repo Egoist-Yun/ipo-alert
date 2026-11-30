@@ -1,0 +1,740 @@
+{
+  "schema": "model_b_minimum_input_pilot_v1",
+  "retail_ratio_definition": "summary_applications_divided_by_initial_retail_allocation",
+  "rows": [
+    {
+      "stock_code": "440110",
+      "listing_date": "2023-08-07",
+      "cutoff_kst": "2023-08-07T00:00:00+09:00",
+      "receipt_no": "20230801000221",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230801000221",
+      "zip_sha256": "88c608fb6153b5b8ef2621899c928d64248fcffd5fbb517d4450f5af81889711",
+      "published_minute_kst": "2023-08-01T15:05:00+09:00",
+      "public_by_kst": "2023-08-01T15:06:00+09:00",
+      "timing_source": "https://dart.fss.or.kr/dsac001/mainK.do?mdayCnt=0&selectDate=2023.08.01&currentPage=1&maxResults=100&series=desc&sort=time",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "31000",
+        "institutional_competition": "362.90"
+      },
+      "pre_subscription_receipt": "20230726000460",
+      "retail_summary": {
+        "applications": 123668890,
+        "initial_shares": 1562500,
+        "competition": "79.15",
+        "table": 10,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2
+      },
+      "retail_allocation_detail": {
+        "applications": 113153730,
+        "competition": "72.42",
+        "source_positions": [
+          {
+            "table": 12,
+            "row": 104,
+            "application_column": 3,
+            "application_shares": 67763710,
+            "allocation_column": 14,
+            "allocated_shares": 1000000
+          },
+          {
+            "table": 14,
+            "row": 89,
+            "application_column": 3,
+            "application_shares": 34319770,
+            "allocation_column": 14,
+            "allocated_shares": 437500
+          },
+          {
+            "table": 16,
+            "row": 42,
+            "application_column": 3,
+            "application_shares": 1679190,
+            "allocation_column": 14,
+            "allocated_shares": 31250
+          },
+          {
+            "table": 18,
+            "row": 47,
+            "application_column": 3,
+            "application_shares": 1680200,
+            "allocation_column": 14,
+            "allocated_shares": 31250
+          },
+          {
+            "table": 20,
+            "row": 34,
+            "application_column": 3,
+            "application_shares": 1664340,
+            "allocation_column": 14,
+            "allocated_shares": 31250
+          },
+          {
+            "table": 22,
+            "row": 47,
+            "application_column": 3,
+            "application_shares": 6046520,
+            "allocation_column": 14,
+            "allocated_shares": 31250
+          }
+        ],
+        "summary_minus_detail_shares": 10515160
+      },
+      "final_lockup": {
+        "value_pct": "32.48",
+        "table": 25,
+        "row": 9,
+        "column": 14
+      },
+      "returns": {
+        "target_01": -0.15161290322580645,
+        "target_02": 0.049429657794676896,
+        "target_03": -0.10967741935483866
+      }
+    },
+    {
+      "stock_code": "454910",
+      "listing_date": "2023-10-05",
+      "cutoff_kst": "2023-10-05T00:00:00+09:00",
+      "receipt_no": "20230926000664",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20230926000664",
+      "zip_sha256": "97e064bf1fdc8eedd78f3cb5d3c8f7efd253f53e2cac343fcd510f0f6312448b",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "26000",
+        "institutional_competition": "272.03"
+      },
+      "pre_subscription_receipt": "20230919000270",
+      "retail_summary": {
+        "applications": 2525470060,
+        "initial_shares": 4050000,
+        "competition": "623.57",
+        "member": "20230926000664.xml",
+        "table": 9,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "59.43",
+        "member": "20230926000664.xml",
+        "table": 13,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 5802843,
+        "institutional_shares": 9763505
+      },
+      "returns": {
+        "target_01": 1.273076923076923,
+        "target_02": -0.1302876480541455,
+        "target_03": 0.976923076923077
+      },
+      "published_minute_kst": "2023-09-26T17:15:00+09:00",
+      "public_by_kst": "2023-09-26T17:16:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.09.26&currentPage=2&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "32637f33ba00b30a0e83485efe7bbe32b0ed9fc1516997eb0123ef8b19f1fe27"
+    },
+    {
+      "stock_code": "450080",
+      "listing_date": "2023-11-17",
+      "cutoff_kst": "2023-11-17T00:00:00+09:00",
+      "receipt_no": "20231114002907",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20231114002907",
+      "zip_sha256": "cbc387d9f231e2a08c3d73077c279ad4ac86913b8f29e481d6bf8f53f2902a27",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "36200",
+        "institutional_competition": "17.2"
+      },
+      "pre_subscription_receipt": "20231107000256",
+      "retail_summary": {
+        "applications": 202787390,
+        "initial_shares": 2895200,
+        "competition": "70.04",
+        "member": "20231114002907.xml",
+        "table": 10,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "2.55",
+        "member": "20231114002907.xml",
+        "table": 22,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 162616,
+        "institutional_shares": 6369440
+      },
+      "returns": {
+        "target_01": 0.18784530386740328,
+        "target_02": 0.3302325581395349,
+        "target_03": 0.580110497237569
+      },
+      "published_minute_kst": "2023-11-14T17:32:00+09:00",
+      "public_by_kst": "2023-11-14T17:33:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.14&currentPage=3&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "cba2eeb4fe5e02e11b987cfa7221eb639d85b72021aaac0c4c83853d9d33b2d9"
+    },
+    {
+      "stock_code": "443060",
+      "listing_date": "2024-05-08",
+      "cutoff_kst": "2024-05-08T00:00:00+09:00",
+      "receipt_no": "20240430000572",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240430000572",
+      "zip_sha256": "89c42aa77c1385e38923a9b191e1f7ccf6952331ddccb43ad0b15e930de5b0a5",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "83400",
+        "institutional_competition": "201.13"
+      },
+      "pre_subscription_receipt": "20240424000222",
+      "retail_summary": {
+        "applications": 600975930,
+        "initial_shares": 2225000,
+        "competition": "270.10",
+        "member": "20240430000572.xml",
+        "table": 9,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "55.20",
+        "member": "20240430000572.xml",
+        "table": 14,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 2702120,
+        "institutional_shares": 4895052
+      },
+      "returns": {
+        "target_01": 0.4376498800959232,
+        "target_02": 0.3669724770642202,
+        "target_03": 0.9652278177458034
+      },
+      "published_minute_kst": "2024-04-30T14:01:00+09:00",
+      "public_by_kst": "2024-04-30T14:02:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.04.30&currentPage=9&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "e19872849ca134010cf168808f3eb03d64f6c9a3c0315b4e59cf2dceaa4b95cc"
+    },
+    {
+      "stock_code": "462870",
+      "listing_date": "2024-07-11",
+      "cutoff_kst": "2024-07-11T00:00:00+09:00",
+      "receipt_no": "20240705000569",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20240705000569",
+      "zip_sha256": "ab153a8d7578dc9e64a21b5117bdc9123faaa328a93c67fd7a936336962f4dca",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "60000",
+        "institutional_competition": "225.94"
+      },
+      "pre_subscription_receipt": "20240701000541",
+      "retail_summary": {
+        "applications": 618500240,
+        "initial_shares": 1812500,
+        "competition": "341.24",
+        "member": "20240705000569.xml",
+        "table": 9,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "46.85",
+        "member": "20240705000569.xml",
+        "table": 21,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 2547535,
+        "institutional_shares": 5437500
+      },
+      "returns": {
+        "target_01": 0.3316666666666668,
+        "target_02": -0.11138923654568211,
+        "target_03": 0.18333333333333335
+      },
+      "published_minute_kst": "2024-07-05T17:28:00+09:00",
+      "public_by_kst": "2024-07-05T17:29:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.07.05&currentPage=1&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "578c4a12e6270526c86a3c367325695d3cbba13a008c2d965e764f592167fd44"
+    },
+    {
+      "stock_code": "475960",
+      "listing_date": "2024-11-07",
+      "cutoff_kst": "2024-11-07T00:00:00+09:00",
+      "receipt_no": "20241031000452",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20241031000452",
+      "zip_sha256": "920a9d8c5b8ea83ba74bb3ab6baf73eebc206ab1765992fbf4193a358658fe15",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "16000",
+        "institutional_competition": "967.71"
+      },
+      "pre_subscription_receipt": "20241025000261",
+      "retail_summary": {
+        "applications": 19969760,
+        "initial_shares": 500000,
+        "competition": "39.94",
+        "member": "20241031000452.xml",
+        "table": 13,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "1.19",
+        "member": "20241031000452.xml",
+        "table": 18,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 17829,
+        "institutional_shares": 1500000
+      },
+      "returns": {
+        "target_01": -0.234375,
+        "target_02": -0.1779591836734694,
+        "target_03": -0.370625
+      },
+      "superseded_receipts": {
+        "20241031000328": {
+          "published_minute_kst": "2024-10-31T15:41:00+09:00",
+          "public_by_kst": "2024-10-31T15:42:00+09:00",
+          "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.31&currentPage=4&maxResults=100&series=desc&sort=time",
+          "source_sha256": "077cb961340c064195f4c75aa0f48ffd6c9bd91b5e7267025040e2eb00039803",
+          "retrieved_at": "2026-11-28T18:53:01.166483+09:00"
+        }
+      },
+      "published_minute_kst": "2024-10-31T16:52:00+09:00",
+      "public_by_kst": "2024-10-31T16:53:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.31&currentPage=2&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "6b9fe61a090841eda9447c4985ad8dcc8e6acf047cf8bb099f1cfe7094be9556"
+    },
+    {
+      "stock_code": "064400",
+      "listing_date": "2025-02-05",
+      "cutoff_kst": "2025-02-05T00:00:00+09:00",
+      "receipt_no": "20250124000891",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250124000891",
+      "zip_sha256": "7330698fa6e27aa42fed8e6a6fc73ec2af8fd83fc891814fe3745b9c99b6361d",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "61900",
+        "institutional_competition": "114.38"
+      },
+      "pre_subscription_receipt": "20250117000576",
+      "retail_summary": {
+        "applications": 676294220,
+        "initial_shares": 4844298,
+        "competition": "139.61",
+        "member": "20250124000891.xml",
+        "table": 9,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "21.26",
+        "member": "20250124000891.xml",
+        "table": 25,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 2266242,
+        "institutional_shares": 10657454
+      },
+      "returns": {
+        "target_01": -0.022617124394184174,
+        "target_02": -0.07768595041322313,
+        "target_03": -0.09854604200323103
+      },
+      "published_minute_kst": "2025-01-24T17:04:00+09:00",
+      "public_by_kst": "2025-01-24T17:05:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.01.24&currentPage=1&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "619e4cfda14de65928dc98ff65c886be82cd8a8462fa41d7e629cde322b40c24"
+    },
+    {
+      "stock_code": "475830",
+      "listing_date": "2025-02-14",
+      "cutoff_kst": "2025-02-14T00:00:00+09:00",
+      "receipt_no": "20250207000188",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250207000188",
+      "zip_sha256": "16ca2f7d94eb1c27e7f801e48f9f2dc4d22cde7fc6cac2e40769de835683e9f5",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "20000",
+        "institutional_competition": "16.93"
+      },
+      "pre_subscription_receipt": "20250203000196",
+      "retail_summary": {
+        "applications": 1320060,
+        "initial_shares": 625000,
+        "competition": "2.11",
+        "member": "20250207000188.xml",
+        "table": 10,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "23.60",
+        "member": "20250207000188.xml",
+        "table": 16,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 442488,
+        "institutional_shares": 1875000
+      },
+      "returns": {
+        "target_01": 0.050000000000000044,
+        "target_02": 0.03809523809523818,
+        "target_03": 0.09000000000000008
+      },
+      "published_minute_kst": "2025-02-07T11:51:00+09:00",
+      "public_by_kst": "2025-02-07T11:52:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.02.07&currentPage=7&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "47a6513b66c3b53e9b5d7a9cf6816d0b54b9df44f7036f863e0516d7d00eb783"
+    },
+    {
+      "stock_code": "031210",
+      "listing_date": "2025-03-14",
+      "cutoff_kst": "2025-03-14T00:00:00+09:00",
+      "receipt_no": "20250310000183",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250310000183",
+      "zip_sha256": "687ba2c074ae05c2e090cd5b3e2865a91268512b08586ede4edf1c00bc801462",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "26000",
+        "institutional_competition": "240.78"
+      },
+      "pre_subscription_receipt": "20250304000154",
+      "retail_summary": {
+        "applications": 15000970,
+        "initial_shares": 1745540,
+        "competition": "8.59",
+        "member": "20250310000183.xml",
+        "table": 10,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "48.65",
+        "member": "20250310000183.xml",
+        "table": 21,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 1895429,
+        "institutional_shares": 3896045
+      },
+      "returns": {
+        "target_01": 0.07884615384615379,
+        "target_02": 0.14081996434937616,
+        "target_03": 0.23076923076923084
+      },
+      "published_minute_kst": "2025-03-10T11:41:00+09:00",
+      "public_by_kst": "2025-03-10T11:42:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.03.10&currentPage=10&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "b470e3d0b654dda584125fb049e6068648e48841bcd9f5495aec384b8858c33c"
+    },
+    {
+      "stock_code": "483650",
+      "listing_date": "2025-05-22",
+      "cutoff_kst": "2025-05-22T00:00:00+09:00",
+      "receipt_no": "20250519000048",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20250519000048",
+      "zip_sha256": "5780581e4437eeebb7a3537f8e52a5f655eeb4e78e6c77ac712354346a2d0f58",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "66300",
+        "institutional_competition": "1140.88"
+      },
+      "pre_subscription_receipt": "20250508000634",
+      "retail_summary": {
+        "applications": 213286810,
+        "initial_shares": 163500,
+        "competition": "1304.51",
+        "member": "20250519000048.xml",
+        "table": 19,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": [
+          7,
+          9
+        ]
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "40.74",
+        "member": "20250519000048.xml",
+        "table": 26,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 146550,
+        "institutional_shares": 359700
+      },
+      "returns": {
+        "target_01": 0.7797888386123679,
+        "target_02": -0.06694915254237288,
+        "target_03": 0.660633484162896
+      },
+      "superseded_receipts": {
+        "20250514000283": {
+          "published_minute_kst": "2025-05-14T11:12:00+09:00",
+          "public_by_kst": "2025-05-14T11:13:00+09:00",
+          "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.14&currentPage=9&maxResults=100&series=desc&sort=time",
+          "source_sha256": "5d67dfe8ded8d41256decf78a2159cb1a95940f947578bffd427e4d37a434693",
+          "retrieved_at": "2026-11-28T18:53:48.531105+09:00"
+        }
+      },
+      "published_minute_kst": "2025-05-19T10:08:00+09:00",
+      "public_by_kst": "2025-05-19T10:09:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.19&currentPage=3&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "72837600cc6591a3a08ffc527d9879be8de27e1aaa0a9de5ade8dfd115ce58e6"
+    },
+    {
+      "stock_code": "0009K0",
+      "listing_date": "2025-12-04",
+      "cutoff_kst": "2025-12-04T00:00:00+09:00",
+      "receipt_no": "20251126000523",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20251126000523",
+      "zip_sha256": "2e80ee00669bef65ac1dea926204e3bf547c89a98ffb5533da27da7d5d8f69bb",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "11000",
+        "institutional_competition": "671.98"
+      },
+      "pre_subscription_receipt": "20251120000438",
+      "retail_summary": {
+        "applications": 2791858430,
+        "initial_shares": 1607500,
+        "competition": "1736.77",
+        "member": "20251126000523.xml",
+        "table": 9,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "96.85",
+        "member": "20251126000523.xml",
+        "table": 15,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 4670575,
+        "institutional_shares": 4822500
+      },
+      "returns": {
+        "target_01": 3.0,
+        "target_02": 0.0,
+        "target_03": 3.0
+      },
+      "published_minute_kst": "2025-11-26T16:14:00+09:00",
+      "public_by_kst": "2025-11-26T16:15:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.26&currentPage=3&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "7f15c48d4c79c6c89e8d5768c6302223bb814974f4de89d54a2ffff084b98432"
+    },
+    {
+      "stock_code": "279570",
+      "listing_date": "2026-03-05",
+      "cutoff_kst": "2026-03-05T00:00:00+09:00",
+      "receipt_no": "20260225005229",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260225005229",
+      "zip_sha256": "cee39f19e17ff117aadcf75202e8a1cb981862f370730a7cd07bd6b568137479",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "8300",
+        "institutional_competition": "198.53"
+      },
+      "pre_subscription_receipt": "20260212001569",
+      "retail_summary": {
+        "applications": 2368863160,
+        "initial_shares": 15000000,
+        "competition": "157.92",
+        "member": "20260225005229.xml",
+        "table": 9,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "50.95",
+        "member": "20260225005229.xml",
+        "table": 20,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 19789690,
+        "institutional_shares": 38838080
+      },
+      "returns": {
+        "target_01": 0.0843373493975903,
+        "target_02": -0.07444444444444442,
+        "target_03": 0.0036144578313253017
+      },
+      "published_minute_kst": "2026-02-25T17:03:00+09:00",
+      "public_by_kst": "2026-02-25T17:04:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.25&currentPage=4&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "565ab3983899693ca914a209a88b37632ccfb85f17a9406e3203af58561753af"
+    },
+    {
+      "stock_code": "0011A0",
+      "listing_date": "2026-03-09",
+      "cutoff_kst": "2026-03-09T00:00:00+09:00",
+      "receipt_no": "20260226002277",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260226002277",
+      "zip_sha256": "d6434070e8d52d2be5b9646254341f8f81e18267a25db1c26c6d14fdc945252c",
+      "published_minute_kst": "2026-02-26T12:59:00+09:00",
+      "public_by_kst": "2026-02-26T13:00:00+09:00",
+      "timing_source": "https://dart.fss.or.kr/dsac001/mainK.do?mdayCnt=0&selectDate=2026.02.26&currentPage=4&maxResults=100&series=desc&sort=time",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "11500",
+        "institutional_competition": "1124.21"
+      },
+      "pre_subscription_receipt": "20260219002071",
+      "retail_summary": {
+        "applications": 1558859810,
+        "initial_shares": 575000,
+        "competition": "2711.06",
+        "table": 11,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "96.19",
+        "table": 17,
+        "row": 9,
+        "column": 14
+      },
+      "returns": {
+        "target_01": 3.0,
+        "target_02": 0.0,
+        "target_03": 3.0
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "listing_date": "2026-03-16",
+      "cutoff_kst": "2026-03-16T00:00:00+09:00",
+      "receipt_no": "20260310002388",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260310002388",
+      "zip_sha256": "55960b59ee324dc413d52e9f8392b600095c1f70643f49976bec9462744b5d79",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "20000",
+        "institutional_competition": "962.10"
+      },
+      "pre_subscription_receipt": "20260304001111",
+      "retail_summary": {
+        "applications": 949644670,
+        "initial_shares": 500000,
+        "competition": "1899.29",
+        "member": "20260310002388.xml",
+        "table": 11,
+        "row": 5,
+        "numerator_column": 5,
+        "denominator_column": 2,
+        "heading": "3. 청약 및 배정현황",
+        "equivalent_summary_tables": []
+      },
+      "retail_allocation_detail": null,
+      "final_lockup": {
+        "value_pct": "95.39",
+        "member": "20260310002388.xml",
+        "table": 17,
+        "row": 9,
+        "column": 14,
+        "locked_shares": 1400341,
+        "institutional_shares": 1468000
+      },
+      "returns": {
+        "target_01": 2.405,
+        "target_02": -0.25697503671071953,
+        "target_03": 1.5299999999999998
+      },
+      "published_minute_kst": "2026-03-10T14:04:00+09:00",
+      "public_by_kst": "2026-03-10T14:05:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.10&currentPage=10&maxResults=100&series=desc&sort=time",
+      "timing_source_sha256": "ed57cb32ecc25902529e05b843249b24d25951a928600859988288041f488ce8"
+    },
+    {
+      "stock_code": "498150",
+      "listing_date": "2026-11-24",
+      "cutoff_kst": "2026-11-24T00:00:00+09:00",
+      "receipt_no": "20261117000038",
+      "filing_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117000038",
+      "zip_sha256": "bae4c7f441a4e9a51e9d6a70c82e2583c06d78980f7399ee106f1e102a16df94",
+      "published_minute_kst": "2026-11-17T10:50:00+09:00",
+      "public_by_kst": "2026-11-17T10:51:00+09:00",
+      "timing_source": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.11.17&currentPage=2&maxResults=100&series=desc&sort=time",
+      "offer_price_and_institutional_competition": {
+        "offer_price_krw": "7000",
+        "institutional_competition": "187.10"
+      },
+      "pre_subscription_receipt": "20261110000253",
+      "retail_summary": {
+        "applications": 86457840,
+        "initial_shares": 500000,
+        "competition": "172.92",
+        "table": 11,
+        "row": 6,
+        "numerator_column": 5,
+        "denominator_column": 2
+      },
+      "retail_allocation_detail": {
+        "applications": 86457840,
+        "competition": "172.92",
+        "source_positions": [
+          {
+            "table": 13,
+            "row": 101,
+            "application_column": 3,
+            "application_shares": 86457840,
+            "allocation_column": 14,
+            "allocated_shares": 500000
+          }
+        ],
+        "summary_minus_detail_shares": 0
+      },
+      "final_lockup": {
+        "value_pct": "0.00",
+        "table": 16,
+        "row": 9,
+        "column": 14
+      },
+      "returns": {
+        "target_01": -0.1528571428571428,
+        "target_02": -0.28667790893760536,
+        "target_03": -0.3957142857142857
+      }
+    }
+  ],
+  "coverage": {
+    "checked_on_kst": "2026-11-28",
+    "original_sample_count": 20,
+    "verified_target_count": 15,
+    "verified_minimum_input_count": 15
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "model_a_forward_disclosure_check_v1",
+  "checked_on_kst": "2026-11-28",
+  "opendart_source": "https://opendart.fss.or.kr/guide/detail.do?apiGrpCd=DS001&apiId=2019001",
+  "companies": [
+    {
+      "name": "엔키화이트햇",
+      "corp_code": "01795859",
+      "response_sha256": "ac43807f018abe74a509167b87113c013f2e6079f71f21c0c4ea9e26bfcf0110",
+      "final_terms_filing_found": false,
+      "filings": [
+        {
+          "rcept_no": "20261125000001",
+          "rcept_dt": "20261125",
+          "report_nm": "투자설명서"
+        },
+        {
+          "rcept_no": "20261118000343",
+          "rcept_dt": "20261118",
+          "report_nm": "[기재정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261113000615",
+          "rcept_dt": "20261113",
+          "report_nm": "[첨부정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261103000358",
+          "rcept_dt": "20261103",
+          "report_nm": "[기재정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261027000363",
+          "rcept_dt": "20261027",
+          "report_nm": "[기재정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261008000660",
+          "rcept_dt": "20261008",
+          "report_nm": "[첨부추가]증권신고서(지분증권)"
+        }
+      ]
+    },
+    {
+      "name": "이노보테라퓨틱스",
+      "corp_code": "01783687",
+      "response_sha256": "db95f21d2203217dd4580e7a2b0176afeaa22489e52d474a9d80352d02089d31",
+      "final_terms_filing_found": false,
+      "filings": [
+        {
+          "rcept_no": "20261109000160",
+          "rcept_dt": "20261109",
+          "report_nm": "[기재정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261021000153",
+          "rcept_dt": "20261021",
+          "report_nm": "[첨부추가]증권신고서(지분증권)"
+        }
+      ]
+    },
+    {
+      "name": "씨아이에스케미칼",
+      "corp_code": "01077540",
+      "response_sha256": "4325de7add7c4e445cb511dce4573d74da6824d07f8fb0f62c0de57ad5fe51cd",
+      "final_terms_filing_found": false,
+      "filings": [
+        {
+          "rcept_no": "20261127001324",
+          "rcept_dt": "20261127",
+          "report_nm": "[기재정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261111000341",
+          "rcept_dt": "20261111",
+          "report_nm": "[기재정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261105000234",
+          "rcept_dt": "20261105",
+          "report_nm": "[기재정정]증권신고서(지분증권)"
+        },
+        {
+          "rcept_no": "20261019000343",
+          "rcept_dt": "20261019",
+          "report_nm": "[첨부추가]증권신고서(지분증권)"
+        }
+      ]
+    }
+  ],
+  "additional_watch_candidate": {
+    "name": "엔키화이트햇",
+    "corp_code": "01795859",
+    "status": "awaiting_formal_intake",
+    "schedule_source": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000343",
+    "schedule_source_zip_sha256": "8e21840820adcada969f14a92d0579eddd75c318bd6c4bd9792ac239ab95007b",
+    "subscription_start": "2026-12-01",
+    "subscription_end": "2026-12-02",
+    "final_offer_price_announcement_expected_on": "2026-11-30",
+    "kind_preliminary_review": {
+      "source": "https://kind.krx.co.kr/listinvstg/listinvstgcom.do?method=searchListInvstgCorpMain",
+      "review_id": "20260311000003",
+      "approved_on": "2026-10-07"
+    },
+    "kind_offering_schedule_match_found": false,
+    "stock_code": null
+  },
+  "opendart_recheck": {
+    "checked_at_kst": "2026-11-28T18:50:48+09:00",
+    "search_range": [
+      "2026-10-01",
+      "2026-11-28"
+    ],
+    "company_response_sha256": {
+      "01795859": "ac43807f018abe74a509167b87113c013f2e6079f71f21c0c4ea9e26bfcf0110",
+      "01783687": "db95f21d2203217dd4580e7a2b0176afeaa22489e52d474a9d80352d02089d31",
+      "01077540": "4325de7add7c4e445cb511dce4573d74da6824d07f8fb0f62c0de57ad5fe51cd"
+    },
+    "filing_lists_unchanged": true
+  }
+}

@@ -1,0 +1,3627 @@
+{
+  "schema": "ipo_exit_forecast_shap_v1",
+  "target": "target_02",
+  "label_timing": "documented_publication",
+  "method": "exact_interventional_shap_with_point_in_time_training_background",
+  "source_sha256": {
+    "ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "ipo-step-05-model-b-matched-cohort.json": "11fa99e010e0ebce71a41352bf92177d6aa1c208f74d0afcd90fbb98e36131c6",
+    "ipo-step-05-price-publications.csv": "7c064b06853a817e497e0439c4f5290a13363f7314dbba6e5d43c62fcb43d194",
+    "ipo-step-05-model-b-price-publications.csv": "162e3a9e0675aa7b45690ba117a47cfd0f9ebd50b87b0cd36bbf7b1e926e51bc",
+    "ipo-step-05-model-a-2025-price-publications.csv": "eebc90924c295d93d030a1d912d8a42a23beae0a7b7e077bcdf3293295e538bf",
+    "ipo-step-07-exit-timing-backtest.json": "f54c8fa38b091662ed1cb774c9bcad2c5463d9f48f534ec9b49951c440c39ac3"
+  },
+  "sample_count": 21,
+  "summary": {
+    "model_a": {
+      "positive_forecasts": 0,
+      "base_return_range": [
+        -0.1702187068374768,
+        -0.1702187068374768
+      ],
+      "mean_absolute_shap": {
+        "offer_price_krw": 0.008725011510200689,
+        "institutional_competition": 0.014701250798151991
+      }
+    },
+    "model_b_two_inputs": {
+      "positive_forecasts": 0,
+      "base_return_range": [
+        -0.1702187068374768,
+        -0.16638393684167258
+      ],
+      "mean_absolute_shap": {
+        "offer_price_krw": 0.008786094516338473,
+        "institutional_competition": 0.01466834900363651
+      }
+    },
+    "model_b_retail": {
+      "positive_forecasts": 0,
+      "base_return_range": [
+        -0.16794500809307047,
+        -0.16439232422843342
+      ],
+      "mean_absolute_shap": {
+        "offer_price_krw": 0.017014317377085465,
+        "institutional_competition": 0.0007280390404786744,
+        "retail_competition": 0.049486189446275294
+      }
+    },
+    "model_b_final_lockup": {
+      "positive_forecasts": 1,
+      "base_return_range": [
+        -0.1646741013459095,
+        -0.16207828024337587
+      ],
+      "mean_absolute_shap": {
+        "offer_price_krw": 0.014840220347791413,
+        "institutional_competition": 0.003051229654878012,
+        "final_lockup_pct": 0.13586964714168162
+      }
+    },
+    "model_b_four_inputs": {
+      "positive_forecasts": 1,
+      "base_return_range": [
+        -0.16389246531068943,
+        -0.16139264480652576
+      ],
+      "mean_absolute_shap": {
+        "offer_price_krw": 0.007346348427495598,
+        "institutional_competition": 0.0035454169498634882,
+        "retail_competition": 0.027614362242552783,
+        "final_lockup_pct": 0.11939622300806922
+      }
+    }
+  },
+  "rows": [
+    {
+      "stock_code": "484120",
+      "name": "도우인시스",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1872432224671974,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 32000.0,
+            "institutional_competition": 785.41
+          },
+          "shap": {
+            "offer_price_krw": -0.016100078113527233,
+            "institutional_competition": -0.000924437516193366
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18724322246719746,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 32000.0,
+            "institutional_competition": 785.41
+          },
+          "shap": {
+            "offer_price_krw": -0.016100078113527233,
+            "institutional_competition": -0.000924437516193366
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.22022682901099175,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 32000.0,
+            "institutional_competition": 785.41,
+            "retail_competition": 664.21
+          },
+          "shap": {
+            "offer_price_krw": -0.031479218729148405,
+            "institutional_competition": -4.7711725192615496e-05,
+            "retail_competition": -0.020754890463580252
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.10848410675951703,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 32000.0,
+            "institutional_competition": 785.41,
+            "final_lockup_pct": 13.65
+          },
+          "shap": {
+            "offer_price_krw": 0.03071978341459865,
+            "institutional_competition": -0.0002019198875662746,
+            "final_lockup_pct": 0.025672131059360077
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.1386894658203648,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 32000.0,
+            "institutional_competition": 785.41,
+            "retail_competition": 664.21,
+            "final_lockup_pct": 13.65
+          },
+          "shap": {
+            "offer_price_krw": 0.015281759257854825,
+            "institutional_competition": 0.0002451502200481066,
+            "retail_competition": -0.01261727595032956,
+            "final_lockup_pct": 0.022293365962751274
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "380550",
+      "name": "뉴로핏",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18375421819310767,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1087.6
+          },
+          "shap": {
+            "offer_price_krw": 0.001697403571192288,
+            "institutional_competition": -0.015232914926823174
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18375421819310772,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1087.6
+          },
+          "shap": {
+            "offer_price_krw": 0.001697403571192288,
+            "institutional_competition": -0.015232914926823174
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.21998512065868664,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1087.6,
+            "retail_competition": 1922.75
+          },
+          "shap": {
+            "offer_price_krw": 0.003349613130274186,
+            "institutional_competition": -0.0007428856898349748,
+            "retail_competition": -0.05464684000605535
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.2146700901513936,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1087.6,
+            "final_lockup_pct": 28.27
+          },
+          "shap": {
+            "offer_price_krw": -0.0029957807391580993,
+            "institutional_competition": -0.003132340804845604,
+            "final_lockup_pct": -0.04386786726148041
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.23151261459841618,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1087.6,
+            "retail_competition": 1922.75,
+            "final_lockup_pct": 28.27
+          },
+          "shap": {
+            "offer_price_krw": -0.0015060462915434624,
+            "institutional_competition": 0.003690038503757681,
+            "retail_competition": -0.0313409358550035,
+            "final_lockup_pct": -0.03846320564493758
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "468530",
+      "name": "프로티나",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1880006114947558,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1199.2
+          },
+          "shap": {
+            "offer_price_krw": 0.0016931772794845923,
+            "institutional_competition": -0.0194750819367637
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18800061149475591,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1199.2
+          },
+          "shap": {
+            "offer_price_krw": 0.0016931772794845923,
+            "institutional_competition": -0.0194750819367637
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.218107994317331,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1199.2,
+            "retail_competition": 1797.61
+          },
+          "shap": {
+            "offer_price_krw": 0.0033531445850037748,
+            "institutional_competition": -0.0009522898295785768,
+            "retail_competition": -0.05256384097968574
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.25869421408815174,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1199.2,
+            "final_lockup_pct": 45.69
+          },
+          "shap": {
+            "offer_price_krw": -0.002905752384500716,
+            "institutional_competition": -0.003907615725513842,
+            "final_lockup_pct": -0.08720674463222768
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.2669964834933127,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14000.0,
+            "institutional_competition": 1199.2,
+            "retail_competition": 1797.61,
+            "final_lockup_pct": 45.69
+          },
+          "shap": {
+            "offer_price_krw": -0.0014694156492577604,
+            "institutional_competition": 0.004623709299652219,
+            "retail_competition": -0.02945541399080441,
+            "final_lockup_pct": -0.07680289784221313
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "309710",
+      "name": "아이티켐",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18945699444009628,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16100.0,
+            "institutional_competition": 1157.98
+          },
+          "shap": {
+            "offer_price_krw": -0.001312660366164134,
+            "institutional_competition": -0.017925627236455396
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18945699444009634,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16100.0,
+            "institutional_competition": 1157.98
+          },
+          "shap": {
+            "offer_price_krw": -0.001312660366164134,
+            "institutional_competition": -0.017925627236455396
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.22511558325131795,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16100.0,
+            "institutional_competition": 1157.98,
+            "retail_competition": 1880.77
+          },
+          "shap": {
+            "offer_price_krw": -0.0025325634372744357,
+            "institutional_competition": -0.0008737945987130717,
+            "retail_competition": -0.05376421712225996
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.26745807595932813,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16100.0,
+            "institutional_competition": 1157.98,
+            "final_lockup_pct": 53.58
+          },
+          "shap": {
+            "offer_price_krw": 0.0023219021770139506,
+            "institutional_competition": -0.0035822974640903845,
+            "final_lockup_pct": -0.10152357932634234
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.2778213949043886,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16100.0,
+            "institutional_competition": 1157.98,
+            "retail_competition": 1880.77,
+            "final_lockup_pct": 53.58
+          },
+          "shap": {
+            "offer_price_krw": 0.0011601842385406378,
+            "institutional_competition": 0.004233416345497887,
+            "retail_competition": -0.030056014421364748,
+            "final_lockup_pct": -0.08926651575637312
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "484590",
+      "name": "삼양컴텍",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1414011018336105,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 7700.0,
+            "institutional_competition": 565.55
+          },
+          "shap": {
+            "offer_price_krw": 0.014965947155010678,
+            "institutional_competition": 0.01385165784885567
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.14140110183361054,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 7700.0,
+            "institutional_competition": 565.55
+          },
+          "shap": {
+            "offer_price_krw": 0.014965947155010678,
+            "institutional_competition": 0.01385165784885567
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.17024198691670558,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 7700.0,
+            "institutional_competition": 565.55,
+            "retail_competition": 927.51
+          },
+          "shap": {
+            "offer_price_krw": 0.029428285805873436,
+            "institutional_competition": 0.000673182720529783,
+            "retail_competition": -0.03239844735003833
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.31969653127251046,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 7700.0,
+            "institutional_competition": 565.55,
+            "final_lockup_pct": 79.36
+          },
+          "shap": {
+            "offer_price_krw": -0.02429235022789225,
+            "institutional_competition": 0.0025752368860762903,
+            "final_lockup_pct": -0.13330531658478506
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.3148442357190395,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 7700.0,
+            "institutional_competition": 565.55,
+            "retail_competition": 927.51,
+            "final_lockup_pct": 79.36
+          },
+          "shap": {
+            "offer_price_krw": -0.012344104191198005,
+            "institutional_competition": -0.003055985219033793,
+            "retail_competition": -0.017131748982109885,
+            "final_lockup_pct": -0.11841993201600846
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "0008Z0",
+      "name": "에스엔시스",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1832252304560801,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 30000.0,
+            "institutional_competition": 739.17
+          },
+          "shap": {
+            "offer_price_krw": -0.014747337581141579,
+            "institutional_competition": 0.001740813962538168
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18322523045608022,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 30000.0,
+            "institutional_competition": 739.17
+          },
+          "shap": {
+            "offer_price_krw": -0.014747337581141579,
+            "institutional_competition": 0.001740813962538168
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.24172495859089202,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 30000.0,
+            "institutional_competition": 739.17,
+            "retail_competition": 1472.48
+          },
+          "shap": {
+            "offer_price_krw": -0.02836622211311879,
+            "institutional_competition": 7.983878828951574e-05,
+            "retail_competition": -0.045493567172992216
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.2422510884648527,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 30000.0,
+            "institutional_competition": 739.17,
+            "final_lockup_pct": 53.92
+          },
+          "shap": {
+            "offer_price_krw": 0.025955351611015892,
+            "institutional_competition": 0.0003407767669694889,
+            "final_lockup_pct": -0.10387311549692856
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.2676757028290751,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 30000.0,
+            "institutional_competition": 739.17,
+            "retail_competition": 1472.48,
+            "final_lockup_pct": 53.92
+          },
+          "shap": {
+            "offer_price_krw": 0.012910552112039717,
+            "institutional_competition": -0.0003866821594562854,
+            "retail_competition": -0.02589989494259148,
+            "final_lockup_pct": -0.09040721252837762
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "318060",
+      "name": "그래피",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1036570564193253,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 182.15
+          },
+          "shap": {
+            "offer_price_krw": 0.0002165158183113844,
+            "institutional_competition": 0.06634513459984007
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.10365705641932536,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 182.15
+          },
+          "shap": {
+            "offer_price_krw": 0.0002165158183113844,
+            "institutional_competition": 0.06634513459984007
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.0935462433882987,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 182.15,
+            "retail_competition": 44.35
+          },
+          "shap": {
+            "offer_price_krw": 0.00045412532661185756,
+            "institutional_competition": 0.00331296806668697,
+            "retail_competition": 0.07063167131147294
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": 0.21022639536109752,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 182.15,
+            "final_lockup_pct": 0.0
+          },
+          "shap": {
+            "offer_price_krw": -0.0005042254710244989,
+            "institutional_competition": 0.016400603527454424,
+            "final_lockup_pct": 0.3590041186505771
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": 0.17672879210423806,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 182.15,
+            "retail_competition": 44.35,
+            "final_lockup_pct": 0.0
+          },
+          "shap": {
+            "offer_price_krw": -0.00024474101911721907,
+            "institutional_competition": -0.019156803117226232,
+            "retail_competition": 0.04701830322243858,
+            "final_lockup_pct": 0.31300449832883226
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "488280",
+      "name": "에스투더블유",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18475175044696912,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 13200.0,
+            "institutional_competition": 1145.4
+          },
+          "shap": {
+            "offer_price_krw": 0.0029649347328427472,
+            "institutional_competition": -0.017497978342335088
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1847517504469692,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 13200.0,
+            "institutional_competition": 1145.4
+          },
+          "shap": {
+            "offer_price_krw": 0.0029649347328427472,
+            "institutional_competition": -0.017497978342335088
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.21848126728653608,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 13200.0,
+            "institutional_competition": 1145.4,
+            "retail_competition": 1972.62
+          },
+          "shap": {
+            "offer_price_krw": 0.005835408840144056,
+            "institutional_competition": -0.0008541724968143908,
+            "retail_competition": -0.05551749553679525
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.30013039170725486,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 13200.0,
+            "institutional_competition": 1145.4,
+            "final_lockup_pct": 72.64
+          },
+          "shap": {
+            "offer_price_krw": -0.004967577773828544,
+            "institutional_competition": -0.0034160278253729665,
+            "final_lockup_pct": -0.12707268476214378
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.3048468078781665,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 13200.0,
+            "institutional_competition": 1145.4,
+            "retail_competition": 1972.62,
+            "final_lockup_pct": 72.64
+          },
+          "shap": {
+            "offer_price_krw": -0.0025134032623257883,
+            "institutional_competition": 0.004051555699558308,
+            "retail_competition": -0.030362579004507895,
+            "final_lockup_pct": -0.1121299160002015
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "486990",
+      "name": "노타",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1732777122862539,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 9100.0,
+            "institutional_competition": 1058.2
+          },
+          "shap": {
+            "offer_price_krw": 0.011059910266525433,
+            "institutional_competition": -0.014118915715302507
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.17327771228625394,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 9100.0,
+            "institutional_competition": 1058.2
+          },
+          "shap": {
+            "offer_price_krw": 0.011059910266525433,
+            "institutional_competition": -0.014118915715302507
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.21373012245336911,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 9100.0,
+            "institutional_competition": 1058.2,
+            "retail_competition": 2781.5
+          },
+          "shap": {
+            "offer_price_krw": 0.021600205324159336,
+            "institutional_competition": -0.0006875351705652455,
+            "retail_competition": -0.0666977845138927
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.3308845333540869,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 9100.0,
+            "institutional_competition": 1058.2,
+            "final_lockup_pct": 91.88
+          },
+          "shap": {
+            "offer_price_krw": -0.018144139099390832,
+            "institutional_competition": -0.002685606167681265,
+            "final_lockup_pct": -0.1453806867411053
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.33391631402161304,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 9100.0,
+            "institutional_competition": 1058.2,
+            "retail_competition": 2781.5,
+            "final_lockup_pct": 91.88
+          },
+          "shap": {
+            "offer_price_krw": -0.009170782886091916,
+            "institutional_competition": 0.0031909452304436045,
+            "retail_competition": -0.035622755769830226,
+            "final_lockup_pct": -0.128421255285445
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "469610",
+      "name": "이노테크",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18418480884849106,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14700.0,
+            "institutional_competition": 1072.41
+          },
+          "shap": {
+            "offer_price_krw": 0.0006447774114334004,
+            "institutional_competition": -0.014610879422447792
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18418480884849114,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14700.0,
+            "institutional_competition": 1072.41
+          },
+          "shap": {
+            "offer_price_krw": 0.0006447774114334004,
+            "institutional_competition": -0.014610879422447792
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.22908118501667044,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14700.0,
+            "institutional_competition": 1072.41,
+            "retail_competition": 2427.23
+          },
+          "shap": {
+            "offer_price_krw": 0.0012871847866958164,
+            "institutional_competition": -0.0007090772369412607,
+            "retail_competition": -0.06171428447335457
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.3132882671566215,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14700.0,
+            "institutional_competition": 1072.41,
+            "final_lockup_pct": 89.38
+          },
+          "shap": {
+            "offer_price_krw": -0.0010288831673816168,
+            "institutional_competition": -0.0028311103626425804,
+            "final_lockup_pct": -0.1447541722806879
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.3219920766476811,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 14700.0,
+            "institutional_competition": 1072.41,
+            "retail_competition": 2427.23,
+            "final_lockup_pct": 89.38
+          },
+          "shap": {
+            "offer_price_krw": -0.0005254220411465676,
+            "institutional_competition": 0.0033500404422228936,
+            "retail_competition": -0.033584219237927114,
+            "final_lockup_pct": -0.127340010500141
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "061090",
+      "name": "세나테크놀로지",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.20864836918729615,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 56800.0,
+            "institutional_competition": 976.92
+          },
+          "shap": {
+            "offer_price_krw": -0.02807452977469252,
+            "institutional_competition": -0.010355132575126907
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.20864836918729626,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 56800.0,
+            "institutional_competition": 976.92
+          },
+          "shap": {
+            "offer_price_krw": -0.02807452977469252,
+            "institutional_competition": -0.010355132575126907
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.25224023279413665,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 56800.0,
+            "institutional_competition": 976.92,
+            "retail_competition": 884.88
+          },
+          "shap": {
+            "offer_price_krw": -0.05450512227746519,
+            "institutional_competition": -0.000503101131252325,
+            "retail_competition": -0.0292870012923486
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.2537670365438149,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 56800.0,
+            "institutional_competition": 976.92,
+            "final_lockup_pct": 77.02
+          },
+          "shap": {
+            "offer_price_krw": 0.049866562704129064,
+            "institutional_competition": -0.0021220900766369863,
+            "final_lockup_pct": -0.13683740782539744
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.2728071037054293,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 56800.0,
+            "institutional_competition": 976.92,
+            "retail_competition": 884.88,
+            "final_lockup_pct": 77.02
+          },
+          "shap": {
+            "offer_price_krw": 0.02489623814634492,
+            "institutional_competition": 0.00249578617905398,
+            "retail_competition": -0.016791039578414563,
+            "final_lockup_pct": -0.11951562314172405
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "494120",
+      "name": "큐리오시스",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1910772535384464,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 22000.0,
+            "institutional_competition": 1031.39
+          },
+          "shap": {
+            "offer_price_krw": -0.008015991588662216,
+            "institutional_competition": -0.012842555112307377
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.19107725353844646,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 22000.0,
+            "institutional_competition": 1031.39
+          },
+          "shap": {
+            "offer_price_krw": -0.008015991588662216,
+            "institutional_competition": -0.012842555112307377
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.24219578552459944,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 22000.0,
+            "institutional_competition": 1031.39,
+            "retail_competition": 2203.97
+          },
+          "shap": {
+            "offer_price_krw": -0.015475795795547375,
+            "institutional_competition": -0.0006210947768243805,
+            "retail_competition": -0.058153886859157136
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.30729162259810605,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 22000.0,
+            "institutional_competition": 1031.39,
+            "final_lockup_pct": 97.89
+          },
+          "shap": {
+            "offer_price_krw": 0.013625383536054164,
+            "institutional_competition": -0.002512489088123182,
+            "final_lockup_pct": -0.15373041570012747
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.32081847338509634,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 22000.0,
+            "institutional_competition": 1031.39,
+            "retail_competition": 2203.97,
+            "final_lockup_pct": 97.89
+          },
+          "shap": {
+            "offer_price_krw": 0.006819395952637565,
+            "institutional_competition": 0.0029639772607028708,
+            "retail_competition": -0.03196458129198136,
+            "final_lockup_pct": -0.13474479999576586
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "0015G0",
+      "name": "그린광학",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18127384612786607,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16000.0,
+            "institutional_competition": 962.34
+          },
+          "shap": {
+            "offer_price_krw": -0.0011848992472929393,
+            "institutional_competition": -0.009870240043096487
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 4,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18127384612786618,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16000.0,
+            "institutional_competition": 962.34
+          },
+          "shap": {
+            "offer_price_krw": -0.0011848992472929393,
+            "institutional_competition": -0.009870240043096487
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 4,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.21057366730342272,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16000.0,
+            "institutional_competition": 962.34,
+            "retail_competition": 1199.94
+          },
+          "shap": {
+            "offer_price_krw": -0.0022939183408350514,
+            "institutional_competition": -0.00048424198925395756,
+            "retail_competition": -0.03985049888026324
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 4,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.31492141953398645,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16000.0,
+            "institutional_competition": 962.34,
+            "final_lockup_pct": 95.24
+          },
+          "shap": {
+            "offer_price_krw": 0.002036093690936186,
+            "institutional_competition": -0.0019126908685177108,
+            "final_lockup_pct": -0.15037072101049537
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 4,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.315245815296088,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 16000.0,
+            "institutional_competition": 962.34,
+            "retail_competition": 1199.94,
+            "final_lockup_pct": 95.24
+          },
+          "shap": {
+            "offer_price_krw": 0.0010218666325771144,
+            "institutional_competition": 0.0022786100751750727,
+            "retail_competition": -0.02158840400839098,
+            "final_lockup_pct": -0.13306542268475968
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 4,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "388210",
+      "name": "씨엠티엑스",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.19907747755080615,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 60500.0,
+            "institutional_competition": 756.19
+          },
+          "shap": {
+            "offer_price_krw": -0.029592175518706867,
+            "institutional_competition": 0.0007334048053774661
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.19907747755080626,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 60500.0,
+            "institutional_competition": 756.19
+          },
+          "shap": {
+            "offer_price_krw": -0.029592175518706867,
+            "institutional_competition": 0.0007334048053774661
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.27537635438354924,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 60500.0,
+            "institutional_competition": 756.19,
+            "retail_competition": 1833.02
+          },
+          "shap": {
+            "offer_price_krw": -0.05623636412760488,
+            "institutional_competition": 3.086001926669764e-05,
+            "retail_competition": -0.05122584218214064
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.2691233711567701,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 60500.0,
+            "institutional_competition": 756.19,
+            "final_lockup_pct": 96.2
+          },
+          "shap": {
+            "offer_price_krw": 0.05177093470527159,
+            "institutional_competition": 0.00013305706205663653,
+            "final_lockup_pct": -0.15635326157818874
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.30272844076515654,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 60500.0,
+            "institutional_competition": 756.19,
+            "retail_competition": 1833.02,
+            "final_lockup_pct": 96.2
+          },
+          "shap": {
+            "offer_price_krw": 0.02557958983100366,
+            "institutional_competition": -0.0001424914570827667,
+            "retail_competition": -0.029162312760329528,
+            "final_lockup_pct": -0.13511076106805836
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "0015N0",
+      "name": "아로마티카",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.17427248017956584,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8000.0,
+            "institutional_competition": 1152.98
+          },
+          "shap": {
+            "offer_price_krw": 0.013848847253522839,
+            "institutional_competition": -0.017902620595611873
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1742724801795659,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8000.0,
+            "institutional_competition": 1152.98
+          },
+          "shap": {
+            "offer_price_krw": 0.013848847253522839,
+            "institutional_competition": -0.017902620595611873
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.2095236966886589,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8000.0,
+            "institutional_competition": 1152.98,
+            "retail_competition": 2865.18
+          },
+          "shap": {
+            "offer_price_krw": 0.027127043730830205,
+            "institutional_competition": -0.0008736250924408911,
+            "retail_competition": -0.0678321072339777
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.3347499832283602,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8000.0,
+            "institutional_competition": 1152.98,
+            "final_lockup_pct": 90.9
+          },
+          "shap": {
+            "offer_price_krw": -0.02267924613314749,
+            "institutional_competition": -0.003393608692272727,
+            "final_lockup_pct": -0.14400302705703036
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.3349172533035674,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8000.0,
+            "institutional_competition": 1152.98,
+            "retail_competition": 2865.18,
+            "final_lockup_pct": 90.9
+          },
+          "shap": {
+            "offer_price_krw": -0.011485396208830545,
+            "institutional_competition": 0.004037609371940402,
+            "retail_competition": -0.03610036040004296,
+            "final_lockup_pct": -0.1274766407559449
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 1,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "0009K0",
+      "name": "에임드바이오",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.15718558810867378,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11000.0,
+            "institutional_competition": 671.98
+          },
+          "shap": {
+            "offer_price_krw": 0.0070098189040635195,
+            "institutional_competition": 0.006023299824739425
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.15718558810867386,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11000.0,
+            "institutional_competition": 671.98
+          },
+          "shap": {
+            "offer_price_krw": 0.0070098189040635195,
+            "institutional_competition": 0.006023299824739425
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.2058927144420301,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11000.0,
+            "institutional_competition": 671.98,
+            "retail_competition": 1736.77
+          },
+          "shap": {
+            "offer_price_krw": 0.01363380070874332,
+            "institutional_competition": 0.0002869107604463091,
+            "retail_competition": -0.0518684178181493
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.32567872584778146,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11000.0,
+            "institutional_competition": 671.98,
+            "final_lockup_pct": 96.85
+          },
+          "shap": {
+            "offer_price_krw": -0.011417383641553222,
+            "institutional_competition": 0.0011168891975255845,
+            "final_lockup_pct": -0.15070413005784436
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.33145314612918614,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11000.0,
+            "institutional_competition": 671.98,
+            "retail_competition": 1736.77,
+            "final_lockup_pct": 96.85
+          },
+          "shap": {
+            "offer_price_krw": -0.005761288393356811,
+            "institutional_competition": -0.0013088094636692152,
+            "retail_competition": -0.027655080081949248,
+            "final_lockup_pct": -0.13283550287952153
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "464490",
+      "name": "쿼드메디슨",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18725857914336302,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 1139.61
+          },
+          "shap": {
+            "offer_price_krw": 0.000208810873140286,
+            "institutional_competition": -0.01724868317902667
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18725857914336314,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 1139.61
+          },
+          "shap": {
+            "offer_price_krw": 0.000208810873140286,
+            "institutional_competition": -0.01724868317902667
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.18664673400733,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 1139.61,
+            "retail_competition": 607.39
+          },
+          "shap": {
+            "offer_price_krw": 0.000444549315733229,
+            "institutional_competition": -0.0008588145260433379,
+            "retail_competition": -0.01828746070394945
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.29505557469612026,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 1139.61,
+            "final_lockup_pct": 71.98
+          },
+          "shap": {
+            "offer_price_krw": -0.0003052569000755549,
+            "institutional_competition": -0.0033842385480252436,
+            "final_lockup_pct": -0.12669197790210984
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.28311669918936133,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 15000.0,
+            "institutional_competition": 1139.61,
+            "retail_competition": 607.39,
+            "final_lockup_pct": 71.98
+          },
+          "shap": {
+            "offer_price_krw": -0.00016316252527658984,
+            "institutional_competition": 0.004057260203164413,
+            "retail_competition": -0.010028352962141667,
+            "final_lockup_pct": -0.11308997859441822
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 3,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "0007C0",
+      "name": "아크릴",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1769070924651317,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 19500.0,
+            "institutional_competition": 790.49
+          },
+          "shap": {
+            "offer_price_krw": -0.005473238451631848,
+            "institutional_competition": -0.0012151471760230709
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.17690709246513178,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 19500.0,
+            "institutional_competition": 790.49
+          },
+          "shap": {
+            "offer_price_krw": -0.005473238451631848,
+            "institutional_competition": -0.0012151471760230709
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.21643878402661987,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 19500.0,
+            "institutional_competition": 790.49,
+            "retail_competition": 1130.33
+          },
+          "shap": {
+            "offer_price_krw": -0.010639761215664558,
+            "institutional_competition": -6.197327342211585e-05,
+            "retail_competition": -0.037792041444462694
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.30332016864200256,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 19500.0,
+            "institutional_competition": 790.49,
+            "final_lockup_pct": 91.2
+          },
+          "shap": {
+            "offer_price_krw": 0.009260788271706556,
+            "institutional_competition": -0.0002496684343788423,
+            "final_lockup_pct": -0.14765718713342083
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.30966093493558533,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 19500.0,
+            "institutional_competition": 790.49,
+            "retail_competition": 1130.33,
+            "final_lockup_pct": 91.2
+          },
+          "shap": {
+            "offer_price_krw": 0.004656523713342141,
+            "institutional_competition": 0.00030492700604169143,
+            "retail_competition": -0.02063254013175847,
+            "final_lockup_pct": -0.13009738021252137
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "0011A0",
+      "name": "액스비스",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18098443792471103,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11500.0,
+            "institutional_competition": 1124.21
+          },
+          "shap": {
+            "offer_price_krw": 0.005950743398832878,
+            "institutional_competition": -0.016716474486067154
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18098443792471106,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11500.0,
+            "institutional_competition": 1124.21
+          },
+          "shap": {
+            "offer_price_krw": 0.005950743398832878,
+            "institutional_competition": -0.016716474486067154
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.22262887746372673,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11500.0,
+            "institutional_competition": 1124.21,
+            "retail_competition": 2711.06
+          },
+          "shap": {
+            "offer_price_krw": 0.011625430872692938,
+            "institutional_competition": -0.0008125636077780662,
+            "retail_competition": -0.06549673663557115
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.3275600806163622,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11500.0,
+            "institutional_competition": 1124.21,
+            "final_lockup_pct": 96.19
+          },
+          "shap": {
+            "offer_price_krw": -0.009809921064014673,
+            "institutional_competition": -0.0031998169165830307,
+            "final_lockup_pct": -0.14987624128985488
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.3324831390417052,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 11500.0,
+            "institutional_competition": 1124.21,
+            "retail_competition": 2711.06,
+            "final_lockup_pct": 96.19
+          },
+          "shap": {
+            "offer_price_krw": -0.004954854473506377,
+            "institutional_competition": 0.0037947322525323144,
+            "retail_competition": -0.03522817061871558,
+            "final_lockup_pct": -0.13220238089132627
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "458350",
+      "name": "에스팀",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.18200803470385465,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8500.0,
+            "institutional_competition": 1334.91
+          },
+          "shap": {
+            "offer_price_krw": 0.01247550307147273,
+            "institutional_competition": -0.024264830937850604
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1820080347038547,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8500.0,
+            "institutional_competition": 1334.91
+          },
+          "shap": {
+            "offer_price_krw": 0.01247550307147273,
+            "institutional_competition": -0.024264830937850604
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16794500809307047,
+          "forecast_return": -0.20042501455054842,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8500.0,
+            "institutional_competition": 1334.91,
+            "retail_competition": 1960.87
+          },
+          "shap": {
+            "offer_price_krw": 0.024685584208245518,
+            "institutional_competition": -0.0011944872374157988,
+            "retail_competition": -0.05597110342830767
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.1646741013459095,
+          "forecast_return": -0.3265520183664731,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8500.0,
+            "institutional_competition": 1334.91,
+            "final_lockup_pct": 82.93
+          },
+          "shap": {
+            "offer_price_krw": -0.02063750764189716,
+            "institutional_competition": -0.004640383542551141,
+            "final_lockup_pct": -0.13660002583611508
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16389246531068943,
+          "forecast_return": -0.3202891678115039,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 8500.0,
+            "institutional_competition": 1334.91,
+            "retail_competition": 1960.87,
+            "final_lockup_pct": 82.93
+          },
+          "shap": {
+            "offer_price_krw": -0.010499896049144579,
+            "institutional_competition": 0.005541837489889796,
+            "retail_competition": -0.02994730427145287,
+            "final_lockup_pct": -0.12149133967010688
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2654.2
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              81.92
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 0,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    },
+    {
+      "stock_code": "0082N0",
+      "name": "카나프테라퓨틱스",
+      "models": {
+        "model_a": {
+          "base_expected_return": -0.1702187068374768,
+          "forecast_return": -0.1860370846924489,
+          "training_ipos": 39,
+          "inputs": {
+            "offer_price_krw": 20000.0,
+            "institutional_competition": 962.1
+          },
+          "shap": {
+            "offer_price_krw": -0.005987941336562358,
+            "institutional_competition": -0.00983043651840984
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 2,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_two_inputs": {
+          "base_expected_return": -0.16638393684167258,
+          "forecast_return": -0.18279412014071314,
+          "training_ipos": 40,
+          "inputs": {
+            "offer_price_krw": 20000.0,
+            "institutional_competition": 962.1
+          },
+          "shap": {
+            "offer_price_krw": -0.007270684465455812,
+            "institutional_competition": -0.009139498833584753
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 2,
+            "institutional_competition": 0
+          }
+        },
+        "model_b_retail": {
+          "base_expected_return": -0.16439232422843342,
+          "forecast_return": -0.22722918055164992,
+          "training_ipos": 40,
+          "inputs": {
+            "offer_price_krw": 20000.0,
+            "institutional_competition": 962.1,
+            "retail_competition": 1899.29
+          },
+          "shap": {
+            "offer_price_krw": -0.012947322247128365,
+            "institutional_competition": -0.0006276911127618782,
+            "retail_competition": -0.04926184296332626
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2711.06
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 2,
+            "institutional_competition": 0,
+            "retail_competition": 0
+          }
+        },
+        "model_b_final_lockup": {
+          "base_expected_return": -0.16207828024337587,
+          "forecast_return": -0.2867936099909927,
+          "training_ipos": 40,
+          "inputs": {
+            "offer_price_krw": 20000.0,
+            "institutional_competition": 962.1,
+            "final_lockup_pct": 95.39
+          },
+          "shap": {
+            "offer_price_krw": 0.0063998029490289765,
+            "institutional_competition": -0.0023373549075540456,
+            "final_lockup_pct": -0.12877777778909175
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              96.19
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 2,
+            "institutional_competition": 0,
+            "final_lockup_pct": 0
+          }
+        },
+        "model_b_four_inputs": {
+          "base_expected_return": -0.16139264480652576,
+          "forecast_return": -0.2973969247748201,
+          "training_ipos": 40,
+          "inputs": {
+            "offer_price_krw": 20000.0,
+            "institutional_competition": 962.1,
+            "retail_competition": 1899.29,
+            "final_lockup_pct": 95.39
+          },
+          "shap": {
+            "offer_price_krw": 0.0013086941022713572,
+            "institutional_competition": 0.0015433889509837244,
+            "retail_competition": -0.0277143196115238,
+            "final_lockup_pct": -0.11114204341002562
+          },
+          "training_input_range": {
+            "offer_price_krw": [
+              4500.0,
+              34000.0
+            ],
+            "institutional_competition": [
+              16.93,
+              1869.47
+            ],
+            "retail_competition": [
+              1.0,
+              2711.06
+            ],
+            "final_lockup_pct": [
+              0.6299999999999999,
+              96.19
+            ]
+          },
+          "training_same_input_counts": {
+            "offer_price_krw": 2,
+            "institutional_competition": 0,
+            "retail_competition": 0,
+            "final_lockup_pct": 0
+          }
+        }
+      }
+    }
+  ]
+}

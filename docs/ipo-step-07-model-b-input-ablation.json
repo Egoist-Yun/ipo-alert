@@ -1,0 +1,2344 @@
+{
+  "schema": "model_b_input_ablation_v1",
+  "label_timing": "documented_publication",
+  "source_sha256": {
+    "ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "ipo-step-05-model-b-matched-cohort.json": "11fa99e010e0ebce71a41352bf92177d6aa1c208f74d0afcd90fbb98e36131c6",
+    "ipo-step-05-price-publications.csv": "7c064b06853a817e497e0439c4f5290a13363f7314dbba6e5d43c62fcb43d194",
+    "ipo-step-05-model-b-price-publications.csv": "162e3a9e0675aa7b45690ba117a47cfd0f9ebd50b87b0cd36bbf7b1e926e51bc",
+    "ipo-step-05-model-a-2025-price-publications.csv": "eebc90924c295d93d030a1d912d8a42a23beae0a7b7e077bcdf3293295e538bf",
+    "ipo-step-07-model-ab-error-slices.json": "12d8b97bf45014377783e5f74c9fbc066b255501ab1f200cc84cc2c6663eae17"
+  },
+  "validation_start_a_cutoff_kst": "2025-07-14T00:00:00+09:00",
+  "holdout_start_a_cutoff_kst": "2026-03-11T00:00:00+09:00",
+  "targets": {
+    "target_01": {
+      "comparisons": {
+        "two_inputs__to__with_retail_competition": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.9988436501712745,
+              "candidate": 0.9510624912823145,
+              "candidate_minus_baseline": -0.047781158888960076,
+              "leave_one_cutoff_delta_bounds": [
+                -0.05231319341431565,
+                -0.044742677763814666
+              ]
+            },
+            "brier": {
+              "baseline": 0.047579090790713166,
+              "candidate": 0.04179710737011522,
+              "candidate_minus_baseline": -0.00578198342059794,
+              "leave_one_cutoff_delta_bounds": [
+                -0.006040218717753997,
+                -0.004597245056065621
+              ]
+            }
+          },
+          "improved_count": 20
+        },
+        "two_inputs__to__with_final_lockup": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.9988436501712745,
+              "candidate": 0.6443501548753179,
+              "candidate_minus_baseline": -0.3544934952959567,
+              "leave_one_cutoff_delta_bounds": [
+                -0.39855886428070303,
+                -0.3297516282452927
+              ]
+            },
+            "brier": {
+              "baseline": 0.047579090790713166,
+              "candidate": 0.012601284663258907,
+              "candidate_minus_baseline": -0.034977806127454256,
+              "leave_one_cutoff_delta_bounds": [
+                -0.037873264877952506,
+                -0.014860618193772547
+              ]
+            }
+          },
+          "improved_count": 16
+        },
+        "two_inputs__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.9988436501712745,
+              "candidate": 0.6527712720549814,
+              "candidate_minus_baseline": -0.3460723781162931,
+              "leave_one_cutoff_delta_bounds": [
+                -0.3906502310262496,
+                -0.32092522001408713
+              ]
+            },
+            "brier": {
+              "baseline": 0.047579090790713166,
+              "candidate": 0.012317629584862641,
+              "candidate_minus_baseline": -0.035261461205850525,
+              "leave_one_cutoff_delta_bounds": [
+                -0.03800923896243726,
+                -0.015276450072937743
+              ]
+            }
+          },
+          "improved_count": 16
+        },
+        "with_retail_competition__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.9510624912823145,
+              "candidate": 0.6527712720549814,
+              "candidate_minus_baseline": -0.29829121922733304,
+              "leave_one_cutoff_delta_bounds": [
+                -0.34052178010083595,
+                -0.2731804944045732
+              ]
+            },
+            "brier": {
+              "baseline": 0.04179710737011522,
+              "candidate": 0.012317629584862641,
+              "candidate_minus_baseline": -0.029479477785252586,
+              "leave_one_cutoff_delta_bounds": [
+                -0.03233893562766085,
+                -0.009948409930573115
+              ]
+            }
+          },
+          "improved_count": 16
+        },
+        "with_final_lockup__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.6443501548753179,
+              "candidate": 0.6527712720549814,
+              "candidate_minus_baseline": 0.008421117179663581,
+              "leave_one_cutoff_delta_bounds": [
+                0.006624621671039843,
+                0.010372896109155016
+              ]
+            },
+            "brier": {
+              "baseline": 0.012601284663258907,
+              "candidate": 0.012317629584862641,
+              "candidate_minus_baseline": -0.00028365507839626686,
+              "leave_one_cutoff_delta_bounds": [
+                -0.00041583187916519553,
+                -0.00013597408448475738
+              ]
+            }
+          },
+          "improved_count": 5
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "name": "도우인시스",
+          "listing_date": "2025-07-23",
+          "cutoff_kst": "2025-07-23T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.7,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.6383150279126504,
+              "loss_probability": 0.2124124472100412,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.6820919254631235,
+              "loss_probability": 0.1926225910757354,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.3800541399954136,
+              "loss_probability": 0.26086474773772955,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.35705792086631183,
+              "loss_probability": 0.25458425256806994,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "380550",
+          "name": "뉴로핏",
+          "listing_date": "2025-07-25",
+          "cutoff_kst": "2025-07-25T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.042857142857143,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7238728232681588,
+              "loss_probability": 0.1080269089591693,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7744182469085963,
+              "loss_probability": 0.09617924552237887,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.8518536801567993,
+              "loss_probability": 0.07449314410109294,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.832384222096969,
+              "loss_probability": 0.07231617220741647,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "468530",
+          "name": "프로티나",
+          "listing_date": "2025-07-29",
+          "cutoff_kst": "2025-07-29T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.6964285714285714,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7608104091479955,
+              "loss_probability": 0.1027021788565249,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.803669940766147,
+              "loss_probability": 0.09253781152534082,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.0848853562030571,
+              "loss_probability": 0.0526463525837647,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.0734692177206773,
+              "loss_probability": 0.051504729967373604,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "309710",
+          "name": "아이티켐",
+          "listing_date": "2025-08-07",
+          "cutoff_kst": "2025-08-07T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.4099378881987579,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7533373817064772,
+              "loss_probability": 0.11468030599566761,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.8042735169604658,
+              "loss_probability": 0.10189918516491848,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.1152831615277408,
+              "loss_probability": 0.05523040044237833,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.1006410507844087,
+              "loss_probability": 0.053917417989571725,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "484590",
+          "name": "삼양컴텍",
+          "listing_date": "2025-08-18",
+          "cutoff_kst": "2025-08-18T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.0792207792207793,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.4745664614332635,
+              "loss_probability": 0.10195895476063843,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.5069868504255197,
+              "loss_probability": 0.09530102232866478,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.2706677609525006,
+              "loss_probability": 0.028622152805929623,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.2785489641123924,
+              "loss_probability": 0.02837028879488199,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "name": "에스엔시스",
+          "listing_date": "2025-08-19",
+          "cutoff_kst": "2025-08-19T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.7,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.6143899346780999,
+              "loss_probability": 0.21029423308219203,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.6925916663000204,
+              "loss_probability": 0.18004207380848364,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.8553661621102258,
+              "loss_probability": 0.11949845643001832,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.8247517007000607,
+              "loss_probability": 0.11547764428890198,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "318060",
+          "name": "그래피",
+          "listing_date": "2025-08-25",
+          "cutoff_kst": "2025-08-25T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.22666666666666666,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.1716260009470313,
+              "loss_probability": 0.2637808809842921,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.16329073197796232,
+              "loss_probability": 0.2739437058884477,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.3286521319702725,
+              "loss_probability": 0.6764308012137487,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.3377763052668941,
+              "loss_probability": 0.6728044814791025,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "488280",
+          "name": "에스투더블유",
+          "listing_date": "2025-09-19",
+          "cutoff_kst": "2025-09-19T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.9696969696969697,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7409072035311584,
+              "loss_probability": 0.10114294802821255,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7883639788038086,
+              "loss_probability": 0.09048760517792201,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.310430880132341,
+              "loss_probability": 0.03749832431709422,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.3028271653541923,
+              "loss_probability": 0.03675795430478317,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "486990",
+          "name": "노타",
+          "listing_date": "2025-11-03",
+          "cutoff_kst": "2025-11-03T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.4725274725274726,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.696107154787913,
+              "loss_probability": 0.08208948969025898,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7511429568140626,
+              "loss_probability": 0.07262999635457865,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.5108756258918867,
+              "loss_probability": 0.02299714825849915,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.5053228134622496,
+              "loss_probability": 0.022486449307117535,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "469610",
+          "name": "이노테크",
+          "listing_date": "2025-11-07",
+          "cutoff_kst": "2025-11-07T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 2.421768707482993,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.720622527344768,
+              "loss_probability": 0.112367695242327,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7837461769623286,
+              "loss_probability": 0.09784967342594462,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.368376614053651,
+              "loss_probability": 0.03744450715936104,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.3536944884350715,
+              "loss_probability": 0.03649248987945076,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "061090",
+          "name": "세나테크놀로지",
+          "listing_date": "2025-11-14",
+          "cutoff_kst": "2025-11-14T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.158450704225352,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7414747666748418,
+              "loss_probability": 0.2666606252525789,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.8054276165783099,
+              "loss_probability": 0.23441703502567718,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.9417950945932541,
+              "loss_probability": 0.1518108351550522,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.9174814250655188,
+              "loss_probability": 0.14854268048350824,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "494120",
+          "name": "큐리오시스",
+          "listing_date": "2025-11-13",
+          "cutoff_kst": "2025-11-13T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7226301468930219,
+              "loss_probability": 0.1486064823365612,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7957139710861754,
+              "loss_probability": 0.1273918749015432,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.2967814510142048,
+              "loss_probability": 0.05319012396714782,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.2748058288737592,
+              "loss_probability": 0.05168559504618511,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "name": "그린광학",
+          "listing_date": "2025-11-17",
+          "cutoff_kst": "2025-11-17T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 2.375,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.6840569888516232,
+              "loss_probability": 0.12549697710821328,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7235777735788695,
+              "loss_probability": 0.11415847433224606,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.343737077859143,
+              "loss_probability": 0.04097528165694744,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.3431959718303763,
+              "loss_probability": 0.04049205726874319,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "388210",
+          "name": "씨엠티엑스",
+          "listing_date": "2025-11-20",
+          "cutoff_kst": "2025-11-20T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.512396694214876,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.6497983821505127,
+              "loss_probability": 0.306453456661691,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7583491635423809,
+              "loss_probability": 0.2538443822278811,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.9550117149474318,
+              "loss_probability": 0.15598900226802645,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.9106606875952934,
+              "loss_probability": 0.1497714994985644,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "name": "아로마티카",
+          "listing_date": "2025-11-27",
+          "cutoff_kst": "2025-11-27T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 2.4375,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7226713262933291,
+              "loss_probability": 0.07180197528589632,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7711811507712127,
+              "loss_probability": 0.06426934443440867,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.572002162602566,
+              "loss_probability": 0.02,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.5716868664537422,
+              "loss_probability": 0.02,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "name": "에임드바이오",
+          "listing_date": "2025-12-04",
+          "cutoff_kst": "2025-12-04T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.5438942578742509,
+              "loss_probability": 0.11803339543685887,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.6035154052539655,
+              "loss_probability": 0.10402772131724926,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.3349368971426219,
+              "loss_probability": 0.0329824133018098,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.325167703370818,
+              "loss_probability": 0.03222855748155395,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "464490",
+          "name": "쿼드메디슨",
+          "listing_date": "2025-12-12",
+          "cutoff_kst": "2025-12-12T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.5966666666666667,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7443115118968502,
+              "loss_probability": 0.11036967535865642,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7434761937369609,
+              "loss_probability": 0.10753691348229415,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.2711253962958198,
+              "loss_probability": 0.04285762381848066,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.2897961919796863,
+              "loss_probability": 0.04311697364987847,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "name": "아크릴",
+          "listing_date": "2025-12-16",
+          "cutoff_kst": "2025-12-16T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.353846153846154,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.6213126263281177,
+              "loss_probability": 0.1569547897483084,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.672910807040096,
+              "loss_probability": 0.14017583718710913,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.208907073641675,
+              "loss_probability": 0.05579475655690284,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.1990830752043795,
+              "loss_probability": 0.05481479593591112,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "name": "액스비스",
+          "listing_date": "2026-03-09",
+          "cutoff_kst": "2026-03-09T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7281651905665187,
+              "loss_probability": 0.09313784099178891,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.7865327773696158,
+              "loss_probability": 0.08177510401994627,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.4912710228602908,
+              "loss_probability": 0.027382794864739962,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.4823625047856974,
+              "loss_probability": 0.02675151010525676,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "458350",
+          "name": "에스팀",
+          "listing_date": "2026-03-06",
+          "cutoff_kst": "2026-03-06T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 2.6058823529411765,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7809086766876907,
+              "loss_probability": 0.0691917492507983,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.8069105146380322,
+              "loss_probability": 0.06433274705448015,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.5542501265097304,
+              "loss_probability": 0.020682710503354188,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.5658028956534875,
+              "loss_probability": 0.020498511606440815,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "name": "카나프테라퓨틱스",
+          "listing_date": "2026-03-16",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "training_ipos": 40,
+          "actual_return": 2.405,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.7216566851958179,
+              "loss_probability": 0.14219335924633172,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.808046344838985,
+              "loss_probability": 0.12290238029275305,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 1.3678223618292318,
+              "loss_probability": 0.05069076841353137,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 1.3517035219850349,
+              "loss_probability": 0.04936177091040541,
+              "logistic_fallback": false
+            }
+          }
+        }
+      ]
+    },
+    "target_02": {
+      "comparisons": {
+        "two_inputs__to__with_retail_competition": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 13,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.18238398894125885,
+              "candidate": 0.1967550839774197,
+              "candidate_minus_baseline": 0.014371095036160854,
+              "leave_one_cutoff_delta_bounds": [
+                0.011274705946331749,
+                0.017311402808515737
+              ]
+            },
+            "brier": {
+              "baseline": 0.2593193807224267,
+              "candidate": 0.26669434230983585,
+              "candidate_minus_baseline": 0.007374961587409117,
+              "leave_one_cutoff_delta_bounds": [
+                0.006268100082961902,
+                0.008120069600993676
+              ]
+            }
+          },
+          "improved_count": 7
+        },
+        "two_inputs__to__with_final_lockup": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 13,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.18238398894125885,
+              "candidate": 0.24408086944861782,
+              "candidate_minus_baseline": 0.061696880507358984,
+              "leave_one_cutoff_delta_bounds": [
+                0.05586695306078194,
+                0.07146410320303295
+              ]
+            },
+            "brier": {
+              "baseline": 0.2593193807224267,
+              "candidate": 0.2968590860268465,
+              "candidate_minus_baseline": 0.0375397053044198,
+              "leave_one_cutoff_delta_bounds": [
+                0.03317769870177662,
+                0.04078940626105755
+              ]
+            }
+          },
+          "improved_count": 7
+        },
+        "two_inputs__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 13,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.18238398894125885,
+              "candidate": 0.24445240054449624,
+              "candidate_minus_baseline": 0.06206841160323741,
+              "leave_one_cutoff_delta_bounds": [
+                0.056458454282373664,
+                0.07187043064181037
+              ]
+            },
+            "brier": {
+              "baseline": 0.2593193807224267,
+              "candidate": 0.2975949435642696,
+              "candidate_minus_baseline": 0.038275562841842865,
+              "leave_one_cutoff_delta_bounds": [
+                0.03390472447240299,
+                0.04160371372513119
+              ]
+            }
+          },
+          "improved_count": 7
+        },
+        "with_retail_competition__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 13,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.1967550839774197,
+              "candidate": 0.24445240054449624,
+              "candidate_minus_baseline": 0.047697316567076556,
+              "leave_one_cutoff_delta_bounds": [
+                0.04285206995531368,
+                0.055315789795063644
+              ]
+            },
+            "brier": {
+              "baseline": 0.26669434230983585,
+              "candidate": 0.2975949435642696,
+              "candidate_minus_baseline": 0.030900601254433748,
+              "leave_one_cutoff_delta_bounds": [
+                0.027045885962402035,
+                0.03348364412413751
+              ]
+            }
+          },
+          "improved_count": 6
+        },
+        "with_final_lockup__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 13,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.24408086944861782,
+              "candidate": 0.24445240054449624,
+              "candidate_minus_baseline": 0.0003715310958784233,
+              "leave_one_cutoff_delta_bounds": [
+                -0.0012901458297469776,
+                0.0020649878135153175
+              ]
+            },
+            "brier": {
+              "baseline": 0.2968590860268465,
+              "candidate": 0.2975949435642696,
+              "candidate_minus_baseline": 0.0007358575374230667,
+              "leave_one_cutoff_delta_bounds": [
+                0.0004922880018555084,
+                0.0011390985126310251
+              ]
+            }
+          },
+          "improved_count": 8
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "name": "도우인시스",
+          "listing_date": "2025-07-23",
+          "cutoff_kst": "2025-07-23T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.18474264705882354,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18724322246719746,
+              "loss_probability": 0.8700537994310938,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.22022682901099175,
+              "loss_probability": 0.8772928785139654,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.10848410675951703,
+              "loss_probability": 0.8567734031403655,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.1386894658203648,
+              "loss_probability": 0.8620482011487368,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "380550",
+          "name": "뉴로핏",
+          "listing_date": "2025-07-25",
+          "cutoff_kst": "2025-07-25T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.2902097902097902,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18375421819310772,
+              "loss_probability": 0.8210127874984615,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.21998512065868664,
+              "loss_probability": 0.8338654052972178,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.2146700901513936,
+              "loss_probability": 0.8370889701120895,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.23151261459841618,
+              "loss_probability": 0.8425241701097644,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "468530",
+          "name": "프로티나",
+          "listing_date": "2025-07-29",
+          "cutoff_kst": "2025-07-29T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.26105263157894737,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18800061149475591,
+              "loss_probability": 0.8277913745840673,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.218107994317331,
+              "loss_probability": 0.8387914531260874,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.25869421408815174,
+              "loss_probability": 0.8571721894837958,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.2669964834933127,
+              "loss_probability": 0.8602710479415484,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "309710",
+          "name": "아이티켐",
+          "listing_date": "2025-08-07",
+          "cutoff_kst": "2025-08-07T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.19974226804123713,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18945699444009634,
+              "loss_probability": 0.8380258176144861,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.22511558325131795,
+              "loss_probability": 0.8497007459195616,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.26745807595932813,
+              "loss_probability": 0.8690293350241964,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.2778213949043886,
+              "loss_probability": 0.8722097855844648,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "484590",
+          "name": "삼양컴텍",
+          "listing_date": "2025-08-18",
+          "cutoff_kst": "2025-08-18T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.03935040599625234,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.14140110183361054,
+              "loss_probability": 0.6949457159771034,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.17024198691670558,
+              "loss_probability": 0.7089230287849716,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.31969653127251046,
+              "loss_probability": 0.7795700003926602,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.3148442357190395,
+              "loss_probability": 0.7801550348395948,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "name": "에스엔시스",
+          "listing_date": "2025-08-19",
+          "cutoff_kst": "2025-08-19T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.11764705882352941,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18322523045608022,
+              "loss_probability": 0.8618372367845205,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.24172495859089202,
+              "loss_probability": 0.8755506577864423,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.2422510884648527,
+              "loss_probability": 0.8855023765947861,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.2676757028290751,
+              "loss_probability": 0.8902144432672157,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "318060",
+          "name": "그래피",
+          "listing_date": "2025-08-25",
+          "cutoff_kst": "2025-08-25T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.029310344827586206,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.10365705641932536,
+              "loss_probability": 0.6706534631726804,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.0935462433882987,
+              "loss_probability": 0.6616718624091563,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.21022639536109752,
+              "loss_probability": 0.5206360487609722,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.17672879210423806,
+              "loss_probability": 0.5283424592135127,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "488280",
+          "name": "에스투더블유",
+          "listing_date": "2025-09-19",
+          "cutoff_kst": "2025-09-19T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.07884615384615384,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.1847517504469692,
+              "loss_probability": 0.8190643139237141,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.21848126728653608,
+              "loss_probability": 0.831546584787443,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.30013039170725486,
+              "loss_probability": 0.8640468334680476,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.3048468078781665,
+              "loss_probability": 0.8664116856965831,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "486990",
+          "name": "노타",
+          "listing_date": "2025-11-03",
+          "cutoff_kst": "2025-11-03T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.37777777777777777,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.17327771228625394,
+              "loss_probability": 0.7741119231276645,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.21373012245336911,
+              "loss_probability": 0.7916887677722756,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.3308845333540869,
+              "loss_probability": 0.8407283957833669,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.33391631402161304,
+              "loss_probability": 0.8437871103430389,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "469610",
+          "name": "이노테크",
+          "listing_date": "2025-11-07",
+          "cutoff_kst": "2025-11-07T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.16898608349900596,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18418480884849114,
+              "loss_probability": 0.8246266734020863,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.22908118501667044,
+              "loss_probability": 0.8396797466818904,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.3132882671566215,
+              "loss_probability": 0.8732665515727093,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.3219920766476811,
+              "loss_probability": 0.8763614485589576,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "061090",
+          "name": "세나테크놀로지",
+          "listing_date": "2025-11-14",
+          "cutoff_kst": "2025-11-14T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.3458401305057096,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.20864836918729626,
+              "loss_probability": 0.9150474379882619,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.25224023279413665,
+              "loss_probability": 0.9215977669927984,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.2537670365438149,
+              "loss_probability": 0.9313389643962781,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.2728071037054293,
+              "loss_probability": 0.9329881366739453,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "494120",
+          "name": "큐리오시스",
+          "listing_date": "2025-11-13",
+          "cutoff_kst": "2025-11-13T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.0,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.19107725353844646,
+              "loss_probability": 0.8569144882161747,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.24219578552459944,
+              "loss_probability": 0.8705562382524259,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.30729162259810605,
+              "loss_probability": 0.8965674151239391,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.32081847338509634,
+              "loss_probability": 0.8995684898117922,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "name": "그린광학",
+          "listing_date": "2025-11-17",
+          "cutoff_kst": "2025-11-17T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.5768518518518518,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18127384612786618,
+              "loss_probability": 0.825038183776934,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.21057366730342272,
+              "loss_probability": 0.8350286828927178,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.31492141953398645,
+              "loss_probability": 0.8749522401394869,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.315245815296088,
+              "loss_probability": 0.875700477152933,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "388210",
+          "name": "씨엠티엑스",
+          "listing_date": "2025-11-20",
+          "cutoff_kst": "2025-11-20T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.13421052631578947,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.19907747755080626,
+              "loss_probability": 0.908452395084443,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.27537635438354924,
+              "loss_probability": 0.9204927656718719,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.2691233711567701,
+              "loss_probability": 0.9298477800030737,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.30272844076515654,
+              "loss_probability": 0.9335443326872076,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "name": "아로마티카",
+          "listing_date": "2025-11-27",
+          "cutoff_kst": "2025-11-27T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.2756363636363636,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.1742724801795659,
+              "loss_probability": 0.7666585227588744,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.2095236966886589,
+              "loss_probability": 0.7833873357423701,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.3347499832283602,
+              "loss_probability": 0.8357017006395517,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.3349172533035674,
+              "loss_probability": 0.8382570243344487,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "name": "에임드바이오",
+          "listing_date": "2025-12-04",
+          "cutoff_kst": "2025-12-04T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.0,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.15718558810867386,
+              "loss_probability": 0.7570409534631872,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.2058927144420301,
+              "loss_probability": 0.7762880888541348,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.32567872584778146,
+              "loss_probability": 0.8298400514094937,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.33145314612918614,
+              "loss_probability": 0.8332117132950576,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "464490",
+          "name": "쿼드메디슨",
+          "listing_date": "2025-12-12",
+          "cutoff_kst": "2025-12-12T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.2638830897703549,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18725857914336314,
+              "loss_probability": 0.8306454256434574,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.18664673400733,
+              "loss_probability": 0.8324405026940274,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.29505557469612026,
+              "loss_probability": 0.871712490718872,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.28311669918936133,
+              "loss_probability": 0.8695218443532818,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "name": "아크릴",
+          "listing_date": "2025-12-16",
+          "cutoff_kst": "2025-12-16T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.4596949891067538,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.17690709246513178,
+              "loss_probability": 0.8298275393735788,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.21643878402661987,
+              "loss_probability": 0.8415801817259562,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.30332016864200256,
+              "loss_probability": 0.8765156854715768,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.30966093493558533,
+              "loss_probability": 0.8782654178868339,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "name": "액스비스",
+          "listing_date": "2026-03-09",
+          "cutoff_kst": "2026-03-09T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.0,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18098443792471106,
+              "loss_probability": 0.8040757125355356,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.22262887746372673,
+              "loss_probability": 0.8200563233875272,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.3275600806163622,
+              "loss_probability": 0.8619265803695424,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.3324831390417052,
+              "loss_probability": 0.8647707021154227,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "458350",
+          "name": "에스팀",
+          "listing_date": "2026-03-06",
+          "cutoff_kst": "2026-03-06T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.10929853181076672,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.1820080347038547,
+              "loss_probability": 0.7856600562448526,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.20042501455054842,
+              "loss_probability": 0.7960960805984405,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.3265520183664731,
+              "loss_probability": 0.8458175462008444,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.3202891678115039,
+              "loss_probability": 0.846223737054537,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "name": "카나프테라퓨틱스",
+          "listing_date": "2026-03-16",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "training_ipos": 40,
+          "actual_return": -0.25697503671071953,
+          "predictions": {
+            "two_inputs": {
+              "return": -0.18279412014071314,
+              "loss_probability": 0.8290499819228553,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": -0.22722918055164992,
+              "loss_probability": 0.8359291645618201,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.2867936099909927,
+              "loss_probability": 0.8479913853779217,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.2973969247748201,
+              "loss_probability": 0.849861877718713,
+              "logistic_fallback": false
+            }
+          }
+        }
+      ]
+    },
+    "target_03": {
+      "comparisons": {
+        "two_inputs__to__with_retail_competition": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.0979584341487398,
+              "candidate": 1.1182375393978232,
+              "candidate_minus_baseline": 0.02027910524908332,
+              "leave_one_cutoff_delta_bounds": [
+                0.018932095480943958,
+                0.022268153907870358
+              ]
+            },
+            "brier": {
+              "baseline": 0.0960967720644831,
+              "candidate": 0.07974479412019055,
+              "candidate_minus_baseline": -0.016351977944292558,
+              "leave_one_cutoff_delta_bounds": [
+                -0.017074871966790646,
+                -0.014751804312606987
+              ]
+            }
+          },
+          "improved_count": 1
+        },
+        "two_inputs__to__with_final_lockup": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.0979584341487398,
+              "candidate": 0.9639808422275027,
+              "candidate_minus_baseline": -0.1339775919212373,
+              "leave_one_cutoff_delta_bounds": [
+                -0.14984362005175755,
+                -0.12624810351319504
+              ]
+            },
+            "brier": {
+              "baseline": 0.0960967720644831,
+              "candidate": 0.03791368347837243,
+              "candidate_minus_baseline": -0.058183088586110675,
+              "leave_one_cutoff_delta_bounds": [
+                -0.06397886116949501,
+                -0.04458937193148683
+              ]
+            }
+          },
+          "improved_count": 16
+        },
+        "two_inputs__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.0979584341487398,
+              "candidate": 0.9839139466524515,
+              "candidate_minus_baseline": -0.11404448749628851,
+              "leave_one_cutoff_delta_bounds": [
+                -0.13093883365582265,
+                -0.1049917209761877
+              ]
+            },
+            "brier": {
+              "baseline": 0.0960967720644831,
+              "candidate": 0.035365975850504425,
+              "candidate_minus_baseline": -0.06073079621397868,
+              "leave_one_cutoff_delta_bounds": [
+                -0.06596635890242852,
+                -0.047469973862897176
+              ]
+            }
+          },
+          "improved_count": 17
+        },
+        "with_retail_competition__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 1.1182375393978232,
+              "candidate": 0.9839139466524515,
+              "candidate_minus_baseline": -0.13432359274537184,
+              "leave_one_cutoff_delta_bounds": [
+                -0.15221250217932056,
+                -0.12550344527232613
+              ]
+            },
+            "brier": {
+              "baseline": 0.07974479412019055,
+              "candidate": 0.035365975850504425,
+              "candidate_minus_baseline": -0.04437881826968612,
+              "leave_one_cutoff_delta_bounds": [
+                -0.04969746969742278,
+                -0.03132388401376026
+              ]
+            }
+          },
+          "improved_count": 17
+        },
+        "with_final_lockup__to__four_inputs": {
+          "validation_ipos": 21,
+          "paired_scores": 21,
+          "max_training_ipos": 40,
+          "scored_losses": 1,
+          "logistic_fallbacks": 0,
+          "metrics": {
+            "mae": {
+              "baseline": 0.9639808422275027,
+              "candidate": 0.9839139466524515,
+              "candidate_minus_baseline": 0.019933104424948764,
+              "leave_one_cutoff_delta_bounds": [
+                0.016098608908120593,
+                0.02259102074384029
+              ]
+            },
+            "brier": {
+              "baseline": 0.03791368347837243,
+              "candidate": 0.035365975850504425,
+              "candidate_minus_baseline": -0.0025477076278679995,
+              "leave_one_cutoff_delta_bounds": [
+                -0.0028806019314103464,
+                -0.0019874977329335146
+              ]
+            }
+          },
+          "improved_count": 6
+        }
+      },
+      "rows": [
+        {
+          "stock_code": "484120",
+          "name": "도우인시스",
+          "listing_date": "2025-07-23",
+          "cutoff_kst": "2025-07-23T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.3859375,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.33155164266984904,
+              "loss_probability": 0.33793943738575,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3116501546133863,
+              "loss_probability": 0.31014401591932816,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.23034019933823763,
+              "loss_probability": 0.4146509693973635,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.168848282734068,
+              "loss_probability": 0.3977229197514466,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "380550",
+          "name": "뉴로핏",
+          "listing_date": "2025-07-25",
+          "cutoff_kst": "2025-07-25T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.45,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.4071039203641728,
+              "loss_probability": 0.2582536302505973,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3840726347634333,
+              "loss_probability": 0.23188130317598823,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.45431608369034904,
+              "loss_probability": 0.21400011521401024,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.4081641598904147,
+              "loss_probability": 0.2036669638984829,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "468530",
+          "name": "프로티나",
+          "listing_date": "2025-07-29",
+          "cutoff_kst": "2025-07-29T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.25357142857142856,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.42977697550184085,
+              "loss_probability": 0.2541213855677336,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.4102751075751834,
+              "loss_probability": 0.23114673974138217,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.5455375775162106,
+              "loss_probability": 0.17213280374047307,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.5198602279576265,
+              "loss_probability": 0.16614023684609525,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "309710",
+          "name": "아이티켐",
+          "listing_date": "2025-08-07",
+          "cutoff_kst": "2025-08-07T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.9285714285714286,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.42115535112889996,
+              "loss_probability": 0.26570509355827315,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.39810343184500363,
+              "loss_probability": 0.23847260259978978,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.5495335970363662,
+              "loss_probability": 0.1732088966105717,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.5170380238620633,
+              "loss_probability": 0.16637908524334447,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "484590",
+          "name": "삼양컴텍",
+          "listing_date": "2025-08-18",
+          "cutoff_kst": "2025-08-18T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.161038961038961,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.26606113905971174,
+              "loss_probability": 0.2433687637228261,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.25043441475173095,
+              "loss_probability": 0.22778157959501785,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.5447431541036678,
+              "loss_probability": 0.10060359842723118,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.5611609569580167,
+              "loss_probability": 0.10003600612542468,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "name": "에스엔시스",
+          "listing_date": "2025-08-19",
+          "cutoff_kst": "2025-08-19T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.5,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.3185929668507287,
+              "loss_probability": 0.3355373940177144,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.28345001585235896,
+              "loss_probability": 0.2896037209239513,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.40590168983816716,
+              "loss_probability": 0.2465153087254004,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.3363100067266217,
+              "loss_probability": 0.2317270991958311,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "318060",
+          "name": "그래피",
+          "listing_date": "2025-08-25",
+          "cutoff_kst": "2025-08-25T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": -0.24933333333333332,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.05017869846451619,
+              "loss_probability": 0.34695089499448456,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.05446925403299959,
+              "loss_probability": 0.36281604406490336,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": -0.18751708964102506,
+              "loss_probability": 0.6894912048428951,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": -0.22074231159390684,
+              "loss_probability": 0.6829418187258119,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "488280",
+          "name": "에스투더블유",
+          "listing_date": "2025-09-19",
+          "cutoff_kst": "2025-09-19T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.8143939393939394,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.4192715503130386,
+              "loss_probability": 0.2518730615494517,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3976399503451606,
+              "loss_probability": 0.2272317498447635,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.6170003550656837,
+              "loss_probability": 0.13488764122802568,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.6008176549008397,
+              "loss_probability": 0.13069816971754541,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "486990",
+          "name": "노타",
+          "listing_date": "2025-11-03",
+          "cutoff_kst": "2025-11-03T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 2.4065934065934065,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.40220958721391603,
+              "loss_probability": 0.22958024397824137,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.37687095822083805,
+              "loss_probability": 0.20384619000422452,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.6800657161084989,
+              "loss_probability": 0.09773079901724813,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.668754654156678,
+              "loss_probability": 0.09438438707612519,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "469610",
+          "name": "이노테크",
+          "listing_date": "2025-11-07",
+          "cutoff_kst": "2025-11-07T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.4037099960453642,
+              "loss_probability": 0.26238124454690837,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.37512348897484266,
+              "loss_probability": 0.2302926903279366,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.6263920086625159,
+              "loss_probability": 0.13056231272554888,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.5958235123096611,
+              "loss_probability": 0.1249864002389869,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "061090",
+          "name": "세나테크놀로지",
+          "listing_date": "2025-11-14",
+          "cutoff_kst": "2025-11-14T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.4119718309859155,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.3781188966273085,
+              "loss_probability": 0.37623825799791255,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3500261342796334,
+              "loss_probability": 0.33513016698962167,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.44903150786300694,
+              "loss_probability": 0.2842509534735348,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.39437887108443503,
+              "loss_probability": 0.2728857272399782,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "494120",
+          "name": "큐리오시스",
+          "listing_date": "2025-11-13",
+          "cutoff_kst": "2025-11-13T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.3934747095621724,
+              "loss_probability": 0.2945007358100536,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3607996152814612,
+              "loss_probability": 0.25506177086731774,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.5909997521788171,
+              "loss_probability": 0.15717467711750496,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.5450060956069609,
+              "loss_probability": 0.14934564886624493,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "name": "그린광학",
+          "listing_date": "2025-11-17",
+          "cutoff_kst": "2025-11-17T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.428125,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.37878150138397637,
+              "loss_probability": 0.273333023821597,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3606376809136984,
+              "loss_probability": 0.25105851004607815,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.6056440702853043,
+              "loss_probability": 0.13408853268917348,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.6045132472922001,
+              "loss_probability": 0.13191990968665745,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "388210",
+          "name": "씨엠티엑스",
+          "listing_date": "2025-11-20",
+          "cutoff_kst": "2025-11-20T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.175206611570248,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.3213606817645872,
+              "loss_probability": 0.3953209903953397,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.27414138115271675,
+              "loss_probability": 0.3285167193144792,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.4288723715698002,
+              "loss_probability": 0.2728766373072719,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.3322493568082881,
+              "loss_probability": 0.25242654276041765,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "name": "아로마티카",
+          "listing_date": "2025-11-27",
+          "cutoff_kst": "2025-11-27T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 1.49,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.4224571217259685,
+              "loss_probability": 0.21787619399845234,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.40007672855635523,
+              "loss_probability": 0.19561489516463876,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.7110244818080504,
+              "loss_probability": 0.09037310342438024,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.7103845647841966,
+              "loss_probability": 0.08784254436296657,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "name": "에임드바이오",
+          "listing_date": "2025-12-04",
+          "cutoff_kst": "2025-12-04T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.30121633097268213,
+              "loss_probability": 0.2614019838820388,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.2733632658166146,
+              "loss_probability": 0.23104486852885422,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.57449762354624,
+              "loss_probability": 0.11063605232809767,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.5544835528105863,
+              "loss_probability": 0.10664821449931068,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "464490",
+          "name": "쿼드메디슨",
+          "listing_date": "2025-12-12",
+          "cutoff_kst": "2025-12-12T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 0.17533333333333334,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.4176742165956344,
+              "loss_probability": 0.26123915076305093,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.41806205635642607,
+              "loss_probability": 0.257588424423671,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.6010171872848025,
+              "loss_probability": 0.14559986108696296,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.6415166522900286,
+              "loss_probability": 0.1483736671409887,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "name": "아크릴",
+          "listing_date": "2025-12-16",
+          "cutoff_kst": "2025-12-16T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 2.4358974358974357,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.3344909236274037,
+              "loss_probability": 0.2973709508252093,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3108280261793461,
+              "loss_probability": 0.2680014889406787,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.5389010075501695,
+              "loss_probability": 0.15533103612464655,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.5181129541355689,
+              "loss_probability": 0.15092801998323646,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "name": "액스비스",
+          "listing_date": "2026-03-09",
+          "cutoff_kst": "2026-03-09T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.41539418491078606,
+              "loss_probability": 0.2430088715203549,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3887989905916641,
+              "loss_probability": 0.21465574643659843,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.6752300857749665,
+              "loss_probability": 0.10898592057030007,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.6570188269551189,
+              "loss_probability": 0.10494519808392824,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "458350",
+          "name": "에스팀",
+          "listing_date": "2026-03-06",
+          "cutoff_kst": "2026-03-06T00:00:00+09:00",
+          "training_ipos": 39,
+          "actual_return": 3.0,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.45676898845672137,
+              "loss_probability": 0.21621587626528457,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.4447604484501657,
+              "loss_probability": 0.20227757341805153,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.7201545922851587,
+              "loss_probability": 0.09681409333593652,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.7440040214362849,
+              "loss_probability": 0.09611006017912048,
+              "logistic_fallback": false
+            }
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "name": "카나프테라퓨틱스",
+          "listing_date": "2026-03-16",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "training_ipos": 40,
+          "actual_return": 1.53,
+          "predictions": {
+            "two_inputs": {
+              "return": 0.40694796624107166,
+              "loss_probability": 0.28482432638040023,
+              "logistic_fallback": false
+            },
+            "with_retail_competition": {
+              "return": 0.3972054555018166,
+              "loss_probability": 0.2475173670539633,
+              "logistic_fallback": false
+            },
+            "with_final_lockup": {
+              "return": 0.6887460388628277,
+              "loss_probability": 0.14763568816276262,
+              "logistic_fallback": false
+            },
+            "four_inputs": {
+              "return": 0.652314126564572,
+              "loss_probability": 0.14095043786311767,
+              "logistic_fallback": false
+            }
+          }
+        }
+      ]
+    }
+  }
+}

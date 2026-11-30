@@ -1,1 +1,10 @@
 tests/fixtures/* -text
+
+# Keep the bytes used by the IPO prediction replay checks.
+/docs/ipo-step-0[4-7]-*.json -text
+/docs/ipo-step-0[4-7]-*.csv -text
+/docs/ipo-forward-records.json -text
+/scripts/*ipo*.py text eol=lf
+/scripts/*model_a*.py text eol=lf
+/scripts/*model_b*.py text eol=lf
+/ipo/config.py text eol=crlf

@@ -1,0 +1,119 @@
+{
+  "schema": "ipo_exit_shadow_v1",
+  "stock_code": "0175C0",
+  "name": "유캐스트",
+  "issued_at_kst": "2026-11-28T22:40:46.253227+09:00",
+  "cutoff_kst": "2026-11-30T00:00:00+09:00",
+  "original_prediction_target": "target_01",
+  "original_input_ranges": {
+    "offer_price_krw": {
+      "value": 19000.0,
+      "training_min": 4500.0,
+      "training_max": 34000.0,
+      "status": "within"
+    },
+    "institutional_competition": {
+      "value": 173.42,
+      "training_min": 288.0,
+      "training_max": 1869.47,
+      "status": "below"
+    },
+    "retail_competition": {
+      "value": 0.89,
+      "training_min": 1.0,
+      "training_max": 2711.06,
+      "status": "below"
+    },
+    "final_lockup_pct": {
+      "value": 39.24,
+      "training_min": 0.63,
+      "training_max": 96.19,
+      "status": "within"
+    }
+  },
+  "target": "target_02",
+  "expected_open_to_close_return": -0.11384369813025709,
+  "shadow_training_stock_codes": [
+    "440320",
+    "274400",
+    "378340",
+    "321370",
+    "432430",
+    "406820",
+    "172670",
+    "388870",
+    "429270",
+    "440110",
+    "448710",
+    "424960",
+    "430690",
+    "443250",
+    "416180",
+    "396470",
+    "445090",
+    "453860",
+    "360350",
+    "418620",
+    "437730",
+    "461030",
+    "450330",
+    "460940",
+    "336680",
+    "475580",
+    "473980",
+    "459100",
+    "096250",
+    "452450",
+    "212710",
+    "240550",
+    "475830",
+    "489500",
+    "393970",
+    "098070",
+    "481070",
+    "081180",
+    "136150",
+    "0011A0",
+    "0082N0"
+  ],
+  "shadow_input_ranges": {
+    "offer_price_krw": {
+      "value": 19000.0,
+      "training_min": 4500.0,
+      "training_max": 34000.0,
+      "status": "within"
+    },
+    "institutional_competition": {
+      "value": 173.42,
+      "training_min": 16.93,
+      "training_max": 1869.47,
+      "status": "within"
+    },
+    "retail_competition": {
+      "value": 0.89,
+      "training_min": 1.0,
+      "training_max": 2711.06,
+      "status": "below"
+    },
+    "final_lockup_pct": {
+      "value": 39.24,
+      "training_min": 0.63,
+      "training_max": 96.19,
+      "status": "within"
+    }
+  },
+  "sell_cost_assumption": "equal_for_both_exit_times",
+  "decisions": {
+    "unguarded": "open",
+    "range_guarded": "open",
+    "close_signal_suppressed": false,
+    "outside_training_range": [
+      "retail_competition"
+    ]
+  },
+  "prediction_sha256": "8bda557b95216cfedcfc3d08bc0d909bc7dd3da8d3e1de2c48aaff052ccafc9f",
+  "registry_sha256": "d6b39d448ccbb87055f1a42dc50c3daed544c5d3324d63bc801c0fd087969285",
+  "evidence_sha256": "74add252a945d0963c5e254c28baf0076595a95fd63af242b79bc25416565cbc",
+  "additional_price_evidence_sha256": "eebc90924c295d93d030a1d912d8a42a23beae0a7b7e077bcdf3293295e538bf",
+  "recorder_sha256": "b77d1d454c58e49b7afdf9f1cb81c57e5f66a3a26d439bfa0251ab13511786e0"
+}

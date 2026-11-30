@@ -1,0 +1,101 @@
+{
+  "schema": "ipo_forward_records_v1",
+  "counts": {
+    "awaiting_result": 2,
+    "scored": 0
+  },
+  "records": [
+    {
+      "model": "exit_shadow",
+      "stock_code": "0175C0",
+      "name": "유캐스트",
+      "scheduled_listing_date": "2026-11-30",
+      "issued_at_kst": "2026-11-28T22:40:46.253227+09:00",
+      "cutoff_kst": "2026-11-30T00:00:00+09:00",
+      "status": "awaiting_result",
+      "forecasts": [
+        {
+          "target": "target_02",
+          "scenario": "documented_publication",
+          "variant": "unguarded",
+          "predicted_return": -0.11384369813025709,
+          "loss_probability": null,
+          "training_ipos": 41,
+          "decision": "open"
+        },
+        {
+          "target": "target_02",
+          "scenario": "documented_publication",
+          "variant": "range_guarded",
+          "predicted_return": -0.11384369813025709,
+          "loss_probability": null,
+          "training_ipos": 41,
+          "decision": "open"
+        }
+      ],
+      "outcome": null,
+      "evaluation": null,
+      "sources": {
+        "forecast": {
+          "file": "ipo-step-07-exit-shadow-0175C0.json",
+          "sha256": "9fa9ab205decc77986ace096fe98b7f8b98134ba330a1235a8395b5d4e4a8a12"
+        },
+        "registry": {
+          "file": "ipo-step-05-model-b-forward-intake.json",
+          "sha256": "d6b39d448ccbb87055f1a42dc50c3daed544c5d3324d63bc801c0fd087969285"
+        },
+        "evidence": {
+          "file": "ipo-step-05-model-b-forward-0175C0-evidence.json",
+          "sha256": "74add252a945d0963c5e254c28baf0076595a95fd63af242b79bc25416565cbc"
+        },
+        "original_prediction": {
+          "file": "ipo-step-05-model-b-forward-0175C0-prediction.json",
+          "sha256": "8bda557b95216cfedcfc3d08bc0d909bc7dd3da8d3e1de2c48aaff052ccafc9f"
+        }
+      }
+    },
+    {
+      "model": "model_b",
+      "stock_code": "0175C0",
+      "name": "유캐스트",
+      "scheduled_listing_date": "2026-11-30",
+      "issued_at_kst": "2026-11-28T19:54:14.391037+09:00",
+      "cutoff_kst": "2026-11-30T00:00:00+09:00",
+      "status": "awaiting_result",
+      "forecasts": [
+        {
+          "target": "target_01",
+          "scenario": "documented_publication",
+          "variant": "four_inputs",
+          "predicted_return": 0.5731899338091806,
+          "loss_probability": 0.5111698110041887,
+          "training_ipos": 30
+        },
+        {
+          "target": "target_01",
+          "scenario": "documented_publication",
+          "variant": "two_inputs",
+          "predicted_return": -0.11217989625929928,
+          "loss_probability": 0.6486495466394508,
+          "training_ipos": 30
+        }
+      ],
+      "outcome": null,
+      "evaluation": null,
+      "sources": {
+        "forecast": {
+          "file": "ipo-step-05-model-b-forward-0175C0-prediction.json",
+          "sha256": "8bda557b95216cfedcfc3d08bc0d909bc7dd3da8d3e1de2c48aaff052ccafc9f"
+        },
+        "registry": {
+          "file": "ipo-step-05-model-b-forward-intake.json",
+          "sha256": "d6b39d448ccbb87055f1a42dc50c3daed544c5d3324d63bc801c0fd087969285"
+        },
+        "evidence": {
+          "file": "ipo-step-05-model-b-forward-0175C0-evidence.json",
+          "sha256": "74add252a945d0963c5e254c28baf0076595a95fd63af242b79bc25416565cbc"
+        }
+      }
+    }
+  ]
+}

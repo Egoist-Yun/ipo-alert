@@ -1,0 +1,2649 @@
+[
+  {
+    "kind_process_id": "20220208000751",
+    "name": "알멕",
+    "listing_date": "2023-06-30",
+    "subscription_start": "2023-06-20",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230616000534",
+        "issuer": "알멕",
+        "dart_corp_code": "00229030",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-16",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220729000183",
+    "name": "오픈놀",
+    "listing_date": "2023-06-30",
+    "subscription_start": "2023-06-21",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230620000044",
+        "issuer": "오픈놀",
+        "dart_corp_code": "01585155",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-20",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220728000312",
+    "name": "이노시뮬레이션",
+    "listing_date": "2023-07-06",
+    "subscription_start": "2023-06-27",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230626000073",
+        "issuer": "이노시뮬레이션",
+        "dart_corp_code": "00965318",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-26",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220727000186",
+    "name": "필에너지",
+    "listing_date": "2023-07-14",
+    "subscription_start": "2023-07-05",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230704000142",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-04",
+        "status": "RemoteDisconnected"
+      },
+      {
+        "receipt_no": "20230704000141",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-04",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220517000377",
+    "name": "센서뷰",
+    "listing_date": "2023-07-19",
+    "subscription_start": "2023-07-10",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230706000211",
+        "issuer": "센서뷰",
+        "dart_corp_code": "01593668",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221123000115",
+    "name": "와이랩",
+    "listing_date": "2023-07-20",
+    "subscription_start": "2023-07-10",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230706000314",
+        "issuer": "와이랩",
+        "dart_corp_code": "01406265",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221129000094",
+    "name": "뷰티스킨",
+    "listing_date": "2023-07-24",
+    "subscription_start": "2023-07-13",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230712000259",
+        "issuer": "뷰티스킨",
+        "dart_corp_code": "01147487",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-12",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221128000194",
+    "name": "버넥트",
+    "listing_date": "2023-07-26",
+    "subscription_start": "2023-07-17",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230713000157",
+        "issuer": "버넥트",
+        "dart_corp_code": "01605529",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-13",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20210525000414",
+    "name": "파로스아이바이오",
+    "listing_date": "2023-07-27",
+    "subscription_start": "2023-07-17",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230713000053",
+        "issuer": "파로스아이바이오",
+        "dart_corp_code": "01495180",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-13",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220729000179",
+    "name": "에이엘티",
+    "listing_date": "2023-07-27",
+    "subscription_start": "2023-07-17",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230714000210",
+        "issuer": "에이엘티",
+        "dart_corp_code": "00493325",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-14",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220504000069",
+    "name": "시지트로닉스",
+    "listing_date": "2023-08-03",
+    "subscription_start": "2023-07-24",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230721000279",
+        "issuer": "시지트로닉스",
+        "dart_corp_code": "01284751",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-21",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000098",
+    "name": "엠아이큐브솔루션",
+    "listing_date": "2023-08-04",
+    "subscription_start": "2023-07-26",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230725000127",
+        "issuer": "엠아이큐브솔루션",
+        "dart_corp_code": "01497142",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-25",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000082",
+    "name": "파두",
+    "listing_date": "2023-08-07",
+    "subscription_start": "2023-07-27",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230726000458",
+        "issuer": "파두",
+        "dart_corp_code": "01292291",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-26",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "440110",
+      "open_krw": 26300,
+      "close_krw": 27600,
+      "observed_at": "2026-11-27T03:28:11.918482+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20221122000021",
+    "name": "큐리옥스바이오시스템즈",
+    "listing_date": "2023-08-10",
+    "subscription_start": "2023-08-01",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230731000302",
+        "issuer": "큐리옥스바이오시스템즈",
+        "dart_corp_code": "01498974",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-31",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000089",
+    "name": "코츠테크놀로지",
+    "listing_date": "2023-08-10",
+    "subscription_start": "2023-08-01",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230731000178",
+        "issuer": "코츠테크놀로지",
+        "dart_corp_code": "00959210",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-31",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221128000195",
+    "name": "스마트레이더시스템",
+    "listing_date": "2023-08-22",
+    "subscription_start": "2023-08-10",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230809000641",
+        "issuer": "스마트레이더시스템",
+        "dart_corp_code": "01555215",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-08-09",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220328000189",
+    "name": "시큐레터",
+    "listing_date": "2023-08-24",
+    "subscription_start": "2023-08-14",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230811001329",
+        "issuer": "시큐레터",
+        "dart_corp_code": "01579570",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-08-11",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230106000080",
+    "name": "인스웨이브시스템즈",
+    "listing_date": "2023-09-25",
+    "subscription_start": "2023-09-14",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000126",
+    "name": "밀리의서재",
+    "listing_date": "2023-09-27",
+    "subscription_start": "2023-09-18",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230112000142",
+    "name": "한싹",
+    "listing_date": "2023-10-04",
+    "subscription_start": "2023-09-19",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230918000117",
+        "issuer": "한싹",
+        "dart_corp_code": "01602638",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-18",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230119000267",
+    "name": "레뷰코퍼레이션",
+    "listing_date": "2023-10-06",
+    "subscription_start": "2023-09-19",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230918000162",
+        "issuer": "레뷰코퍼레이션",
+        "dart_corp_code": "01468061",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-18",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230203000108",
+    "name": "아이엠티",
+    "listing_date": "2023-10-10",
+    "subscription_start": "2023-09-18",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230914000342",
+        "issuer": "아이엠티",
+        "dart_corp_code": "01546101",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-14",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000090",
+    "name": "신성에스티",
+    "listing_date": "2023-10-19",
+    "subscription_start": "2023-10-10",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231006000228",
+        "issuer": "신성에스티",
+        "dart_corp_code": "00761183",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-06",
+        "status": "RemoteDisconnected"
+      },
+      {
+        "receipt_no": "20231006000189",
+        "issuer": "신성에스티",
+        "dart_corp_code": "00761183",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000125",
+    "name": "워트",
+    "listing_date": "2023-10-26",
+    "subscription_start": "2023-10-16",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231013000580",
+        "issuer": "워트",
+        "dart_corp_code": "00866451",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-13",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230125000089",
+    "name": "퀄리타스반도체",
+    "listing_date": "2023-10-27",
+    "subscription_start": "2023-10-18",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231017000136",
+        "issuer": "퀄리타스반도체",
+        "dart_corp_code": "01584183",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-17",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000235",
+    "name": "유진테크놀로지",
+    "listing_date": "2023-11-02",
+    "subscription_start": "2023-10-23",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231019000208",
+        "issuer": "유진테크놀로지",
+        "dart_corp_code": "01085026",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-19",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230110000143",
+    "name": "쏘닉스",
+    "listing_date": "2023-11-07",
+    "subscription_start": "2023-10-26",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231025000085",
+        "issuer": "쏘닉스",
+        "dart_corp_code": "00561723",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-25",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000229",
+    "name": "메가터치",
+    "listing_date": "2023-11-09",
+    "subscription_start": "2023-10-31",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231030000175",
+        "issuer": "메가터치",
+        "dart_corp_code": "00923516",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-30",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000205",
+    "name": "컨텍",
+    "listing_date": "2023-11-09",
+    "subscription_start": "2023-10-31",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231030000344",
+        "issuer": "컨텍",
+        "dart_corp_code": "01685251",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-30",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230119000280",
+    "name": "에이직랜드",
+    "listing_date": "2023-11-13",
+    "subscription_start": "2023-11-02",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231031000244",
+        "issuer": "에이직랜드",
+        "dart_corp_code": "01540453",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-31",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000240",
+    "name": "에스와이스틸텍",
+    "listing_date": "2023-11-13",
+    "subscription_start": "2023-11-01",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231031000076",
+        "issuer": "에스와이스틸텍",
+        "dart_corp_code": "01135084",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-31",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230518000145",
+    "name": "캡스톤파트너스",
+    "listing_date": "2023-11-15",
+    "subscription_start": "2023-11-06",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231103000318",
+        "issuer": "캡스톤파트너스",
+        "dart_corp_code": "01497124",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-03",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220331000037",
+    "name": "스톰테크",
+    "listing_date": "2023-11-20",
+    "subscription_start": "2023-11-09",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231108000512",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-08",
+        "status": "RemoteDisconnected"
+      },
+      {
+        "receipt_no": "20231108000232",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-08",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230106000076",
+    "name": "에코아이",
+    "listing_date": "2023-11-21",
+    "subscription_start": "2023-11-10",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231109000215",
+        "issuer": "에코아이",
+        "dart_corp_code": "01218299",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-09",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000079",
+    "name": "그린리소스",
+    "listing_date": "2023-11-24",
+    "subscription_start": "2023-11-13",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231110000300",
+        "issuer": "그린리소스",
+        "dart_corp_code": "01370863",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-10",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000086",
+    "name": "한선엔지니어링",
+    "listing_date": "2023-11-24",
+    "subscription_start": "2023-11-13",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231110000103",
+        "issuer": "한선엔지니어링",
+        "dart_corp_code": "00958451",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-10",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000212",
+    "name": "에이에스텍",
+    "listing_date": "2023-11-28",
+    "subscription_start": "2023-11-16",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231115000157",
+        "issuer": "에이에스텍",
+        "dart_corp_code": "01538528",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-15",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000003",
+    "name": "에이텀",
+    "listing_date": "2023-12-01",
+    "subscription_start": "2023-11-21",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231117000115",
+        "issuer": "에이텀",
+        "dart_corp_code": "01444380",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-17",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000242",
+    "name": "와이바이오로직스",
+    "listing_date": "2023-12-05",
+    "subscription_start": "2023-11-23",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231121000049",
+        "issuer": "와이바이오로직스",
+        "dart_corp_code": "01226234",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-21",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230313000292",
+    "name": "케이엔에스",
+    "listing_date": "2023-12-06",
+    "subscription_start": "2023-11-27",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231124000347",
+        "issuer": "케이엔에스",
+        "dart_corp_code": "01402995",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-24",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230330000246",
+    "name": "LS머트리얼즈",
+    "listing_date": "2023-12-12",
+    "subscription_start": "2023-12-01",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231130001608",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000265",
+    "name": "블루엠텍",
+    "listing_date": "2023-12-13",
+    "subscription_start": "2023-12-04",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231130001738",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30",
+        "status": "RemoteDisconnected"
+      },
+      {
+        "receipt_no": "20231130001727",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30",
+        "status": "RemoteDisconnected"
+      },
+      {
+        "receipt_no": "20231130001637",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230524000153",
+    "name": "우진엔텍",
+    "listing_date": "2024-01-24",
+    "subscription_start": "2024-01-16",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240115000087",
+        "issuer": "우진엔텍",
+        "dart_corp_code": "01030503",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-15",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000170",
+    "name": "현대힘스",
+    "listing_date": "2024-01-26",
+    "subscription_start": "2024-01-17",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240116000199",
+        "issuer": "현대힘스",
+        "dart_corp_code": "00667373",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-16",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000245",
+    "name": "포스뱅크",
+    "listing_date": "2024-01-29",
+    "subscription_start": "2024-01-17",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240115000358",
+        "issuer": "포스뱅크",
+        "dart_corp_code": "00862312",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-15",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230519000102",
+    "name": "스튜디오삼익",
+    "listing_date": "2024-02-06",
+    "subscription_start": "2024-01-25",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240124000150",
+        "issuer": "스튜디오삼익",
+        "dart_corp_code": "01540815",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-24",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000280",
+    "name": "케이웨더",
+    "listing_date": "2024-02-22",
+    "subscription_start": "2024-02-13",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240208000055",
+        "issuer": "케이웨더",
+        "dart_corp_code": "00426828",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-08",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000162",
+    "name": "이에이트",
+    "listing_date": "2024-02-23",
+    "subscription_start": "2024-02-13",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000232",
+    "name": "코셈",
+    "listing_date": "2024-02-23",
+    "subscription_start": "2024-02-13",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240206000485",
+        "issuer": "코셈",
+        "dart_corp_code": "01493793",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221129000091",
+    "name": "케이엔알시스템",
+    "listing_date": "2024-03-07",
+    "subscription_start": "2024-02-26",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240223002182",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-23",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000250",
+    "name": "오상헬스케어",
+    "listing_date": "2024-03-13",
+    "subscription_start": "2024-03-04",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240229001814",
+        "issuer": "오상헬스케어",
+        "dart_corp_code": "00260657",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-29",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230125000088",
+    "name": "삼현",
+    "listing_date": "2024-03-21",
+    "subscription_start": "2024-03-12",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240311000468",
+        "issuer": "삼현",
+        "dart_corp_code": "00262266",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-11",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230727000250",
+    "name": "엔젤로보틱스",
+    "listing_date": "2024-03-26",
+    "subscription_start": "2024-03-14",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240313000679",
+        "issuer": "엔젤로보틱스",
+        "dart_corp_code": "01592049",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-13",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230531000158",
+    "name": "아이엠비디엑스",
+    "listing_date": "2024-04-03",
+    "subscription_start": "2024-03-25",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240322000928",
+        "issuer": "아이엠비디엑스",
+        "dart_corp_code": "01497373",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-22",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221128000211",
+    "name": "디앤디파마텍",
+    "listing_date": "2024-05-02",
+    "subscription_start": "2024-04-22",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240419000507",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-19",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230119000262",
+    "name": "민테크",
+    "listing_date": "2024-05-03",
+    "subscription_start": "2024-04-23",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240422000037",
+        "issuer": "민테크",
+        "dart_corp_code": "01689035",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-22",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000107",
+    "name": "코칩",
+    "listing_date": "2024-05-07",
+    "subscription_start": "2024-04-24",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240423000279",
+        "issuer": "코칩",
+        "dart_corp_code": "00446901",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-23",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231017000076",
+    "name": "아이씨티케이",
+    "listing_date": "2024-05-17",
+    "subscription_start": "2024-05-07",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240503000443",
+        "issuer": "아이씨티케이",
+        "dart_corp_code": "01373709",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-03",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000124",
+    "name": "노브랜드",
+    "listing_date": "2024-05-23",
+    "subscription_start": "2024-05-13",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240510000090",
+        "issuer": "노브랜드",
+        "dart_corp_code": "00305941",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-10",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230329000271",
+    "name": "그리드위즈",
+    "listing_date": "2024-06-14",
+    "subscription_start": "2024-06-03",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240531001586",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-31",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230728000169",
+    "name": "라메디텍",
+    "listing_date": "2024-06-17",
+    "subscription_start": "2024-06-05",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240603000259",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-03",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000096",
+    "name": "씨어스테크놀로지",
+    "listing_date": "2024-06-19",
+    "subscription_start": "2024-06-10",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230718000147",
+    "name": "에스오에스랩",
+    "listing_date": "2024-06-25",
+    "subscription_start": "2024-06-14",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240612000332",
+        "issuer": "에스오에스랩",
+        "dart_corp_code": "01686427",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-12",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230717000122",
+    "name": "하이젠알앤엠",
+    "listing_date": "2024-06-27",
+    "subscription_start": "2024-06-18",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240617000110",
+        "issuer": "하이젠알앤엠",
+        "dart_corp_code": "00650771",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-17",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230727000178",
+    "name": "이노스페이스",
+    "listing_date": "2024-07-02",
+    "subscription_start": "2024-06-20",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240619000220",
+        "issuer": "이노스페이스",
+        "dart_corp_code": "01700587",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-19",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000221",
+    "name": "하스",
+    "listing_date": "2024-07-03",
+    "subscription_start": "2024-06-24",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240621000067",
+        "issuer": "하스",
+        "dart_corp_code": "01663569",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-21",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000196",
+    "name": "엑셀세라퓨틱스",
+    "listing_date": "2024-07-15",
+    "subscription_start": "2024-07-03",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240702000251",
+        "issuer": "엑셀세라퓨틱스",
+        "dart_corp_code": "01492217",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-02",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000171",
+    "name": "피앤에스미캐닉스",
+    "listing_date": "2024-07-31",
+    "subscription_start": "2024-07-22",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230526000123",
+    "name": "아이빔테크놀로지",
+    "listing_date": "2024-08-06",
+    "subscription_start": "2024-07-25",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240723000178",
+        "issuer": "아이빔테크놀로지",
+        "dart_corp_code": "01678312",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-23",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231130000150",
+    "name": "뱅크웨어글로벌",
+    "listing_date": "2024-08-12",
+    "subscription_start": "2024-08-01",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240731000209",
+        "issuer": "뱅크웨어글로벌",
+        "dart_corp_code": "01138595",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-31",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000169",
+    "name": "유라클",
+    "listing_date": "2024-08-16",
+    "subscription_start": "2024-08-06",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240805000135",
+        "issuer": "유라클",
+        "dart_corp_code": "00407294",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-05",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231106001281",
+    "name": "케이쓰리아이",
+    "listing_date": "2024-08-20",
+    "subscription_start": "2024-08-08",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240807000173",
+        "issuer": "케이쓰리아이",
+        "dart_corp_code": "01689266",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-07",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230725000062",
+    "name": "티디에스팜",
+    "listing_date": "2024-08-21",
+    "subscription_start": "2024-08-09",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240808000209",
+        "issuer": "티디에스팜",
+        "dart_corp_code": "01232192",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-08",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230531000148",
+    "name": "이엔셀",
+    "listing_date": "2024-08-23",
+    "subscription_start": "2024-08-12",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240809000231",
+        "issuer": "이엔셀",
+        "dart_corp_code": "01544468",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-09",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231128000145",
+    "name": "아이언디바이스",
+    "listing_date": "2024-09-23",
+    "subscription_start": "2024-09-09",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240906000321",
+        "issuer": "아이언디바이스",
+        "dart_corp_code": "01706794",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000398",
+    "name": "제닉스",
+    "listing_date": "2024-09-30",
+    "subscription_start": "2024-09-19",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231128000060",
+    "name": "셀비온",
+    "listing_date": "2024-10-16",
+    "subscription_start": "2024-10-07",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241004000196",
+        "issuer": "셀비온",
+        "dart_corp_code": "01275489",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-04",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240123000014",
+    "name": "와이제이링크",
+    "listing_date": "2024-10-18",
+    "subscription_start": "2024-10-10",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241007000466",
+        "issuer": "와이제이링크",
+        "dart_corp_code": "01023211",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-07",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240124000160",
+    "name": "인스피언",
+    "listing_date": "2024-10-18",
+    "subscription_start": "2024-10-07",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241002000231",
+        "issuer": "인스피언",
+        "dart_corp_code": "01284876",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-02",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000034",
+    "name": "루미르",
+    "listing_date": "2024-10-21",
+    "subscription_start": "2024-10-10",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241008000444",
+        "issuer": "루미르",
+        "dart_corp_code": "01636565",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-08",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240129000014",
+    "name": "한켐",
+    "listing_date": "2024-10-22",
+    "subscription_start": "2024-10-07",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241002000203",
+        "issuer": "한켐",
+        "dart_corp_code": "01016309",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-02",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240122000367",
+    "name": "씨메스",
+    "listing_date": "2024-10-24",
+    "subscription_start": "2024-10-15",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230728000171",
+    "name": "웨이비스",
+    "listing_date": "2024-10-25",
+    "subscription_start": "2024-10-17",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241016000084",
+        "issuer": "웨이비스",
+        "dart_corp_code": "01270749",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-16",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000164",
+    "name": "클로봇",
+    "listing_date": "2024-10-28",
+    "subscription_start": "2024-10-16",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241015000370",
+        "issuer": "클로봇",
+        "dart_corp_code": "01784914",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-15",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240124000181",
+    "name": "성우",
+    "listing_date": "2024-10-31",
+    "subscription_start": "2024-10-21",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241018000189",
+        "issuer": "성우",
+        "dart_corp_code": "00319272",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-18",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000076",
+    "name": "에이럭스",
+    "listing_date": "2024-11-01",
+    "subscription_start": "2024-10-23",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241021000237",
+        "issuer": "에이럭스",
+        "dart_corp_code": "01641600",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-21",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000077",
+    "name": "탑런토탈솔루션",
+    "listing_date": "2024-11-01",
+    "subscription_start": "2024-10-23",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241022000214",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-22",
+        "status": "RemoteDisconnected"
+      },
+      {
+        "receipt_no": "20241022000128",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-22",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000009",
+    "name": "토모큐브",
+    "listing_date": "2024-11-07",
+    "subscription_start": "2024-10-28",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241025000261",
+        "issuer": "토모큐브",
+        "dart_corp_code": "01573336",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-25",
+        "published_minute_kst": "2024-10-25T14:34:00+09:00",
+        "public_by_kst": "2024-10-25T14:35:00+09:00",
+        "source_url": "https://dart.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.25&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "b0c7230f5228977046a90c4fb9d246415d32abfa21567c02f9a94e9e9ccd4823",
+        "retrieved_at": "2026-11-27T15:26:10.002362+09:00"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "475960",
+      "open_krw": 12250,
+      "close_krw": 10070,
+      "observed_at": "2026-11-27T03:28:11.922372+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20240129000013",
+    "name": "에어레인",
+    "listing_date": "2024-11-08",
+    "subscription_start": "2024-10-24",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241023000152",
+        "issuer": "에어레인",
+        "dart_corp_code": "01663116",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-23",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000003",
+    "name": "노머스",
+    "listing_date": "2024-11-12",
+    "subscription_start": "2024-11-04",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241101000247",
+        "issuer": "노머스",
+        "dart_corp_code": "01703849",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-01",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000176",
+    "name": "닷밀",
+    "listing_date": "2024-11-13",
+    "subscription_start": "2024-11-04",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241101000289",
+        "issuer": "닷밀",
+        "dart_corp_code": "01605282",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-01",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240125000073",
+    "name": "쓰리빌리언",
+    "listing_date": "2024-11-14",
+    "subscription_start": "2024-11-05",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241101000139",
+        "issuer": "쓰리빌리언",
+        "dart_corp_code": "01506617",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-01",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230323000129",
+    "name": "엠오티",
+    "listing_date": "2024-11-18",
+    "subscription_start": "2024-11-07",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241106000087",
+        "issuer": "엠오티",
+        "dart_corp_code": "01563922",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000175",
+    "name": "에스켐",
+    "listing_date": "2024-11-18",
+    "subscription_start": "2024-11-07",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241106000010",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230927000048",
+    "name": "사이냅소프트",
+    "listing_date": "2024-11-19",
+    "subscription_start": "2024-11-08",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241106000152",
+        "issuer": "사이냅소프트",
+        "dart_corp_code": "01207901",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-06",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000181",
+    "name": "위츠",
+    "listing_date": "2024-11-20",
+    "subscription_start": "2024-11-07",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241105000117",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-05",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000102",
+    "name": "벡트",
+    "listing_date": "2024-12-16",
+    "subscription_start": "2024-12-04",
+    "receipt_search_status": "no_receipt_match",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230728000150",
+    "name": "온코크로스",
+    "listing_date": "2024-12-18",
+    "subscription_start": "2024-12-09",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241205000549",
+        "issuer": "온코크로스",
+        "dart_corp_code": "01423916",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-12-05",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000163",
+    "name": "온코닉테라퓨틱스",
+    "listing_date": "2024-12-19",
+    "subscription_start": "2024-12-09",
+    "receipt_search_status": "receipt_candidate",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241205000262",
+        "issuer": "온코닉테라퓨틱스",
+        "dart_corp_code": "01632912",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-12-05",
+        "status": "RemoteDisconnected"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000216",
+    "name": "쓰리에이로직스",
+    "listing_date": "2024-12-24",
+    "subscription_start": "2024-12-13",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000085",
+    "name": "파인메딕스",
+    "listing_date": "2024-12-26",
+    "subscription_start": "2024-12-16",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231130000146",
+    "name": "와이즈넛",
+    "listing_date": "2025-01-24",
+    "subscription_start": "2025-01-15",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240710000174",
+    "name": "아스테라시스",
+    "listing_date": "2025-01-24",
+    "subscription_start": "2025-01-14",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240528000123",
+    "name": "피아이이",
+    "listing_date": "2025-02-04",
+    "subscription_start": "2025-01-20",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240108000170",
+    "name": "아이에스티이",
+    "listing_date": "2025-02-12",
+    "subscription_start": "2025-02-03",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000102",
+    "name": "동방메디컬",
+    "listing_date": "2025-02-13",
+    "subscription_start": "2025-02-03",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240125000387",
+    "name": "오름테라퓨틱",
+    "listing_date": "2025-02-14",
+    "subscription_start": "2025-02-04",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": {
+      "stock_code": "475830",
+      "open_krw": 21000,
+      "close_krw": 21800,
+      "observed_at": "2026-11-27T03:28:11.923834+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20240329000378",
+    "name": "동국생명과학",
+    "listing_date": "2025-02-17",
+    "subscription_start": "2025-02-05",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240729000220",
+    "name": "엘케이켐",
+    "listing_date": "2025-02-25",
+    "subscription_start": "2025-02-13",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240513000077",
+    "name": "대진첨단소재",
+    "listing_date": "2025-03-06",
+    "subscription_start": "2025-02-20",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240531000079",
+    "name": "티엑스알로보틱스",
+    "listing_date": "2025-03-20",
+    "subscription_start": "2025-03-10",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240828000359",
+    "name": "한텍",
+    "listing_date": "2025-03-20",
+    "subscription_start": "2025-03-06",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221121000092",
+    "name": "심플랫폼",
+    "listing_date": "2025-03-21",
+    "subscription_start": "2025-03-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240328000312",
+    "name": "더즌",
+    "listing_date": "2025-03-24",
+    "subscription_start": "2025-03-12",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240530000194",
+    "name": "에이유브랜즈",
+    "listing_date": "2025-04-03",
+    "subscription_start": "2025-03-25",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231214000275",
+    "name": "쎄크",
+    "listing_date": "2025-04-28",
+    "subscription_start": "2025-04-17",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000114",
+    "name": "원일티엔아이",
+    "listing_date": "2025-05-09",
+    "subscription_start": "2025-04-24",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240129000088",
+    "name": "오가노이드사이언스",
+    "listing_date": "2025-05-09",
+    "subscription_start": "2025-04-25",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240702000197",
+    "name": "로킷헬스케어",
+    "listing_date": "2025-05-12",
+    "subscription_start": "2025-04-23",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240124000157",
+    "name": "이뮨온시아",
+    "listing_date": "2025-05-19",
+    "subscription_start": "2025-05-07",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240731000130",
+    "name": "바이오비쥬",
+    "listing_date": "2025-05-20",
+    "subscription_start": "2025-05-08",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000036",
+    "name": "인투셀",
+    "listing_date": "2025-05-23",
+    "subscription_start": "2025-05-13",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240115000087",
+    "name": "키스트론",
+    "listing_date": "2025-06-02",
+    "subscription_start": "2025-05-22",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240709000303",
+    "name": "링크솔루션",
+    "listing_date": "2025-06-10",
+    "subscription_start": "2025-05-27",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250106000326",
+    "name": "싸이닉솔루션",
+    "listing_date": "2025-07-07",
+    "subscription_start": "2025-06-25",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240530000098",
+    "name": "아우토크립트",
+    "listing_date": "2025-07-15",
+    "subscription_start": "2025-07-03",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240523000181",
+    "name": "도우인시스",
+    "listing_date": "2025-07-23",
+    "subscription_start": "2025-07-14",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240328000230",
+    "name": "뉴로핏",
+    "listing_date": "2025-07-25",
+    "subscription_start": "2025-07-15",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20241129000242",
+    "name": "엔알비",
+    "listing_date": "2025-07-28",
+    "subscription_start": "2025-07-17",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240729000082",
+    "name": "프로티나",
+    "listing_date": "2025-07-29",
+    "subscription_start": "2025-07-18",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240521000223",
+    "name": "아이티켐",
+    "listing_date": "2025-08-07",
+    "subscription_start": "2025-07-28",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230404000201",
+    "name": "지투지바이오",
+    "listing_date": "2025-08-14",
+    "subscription_start": "2025-08-05",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240528000091",
+    "name": "삼양컴텍",
+    "listing_date": "2025-08-18",
+    "subscription_start": "2025-08-05",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250120000139",
+    "name": "에스엔시스",
+    "listing_date": "2025-08-19",
+    "subscription_start": "2025-08-07",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240530000160",
+    "name": "한라캐스트",
+    "listing_date": "2025-08-20",
+    "subscription_start": "2025-08-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240527000390",
+    "name": "그래피",
+    "listing_date": "2025-08-25",
+    "subscription_start": "2025-08-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20241127000471",
+    "name": "에스투더블유",
+    "listing_date": "2025-09-19",
+    "subscription_start": "2025-09-10",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000143",
+    "name": "노타",
+    "listing_date": "2025-11-03",
+    "subscription_start": "2025-10-23",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250327000213",
+    "name": "이노테크",
+    "listing_date": "2025-11-07",
+    "subscription_start": "2025-10-27",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250116000217",
+    "name": "큐리오시스",
+    "listing_date": "2025-11-13",
+    "subscription_start": "2025-11-04",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250324000194",
+    "name": "세나테크놀로지",
+    "listing_date": "2025-11-14",
+    "subscription_start": "2025-11-04",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250701000153",
+    "name": "그린광학",
+    "listing_date": "2025-11-17",
+    "subscription_start": "2025-11-06",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000310",
+    "name": "씨엠티엑스",
+    "listing_date": "2025-11-20",
+    "subscription_start": "2025-11-10",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000159",
+    "name": "비츠로넥스텍",
+    "listing_date": "2025-11-21",
+    "subscription_start": "2025-11-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000271",
+    "name": "아로마티카",
+    "listing_date": "2025-11-27",
+    "subscription_start": "2025-11-18",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000291",
+    "name": "에임드바이오",
+    "listing_date": "2025-12-04",
+    "subscription_start": "2025-11-21",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": {
+      "stock_code": "0009K0",
+      "open_krw": 44000,
+      "close_krw": 44000,
+      "observed_at": "2026-11-27T03:28:11.924945+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20250124000279",
+    "name": "페스카로",
+    "listing_date": "2025-12-10",
+    "subscription_start": "2025-12-01",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000066",
+    "name": "이지스",
+    "listing_date": "2025-12-11",
+    "subscription_start": "2025-12-02",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250527000141",
+    "name": "쿼드메디슨",
+    "listing_date": "2025-12-12",
+    "subscription_start": "2025-12-02",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250114000444",
+    "name": "아크릴",
+    "listing_date": "2025-12-16",
+    "subscription_start": "2025-12-04",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250326000590",
+    "name": "나라스페이스테크놀로지",
+    "listing_date": "2025-12-17",
+    "subscription_start": "2025-12-08",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000208",
+    "name": "알지노믹스",
+    "listing_date": "2025-12-18",
+    "subscription_start": "2025-12-09",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250123000556",
+    "name": "삼진식품",
+    "listing_date": "2025-12-22",
+    "subscription_start": "2025-12-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250327000318",
+    "name": "리브스메드",
+    "listing_date": "2025-12-24",
+    "subscription_start": "2025-12-15",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250321000279",
+    "name": "세미파이브",
+    "listing_date": "2025-12-29",
+    "subscription_start": "2025-12-18",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250326000483",
+    "name": "덕양에너젠",
+    "listing_date": "2026-01-30",
+    "subscription_start": "2026-01-20",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250123000269",
+    "name": "에스팀",
+    "listing_date": "2026-03-06",
+    "subscription_start": "2026-02-23",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250804000142",
+    "name": "액스비스",
+    "listing_date": "2026-03-09",
+    "subscription_start": "2026-02-23",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": {
+      "stock_code": "0011A0",
+      "open_krw": 46000,
+      "close_krw": 46000,
+      "observed_at": "2026-11-27T03:28:11.925998+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20250721000280",
+    "name": "카나프테라퓨틱스",
+    "listing_date": "2026-03-16",
+    "subscription_start": "2026-03-05",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": {
+      "stock_code": "0082N0",
+      "open_krw": 68100,
+      "close_krw": 50600,
+      "observed_at": "2026-11-27T03:28:11.927343+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20250324000286",
+    "name": "아이엠바이오로직스",
+    "listing_date": "2026-03-20",
+    "subscription_start": "2026-03-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250527000093",
+    "name": "한패스",
+    "listing_date": "2026-03-25",
+    "subscription_start": "2026-03-16",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000346",
+    "name": "메쥬",
+    "listing_date": "2026-03-26",
+    "subscription_start": "2026-03-16",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250115000165",
+    "name": "리센스메디컬",
+    "listing_date": "2026-03-31",
+    "subscription_start": "2026-03-19",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000282",
+    "name": "인벤테라",
+    "listing_date": "2026-04-02",
+    "subscription_start": "2026-03-23",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250926000682",
+    "name": "폴레드",
+    "listing_date": "2026-05-14",
+    "subscription_start": "2026-05-04",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000202",
+    "name": "마키나락스",
+    "listing_date": "2026-05-20",
+    "subscription_start": "2026-05-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000252",
+    "name": "피스피스스튜디오",
+    "listing_date": "2026-06-08",
+    "subscription_start": "2026-05-26",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000429",
+    "name": "져스텍",
+    "listing_date": "2026-06-29",
+    "subscription_start": "2026-06-18",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250730000176",
+    "name": "스트라드비젼",
+    "listing_date": "2026-06-30",
+    "subscription_start": "2026-06-18",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250328000374",
+    "name": "매드업",
+    "listing_date": "2026-07-01",
+    "subscription_start": "2026-06-23",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250120000182",
+    "name": "레몬헬스케어",
+    "listing_date": "2026-07-06",
+    "subscription_start": "2026-06-24",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251127000242",
+    "name": "레메디",
+    "listing_date": "2026-07-13",
+    "subscription_start": "2026-07-01",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260120000416",
+    "name": "에이치엘지노믹스",
+    "listing_date": "2026-07-24",
+    "subscription_start": "2026-07-13",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251125000262",
+    "name": "딜리셔스",
+    "listing_date": "2026-08-12",
+    "subscription_start": "2026-08-03",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000130",
+    "name": "케이앤에스아이앤씨",
+    "listing_date": "2026-08-13",
+    "subscription_start": "2026-08-04",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260129000214",
+    "name": "기도산업",
+    "listing_date": "2026-08-21",
+    "subscription_start": "2026-08-11",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251114000430",
+    "name": "니어스랩",
+    "listing_date": "2026-08-24",
+    "subscription_start": "2026-08-12",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260123000294",
+    "name": "해치텍",
+    "listing_date": "2026-08-25",
+    "subscription_start": "2026-08-12",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251203000592",
+    "name": "스카이랩스",
+    "listing_date": "2026-09-04",
+    "subscription_start": "2026-08-26",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000219",
+    "name": "네오사피엔스",
+    "listing_date": "2026-09-21",
+    "subscription_start": "2026-09-10",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000220",
+    "name": "와이즈플래닛컴퍼니",
+    "listing_date": "2026-09-23",
+    "subscription_start": "2026-09-14",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251002000228",
+    "name": "빅웨이브로보틱스",
+    "listing_date": "2026-09-29",
+    "subscription_start": "2026-09-15",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251111000317",
+    "name": "글로벌테크놀로지",
+    "listing_date": "2026-09-29",
+    "subscription_start": "2026-09-16",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251128000485",
+    "name": "브릴스",
+    "listing_date": "2026-10-01",
+    "subscription_start": "2026-09-17",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260126000290",
+    "name": "엠에스바이오",
+    "listing_date": "2026-10-22",
+    "subscription_start": "2026-10-12",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260128000383",
+    "name": "티앤이코리아",
+    "listing_date": "2026-10-29",
+    "subscription_start": "2026-10-20",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260129000229",
+    "name": "래블업",
+    "listing_date": "2026-11-03",
+    "subscription_start": "2026-10-22",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000225",
+    "name": "이에스티",
+    "listing_date": "2026-11-04",
+    "subscription_start": "2026-10-22",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260330000002",
+    "name": "동원파츠",
+    "listing_date": "2026-11-10",
+    "subscription_start": "2026-11-02",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260127000100",
+    "name": "바로팜",
+    "listing_date": "2026-11-11",
+    "subscription_start": "2026-11-02",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260127000307",
+    "name": "넥스아이",
+    "listing_date": "2026-11-12",
+    "subscription_start": "2026-11-03",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260330000099",
+    "name": "영광와이케이엠씨",
+    "listing_date": "2026-11-16",
+    "subscription_start": "2026-11-04",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260304000284",
+    "name": "옵토닉스",
+    "listing_date": "2026-11-17",
+    "subscription_start": "2026-11-05",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000218",
+    "name": "에이엘로봇",
+    "listing_date": "2026-11-18",
+    "subscription_start": "2026-11-06",
+    "receipt_search_status": "RemoteDisconnected",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  }
+]

@@ -1,0 +1,5188 @@
+[
+  {
+    "kind_process_id": "20220208000751",
+    "name": "알멕",
+    "listing_date": "2023-06-30",
+    "subscription_start": "2023-06-20",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%95%8C%EB%A9%95&startDate=20230521&endDate=20230619&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:28:36.184609+09:00",
+      "sha256": "231e1d27796b22342ab2289c74434888c1a71af4fdf0b881d9ddc260489fd4bd"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230616000539",
+        "issuer": "알멕",
+        "dart_corp_code": "00229030",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-06-16"
+      },
+      {
+        "receipt_no": "20230616000534",
+        "issuer": "알멕",
+        "dart_corp_code": "00229030",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-16"
+      },
+      {
+        "receipt_no": "20230613000111",
+        "issuer": "알멕",
+        "dart_corp_code": "00229030",
+        "title": "투자설명서",
+        "filed_on": "2023-06-13"
+      },
+      {
+        "receipt_no": "20230607000145",
+        "issuer": "알멕",
+        "dart_corp_code": "00229030",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-07"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220729000183",
+    "name": "오픈놀",
+    "listing_date": "2023-06-30",
+    "subscription_start": "2023-06-21",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%98%A4%ED%94%88%EB%86%80&startDate=20230522&endDate=20230620&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:28:36.203023+09:00",
+      "sha256": "126ab8bfa6be5e5b9b98dc17a8e4cd689bcc9c37b012bbca3e9e5bdc408c8c9b"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230620000341",
+        "issuer": "오픈놀",
+        "dart_corp_code": "01585155",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-06-20"
+      },
+      {
+        "receipt_no": "20230620000336",
+        "issuer": "오픈놀",
+        "dart_corp_code": "01585155",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-20"
+      },
+      {
+        "receipt_no": "20230620000047",
+        "issuer": "오픈놀",
+        "dart_corp_code": "01585155",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-06-20"
+      },
+      {
+        "receipt_no": "20230620000044",
+        "issuer": "오픈놀",
+        "dart_corp_code": "01585155",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-20"
+      },
+      {
+        "receipt_no": "20230614000068",
+        "issuer": "오픈놀",
+        "dart_corp_code": "01585155",
+        "title": "투자설명서",
+        "filed_on": "2023-06-14"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220728000312",
+    "name": "이노시뮬레이션",
+    "listing_date": "2023-07-06",
+    "subscription_start": "2023-06-27",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9D%B4%EB%85%B8%EC%8B%9C%EB%AE%AC%EB%A0%88%EC%9D%B4%EC%85%98&startDate=20230528&endDate=20230626&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:28:36.193817+09:00",
+      "sha256": "b5b4c0aa5a5bd68fbadb3760451ff3989b2c6c0106008198a1935011d99751de"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230626000075",
+        "issuer": "이노시뮬레이션",
+        "dart_corp_code": "00965318",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-06-26"
+      },
+      {
+        "receipt_no": "20230626000073",
+        "issuer": "이노시뮬레이션",
+        "dart_corp_code": "00965318",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-26"
+      },
+      {
+        "receipt_no": "20230621000173",
+        "issuer": "이노시뮬레이션",
+        "dart_corp_code": "00965318",
+        "title": "투자설명서",
+        "filed_on": "2023-06-21"
+      },
+      {
+        "receipt_no": "20230608000291",
+        "issuer": "이노시뮬레이션",
+        "dart_corp_code": "00965318",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-08"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220727000186",
+    "name": "필에너지",
+    "listing_date": "2023-07-14",
+    "subscription_start": "2023-07-05",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%95%84%EC%97%90%EB%84%88%EC%A7%80&startDate=20230605&endDate=20230704&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:18.132199+09:00",
+      "sha256": "6c172cd5726f539b62d2ee548434aa9d77679c81065cd53dfc54d0aa05e0ad04"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230704000144",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-04"
+      },
+      {
+        "receipt_no": "20230704000143",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-04"
+      },
+      {
+        "receipt_no": "20230704000142",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-04"
+      },
+      {
+        "receipt_no": "20230704000141",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-04"
+      },
+      {
+        "receipt_no": "20230629000026",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "투자설명서",
+        "filed_on": "2023-06-29"
+      },
+      {
+        "receipt_no": "20230607000327",
+        "issuer": "필에너지",
+        "dart_corp_code": "01488320",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-07"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220517000377",
+    "name": "센서뷰",
+    "listing_date": "2023-07-19",
+    "subscription_start": "2023-07-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%84%BC%EC%84%9C%EB%B7%B0&startDate=20230610&endDate=20230709&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:18.109615+09:00",
+      "sha256": "25d18096937bf054163fe31b5670bdf2986ef1513f8c4943f210319927a22775"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230706000212",
+        "issuer": "센서뷰",
+        "dart_corp_code": "01593668",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-06"
+      },
+      {
+        "receipt_no": "20230706000211",
+        "issuer": "센서뷰",
+        "dart_corp_code": "01593668",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-06"
+      },
+      {
+        "receipt_no": "20230629000051",
+        "issuer": "센서뷰",
+        "dart_corp_code": "01593668",
+        "title": "투자설명서",
+        "filed_on": "2023-06-29"
+      },
+      {
+        "receipt_no": "20230623000095",
+        "issuer": "센서뷰",
+        "dart_corp_code": "01593668",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-23"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221123000115",
+    "name": "와이랩",
+    "listing_date": "2023-07-20",
+    "subscription_start": "2023-07-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%99%80%EC%9D%B4%EB%9E%A9&startDate=20230610&endDate=20230709&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:18.177490+09:00",
+      "sha256": "f99e5b16a9a0a7959fe6126dd738be516389fae9c86e31317d0b48f1106a5348"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230706000316",
+        "issuer": "와이랩",
+        "dart_corp_code": "01406265",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-06"
+      },
+      {
+        "receipt_no": "20230706000314",
+        "issuer": "와이랩",
+        "dart_corp_code": "01406265",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-06"
+      },
+      {
+        "receipt_no": "20230703000042",
+        "issuer": "와이랩",
+        "dart_corp_code": "01406265",
+        "title": "투자설명서",
+        "filed_on": "2023-07-03"
+      },
+      {
+        "receipt_no": "20230628000305",
+        "issuer": "와이랩",
+        "dart_corp_code": "01406265",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-28"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221129000094",
+    "name": "뷰티스킨",
+    "listing_date": "2023-07-24",
+    "subscription_start": "2023-07-13",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%B7%B0%ED%8B%B0%EC%8A%A4%ED%82%A8&startDate=20230613&endDate=20230712&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:18.578073+09:00",
+      "sha256": "60a5a0da14f0f8bb96d11c9283d060ddc236d87721dbdcb21bc2f926c1bcf152"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230712000262",
+        "issuer": "뷰티스킨",
+        "dart_corp_code": "01147487",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-12"
+      },
+      {
+        "receipt_no": "20230712000259",
+        "issuer": "뷰티스킨",
+        "dart_corp_code": "01147487",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-12"
+      },
+      {
+        "receipt_no": "20230710000073",
+        "issuer": "뷰티스킨",
+        "dart_corp_code": "01147487",
+        "title": "투자설명서",
+        "filed_on": "2023-07-10"
+      },
+      {
+        "receipt_no": "20230627000375",
+        "issuer": "뷰티스킨",
+        "dart_corp_code": "01147487",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-27"
+      },
+      {
+        "receipt_no": "20230616000415",
+        "issuer": "뷰티스킨",
+        "dart_corp_code": "01147487",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-06-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221128000194",
+    "name": "버넥트",
+    "listing_date": "2023-07-26",
+    "subscription_start": "2023-07-17",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%B2%84%EB%84%A5%ED%8A%B8&startDate=20230617&endDate=20230716&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:18.596480+09:00",
+      "sha256": "ddab24b35e461bc50b957b34df27621787cc88792fe6aef040f77501f19aefd2"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230714000346",
+        "issuer": "버넥트",
+        "dart_corp_code": "01605529",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-14"
+      },
+      {
+        "receipt_no": "20230714000339",
+        "issuer": "버넥트",
+        "dart_corp_code": "01605529",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-14"
+      },
+      {
+        "receipt_no": "20230713000161",
+        "issuer": "버넥트",
+        "dart_corp_code": "01605529",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-13"
+      },
+      {
+        "receipt_no": "20230713000157",
+        "issuer": "버넥트",
+        "dart_corp_code": "01605529",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-13"
+      },
+      {
+        "receipt_no": "20230710000093",
+        "issuer": "버넥트",
+        "dart_corp_code": "01605529",
+        "title": "투자설명서",
+        "filed_on": "2023-07-10"
+      },
+      {
+        "receipt_no": "20230628000047",
+        "issuer": "버넥트",
+        "dart_corp_code": "01605529",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-28"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20210525000414",
+    "name": "파로스아이바이오",
+    "listing_date": "2023-07-27",
+    "subscription_start": "2023-07-17",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%8C%8C%EB%A1%9C%EC%8A%A4%EC%95%84%EC%9D%B4%EB%B0%94%EC%9D%B4%EC%98%A4&startDate=20230617&endDate=20230716&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:18.659718+09:00",
+      "sha256": "906a1134369729bd015cb1e19724a03b331ef338d39bce08f94e3ed83e08802f"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230713000056",
+        "issuer": "파로스아이바이오",
+        "dart_corp_code": "01495180",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-13"
+      },
+      {
+        "receipt_no": "20230713000053",
+        "issuer": "파로스아이바이오",
+        "dart_corp_code": "01495180",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-13"
+      },
+      {
+        "receipt_no": "20230703000087",
+        "issuer": "파로스아이바이오",
+        "dart_corp_code": "01495180",
+        "title": "투자설명서",
+        "filed_on": "2023-07-03"
+      },
+      {
+        "receipt_no": "20230629000374",
+        "issuer": "파로스아이바이오",
+        "dart_corp_code": "01495180",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-29"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220729000179",
+    "name": "에이엘티",
+    "listing_date": "2023-07-27",
+    "subscription_start": "2023-07-17",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%9D%B4%EC%97%98%ED%8B%B0&startDate=20230617&endDate=20230716&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:19.037749+09:00",
+      "sha256": "7f2288975e039a82624e54757064cd0d20e50957848470e5f9660fc09e661acc"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230714000229",
+        "issuer": "에이엘티",
+        "dart_corp_code": "00493325",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-14"
+      },
+      {
+        "receipt_no": "20230714000210",
+        "issuer": "에이엘티",
+        "dart_corp_code": "00493325",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-14"
+      },
+      {
+        "receipt_no": "20230711000018",
+        "issuer": "에이엘티",
+        "dart_corp_code": "00493325",
+        "title": "투자설명서",
+        "filed_on": "2023-07-11"
+      },
+      {
+        "receipt_no": "20230619000156",
+        "issuer": "에이엘티",
+        "dart_corp_code": "00493325",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-19"
+      },
+      {
+        "receipt_no": "20230619000054",
+        "issuer": "에이엘티",
+        "dart_corp_code": "00493325",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-19"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220504000069",
+    "name": "시지트로닉스",
+    "listing_date": "2023-08-03",
+    "subscription_start": "2023-07-24",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%8B%9C%EC%A7%80%ED%8A%B8%EB%A1%9C%EB%8B%89%EC%8A%A4&startDate=20230624&endDate=20230723&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:19.060636+09:00",
+      "sha256": "774b68e28e50bfc9a01fae8b982c11d67d68e1b3a585ebf7c30060075f6e1c7e"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230721000288",
+        "issuer": "시지트로닉스",
+        "dart_corp_code": "01284751",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-21"
+      },
+      {
+        "receipt_no": "20230721000279",
+        "issuer": "시지트로닉스",
+        "dart_corp_code": "01284751",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-21"
+      },
+      {
+        "receipt_no": "20230718000023",
+        "issuer": "시지트로닉스",
+        "dart_corp_code": "01284751",
+        "title": "투자설명서",
+        "filed_on": "2023-07-18"
+      },
+      {
+        "receipt_no": "20230627000190",
+        "issuer": "시지트로닉스",
+        "dart_corp_code": "01284751",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-27"
+      },
+      {
+        "receipt_no": "20230626000209",
+        "issuer": "시지트로닉스",
+        "dart_corp_code": "01284751",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-26"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230126000098",
+    "name": "엠아이큐브솔루션",
+    "listing_date": "2023-08-04",
+    "subscription_start": "2023-07-26",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%A0%EC%95%84%EC%9D%B4%ED%81%90%EB%B8%8C%EC%86%94%EB%A3%A8%EC%85%98&startDate=20230626&endDate=20230725&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:19.145034+09:00",
+      "sha256": "1c292a7626a014d7845dd585adabeb843aaed60a9c53c1021725a0077a28b937"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230725000131",
+        "issuer": "엠아이큐브솔루션",
+        "dart_corp_code": "01497142",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-25"
+      },
+      {
+        "receipt_no": "20230725000127",
+        "issuer": "엠아이큐브솔루션",
+        "dart_corp_code": "01497142",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-25"
+      },
+      {
+        "receipt_no": "20230720000295",
+        "issuer": "엠아이큐브솔루션",
+        "dart_corp_code": "01497142",
+        "title": "투자설명서",
+        "filed_on": "2023-07-20"
+      },
+      {
+        "receipt_no": "20230628000483",
+        "issuer": "엠아이큐브솔루션",
+        "dart_corp_code": "01497142",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-06-28"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221130000082",
+    "name": "파두",
+    "listing_date": "2023-08-07",
+    "subscription_start": "2023-07-27",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%8C%8C%EB%91%90&startDate=20230627&endDate=20230726&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:19.666024+09:00",
+      "sha256": "7c3b6c4a983d61a9bb1535673ccfbdd4c37e5da9cc5215735d4ed07ed4285498"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230726000460",
+        "issuer": "파두",
+        "dart_corp_code": "01292291",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-26"
+      },
+      {
+        "receipt_no": "20230726000458",
+        "issuer": "파두",
+        "dart_corp_code": "01292291",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-26"
+      },
+      {
+        "receipt_no": "20230724000045",
+        "issuer": "파두",
+        "dart_corp_code": "01292291",
+        "title": "투자설명서",
+        "filed_on": "2023-07-24"
+      },
+      {
+        "receipt_no": "20230713000148",
+        "issuer": "파두",
+        "dart_corp_code": "01292291",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-13"
+      },
+      {
+        "receipt_no": "20230630000995",
+        "issuer": "파두",
+        "dart_corp_code": "01292291",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-06-30"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221122000021",
+    "name": "큐리옥스바이오시스템즈",
+    "listing_date": "2023-08-10",
+    "subscription_start": "2023-08-01",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%81%90%EB%A6%AC%EC%98%A5%EC%8A%A4%EB%B0%94%EC%9D%B4%EC%98%A4%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%A6%88&startDate=20230702&endDate=20230731&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:19.545643+09:00",
+      "sha256": "ead531cba49c4d9c04b8f8a338fc93b3dedccfb99fb158b4e828367150d7ce9b"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230731000304",
+        "issuer": "큐리옥스바이오시스템즈",
+        "dart_corp_code": "01498974",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-31"
+      },
+      {
+        "receipt_no": "20230731000302",
+        "issuer": "큐리옥스바이오시스템즈",
+        "dart_corp_code": "01498974",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-31"
+      },
+      {
+        "receipt_no": "20230726000012",
+        "issuer": "큐리옥스바이오시스템즈",
+        "dart_corp_code": "01498974",
+        "title": "투자설명서",
+        "filed_on": "2023-07-26"
+      },
+      {
+        "receipt_no": "20230724000098",
+        "issuer": "큐리옥스바이오시스템즈",
+        "dart_corp_code": "01498974",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-24"
+      },
+      {
+        "receipt_no": "20230714000137",
+        "issuer": "큐리옥스바이오시스템즈",
+        "dart_corp_code": "01498974",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-14"
+      },
+      {
+        "receipt_no": "20230704000427",
+        "issuer": "큐리옥스바이오시스템즈",
+        "dart_corp_code": "01498974",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-04"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230130000089",
+    "name": "코츠테크놀로지",
+    "listing_date": "2023-08-10",
+    "subscription_start": "2023-08-01",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BD%94%EC%B8%A0%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80&startDate=20230702&endDate=20230731&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:19.660931+09:00",
+      "sha256": "c9e9300ef94e80dfadcbe5b522872247f0151ec0fa168c4cfa65b29f667620ac"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230731000180",
+        "issuer": "코츠테크놀로지",
+        "dart_corp_code": "00959210",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-07-31"
+      },
+      {
+        "receipt_no": "20230731000178",
+        "issuer": "코츠테크놀로지",
+        "dart_corp_code": "00959210",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-31"
+      },
+      {
+        "receipt_no": "20230724000034",
+        "issuer": "코츠테크놀로지",
+        "dart_corp_code": "00959210",
+        "title": "투자설명서",
+        "filed_on": "2023-07-24"
+      },
+      {
+        "receipt_no": "20230713000364",
+        "issuer": "코츠테크놀로지",
+        "dart_corp_code": "00959210",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-13"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221128000195",
+    "name": "스마트레이더시스템",
+    "listing_date": "2023-08-22",
+    "subscription_start": "2023-08-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94%EC%8B%9C%EC%8A%A4%ED%85%9C&startDate=20230711&endDate=20230809&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:20.034599+09:00",
+      "sha256": "0ab1722ed567b79ddc77afcd28f6b0d8927eac83190ebcb98bb561a1ef8b7bcf"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230809000643",
+        "issuer": "스마트레이더시스템",
+        "dart_corp_code": "01555215",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-08-09"
+      },
+      {
+        "receipt_no": "20230809000641",
+        "issuer": "스마트레이더시스템",
+        "dart_corp_code": "01555215",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-08-09"
+      },
+      {
+        "receipt_no": "20230808000170",
+        "issuer": "스마트레이더시스템",
+        "dart_corp_code": "01555215",
+        "title": "투자설명서",
+        "filed_on": "2023-08-08"
+      },
+      {
+        "receipt_no": "20230725000135",
+        "issuer": "스마트레이더시스템",
+        "dart_corp_code": "01555215",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-25"
+      },
+      {
+        "receipt_no": "20230717000154",
+        "issuer": "스마트레이더시스템",
+        "dart_corp_code": "01555215",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-17"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220328000189",
+    "name": "시큐레터",
+    "listing_date": "2023-08-24",
+    "subscription_start": "2023-08-14",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%8B%9C%ED%81%90%EB%A0%88%ED%84%B0&startDate=20230715&endDate=20230813&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:20.112446+09:00",
+      "sha256": "47c96d3e99b410bd87f36e851b578697f6c40166b39479b628d6cdeb7d1a1327"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230811001361",
+        "issuer": "시큐레터",
+        "dart_corp_code": "01579570",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-08-11"
+      },
+      {
+        "receipt_no": "20230811001329",
+        "issuer": "시큐레터",
+        "dart_corp_code": "01579570",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-08-11"
+      },
+      {
+        "receipt_no": "20230809000334",
+        "issuer": "시큐레터",
+        "dart_corp_code": "01579570",
+        "title": "투자설명서",
+        "filed_on": "2023-08-09"
+      },
+      {
+        "receipt_no": "20230718000333",
+        "issuer": "시큐레터",
+        "dart_corp_code": "01579570",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-07-18"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230106000080",
+    "name": "인스웨이브시스템즈",
+    "listing_date": "2023-09-25",
+    "subscription_start": "2023-09-14",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9D%B8%EC%8A%A4%EC%9B%A8%EC%9D%B4%EB%B8%8C%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%A6%88&startDate=20230815&endDate=20230913&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:20.110687+09:00",
+      "sha256": "8f11bcdf438364e32175d8cbd8b3f37787de014eb90c6cdfc107751ce6533d5e"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20230130000126",
+    "name": "밀리의서재",
+    "listing_date": "2023-09-27",
+    "subscription_start": "2023-09-18",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%B0%80%EB%A6%AC%EC%9D%98%EC%84%9C%EC%9E%AC&startDate=20230819&endDate=20230917&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:20.521100+09:00",
+      "sha256": "96de77ffbe4cc806efaf3958cfb9bf7b25a8a908a1f1cdf5e505200ab4c86ae1"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20230112000142",
+    "name": "한싹",
+    "listing_date": "2023-10-04",
+    "subscription_start": "2023-09-19",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%95%9C%EC%8B%B9&startDate=20230820&endDate=20230918&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:20.628132+09:00",
+      "sha256": "931147bbca52cfaf06c5d13b468ff3c98d7e4f9a7b8eafc6a0548ab75bcbb41f"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230918000119",
+        "issuer": "한싹",
+        "dart_corp_code": "01602638",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-09-18"
+      },
+      {
+        "receipt_no": "20230918000117",
+        "issuer": "한싹",
+        "dart_corp_code": "01602638",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-18"
+      },
+      {
+        "receipt_no": "20230913000019",
+        "issuer": "한싹",
+        "dart_corp_code": "01602638",
+        "title": "투자설명서",
+        "filed_on": "2023-09-13"
+      },
+      {
+        "receipt_no": "20230904000255",
+        "issuer": "한싹",
+        "dart_corp_code": "01602638",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-04"
+      },
+      {
+        "receipt_no": "20230822000424",
+        "issuer": "한싹",
+        "dart_corp_code": "01602638",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-08-22"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230119000267",
+    "name": "레뷰코퍼레이션",
+    "listing_date": "2023-10-06",
+    "subscription_start": "2023-09-19",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%A0%88%EB%B7%B0%EC%BD%94%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%85%98&startDate=20230820&endDate=20230918&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:20.581052+09:00",
+      "sha256": "ef79bd2b737ef2c1f7ede63ee80ff0148e694c59d7b385c1355081f62071a5af"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230918000165",
+        "issuer": "레뷰코퍼레이션",
+        "dart_corp_code": "01468061",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-09-18"
+      },
+      {
+        "receipt_no": "20230918000162",
+        "issuer": "레뷰코퍼레이션",
+        "dart_corp_code": "01468061",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-18"
+      },
+      {
+        "receipt_no": "20230914000059",
+        "issuer": "레뷰코퍼레이션",
+        "dart_corp_code": "01468061",
+        "title": "투자설명서",
+        "filed_on": "2023-09-14"
+      },
+      {
+        "receipt_no": "20230906000189",
+        "issuer": "레뷰코퍼레이션",
+        "dart_corp_code": "01468061",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-06"
+      },
+      {
+        "receipt_no": "20230823000258",
+        "issuer": "레뷰코퍼레이션",
+        "dart_corp_code": "01468061",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-08-23"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230203000108",
+    "name": "아이엠티",
+    "listing_date": "2023-10-10",
+    "subscription_start": "2023-09-18",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%95%84%EC%9D%B4%EC%97%A0%ED%8B%B0&startDate=20230819&endDate=20230917&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:20.998054+09:00",
+      "sha256": "7c9c9d99d5c71dcb61e7d321dba82cc0d42fc7fd4c2d864ed61c6e1d09f9ee42"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20230914000343",
+        "issuer": "아이엠티",
+        "dart_corp_code": "01546101",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-09-14"
+      },
+      {
+        "receipt_no": "20230914000342",
+        "issuer": "아이엠티",
+        "dart_corp_code": "01546101",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-14"
+      },
+      {
+        "receipt_no": "20230912000065",
+        "issuer": "아이엠티",
+        "dart_corp_code": "01546101",
+        "title": "투자설명서",
+        "filed_on": "2023-09-12"
+      },
+      {
+        "receipt_no": "20230905000294",
+        "issuer": "아이엠티",
+        "dart_corp_code": "01546101",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-05"
+      },
+      {
+        "receipt_no": "20230821000526",
+        "issuer": "아이엠티",
+        "dart_corp_code": "01546101",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-08-21"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230130000090",
+    "name": "신성에스티",
+    "listing_date": "2023-10-19",
+    "subscription_start": "2023-10-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%8B%A0%EC%84%B1%EC%97%90%EC%8A%A4%ED%8B%B0&startDate=20230910&endDate=20231009&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:21.016716+09:00",
+      "sha256": "b4968c9a508648a9355e91f00de1fff9a27215013ef02c0a46c94f4e3fc710f1"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231006000228",
+        "issuer": "신성에스티",
+        "dart_corp_code": "00761183",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-06"
+      },
+      {
+        "receipt_no": "20231006000225",
+        "issuer": "신성에스티",
+        "dart_corp_code": "00761183",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-06"
+      },
+      {
+        "receipt_no": "20231006000193",
+        "issuer": "신성에스티",
+        "dart_corp_code": "00761183",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-06"
+      },
+      {
+        "receipt_no": "20231006000189",
+        "issuer": "신성에스티",
+        "dart_corp_code": "00761183",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-06"
+      },
+      {
+        "receipt_no": "20230927000011",
+        "issuer": "신성에스티",
+        "dart_corp_code": "00761183",
+        "title": "투자설명서",
+        "filed_on": "2023-09-27"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230126000125",
+    "name": "워트",
+    "listing_date": "2023-10-26",
+    "subscription_start": "2023-10-16",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9B%8C%ED%8A%B8&startDate=20230916&endDate=20231015&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:21.097993+09:00",
+      "sha256": "fff994ca96e91ee22dbc9d961bc36ebdde811d8269cae84deda42f1b9313edc8"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231013000584",
+        "issuer": "워트",
+        "dart_corp_code": "00866451",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-13"
+      },
+      {
+        "receipt_no": "20231013000580",
+        "issuer": "워트",
+        "dart_corp_code": "00866451",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-13"
+      },
+      {
+        "receipt_no": "20231011000090",
+        "issuer": "워트",
+        "dart_corp_code": "00866451",
+        "title": "투자설명서",
+        "filed_on": "2023-10-11"
+      },
+      {
+        "receipt_no": "20230926000595",
+        "issuer": "워트",
+        "dart_corp_code": "00866451",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-26"
+      },
+      {
+        "receipt_no": "20230926000587",
+        "issuer": "워트",
+        "dart_corp_code": "00866451",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-26"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230125000089",
+    "name": "퀄리타스반도체",
+    "listing_date": "2023-10-27",
+    "subscription_start": "2023-10-18",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%80%84%EB%A6%AC%ED%83%80%EC%8A%A4%EB%B0%98%EB%8F%84%EC%B2%B4&startDate=20230918&endDate=20231017&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:21.482834+09:00",
+      "sha256": "e3d4984783d0b162697eac8021b69b8045cef32cb43715c87b1e2cec872a8746"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231017000137",
+        "issuer": "퀄리타스반도체",
+        "dart_corp_code": "01584183",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-17"
+      },
+      {
+        "receipt_no": "20231017000136",
+        "issuer": "퀄리타스반도체",
+        "dart_corp_code": "01584183",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-17"
+      },
+      {
+        "receipt_no": "20231004000101",
+        "issuer": "퀄리타스반도체",
+        "dart_corp_code": "01584183",
+        "title": "투자설명서",
+        "filed_on": "2023-10-04"
+      },
+      {
+        "receipt_no": "20230922000471",
+        "issuer": "퀄리타스반도체",
+        "dart_corp_code": "01584183",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-22"
+      },
+      {
+        "receipt_no": "20230920000485",
+        "issuer": "퀄리타스반도체",
+        "dart_corp_code": "01584183",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-09-20"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230131000235",
+    "name": "유진테크놀로지",
+    "listing_date": "2023-11-02",
+    "subscription_start": "2023-10-23",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9C%A0%EC%A7%84%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80&startDate=20230923&endDate=20231022&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:21.457218+09:00",
+      "sha256": "c9b64b0d4b18dc99bc855eeddd22c370b51d953c9c996bcf3d38d087031fbf18"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231019000214",
+        "issuer": "유진테크놀로지",
+        "dart_corp_code": "01085026",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-19"
+      },
+      {
+        "receipt_no": "20231019000208",
+        "issuer": "유진테크놀로지",
+        "dart_corp_code": "01085026",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-19"
+      },
+      {
+        "receipt_no": "20231016000211",
+        "issuer": "유진테크놀로지",
+        "dart_corp_code": "01085026",
+        "title": "투자설명서",
+        "filed_on": "2023-10-16"
+      },
+      {
+        "receipt_no": "20231005000149",
+        "issuer": "유진테크놀로지",
+        "dart_corp_code": "01085026",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-05"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230110000143",
+    "name": "쏘닉스",
+    "listing_date": "2023-11-07",
+    "subscription_start": "2023-10-26",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%8F%98%EB%8B%89%EC%8A%A4&startDate=20230926&endDate=20231025&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:21.574634+09:00",
+      "sha256": "9afc6e4f493df018adca0065a50c92afa74fce63179c106385a5d880e76e692b"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231025000089",
+        "issuer": "쏘닉스",
+        "dart_corp_code": "00561723",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-25"
+      },
+      {
+        "receipt_no": "20231025000085",
+        "issuer": "쏘닉스",
+        "dart_corp_code": "00561723",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-25"
+      },
+      {
+        "receipt_no": "20231020000006",
+        "issuer": "쏘닉스",
+        "dart_corp_code": "00561723",
+        "title": "투자설명서",
+        "filed_on": "2023-10-20"
+      },
+      {
+        "receipt_no": "20231012000068",
+        "issuer": "쏘닉스",
+        "dart_corp_code": "00561723",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-12"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230130000229",
+    "name": "메가터치",
+    "listing_date": "2023-11-09",
+    "subscription_start": "2023-10-31",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%A9%94%EA%B0%80%ED%84%B0%EC%B9%98&startDate=20231001&endDate=20231030&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:21.930559+09:00",
+      "sha256": "df23e8619a308d04a13542e4d7011c3efec0023dbf220c19f498c18fa19be465"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231030000179",
+        "issuer": "메가터치",
+        "dart_corp_code": "00923516",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-30"
+      },
+      {
+        "receipt_no": "20231030000175",
+        "issuer": "메가터치",
+        "dart_corp_code": "00923516",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-30"
+      },
+      {
+        "receipt_no": "20231025000100",
+        "issuer": "메가터치",
+        "dart_corp_code": "00923516",
+        "title": "투자설명서",
+        "filed_on": "2023-10-25"
+      },
+      {
+        "receipt_no": "20231017000257",
+        "issuer": "메가터치",
+        "dart_corp_code": "00923516",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-17"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230328000205",
+    "name": "컨텍",
+    "listing_date": "2023-11-09",
+    "subscription_start": "2023-10-31",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BB%A8%ED%85%8D&startDate=20231001&endDate=20231030&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:21.968938+09:00",
+      "sha256": "6e96f2ca64d40b47ff4ae847b9e119d8a51e6cb82094fae3ddd96715735c6d8a"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231030000349",
+        "issuer": "컨텍",
+        "dart_corp_code": "01685251",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-30"
+      },
+      {
+        "receipt_no": "20231030000344",
+        "issuer": "컨텍",
+        "dart_corp_code": "01685251",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-30"
+      },
+      {
+        "receipt_no": "20231025000069",
+        "issuer": "컨텍",
+        "dart_corp_code": "01685251",
+        "title": "투자설명서",
+        "filed_on": "2023-10-25"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230119000280",
+    "name": "에이직랜드",
+    "listing_date": "2023-11-13",
+    "subscription_start": "2023-11-02",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%9D%B4%EC%A7%81%EB%9E%9C%EB%93%9C&startDate=20231003&endDate=20231101&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:22.058522+09:00",
+      "sha256": "2b62dd32b88888cecfb6edfdbbcdd2e6f83b56798125b934ddc0696ff8c7c1ba"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231031000250",
+        "issuer": "에이직랜드",
+        "dart_corp_code": "01540453",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-31"
+      },
+      {
+        "receipt_no": "20231031000244",
+        "issuer": "에이직랜드",
+        "dart_corp_code": "01540453",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-31"
+      },
+      {
+        "receipt_no": "20231016000085",
+        "issuer": "에이직랜드",
+        "dart_corp_code": "01540453",
+        "title": "투자설명서",
+        "filed_on": "2023-10-16"
+      },
+      {
+        "receipt_no": "20231006000128",
+        "issuer": "에이직랜드",
+        "dart_corp_code": "01540453",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-06"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230131000240",
+    "name": "에스와이스틸텍",
+    "listing_date": "2023-11-13",
+    "subscription_start": "2023-11-01",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%8A%A4%EC%99%80%EC%9D%B4%EC%8A%A4%ED%8B%B8%ED%85%8D&startDate=20231002&endDate=20231031&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:22.376385+09:00",
+      "sha256": "deebfca7f8347ca1f5f587925a48647196029f30600707e645807a03fe0c9dfb"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231031000078",
+        "issuer": "에스와이스틸텍",
+        "dart_corp_code": "01135084",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-10-31"
+      },
+      {
+        "receipt_no": "20231031000076",
+        "issuer": "에스와이스틸텍",
+        "dart_corp_code": "01135084",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-31"
+      },
+      {
+        "receipt_no": "20231026000006",
+        "issuer": "에스와이스틸텍",
+        "dart_corp_code": "01135084",
+        "title": "투자설명서",
+        "filed_on": "2023-10-26"
+      },
+      {
+        "receipt_no": "20231018000194",
+        "issuer": "에스와이스틸텍",
+        "dart_corp_code": "01135084",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-18"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230518000145",
+    "name": "캡스톤파트너스",
+    "listing_date": "2023-11-15",
+    "subscription_start": "2023-11-06",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BA%A1%EC%8A%A4%ED%86%A4%ED%8C%8C%ED%8A%B8%EB%84%88%EC%8A%A4&startDate=20231007&endDate=20231105&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:22.450427+09:00",
+      "sha256": "9a4b2d4068c3726a4806ca6675ba3c8fe1e4b98b52efe50c81a7669c165a80b5"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231103000320",
+        "issuer": "캡스톤파트너스",
+        "dart_corp_code": "01497124",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-03"
+      },
+      {
+        "receipt_no": "20231103000318",
+        "issuer": "캡스톤파트너스",
+        "dart_corp_code": "01497124",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-03"
+      },
+      {
+        "receipt_no": "20231030000286",
+        "issuer": "캡스톤파트너스",
+        "dart_corp_code": "01497124",
+        "title": "투자설명서",
+        "filed_on": "2023-10-30"
+      },
+      {
+        "receipt_no": "20231025000554",
+        "issuer": "캡스톤파트너스",
+        "dart_corp_code": "01497124",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-25"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20220331000037",
+    "name": "스톰테크",
+    "listing_date": "2023-11-20",
+    "subscription_start": "2023-11-09",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%8A%A4%ED%86%B0%ED%85%8C%ED%81%AC&startDate=20231010&endDate=20231108&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:22.531980+09:00",
+      "sha256": "e7f4a4119dbc4f93a4fcfd59bd0a1f4da39c0b37acf1321555120393577bc573"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231108000514",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-08"
+      },
+      {
+        "receipt_no": "20231108000512",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-08"
+      },
+      {
+        "receipt_no": "20231108000261",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-08"
+      },
+      {
+        "receipt_no": "20231108000232",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-08"
+      },
+      {
+        "receipt_no": "20231017000068",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "투자설명서",
+        "filed_on": "2023-10-17"
+      },
+      {
+        "receipt_no": "20231012000098",
+        "issuer": "스톰테크",
+        "dart_corp_code": "01226270",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-12"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230106000076",
+    "name": "에코아이",
+    "listing_date": "2023-11-21",
+    "subscription_start": "2023-11-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%BD%94%EC%95%84%EC%9D%B4&startDate=20231011&endDate=20231109&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:22.871782+09:00",
+      "sha256": "30767c071899d01ed9f7f369a0204ee6cabfb07aaa088ef9eea97088ad636a09"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231109000220",
+        "issuer": "에코아이",
+        "dart_corp_code": "01218299",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-09"
+      },
+      {
+        "receipt_no": "20231109000215",
+        "issuer": "에코아이",
+        "dart_corp_code": "01218299",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-09"
+      },
+      {
+        "receipt_no": "20231106000012",
+        "issuer": "에코아이",
+        "dart_corp_code": "01218299",
+        "title": "투자설명서",
+        "filed_on": "2023-11-06"
+      },
+      {
+        "receipt_no": "20231013000582",
+        "issuer": "에코아이",
+        "dart_corp_code": "01218299",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-13"
+      },
+      {
+        "receipt_no": "20231012000139",
+        "issuer": "에코아이",
+        "dart_corp_code": "01218299",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-12"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221130000079",
+    "name": "그린리소스",
+    "listing_date": "2023-11-24",
+    "subscription_start": "2023-11-13",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EA%B7%B8%EB%A6%B0%EB%A6%AC%EC%86%8C%EC%8A%A4&startDate=20231014&endDate=20231112&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:22.922789+09:00",
+      "sha256": "92cb6995c29721f40dd8ca076303beb5e1f76f8aed6a7ab402d6401c02e90a4a"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231110000304",
+        "issuer": "그린리소스",
+        "dart_corp_code": "01370863",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-10"
+      },
+      {
+        "receipt_no": "20231110000300",
+        "issuer": "그린리소스",
+        "dart_corp_code": "01370863",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-10"
+      },
+      {
+        "receipt_no": "20231108000037",
+        "issuer": "그린리소스",
+        "dart_corp_code": "01370863",
+        "title": "투자설명서",
+        "filed_on": "2023-11-08"
+      },
+      {
+        "receipt_no": "20231017000143",
+        "issuer": "그린리소스",
+        "dart_corp_code": "01370863",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-17"
+      },
+      {
+        "receipt_no": "20231016000295",
+        "issuer": "그린리소스",
+        "dart_corp_code": "01370863",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230130000086",
+    "name": "한선엔지니어링",
+    "listing_date": "2023-11-24",
+    "subscription_start": "2023-11-13",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%95%9C%EC%84%A0%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81&startDate=20231014&endDate=20231112&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:23.005917+09:00",
+      "sha256": "b11eb6256d4333f0b3183fd795c82773a32296fadbd95da042ee79716b84a906"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231110000107",
+        "issuer": "한선엔지니어링",
+        "dart_corp_code": "00958451",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-10"
+      },
+      {
+        "receipt_no": "20231110000103",
+        "issuer": "한선엔지니어링",
+        "dart_corp_code": "00958451",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-10"
+      },
+      {
+        "receipt_no": "20231107000041",
+        "issuer": "한선엔지니어링",
+        "dart_corp_code": "00958451",
+        "title": "투자설명서",
+        "filed_on": "2023-11-07"
+      },
+      {
+        "receipt_no": "20231027000171",
+        "issuer": "한선엔지니어링",
+        "dart_corp_code": "00958451",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-27"
+      },
+      {
+        "receipt_no": "20231016000118",
+        "issuer": "한선엔지니어링",
+        "dart_corp_code": "00958451",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-10-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230328000212",
+    "name": "에이에스텍",
+    "listing_date": "2023-11-28",
+    "subscription_start": "2023-11-16",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%9D%B4%EC%97%90%EC%8A%A4%ED%85%8D&startDate=20231017&endDate=20231115&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:23.350252+09:00",
+      "sha256": "1fdb4b9b2944866f127de5d3065ff565fa33318a2b228548b5893ee5c7eeb472"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231115000158",
+        "issuer": "에이에스텍",
+        "dart_corp_code": "01538528",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-15"
+      },
+      {
+        "receipt_no": "20231115000157",
+        "issuer": "에이에스텍",
+        "dart_corp_code": "01538528",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-15"
+      },
+      {
+        "receipt_no": "20231113000125",
+        "issuer": "에이에스텍",
+        "dart_corp_code": "01538528",
+        "title": "투자설명서",
+        "filed_on": "2023-11-13"
+      },
+      {
+        "receipt_no": "20231031000337",
+        "issuer": "에이에스텍",
+        "dart_corp_code": "01538528",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-31"
+      },
+      {
+        "receipt_no": "20231020000398",
+        "issuer": "에이에스텍",
+        "dart_corp_code": "01538528",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-10-20"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230131000003",
+    "name": "에이텀",
+    "listing_date": "2023-12-01",
+    "subscription_start": "2023-11-21",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%9D%B4%ED%85%80&startDate=20231022&endDate=20231120&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:23.381146+09:00",
+      "sha256": "1530ba010accaadd93b11946952ddeff82e34762f812739dd6b765d61a53d8e2"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231117000118",
+        "issuer": "에이텀",
+        "dart_corp_code": "01444380",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-17"
+      },
+      {
+        "receipt_no": "20231117000115",
+        "issuer": "에이텀",
+        "dart_corp_code": "01444380",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-17"
+      },
+      {
+        "receipt_no": "20231114000106",
+        "issuer": "에이텀",
+        "dart_corp_code": "01444380",
+        "title": "투자설명서",
+        "filed_on": "2023-11-14"
+      },
+      {
+        "receipt_no": "20231023000120",
+        "issuer": "에이텀",
+        "dart_corp_code": "01444380",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-10-23"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221130000242",
+    "name": "와이바이오로직스",
+    "listing_date": "2023-12-05",
+    "subscription_start": "2023-11-23",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%99%80%EC%9D%B4%EB%B0%94%EC%9D%B4%EC%98%A4%EB%A1%9C%EC%A7%81%EC%8A%A4&startDate=20231024&endDate=20231122&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:23.453156+09:00",
+      "sha256": "f31c2a7c918bdaa153aa2a0eea987e79718a411ce20dffad2b8bf8628d9a1cc0"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231121000052",
+        "issuer": "와이바이오로직스",
+        "dart_corp_code": "01226234",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-21"
+      },
+      {
+        "receipt_no": "20231121000049",
+        "issuer": "와이바이오로직스",
+        "dart_corp_code": "01226234",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-21"
+      },
+      {
+        "receipt_no": "20231114000427",
+        "issuer": "와이바이오로직스",
+        "dart_corp_code": "01226234",
+        "title": "투자설명서",
+        "filed_on": "2023-11-14"
+      },
+      {
+        "receipt_no": "20231103000365",
+        "issuer": "와이바이오로직스",
+        "dart_corp_code": "01226234",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-03"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230313000292",
+    "name": "케이엔에스",
+    "listing_date": "2023-12-06",
+    "subscription_start": "2023-11-27",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BC%80%EC%9D%B4%EC%97%94%EC%97%90%EC%8A%A4&startDate=20231028&endDate=20231126&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:23.825278+09:00",
+      "sha256": "0619428c0f25be92044552f6ac7ea3e75a8f151343178cf7d15c153a3653fc28"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231124000356",
+        "issuer": "케이엔에스",
+        "dart_corp_code": "01402995",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-24"
+      },
+      {
+        "receipt_no": "20231124000347",
+        "issuer": "케이엔에스",
+        "dart_corp_code": "01402995",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-24"
+      },
+      {
+        "receipt_no": "20231121000001",
+        "issuer": "케이엔에스",
+        "dart_corp_code": "01402995",
+        "title": "투자설명서",
+        "filed_on": "2023-11-21"
+      },
+      {
+        "receipt_no": "20231113000388",
+        "issuer": "케이엔에스",
+        "dart_corp_code": "01402995",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-13"
+      },
+      {
+        "receipt_no": "20231030000238",
+        "issuer": "케이엔에스",
+        "dart_corp_code": "01402995",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-10-30"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230330000246",
+    "name": "LS머트리얼즈",
+    "listing_date": "2023-12-12",
+    "subscription_start": "2023-12-01",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=LS%EB%A8%B8%ED%8A%B8%EB%A6%AC%EC%96%BC%EC%A6%88&startDate=20231101&endDate=20231130&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:23.873916+09:00",
+      "sha256": "3f5ba00f0566e77390b0d693bc2f474d2b5e06cac6488c0542687d859177b189"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231130001615",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-30"
+      },
+      {
+        "receipt_no": "20231130001608",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30"
+      },
+      {
+        "receipt_no": "20231128000686",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "투자설명서",
+        "filed_on": "2023-11-28"
+      },
+      {
+        "receipt_no": "20231121000344",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-21"
+      },
+      {
+        "receipt_no": "20231113000272",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-13"
+      },
+      {
+        "receipt_no": "20231106000310",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-06"
+      },
+      {
+        "receipt_no": "20231102000251",
+        "issuer": "LS머트리얼즈",
+        "dart_corp_code": "01528141",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-02"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230131000265",
+    "name": "블루엠텍",
+    "listing_date": "2023-12-13",
+    "subscription_start": "2023-12-04",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%B8%94%EB%A3%A8%EC%97%A0%ED%85%8D&startDate=20231104&endDate=20231203&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:23.918555+09:00",
+      "sha256": "9129ba646edcc41cb8f3f871740cd62d8eb9d13f72d31462c09b3d93d21d1b2c"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20231130001753",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-30"
+      },
+      {
+        "receipt_no": "20231130001738",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30"
+      },
+      {
+        "receipt_no": "20231130001727",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30"
+      },
+      {
+        "receipt_no": "20231130001645",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2023-11-30"
+      },
+      {
+        "receipt_no": "20231130001637",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-30"
+      },
+      {
+        "receipt_no": "20231127000161",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "투자설명서",
+        "filed_on": "2023-11-27"
+      },
+      {
+        "receipt_no": "20231123000493",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-23"
+      },
+      {
+        "receipt_no": "20231117000263",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-17"
+      },
+      {
+        "receipt_no": "20231116000029",
+        "issuer": "블루엠텍",
+        "dart_corp_code": "01559637",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-11-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230524000153",
+    "name": "우진엔텍",
+    "listing_date": "2024-01-24",
+    "subscription_start": "2024-01-16",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9A%B0%EC%A7%84%EC%97%94%ED%85%8D&startDate=20231217&endDate=20240115&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:24.284384+09:00",
+      "sha256": "0dee3dd7c2d3a81e36725f2b9a2587816bb5f2c035225f3a7b2046c8dc85ec89"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240115000090",
+        "issuer": "우진엔텍",
+        "dart_corp_code": "01030503",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-01-15"
+      },
+      {
+        "receipt_no": "20240115000087",
+        "issuer": "우진엔텍",
+        "dart_corp_code": "01030503",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-15"
+      },
+      {
+        "receipt_no": "20240111000002",
+        "issuer": "우진엔텍",
+        "dart_corp_code": "01030503",
+        "title": "투자설명서",
+        "filed_on": "2024-01-11"
+      },
+      {
+        "receipt_no": "20240102000037",
+        "issuer": "우진엔텍",
+        "dart_corp_code": "01030503",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-02"
+      },
+      {
+        "receipt_no": "20231218000086",
+        "issuer": "우진엔텍",
+        "dart_corp_code": "01030503",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2023-12-18"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230530000170",
+    "name": "현대힘스",
+    "listing_date": "2024-01-26",
+    "subscription_start": "2024-01-17",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%98%84%EB%8C%80%ED%9E%98%EC%8A%A4&startDate=20231218&endDate=20240116&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:24.362137+09:00",
+      "sha256": "f1187ba61f70ba7b9cdfd7b05160a9261dda66f75f923c5a831946e0cca0ab31"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240116000207",
+        "issuer": "현대힘스",
+        "dart_corp_code": "00667373",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-01-16"
+      },
+      {
+        "receipt_no": "20240116000199",
+        "issuer": "현대힘스",
+        "dart_corp_code": "00667373",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-16"
+      },
+      {
+        "receipt_no": "20240103000026",
+        "issuer": "현대힘스",
+        "dart_corp_code": "00667373",
+        "title": "투자설명서",
+        "filed_on": "2024-01-03"
+      },
+      {
+        "receipt_no": "20231222000139",
+        "issuer": "현대힘스",
+        "dart_corp_code": "00667373",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-12-22"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230131000245",
+    "name": "포스뱅크",
+    "listing_date": "2024-01-29",
+    "subscription_start": "2024-01-17",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%8F%AC%EC%8A%A4%EB%B1%85%ED%81%AC&startDate=20231218&endDate=20240116&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:24.390191+09:00",
+      "sha256": "5df54230a35de4d0297dec611abdf1f1389a06a147108d15a93e3b4762049bd5"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240116000012",
+        "issuer": "포스뱅크",
+        "dart_corp_code": "00862312",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-01-16"
+      },
+      {
+        "receipt_no": "20240115000358",
+        "issuer": "포스뱅크",
+        "dart_corp_code": "00862312",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-15"
+      },
+      {
+        "receipt_no": "20231221000492",
+        "issuer": "포스뱅크",
+        "dart_corp_code": "00862312",
+        "title": "투자설명서",
+        "filed_on": "2023-12-21"
+      },
+      {
+        "receipt_no": "20231220000382",
+        "issuer": "포스뱅크",
+        "dart_corp_code": "00862312",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-12-20"
+      },
+      {
+        "receipt_no": "20231219000314",
+        "issuer": "포스뱅크",
+        "dart_corp_code": "00862312",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-12-19"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230519000102",
+    "name": "스튜디오삼익",
+    "listing_date": "2024-02-06",
+    "subscription_start": "2024-01-25",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EC%82%BC%EC%9D%B5&startDate=20231226&endDate=20240124&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:24.777704+09:00",
+      "sha256": "462ed12d12e6a9e217337ac27f455d86f20e30a1609f822810f9f2b588716c46"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240124000154",
+        "issuer": "스튜디오삼익",
+        "dart_corp_code": "01540815",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-01-24"
+      },
+      {
+        "receipt_no": "20240124000150",
+        "issuer": "스튜디오삼익",
+        "dart_corp_code": "01540815",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-24"
+      },
+      {
+        "receipt_no": "20240123000004",
+        "issuer": "스튜디오삼익",
+        "dart_corp_code": "01540815",
+        "title": "투자설명서",
+        "filed_on": "2024-01-23"
+      },
+      {
+        "receipt_no": "20240115000004",
+        "issuer": "스튜디오삼익",
+        "dart_corp_code": "01540815",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-15"
+      },
+      {
+        "receipt_no": "20240112000158",
+        "issuer": "스튜디오삼익",
+        "dart_corp_code": "01540815",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-12"
+      },
+      {
+        "receipt_no": "20231229000256",
+        "issuer": "스튜디오삼익",
+        "dart_corp_code": "01540815",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2023-12-29"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230131000280",
+    "name": "케이웨더",
+    "listing_date": "2024-02-22",
+    "subscription_start": "2024-02-13",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BC%80%EC%9D%B4%EC%9B%A8%EB%8D%94&startDate=20240114&endDate=20240212&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:24.848834+09:00",
+      "sha256": "16d7766f932cc5bbfb1567189489cde587ae495d5ec2398da6c8f32517120c31"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240208000060",
+        "issuer": "케이웨더",
+        "dart_corp_code": "00426828",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-02-08"
+      },
+      {
+        "receipt_no": "20240208000055",
+        "issuer": "케이웨더",
+        "dart_corp_code": "00426828",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-08"
+      },
+      {
+        "receipt_no": "20240206000065",
+        "issuer": "케이웨더",
+        "dart_corp_code": "00426828",
+        "title": "투자설명서",
+        "filed_on": "2024-02-06"
+      },
+      {
+        "receipt_no": "20240131000347",
+        "issuer": "케이웨더",
+        "dart_corp_code": "00426828",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-31"
+      },
+      {
+        "receipt_no": "20240115000130",
+        "issuer": "케이웨더",
+        "dart_corp_code": "00426828",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-15"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230130000162",
+    "name": "이에이트",
+    "listing_date": "2024-02-23",
+    "subscription_start": "2024-02-13",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9D%B4%EC%97%90%EC%9D%B4%ED%8A%B8&startDate=20240114&endDate=20240212&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:24.867681+09:00",
+      "sha256": "f45aa8e788ceb81752ca126bb5dfe0190684f15e92631b402e62149e3ebb3f75"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20230131000232",
+    "name": "코셈",
+    "listing_date": "2024-02-23",
+    "subscription_start": "2024-02-13",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BD%94%EC%85%88&startDate=20240114&endDate=20240212&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:25.297941+09:00",
+      "sha256": "1676d29c1c8d5a83d737b4af77a60efe746a602dc2546a6e26ecfea0a93cd037"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240206000494",
+        "issuer": "코셈",
+        "dart_corp_code": "01493793",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-02-06"
+      },
+      {
+        "receipt_no": "20240206000485",
+        "issuer": "코셈",
+        "dart_corp_code": "01493793",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-06"
+      },
+      {
+        "receipt_no": "20240201000022",
+        "issuer": "코셈",
+        "dart_corp_code": "01493793",
+        "title": "투자설명서",
+        "filed_on": "2024-02-01"
+      },
+      {
+        "receipt_no": "20240119000266",
+        "issuer": "코셈",
+        "dart_corp_code": "01493793",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-19"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221129000091",
+    "name": "케이엔알시스템",
+    "listing_date": "2024-03-07",
+    "subscription_start": "2024-02-26",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BC%80%EC%9D%B4%EC%97%94%EC%95%8C%EC%8B%9C%EC%8A%A4%ED%85%9C&startDate=20240127&endDate=20240225&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:25.372793+09:00",
+      "sha256": "7ce3afb2f984ba88d3832356af5a49c4ac03177031fd2d9aa3c58016972bcd46"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240223002199",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-02-23"
+      },
+      {
+        "receipt_no": "20240223002182",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-23"
+      },
+      {
+        "receipt_no": "20240222000269",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "투자설명서",
+        "filed_on": "2024-02-22"
+      },
+      {
+        "receipt_no": "20240221002012",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-21"
+      },
+      {
+        "receipt_no": "20240214002445",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-14"
+      },
+      {
+        "receipt_no": "20240129000478",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-01-29"
+      },
+      {
+        "receipt_no": "20240129000170",
+        "issuer": "케이엔알시스템",
+        "dart_corp_code": "00672603",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2024-01-29"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230131000250",
+    "name": "오상헬스케어",
+    "listing_date": "2024-03-13",
+    "subscription_start": "2024-03-04",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%98%A4%EC%83%81%ED%97%AC%EC%8A%A4%EC%BC%80%EC%96%B4&startDate=20240203&endDate=20240303&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:25.324265+09:00",
+      "sha256": "085e1dfee4306ae9fc7fbb15c9ecd69b01d4d333e53ff1d4e02390b677280b3b"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240229002403",
+        "issuer": "오상헬스케어",
+        "dart_corp_code": "00260657",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-29"
+      },
+      {
+        "receipt_no": "20240229001821",
+        "issuer": "오상헬스케어",
+        "dart_corp_code": "00260657",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-02-29"
+      },
+      {
+        "receipt_no": "20240229001814",
+        "issuer": "오상헬스케어",
+        "dart_corp_code": "00260657",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-29"
+      },
+      {
+        "receipt_no": "20240226001363",
+        "issuer": "오상헬스케어",
+        "dart_corp_code": "00260657",
+        "title": "투자설명서",
+        "filed_on": "2024-02-26"
+      },
+      {
+        "receipt_no": "20240220001589",
+        "issuer": "오상헬스케어",
+        "dart_corp_code": "00260657",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-20"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230125000088",
+    "name": "삼현",
+    "listing_date": "2024-03-21",
+    "subscription_start": "2024-03-12",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%82%BC%ED%98%84&startDate=20240211&endDate=20240311&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:25.806915+09:00",
+      "sha256": "7efed5478fb5c431afd931dacb33fc8f703f834c070b42f2456361ea002eb480"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240311000483",
+        "issuer": "삼현",
+        "dart_corp_code": "00262266",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-03-11"
+      },
+      {
+        "receipt_no": "20240311000468",
+        "issuer": "삼현",
+        "dart_corp_code": "00262266",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-11"
+      },
+      {
+        "receipt_no": "20240223000039",
+        "issuer": "삼현",
+        "dart_corp_code": "00262266",
+        "title": "투자설명서",
+        "filed_on": "2024-02-23"
+      },
+      {
+        "receipt_no": "20240222000019",
+        "issuer": "삼현",
+        "dart_corp_code": "00262266",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-22"
+      },
+      {
+        "receipt_no": "20240219001637",
+        "issuer": "삼현",
+        "dart_corp_code": "00262266",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-19"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230727000250",
+    "name": "엔젤로보틱스",
+    "listing_date": "2024-03-26",
+    "subscription_start": "2024-03-14",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%94%EC%A0%A4%EB%A1%9C%EB%B3%B4%ED%8B%B1%EC%8A%A4&startDate=20240213&endDate=20240313&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:25.785272+09:00",
+      "sha256": "e9ab8a0f376c4c20f6fb52929189e2ebae37ddc65f29151aa7e8dfec567ff831"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240313000679",
+        "issuer": "엔젤로보틱스",
+        "dart_corp_code": "01592049",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-13"
+      },
+      {
+        "receipt_no": "20240313000654",
+        "issuer": "엔젤로보틱스",
+        "dart_corp_code": "01592049",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-03-13"
+      },
+      {
+        "receipt_no": "20240311000369",
+        "issuer": "엔젤로보틱스",
+        "dart_corp_code": "01592049",
+        "title": "투자설명서",
+        "filed_on": "2024-03-11"
+      },
+      {
+        "receipt_no": "20240308000352",
+        "issuer": "엔젤로보틱스",
+        "dart_corp_code": "01592049",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-08"
+      },
+      {
+        "receipt_no": "20240215000666",
+        "issuer": "엔젤로보틱스",
+        "dart_corp_code": "01592049",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-15"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230531000158",
+    "name": "아이엠비디엑스",
+    "listing_date": "2024-04-03",
+    "subscription_start": "2024-03-25",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%95%84%EC%9D%B4%EC%97%A0%EB%B9%84%EB%94%94%EC%97%91%EC%8A%A4&startDate=20240224&endDate=20240324&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:25.902699+09:00",
+      "sha256": "7db0aa3d69c50f260d4f04f74a5745cccc8df819001746efefe2209554db1807"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240322000977",
+        "issuer": "아이엠비디엑스",
+        "dart_corp_code": "01497373",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-03-22"
+      },
+      {
+        "receipt_no": "20240322000928",
+        "issuer": "아이엠비디엑스",
+        "dart_corp_code": "01497373",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-22"
+      },
+      {
+        "receipt_no": "20240320000008",
+        "issuer": "아이엠비디엑스",
+        "dart_corp_code": "01497373",
+        "title": "투자설명서",
+        "filed_on": "2024-03-20"
+      },
+      {
+        "receipt_no": "20240313000684",
+        "issuer": "아이엠비디엑스",
+        "dart_corp_code": "01497373",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-13"
+      },
+      {
+        "receipt_no": "20240226006477",
+        "issuer": "아이엠비디엑스",
+        "dart_corp_code": "01497373",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-02-26"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20221128000211",
+    "name": "디앤디파마텍",
+    "listing_date": "2024-05-02",
+    "subscription_start": "2024-04-22",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%94%94%EC%95%A4%EB%94%94%ED%8C%8C%EB%A7%88%ED%85%8D&startDate=20240323&endDate=20240421&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:26.328765+09:00",
+      "sha256": "8ee2744de6b2a07965bd2564bd5b9a98894ff04287686c9b5c18ebd1876a72bd"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240419000511",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-04-19"
+      },
+      {
+        "receipt_no": "20240419000507",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-19"
+      },
+      {
+        "receipt_no": "20240417000266",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "투자설명서",
+        "filed_on": "2024-04-17"
+      },
+      {
+        "receipt_no": "20240416000444",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-16"
+      },
+      {
+        "receipt_no": "20240416000219",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-16"
+      },
+      {
+        "receipt_no": "20240405003568",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-05"
+      },
+      {
+        "receipt_no": "20240325000888",
+        "issuer": "디앤디파마텍",
+        "dart_corp_code": "01376715",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-25"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230119000262",
+    "name": "민테크",
+    "listing_date": "2024-05-03",
+    "subscription_start": "2024-04-23",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%AF%BC%ED%85%8C%ED%81%AC&startDate=20240324&endDate=20240422&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:26.308044+09:00",
+      "sha256": "58dbd600b9398d3d7539204f736b3482ef280a2af5d7468c5fbe81605b4783fc"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240422000038",
+        "issuer": "민테크",
+        "dart_corp_code": "01689035",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-04-22"
+      },
+      {
+        "receipt_no": "20240422000037",
+        "issuer": "민테크",
+        "dart_corp_code": "01689035",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-22"
+      },
+      {
+        "receipt_no": "20240417000046",
+        "issuer": "민테크",
+        "dart_corp_code": "01689035",
+        "title": "투자설명서",
+        "filed_on": "2024-04-17"
+      },
+      {
+        "receipt_no": "20240411001041",
+        "issuer": "민테크",
+        "dart_corp_code": "01689035",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-11"
+      },
+      {
+        "receipt_no": "20240325000958",
+        "issuer": "민테크",
+        "dart_corp_code": "01689035",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-25"
+      },
+      {
+        "receipt_no": "20240325000866",
+        "issuer": "민테크",
+        "dart_corp_code": "01689035",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-25"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230126000107",
+    "name": "코칩",
+    "listing_date": "2024-05-07",
+    "subscription_start": "2024-04-24",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BD%94%EC%B9%A9&startDate=20240325&endDate=20240423&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:26.428772+09:00",
+      "sha256": "95a11f70c72bba157840e3af4bb943fe903fa08b0bae5ba6eddfff5de36d5940"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240423000282",
+        "issuer": "코칩",
+        "dart_corp_code": "00446901",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-04-23"
+      },
+      {
+        "receipt_no": "20240423000279",
+        "issuer": "코칩",
+        "dart_corp_code": "00446901",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-23"
+      },
+      {
+        "receipt_no": "20240419000162",
+        "issuer": "코칩",
+        "dart_corp_code": "00446901",
+        "title": "투자설명서",
+        "filed_on": "2024-04-19"
+      },
+      {
+        "receipt_no": "20240412000651",
+        "issuer": "코칩",
+        "dart_corp_code": "00446901",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-12"
+      },
+      {
+        "receipt_no": "20240327000928",
+        "issuer": "코칩",
+        "dart_corp_code": "00446901",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-03-27"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20231017000076",
+    "name": "아이씨티케이",
+    "listing_date": "2024-05-17",
+    "subscription_start": "2024-05-07",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%95%84%EC%9D%B4%EC%94%A8%ED%8B%B0%EC%BC%80%EC%9D%B4&startDate=20240407&endDate=20240506&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:26.809131+09:00",
+      "sha256": "d2c18343230654ff837f7752c1ee7a715afdc99f1f83a1618efea1ffaea1893e"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240503000450",
+        "issuer": "아이씨티케이",
+        "dart_corp_code": "01373709",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-05-03"
+      },
+      {
+        "receipt_no": "20240503000443",
+        "issuer": "아이씨티케이",
+        "dart_corp_code": "01373709",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-03"
+      },
+      {
+        "receipt_no": "20240429000494",
+        "issuer": "아이씨티케이",
+        "dart_corp_code": "01373709",
+        "title": "투자설명서",
+        "filed_on": "2024-04-29"
+      },
+      {
+        "receipt_no": "20240416000269",
+        "issuer": "아이씨티케이",
+        "dart_corp_code": "01373709",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230126000124",
+    "name": "노브랜드",
+    "listing_date": "2024-05-23",
+    "subscription_start": "2024-05-13",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%85%B8%EB%B8%8C%EB%9E%9C%EB%93%9C&startDate=20240413&endDate=20240512&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:26.831074+09:00",
+      "sha256": "531eb9f0c9b4ecbb50a554a82a53a3ab0d00cbebde9bf2bde31b37c0c531d272"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240510000093",
+        "issuer": "노브랜드",
+        "dart_corp_code": "00305941",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-05-10"
+      },
+      {
+        "receipt_no": "20240510000090",
+        "issuer": "노브랜드",
+        "dart_corp_code": "00305941",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-10"
+      },
+      {
+        "receipt_no": "20240425000025",
+        "issuer": "노브랜드",
+        "dart_corp_code": "00305941",
+        "title": "투자설명서",
+        "filed_on": "2024-04-25"
+      },
+      {
+        "receipt_no": "20240423000026",
+        "issuer": "노브랜드",
+        "dart_corp_code": "00305941",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-04-23"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230329000271",
+    "name": "그리드위즈",
+    "listing_date": "2024-06-14",
+    "subscription_start": "2024-06-03",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EA%B7%B8%EB%A6%AC%EB%93%9C%EC%9C%84%EC%A6%88&startDate=20240504&endDate=20240602&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:26.914540+09:00",
+      "sha256": "3b618751bb1b45ce2e0e237bde9c6e7dd175cba5d114bdbc6b76283120441a9b"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240531001598",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-05-31"
+      },
+      {
+        "receipt_no": "20240531001586",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-31"
+      },
+      {
+        "receipt_no": "20240529000058",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "투자설명서",
+        "filed_on": "2024-05-29"
+      },
+      {
+        "receipt_no": "20240528000228",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-28"
+      },
+      {
+        "receipt_no": "20240524000264",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-24"
+      },
+      {
+        "receipt_no": "20240523000222",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-23"
+      },
+      {
+        "receipt_no": "20240523000155",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-23"
+      },
+      {
+        "receipt_no": "20240516000663",
+        "issuer": "그리드위즈",
+        "dart_corp_code": "01299203",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230728000169",
+    "name": "라메디텍",
+    "listing_date": "2024-06-17",
+    "subscription_start": "2024-06-05",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%9D%BC%EB%A9%94%EB%94%94%ED%85%8D&startDate=20240506&endDate=20240604&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:27.299886+09:00",
+      "sha256": "ecc909f14bb488012f22beba0c55cd14b9501b04c326173354999688ef736bab"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240603000261",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-06-03"
+      },
+      {
+        "receipt_no": "20240603000259",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-03"
+      },
+      {
+        "receipt_no": "20240531001332",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "투자설명서",
+        "filed_on": "2024-05-31"
+      },
+      {
+        "receipt_no": "20240528000191",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-28"
+      },
+      {
+        "receipt_no": "20240522000281",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-22"
+      },
+      {
+        "receipt_no": "20240521000147",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-21"
+      },
+      {
+        "receipt_no": "20240508000373",
+        "issuer": "라메디텍",
+        "dart_corp_code": "01504211",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2024-05-08"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230530000096",
+    "name": "씨어스테크놀로지",
+    "listing_date": "2024-06-19",
+    "subscription_start": "2024-06-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%94%A8%EC%96%B4%EC%8A%A4%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80&startDate=20240511&endDate=20240609&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:27.312592+09:00",
+      "sha256": "7ecf1a1ed34a3762963a5e396a6606af9694f8af4e23a28e84cc37ceabed3e8f"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20230718000147",
+    "name": "에스오에스랩",
+    "listing_date": "2024-06-25",
+    "subscription_start": "2024-06-14",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%8A%A4%EC%98%A4%EC%97%90%EC%8A%A4%EB%9E%A9&startDate=20240515&endDate=20240613&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:27.390264+09:00",
+      "sha256": "5f35b138703195d04ed08701501d8e755adae9cfcf23229d2deadadefd0f976f"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240612000352",
+        "issuer": "에스오에스랩",
+        "dart_corp_code": "01686427",
+        "title": "투자설명서",
+        "filed_on": "2024-06-12"
+      },
+      {
+        "receipt_no": "20240612000332",
+        "issuer": "에스오에스랩",
+        "dart_corp_code": "01686427",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-12"
+      },
+      {
+        "receipt_no": "20240530000031",
+        "issuer": "에스오에스랩",
+        "dart_corp_code": "01686427",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-30"
+      },
+      {
+        "receipt_no": "20240524000575",
+        "issuer": "에스오에스랩",
+        "dart_corp_code": "01686427",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-24"
+      },
+      {
+        "receipt_no": "20240516001460",
+        "issuer": "에스오에스랩",
+        "dart_corp_code": "01686427",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230717000122",
+    "name": "하이젠알앤엠",
+    "listing_date": "2024-06-27",
+    "subscription_start": "2024-06-18",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%95%98%EC%9D%B4%EC%A0%A0%EC%95%8C%EC%95%A4%EC%97%A0&startDate=20240519&endDate=20240617&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:27.812067+09:00",
+      "sha256": "128f443b29d7d3a6b94bc38a2690b5ca5eda1bd9348a43b4268469d868f2bf58"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240617000114",
+        "issuer": "하이젠알앤엠",
+        "dart_corp_code": "00650771",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-06-17"
+      },
+      {
+        "receipt_no": "20240617000110",
+        "issuer": "하이젠알앤엠",
+        "dart_corp_code": "00650771",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-17"
+      },
+      {
+        "receipt_no": "20240612000020",
+        "issuer": "하이젠알앤엠",
+        "dart_corp_code": "00650771",
+        "title": "투자설명서",
+        "filed_on": "2024-06-12"
+      },
+      {
+        "receipt_no": "20240610000149",
+        "issuer": "하이젠알앤엠",
+        "dart_corp_code": "00650771",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-10"
+      },
+      {
+        "receipt_no": "20240520000220",
+        "issuer": "하이젠알앤엠",
+        "dart_corp_code": "00650771",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-20"
+      },
+      {
+        "receipt_no": "20240520000170",
+        "issuer": "하이젠알앤엠",
+        "dart_corp_code": "00650771",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-20"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230727000178",
+    "name": "이노스페이스",
+    "listing_date": "2024-07-02",
+    "subscription_start": "2024-06-20",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9D%B4%EB%85%B8%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4&startDate=20240521&endDate=20240619&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:27.840357+09:00",
+      "sha256": "ca83fb1a8785f335c2cdeb0f2e7973071f85f847d2483f3ad8e0aa8b0eb321ab"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240619000257",
+        "issuer": "이노스페이스",
+        "dart_corp_code": "01700587",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-06-19"
+      },
+      {
+        "receipt_no": "20240619000220",
+        "issuer": "이노스페이스",
+        "dart_corp_code": "01700587",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-19"
+      },
+      {
+        "receipt_no": "20240617000028",
+        "issuer": "이노스페이스",
+        "dart_corp_code": "01700587",
+        "title": "투자설명서",
+        "filed_on": "2024-06-17"
+      },
+      {
+        "receipt_no": "20240607000099",
+        "issuer": "이노스페이스",
+        "dart_corp_code": "01700587",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-07"
+      },
+      {
+        "receipt_no": "20240523000482",
+        "issuer": "이노스페이스",
+        "dart_corp_code": "01700587",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-05-23"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230328000221",
+    "name": "하스",
+    "listing_date": "2024-07-03",
+    "subscription_start": "2024-06-24",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%95%98%EC%8A%A4&startDate=20240525&endDate=20240623&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:27.856740+09:00",
+      "sha256": "e904cf9fc12bb658a5c17f94bc687228154f083e76956b3212f2a5178c0bdffb"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240621000070",
+        "issuer": "하스",
+        "dart_corp_code": "01663569",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-06-21"
+      },
+      {
+        "receipt_no": "20240621000067",
+        "issuer": "하스",
+        "dart_corp_code": "01663569",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-21"
+      },
+      {
+        "receipt_no": "20240607000053",
+        "issuer": "하스",
+        "dart_corp_code": "01663569",
+        "title": "투자설명서",
+        "filed_on": "2024-06-07"
+      },
+      {
+        "receipt_no": "20240604000163",
+        "issuer": "하스",
+        "dart_corp_code": "01663569",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-04"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230328000196",
+    "name": "엑셀세라퓨틱스",
+    "listing_date": "2024-07-15",
+    "subscription_start": "2024-07-03",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%91%EC%85%80%EC%84%B8%EB%9D%BC%ED%93%A8%ED%8B%B1%EC%8A%A4&startDate=20240603&endDate=20240702&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:28.289750+09:00",
+      "sha256": "103d5710dd55cbbb4747697c66e9a085b44581d94fbb000ef4f54bd3a1537a28"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240702000349",
+        "issuer": "엑셀세라퓨틱스",
+        "dart_corp_code": "01492217",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-07-02"
+      },
+      {
+        "receipt_no": "20240702000251",
+        "issuer": "엑셀세라퓨틱스",
+        "dart_corp_code": "01492217",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-02"
+      },
+      {
+        "receipt_no": "20240627000543",
+        "issuer": "엑셀세라퓨틱스",
+        "dart_corp_code": "01492217",
+        "title": "투자설명서",
+        "filed_on": "2024-06-27"
+      },
+      {
+        "receipt_no": "20240604000369",
+        "issuer": "엑셀세라퓨틱스",
+        "dart_corp_code": "01492217",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-06-04"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230530000171",
+    "name": "피앤에스미캐닉스",
+    "listing_date": "2024-07-31",
+    "subscription_start": "2024-07-22",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%94%BC%EC%95%A4%EC%97%90%EC%8A%A4%EB%AF%B8%EC%BA%90%EB%8B%89%EC%8A%A4&startDate=20240622&endDate=20240721&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:28.384952+09:00",
+      "sha256": "96534ab13619d870c02b60ddcc73205d17ab2eae5d4ac86f6f2d95863e3b1319"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20230526000123",
+    "name": "아이빔테크놀로지",
+    "listing_date": "2024-08-06",
+    "subscription_start": "2024-07-25",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%95%84%EC%9D%B4%EB%B9%94%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80&startDate=20240625&endDate=20240724&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:28.380750+09:00",
+      "sha256": "15deae1b1fe2e4d7a41944d91cc619e1e92e2cba831ce6d0123cab214ccce8b8"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240723000182",
+        "issuer": "아이빔테크놀로지",
+        "dart_corp_code": "01678312",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-07-23"
+      },
+      {
+        "receipt_no": "20240723000178",
+        "issuer": "아이빔테크놀로지",
+        "dart_corp_code": "01678312",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-23"
+      },
+      {
+        "receipt_no": "20240715000075",
+        "issuer": "아이빔테크놀로지",
+        "dart_corp_code": "01678312",
+        "title": "투자설명서",
+        "filed_on": "2024-07-15"
+      },
+      {
+        "receipt_no": "20240712000416",
+        "issuer": "아이빔테크놀로지",
+        "dart_corp_code": "01678312",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-12"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20231130000150",
+    "name": "뱅크웨어글로벌",
+    "listing_date": "2024-08-12",
+    "subscription_start": "2024-08-01",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%B1%85%ED%81%AC%EC%9B%A8%EC%96%B4%EA%B8%80%EB%A1%9C%EB%B2%8C&startDate=20240702&endDate=20240731&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:28.781027+09:00",
+      "sha256": "e094fc6941455ed1af625a78168df4239e21214ed0fe94a348a7186fef6cef06"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240731000220",
+        "issuer": "뱅크웨어글로벌",
+        "dart_corp_code": "01138595",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-07-31"
+      },
+      {
+        "receipt_no": "20240731000209",
+        "issuer": "뱅크웨어글로벌",
+        "dart_corp_code": "01138595",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-31"
+      },
+      {
+        "receipt_no": "20240726000086",
+        "issuer": "뱅크웨어글로벌",
+        "dart_corp_code": "01138595",
+        "title": "투자설명서",
+        "filed_on": "2024-07-26"
+      },
+      {
+        "receipt_no": "20240723000082",
+        "issuer": "뱅크웨어글로벌",
+        "dart_corp_code": "01138595",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-23"
+      },
+      {
+        "receipt_no": "20240715000261",
+        "issuer": "뱅크웨어글로벌",
+        "dart_corp_code": "01138595",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-15"
+      },
+      {
+        "receipt_no": "20240704000324",
+        "issuer": "뱅크웨어글로벌",
+        "dart_corp_code": "01138595",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-04"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230530000169",
+    "name": "유라클",
+    "listing_date": "2024-08-16",
+    "subscription_start": "2024-08-06",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9C%A0%EB%9D%BC%ED%81%B4&startDate=20240707&endDate=20240805&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:28.966601+09:00",
+      "sha256": "7a83c500fb924d1304e942442cf8ea1b02ce11ff4128d7cc06e75ca42e344534"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240805000137",
+        "issuer": "유라클",
+        "dart_corp_code": "00407294",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-08-05"
+      },
+      {
+        "receipt_no": "20240805000135",
+        "issuer": "유라클",
+        "dart_corp_code": "00407294",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-05"
+      },
+      {
+        "receipt_no": "20240802000022",
+        "issuer": "유라클",
+        "dart_corp_code": "00407294",
+        "title": "투자설명서",
+        "filed_on": "2024-08-02"
+      },
+      {
+        "receipt_no": "20240729000138",
+        "issuer": "유라클",
+        "dart_corp_code": "00407294",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-29"
+      },
+      {
+        "receipt_no": "20240711000125",
+        "issuer": "유라클",
+        "dart_corp_code": "00407294",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2024-07-11"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20231106001281",
+    "name": "케이쓰리아이",
+    "listing_date": "2024-08-20",
+    "subscription_start": "2024-08-08",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%BC%80%EC%9D%B4%EC%93%B0%EB%A6%AC%EC%95%84%EC%9D%B4&startDate=20240709&endDate=20240807&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:28.920592+09:00",
+      "sha256": "20b6d219a18c3b316c10257e5dccce07622c74c3cc3de0aff6df153409f1c638"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240807000196",
+        "issuer": "케이쓰리아이",
+        "dart_corp_code": "01689266",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-07"
+      },
+      {
+        "receipt_no": "20240807000173",
+        "issuer": "케이쓰리아이",
+        "dart_corp_code": "01689266",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-07"
+      },
+      {
+        "receipt_no": "20240807000169",
+        "issuer": "케이쓰리아이",
+        "dart_corp_code": "01689266",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-08-07"
+      },
+      {
+        "receipt_no": "20240805000004",
+        "issuer": "케이쓰리아이",
+        "dart_corp_code": "01689266",
+        "title": "투자설명서",
+        "filed_on": "2024-08-05"
+      },
+      {
+        "receipt_no": "20240712000470",
+        "issuer": "케이쓰리아이",
+        "dart_corp_code": "01689266",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-12"
+      },
+      {
+        "receipt_no": "20240712000187",
+        "issuer": "케이쓰리아이",
+        "dart_corp_code": "01689266",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-12"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230725000062",
+    "name": "티디에스팜",
+    "listing_date": "2024-08-21",
+    "subscription_start": "2024-08-09",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%8B%B0%EB%94%94%EC%97%90%EC%8A%A4%ED%8C%9C&startDate=20240710&endDate=20240808&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:29.236608+09:00",
+      "sha256": "e668399168e3af122515001effd8dbb7783b8addb4d320373f8a579b4a9cdd41"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240808000214",
+        "issuer": "티디에스팜",
+        "dart_corp_code": "01232192",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-08-08"
+      },
+      {
+        "receipt_no": "20240808000209",
+        "issuer": "티디에스팜",
+        "dart_corp_code": "01232192",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-08"
+      },
+      {
+        "receipt_no": "20240808000002",
+        "issuer": "티디에스팜",
+        "dart_corp_code": "01232192",
+        "title": "투자설명서",
+        "filed_on": "2024-08-08"
+      },
+      {
+        "receipt_no": "20240805000394",
+        "issuer": "티디에스팜",
+        "dart_corp_code": "01232192",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-05"
+      },
+      {
+        "receipt_no": "20240717000463",
+        "issuer": "티디에스팜",
+        "dart_corp_code": "01232192",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-17"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230531000148",
+    "name": "이엔셀",
+    "listing_date": "2024-08-23",
+    "subscription_start": "2024-08-12",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9D%B4%EC%97%94%EC%85%80&startDate=20240713&endDate=20240811&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:29.425252+09:00",
+      "sha256": "392ab7bb7a3e768c09340167dd3cb63a4de2b8328e5be93c6379323093cf824d"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240809000250",
+        "issuer": "이엔셀",
+        "dart_corp_code": "01544468",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-08-09"
+      },
+      {
+        "receipt_no": "20240809000231",
+        "issuer": "이엔셀",
+        "dart_corp_code": "01544468",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-09"
+      },
+      {
+        "receipt_no": "20240808000116",
+        "issuer": "이엔셀",
+        "dart_corp_code": "01544468",
+        "title": "투자설명서",
+        "filed_on": "2024-08-08"
+      },
+      {
+        "receipt_no": "20240805000163",
+        "issuer": "이엔셀",
+        "dart_corp_code": "01544468",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-05"
+      },
+      {
+        "receipt_no": "20240717000362",
+        "issuer": "이엔셀",
+        "dart_corp_code": "01544468",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-07-17"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20231128000145",
+    "name": "아이언디바이스",
+    "listing_date": "2024-09-23",
+    "subscription_start": "2024-09-09",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%95%84%EC%9D%B4%EC%96%B8%EB%94%94%EB%B0%94%EC%9D%B4%EC%8A%A4&startDate=20240810&endDate=20240908&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:29.449081+09:00",
+      "sha256": "408cea64177de1286d892a0c3f5331998c5f3f33150fd82c5e7bb070ab948e00"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20240906000325",
+        "issuer": "아이언디바이스",
+        "dart_corp_code": "01706794",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-09-06"
+      },
+      {
+        "receipt_no": "20240906000321",
+        "issuer": "아이언디바이스",
+        "dart_corp_code": "01706794",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-06"
+      },
+      {
+        "receipt_no": "20240905000020",
+        "issuer": "아이언디바이스",
+        "dart_corp_code": "01706794",
+        "title": "투자설명서",
+        "filed_on": "2024-09-05"
+      },
+      {
+        "receipt_no": "20240902000097",
+        "issuer": "아이언디바이스",
+        "dart_corp_code": "01706794",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-02"
+      },
+      {
+        "receipt_no": "20240828000742",
+        "issuer": "아이언디바이스",
+        "dart_corp_code": "01706794",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-28"
+      },
+      {
+        "receipt_no": "20240813001526",
+        "issuer": "아이언디바이스",
+        "dart_corp_code": "01706794",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-08-13"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240126000398",
+    "name": "제닉스",
+    "listing_date": "2024-09-30",
+    "subscription_start": "2024-09-19",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%A0%9C%EB%8B%89%EC%8A%A4&startDate=20240820&endDate=20240918&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:29.739591+09:00",
+      "sha256": "6dade25c4396e1aabc990450eea59c6d74c8ce1f2a919d994df65098b750b8c7"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20231128000060",
+    "name": "셀비온",
+    "listing_date": "2024-10-16",
+    "subscription_start": "2024-10-07",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%85%80%EB%B9%84%EC%98%A8&startDate=20240907&endDate=20241006&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:29.874126+09:00",
+      "sha256": "0f344c2d1f387a8e792783ae3838fb25520c1858fa98c6ec7ae7c76738bef877"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241004000201",
+        "issuer": "셀비온",
+        "dart_corp_code": "01275489",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-04"
+      },
+      {
+        "receipt_no": "20241004000196",
+        "issuer": "셀비온",
+        "dart_corp_code": "01275489",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-04"
+      },
+      {
+        "receipt_no": "20240930000410",
+        "issuer": "셀비온",
+        "dart_corp_code": "01275489",
+        "title": "투자설명서",
+        "filed_on": "2024-09-30"
+      },
+      {
+        "receipt_no": "20240925000594",
+        "issuer": "셀비온",
+        "dart_corp_code": "01275489",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-25"
+      },
+      {
+        "receipt_no": "20240923000241",
+        "issuer": "셀비온",
+        "dart_corp_code": "01275489",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-23"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240123000014",
+    "name": "와이제이링크",
+    "listing_date": "2024-10-18",
+    "subscription_start": "2024-10-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%99%80%EC%9D%B4%EC%A0%9C%EC%9D%B4%EB%A7%81%ED%81%AC&startDate=20240910&endDate=20241009&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:29.937060+09:00",
+      "sha256": "e74d62214f2ebe43aeaa4ee75101cab14d9917ee3b3ac6e5c5c2525a6b5db09b"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241007000470",
+        "issuer": "와이제이링크",
+        "dart_corp_code": "01023211",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-07"
+      },
+      {
+        "receipt_no": "20241007000466",
+        "issuer": "와이제이링크",
+        "dart_corp_code": "01023211",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-07"
+      },
+      {
+        "receipt_no": "20240927000007",
+        "issuer": "와이제이링크",
+        "dart_corp_code": "01023211",
+        "title": "투자설명서",
+        "filed_on": "2024-09-27"
+      },
+      {
+        "receipt_no": "20240924000247",
+        "issuer": "와이제이링크",
+        "dart_corp_code": "01023211",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-24"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240124000160",
+    "name": "인스피언",
+    "listing_date": "2024-10-18",
+    "subscription_start": "2024-10-07",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9D%B8%EC%8A%A4%ED%94%BC%EC%96%B8&startDate=20240907&endDate=20241006&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:30.210433+09:00",
+      "sha256": "aee7c0946d09948ee349778b2275dafe908895f6dd32004d24118d4a11db09eb"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241002000239",
+        "issuer": "인스피언",
+        "dart_corp_code": "01284876",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-02"
+      },
+      {
+        "receipt_no": "20241002000231",
+        "issuer": "인스피언",
+        "dart_corp_code": "01284876",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-02"
+      },
+      {
+        "receipt_no": "20240926000028",
+        "issuer": "인스피언",
+        "dart_corp_code": "01284876",
+        "title": "투자설명서",
+        "filed_on": "2024-09-26"
+      },
+      {
+        "receipt_no": "20240912000540",
+        "issuer": "인스피언",
+        "dart_corp_code": "01284876",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-12"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240130000034",
+    "name": "루미르",
+    "listing_date": "2024-10-21",
+    "subscription_start": "2024-10-10",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%A3%A8%EB%AF%B8%EB%A5%B4&startDate=20240910&endDate=20241009&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:30.343631+09:00",
+      "sha256": "516a15643a501c26d53a0b57eaf07c6228d0d62629739d9f7e5114c29303ce5a"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241008000450",
+        "issuer": "루미르",
+        "dart_corp_code": "01636565",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-08"
+      },
+      {
+        "receipt_no": "20241008000444",
+        "issuer": "루미르",
+        "dart_corp_code": "01636565",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-08"
+      },
+      {
+        "receipt_no": "20241007000184",
+        "issuer": "루미르",
+        "dart_corp_code": "01636565",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-07"
+      },
+      {
+        "receipt_no": "20241002000027",
+        "issuer": "루미르",
+        "dart_corp_code": "01636565",
+        "title": "투자설명서",
+        "filed_on": "2024-10-02"
+      },
+      {
+        "receipt_no": "20240919000111",
+        "issuer": "루미르",
+        "dart_corp_code": "01636565",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-19"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240129000014",
+    "name": "한켐",
+    "listing_date": "2024-10-22",
+    "subscription_start": "2024-10-07",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%95%9C%EC%BC%90&startDate=20240907&endDate=20241006&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:30.408980+09:00",
+      "sha256": "27d39e0b72b6ba3c218e179125492c956950bfb1d2a28cf42caa93d2377bb215"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241002000206",
+        "issuer": "한켐",
+        "dart_corp_code": "01016309",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-02"
+      },
+      {
+        "receipt_no": "20241002000203",
+        "issuer": "한켐",
+        "dart_corp_code": "01016309",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-02"
+      },
+      {
+        "receipt_no": "20240926000005",
+        "issuer": "한켐",
+        "dart_corp_code": "01016309",
+        "title": "투자설명서",
+        "filed_on": "2024-09-26"
+      },
+      {
+        "receipt_no": "20240911000283",
+        "issuer": "한켐",
+        "dart_corp_code": "01016309",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-09-11"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240122000367",
+    "name": "씨메스",
+    "listing_date": "2024-10-24",
+    "subscription_start": "2024-10-15",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%94%A8%EB%A9%94%EC%8A%A4&startDate=20240915&endDate=20241014&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:30.672349+09:00",
+      "sha256": "88d8298fcb6f2f970b0a9e49a9299af7948406b0d86d3bbc54cfc3199d60b1f4"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20230728000171",
+    "name": "웨이비스",
+    "listing_date": "2024-10-25",
+    "subscription_start": "2024-10-17",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9B%A8%EC%9D%B4%EB%B9%84%EC%8A%A4&startDate=20240917&endDate=20241016&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:30.785448+09:00",
+      "sha256": "58806c2fa68e6507ec861507656f0d26efdb043e2c2e327b97fefbc750215c53"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241016000086",
+        "issuer": "웨이비스",
+        "dart_corp_code": "01270749",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-16"
+      },
+      {
+        "receipt_no": "20241016000084",
+        "issuer": "웨이비스",
+        "dart_corp_code": "01270749",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-16"
+      },
+      {
+        "receipt_no": "20241011000260",
+        "issuer": "웨이비스",
+        "dart_corp_code": "01270749",
+        "title": "투자설명서",
+        "filed_on": "2024-10-11"
+      },
+      {
+        "receipt_no": "20241007000087",
+        "issuer": "웨이비스",
+        "dart_corp_code": "01270749",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-07"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240131000164",
+    "name": "클로봇",
+    "listing_date": "2024-10-28",
+    "subscription_start": "2024-10-16",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%81%B4%EB%A1%9C%EB%B4%87&startDate=20240916&endDate=20241015&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:30.864822+09:00",
+      "sha256": "d4ced60951dd257c2b06eb93e4598bfd908d5dd2ec2f37d08d0e74f1b8ab4de2"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241015000376",
+        "issuer": "클로봇",
+        "dart_corp_code": "01784914",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-15"
+      },
+      {
+        "receipt_no": "20241015000370",
+        "issuer": "클로봇",
+        "dart_corp_code": "01784914",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-15"
+      },
+      {
+        "receipt_no": "20241014000033",
+        "issuer": "클로봇",
+        "dart_corp_code": "01784914",
+        "title": "투자설명서",
+        "filed_on": "2024-10-14"
+      },
+      {
+        "receipt_no": "20241004000108",
+        "issuer": "클로봇",
+        "dart_corp_code": "01784914",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-04"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240124000181",
+    "name": "성우",
+    "listing_date": "2024-10-31",
+    "subscription_start": "2024-10-21",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%84%B1%EC%9A%B0&startDate=20240921&endDate=20241020&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:31.117389+09:00",
+      "sha256": "33dd68ea788e14964232c6a60fc3cd287c8284b5118216422d2cea7fbe14ba69"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241018000195",
+        "issuer": "성우",
+        "dart_corp_code": "00319272",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-18"
+      },
+      {
+        "receipt_no": "20241018000189",
+        "issuer": "성우",
+        "dart_corp_code": "00319272",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-18"
+      },
+      {
+        "receipt_no": "20241014000001",
+        "issuer": "성우",
+        "dart_corp_code": "00319272",
+        "title": "투자설명서",
+        "filed_on": "2024-10-14"
+      },
+      {
+        "receipt_no": "20241007000424",
+        "issuer": "성우",
+        "dart_corp_code": "00319272",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-07"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240126000076",
+    "name": "에이럭스",
+    "listing_date": "2024-11-01",
+    "subscription_start": "2024-10-23",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%9D%B4%EB%9F%AD%EC%8A%A4&startDate=20240923&endDate=20241022&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:31.278735+09:00",
+      "sha256": "f7429e615797dea16bf108f5c11832f34f7eeaa77fcc4faabfe1f2f35bd1c306"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241021000241",
+        "issuer": "에이럭스",
+        "dart_corp_code": "01641600",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-21"
+      },
+      {
+        "receipt_no": "20241021000237",
+        "issuer": "에이럭스",
+        "dart_corp_code": "01641600",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-21"
+      },
+      {
+        "receipt_no": "20241017000036",
+        "issuer": "에이럭스",
+        "dart_corp_code": "01641600",
+        "title": "투자설명서",
+        "filed_on": "2024-10-17"
+      },
+      {
+        "receipt_no": "20241015000052",
+        "issuer": "에이럭스",
+        "dart_corp_code": "01641600",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-15"
+      },
+      {
+        "receipt_no": "20241014000148",
+        "issuer": "에이럭스",
+        "dart_corp_code": "01641600",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-14"
+      },
+      {
+        "receipt_no": "20241014000051",
+        "issuer": "에이럭스",
+        "dart_corp_code": "01641600",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-14"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240126000077",
+    "name": "탑런토탈솔루션",
+    "listing_date": "2024-11-01",
+    "subscription_start": "2024-10-23",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%83%91%EB%9F%B0%ED%86%A0%ED%83%88%EC%86%94%EB%A3%A8%EC%85%98&startDate=20240923&endDate=20241022&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:31.357019+09:00",
+      "sha256": "d2d9751b2c0839592aa9ba83f296405c81e0fb7902e11d4248e72539d3ac395c"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241022000215",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-22"
+      },
+      {
+        "receipt_no": "20241022000214",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-22"
+      },
+      {
+        "receipt_no": "20241022000130",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-22"
+      },
+      {
+        "receipt_no": "20241022000128",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-22"
+      },
+      {
+        "receipt_no": "20241017000035",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "투자설명서",
+        "filed_on": "2024-10-17"
+      },
+      {
+        "receipt_no": "20241015000268",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-15"
+      },
+      {
+        "receipt_no": "20241004000156",
+        "issuer": "탑런토탈솔루션",
+        "dart_corp_code": "00814582",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-04"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240131000009",
+    "name": "토모큐브",
+    "listing_date": "2024-11-07",
+    "subscription_start": "2024-10-28",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%ED%86%A0%EB%AA%A8%ED%81%90%EB%B8%8C&startDate=20240928&endDate=20241027&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:31.613313+09:00",
+      "sha256": "bfabe5181145bc5fd88a26f56fa72c40333e72c1bb8d8a089864ff67747110a3"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241025000263",
+        "issuer": "토모큐브",
+        "dart_corp_code": "01573336",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-25"
+      },
+      {
+        "receipt_no": "20241025000261",
+        "issuer": "토모큐브",
+        "dart_corp_code": "01573336",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-25"
+      },
+      {
+        "receipt_no": "20241021000031",
+        "issuer": "토모큐브",
+        "dart_corp_code": "01573336",
+        "title": "투자설명서",
+        "filed_on": "2024-10-21"
+      },
+      {
+        "receipt_no": "20241015000157",
+        "issuer": "토모큐브",
+        "dart_corp_code": "01573336",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-15"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240129000013",
+    "name": "에어레인",
+    "listing_date": "2024-11-08",
+    "subscription_start": "2024-10-24",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%96%B4%EB%A0%88%EC%9D%B8&startDate=20240924&endDate=20241023&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:31.741816+09:00",
+      "sha256": "be6e9afaaaf49708bc7e0ded4cb326f7f843ab96ac231f351cec61ae12c164d1"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241023000153",
+        "issuer": "에어레인",
+        "dart_corp_code": "01663116",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-10-23"
+      },
+      {
+        "receipt_no": "20241023000152",
+        "issuer": "에어레인",
+        "dart_corp_code": "01663116",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-23"
+      },
+      {
+        "receipt_no": "20241018000056",
+        "issuer": "에어레인",
+        "dart_corp_code": "01663116",
+        "title": "투자설명서",
+        "filed_on": "2024-10-18"
+      },
+      {
+        "receipt_no": "20241016000283",
+        "issuer": "에어레인",
+        "dart_corp_code": "01663116",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240131000003",
+    "name": "노머스",
+    "listing_date": "2024-11-12",
+    "subscription_start": "2024-11-04",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%85%B8%EB%A8%B8%EC%8A%A4&startDate=20241005&endDate=20241103&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:31.838514+09:00",
+      "sha256": "dd51cdffa748cb0bb0d41d7ad9594d120d5b3133950646289808d853ab0eb42a"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241101000250",
+        "issuer": "노머스",
+        "dart_corp_code": "01703849",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241101000247",
+        "issuer": "노머스",
+        "dart_corp_code": "01703849",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241029000133",
+        "issuer": "노머스",
+        "dart_corp_code": "01703849",
+        "title": "투자설명서",
+        "filed_on": "2024-10-29"
+      },
+      {
+        "receipt_no": "20241015000243",
+        "issuer": "노머스",
+        "dart_corp_code": "01703849",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-15"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240130000176",
+    "name": "닷밀",
+    "listing_date": "2024-11-13",
+    "subscription_start": "2024-11-04",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%8B%B7%EB%B0%80&startDate=20241005&endDate=20241103&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:32.225299+09:00",
+      "sha256": "cbaf60d6909e338cd5fa3bdbb46863d41c1d6474d694b5a18896b7d64a85f90f"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241101000293",
+        "issuer": "닷밀",
+        "dart_corp_code": "01605282",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241101000289",
+        "issuer": "닷밀",
+        "dart_corp_code": "01605282",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241025000068",
+        "issuer": "닷밀",
+        "dart_corp_code": "01605282",
+        "title": "투자설명서",
+        "filed_on": "2024-10-25"
+      },
+      {
+        "receipt_no": "20241015000209",
+        "issuer": "닷밀",
+        "dart_corp_code": "01605282",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-15"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240125000073",
+    "name": "쓰리빌리언",
+    "listing_date": "2024-11-14",
+    "subscription_start": "2024-11-05",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%93%B0%EB%A6%AC%EB%B9%8C%EB%A6%AC%EC%96%B8&startDate=20241006&endDate=20241104&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:32.181108+09:00",
+      "sha256": "836bbface7928ea646a6551dd766bff0eaf9454a8e46b7908f7d79c335d76e90"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241101000142",
+        "issuer": "쓰리빌리언",
+        "dart_corp_code": "01506617",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241101000139",
+        "issuer": "쓰리빌리언",
+        "dart_corp_code": "01506617",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241025000016",
+        "issuer": "쓰리빌리언",
+        "dart_corp_code": "01506617",
+        "title": "투자설명서",
+        "filed_on": "2024-10-25"
+      },
+      {
+        "receipt_no": "20241016000062",
+        "issuer": "쓰리빌리언",
+        "dart_corp_code": "01506617",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-16"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230323000129",
+    "name": "엠오티",
+    "listing_date": "2024-11-18",
+    "subscription_start": "2024-11-07",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%A0%EC%98%A4%ED%8B%B0&startDate=20241008&endDate=20241106&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:32.278742+09:00",
+      "sha256": "39ef91f2e4727427a0f9bc42fafe58c127f6dd7de227077dba9698c4a1b98fbf"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241106000088",
+        "issuer": "엠오티",
+        "dart_corp_code": "01563922",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-06"
+      },
+      {
+        "receipt_no": "20241106000087",
+        "issuer": "엠오티",
+        "dart_corp_code": "01563922",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-06"
+      },
+      {
+        "receipt_no": "20241104000002",
+        "issuer": "엠오티",
+        "dart_corp_code": "01563922",
+        "title": "투자설명서",
+        "filed_on": "2024-11-04"
+      },
+      {
+        "receipt_no": "20241011000402",
+        "issuer": "엠오티",
+        "dart_corp_code": "01563922",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-11"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240130000175",
+    "name": "에스켐",
+    "listing_date": "2024-11-18",
+    "subscription_start": "2024-11-07",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%90%EC%8A%A4%EC%BC%90&startDate=20241008&endDate=20241106&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:32.693614+09:00",
+      "sha256": "7d997e957c5520d478b9fab7af438009de33658233cddeb94355eaab2f220c33"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241106000011",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-06"
+      },
+      {
+        "receipt_no": "20241106000010",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-06"
+      },
+      {
+        "receipt_no": "20241105000131",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-05"
+      },
+      {
+        "receipt_no": "20241105000130",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-05"
+      },
+      {
+        "receipt_no": "20241101000314",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "투자설명서",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241029000257",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-29"
+      },
+      {
+        "receipt_no": "20241010000303",
+        "issuer": "에스켐",
+        "dart_corp_code": "01383779",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-10"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20230927000048",
+    "name": "사이냅소프트",
+    "listing_date": "2024-11-19",
+    "subscription_start": "2024-11-08",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%82%AC%EC%9D%B4%EB%83%85%EC%86%8C%ED%94%84%ED%8A%B8&startDate=20241009&endDate=20241107&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:32.706938+09:00",
+      "sha256": "3124373d9314d30243546b50983a2c676d74bffd1d3ac7107e71c88a2e6d9387"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241106000153",
+        "issuer": "사이냅소프트",
+        "dart_corp_code": "01207901",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-06"
+      },
+      {
+        "receipt_no": "20241106000152",
+        "issuer": "사이냅소프트",
+        "dart_corp_code": "01207901",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-06"
+      },
+      {
+        "receipt_no": "20241101000071",
+        "issuer": "사이냅소프트",
+        "dart_corp_code": "01207901",
+        "title": "투자설명서",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241028000026",
+        "issuer": "사이냅소프트",
+        "dart_corp_code": "01207901",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-28"
+      },
+      {
+        "receipt_no": "20241010000504",
+        "issuer": "사이냅소프트",
+        "dart_corp_code": "01207901",
+        "title": "증권신고서(지분증권)",
+        "filed_on": "2024-10-10"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240131000181",
+    "name": "위츠",
+    "listing_date": "2024-11-20",
+    "subscription_start": "2024-11-07",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9C%84%EC%B8%A0&startDate=20241008&endDate=20241106&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:32.781450+09:00",
+      "sha256": "0d9bcb4255537b7c49289872efb558427a33234543e3390c692ad0f711b6c725"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241105000121",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-11-05"
+      },
+      {
+        "receipt_no": "20241105000117",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-05"
+      },
+      {
+        "receipt_no": "20241101000003",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "투자설명서",
+        "filed_on": "2024-11-01"
+      },
+      {
+        "receipt_no": "20241025000126",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-25"
+      },
+      {
+        "receipt_no": "20241010000446",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-10"
+      },
+      {
+        "receipt_no": "20241010000444",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-10"
+      },
+      {
+        "receipt_no": "20241010000441",
+        "issuer": "위츠",
+        "dart_corp_code": "01445440",
+        "title": "[첨부정정] 증권신고서(지분증권)",
+        "filed_on": "2024-10-10"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240131000102",
+    "name": "벡트",
+    "listing_date": "2024-12-16",
+    "subscription_start": "2024-12-04",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EB%B2%A1%ED%8A%B8&startDate=20241104&endDate=20241203&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:33.196027+09:00",
+      "sha256": "89ddb7e612eef6c3d0f535448ac8d5c6974f08da216306880a48467aeae877a4"
+    },
+    "receipts": [],
+    "status": "no_receipt_match"
+  },
+  {
+    "kind_process_id": "20230728000150",
+    "name": "온코크로스",
+    "listing_date": "2024-12-18",
+    "subscription_start": "2024-12-09",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%98%A8%EC%BD%94%ED%81%AC%EB%A1%9C%EC%8A%A4&startDate=20241109&endDate=20241208&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:33.176609+09:00",
+      "sha256": "6fa57c41b364d06c2dc097ec406a702d5f6a450074ae3bc045bc8f4fdeb2ceca"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241205000556",
+        "issuer": "온코크로스",
+        "dart_corp_code": "01423916",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-12-05"
+      },
+      {
+        "receipt_no": "20241205000549",
+        "issuer": "온코크로스",
+        "dart_corp_code": "01423916",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-12-05"
+      },
+      {
+        "receipt_no": "20241202000117",
+        "issuer": "온코크로스",
+        "dart_corp_code": "01423916",
+        "title": "투자설명서",
+        "filed_on": "2024-12-02"
+      },
+      {
+        "receipt_no": "20241128000916",
+        "issuer": "온코크로스",
+        "dart_corp_code": "01423916",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-28"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240130000163",
+    "name": "온코닉테라퓨틱스",
+    "listing_date": "2024-12-19",
+    "subscription_start": "2024-12-09",
+    "search": {
+      "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%98%A8%EC%BD%94%EB%8B%89%ED%85%8C%EB%9D%BC%ED%93%A8%ED%8B%B1%EC%8A%A4&startDate=20241109&endDate=20241208&maxResults=100&currentPage=1&publicType=C001",
+      "retrieved_at": "2026-11-27T16:29:33.276239+09:00",
+      "sha256": "e41f11d208659067dac4ea1e626f6f29e5115f4deca11913c0b331cfdd2c9d3d"
+    },
+    "receipts": [
+      {
+        "receipt_no": "20241205000263",
+        "issuer": "온코닉테라퓨틱스",
+        "dart_corp_code": "01632912",
+        "title": "[기재정정] 투자설명서",
+        "filed_on": "2024-12-05"
+      },
+      {
+        "receipt_no": "20241205000262",
+        "issuer": "온코닉테라퓨틱스",
+        "dart_corp_code": "01632912",
+        "title": "[발행조건확정] 증권신고서(지분증권)",
+        "filed_on": "2024-12-05"
+      },
+      {
+        "receipt_no": "20241202000132",
+        "issuer": "온코닉테라퓨틱스",
+        "dart_corp_code": "01632912",
+        "title": "투자설명서",
+        "filed_on": "2024-12-02"
+      },
+      {
+        "receipt_no": "20241128001099",
+        "issuer": "온코닉테라퓨틱스",
+        "dart_corp_code": "01632912",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-28"
+      },
+      {
+        "receipt_no": "20241122000223",
+        "issuer": "온코닉테라퓨틱스",
+        "dart_corp_code": "01632912",
+        "title": "[기재정정] 증권신고서(지분증권)",
+        "filed_on": "2024-11-22"
+      }
+    ],
+    "status": "receipt_candidate"
+  },
+  {
+    "kind_process_id": "20240126000216",
+    "name": "쓰리에이로직스",
+    "listing_date": "2024-12-24",
+    "subscription_start": "2024-12-13",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240126000085",
+    "name": "파인메딕스",
+    "listing_date": "2024-12-26",
+    "subscription_start": "2024-12-16",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20231130000146",
+    "name": "와이즈넛",
+    "listing_date": "2025-01-24",
+    "subscription_start": "2025-01-15",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240710000174",
+    "name": "아스테라시스",
+    "listing_date": "2025-01-24",
+    "subscription_start": "2025-01-14",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240528000123",
+    "name": "피아이이",
+    "listing_date": "2025-02-04",
+    "subscription_start": "2025-01-20",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240108000170",
+    "name": "아이에스티이",
+    "listing_date": "2025-02-12",
+    "subscription_start": "2025-02-03",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240130000102",
+    "name": "동방메디컬",
+    "listing_date": "2025-02-13",
+    "subscription_start": "2025-02-03",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240125000387",
+    "name": "오름테라퓨틱",
+    "listing_date": "2025-02-14",
+    "subscription_start": "2025-02-04",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240329000378",
+    "name": "동국생명과학",
+    "listing_date": "2025-02-17",
+    "subscription_start": "2025-02-05",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240729000220",
+    "name": "엘케이켐",
+    "listing_date": "2025-02-25",
+    "subscription_start": "2025-02-13",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240513000077",
+    "name": "대진첨단소재",
+    "listing_date": "2025-03-06",
+    "subscription_start": "2025-02-20",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240531000079",
+    "name": "티엑스알로보틱스",
+    "listing_date": "2025-03-20",
+    "subscription_start": "2025-03-10",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240828000359",
+    "name": "한텍",
+    "listing_date": "2025-03-20",
+    "subscription_start": "2025-03-06",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20221121000092",
+    "name": "심플랫폼",
+    "listing_date": "2025-03-21",
+    "subscription_start": "2025-03-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240328000312",
+    "name": "더즌",
+    "listing_date": "2025-03-24",
+    "subscription_start": "2025-03-12",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240530000194",
+    "name": "에이유브랜즈",
+    "listing_date": "2025-04-03",
+    "subscription_start": "2025-03-25",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20231214000275",
+    "name": "쎄크",
+    "listing_date": "2025-04-28",
+    "subscription_start": "2025-04-17",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20221130000114",
+    "name": "원일티엔아이",
+    "listing_date": "2025-05-09",
+    "subscription_start": "2025-04-24",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240129000088",
+    "name": "오가노이드사이언스",
+    "listing_date": "2025-05-09",
+    "subscription_start": "2025-04-25",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240702000197",
+    "name": "로킷헬스케어",
+    "listing_date": "2025-05-12",
+    "subscription_start": "2025-04-23",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240124000157",
+    "name": "이뮨온시아",
+    "listing_date": "2025-05-19",
+    "subscription_start": "2025-05-07",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240731000130",
+    "name": "바이오비쥬",
+    "listing_date": "2025-05-20",
+    "subscription_start": "2025-05-08",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240130000036",
+    "name": "인투셀",
+    "listing_date": "2025-05-23",
+    "subscription_start": "2025-05-13",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240115000087",
+    "name": "키스트론",
+    "listing_date": "2025-06-02",
+    "subscription_start": "2025-05-22",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240709000303",
+    "name": "링크솔루션",
+    "listing_date": "2025-06-10",
+    "subscription_start": "2025-05-27",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250106000326",
+    "name": "싸이닉솔루션",
+    "listing_date": "2025-07-07",
+    "subscription_start": "2025-06-25",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240530000098",
+    "name": "아우토크립트",
+    "listing_date": "2025-07-15",
+    "subscription_start": "2025-07-03",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240523000181",
+    "name": "도우인시스",
+    "listing_date": "2025-07-23",
+    "subscription_start": "2025-07-14",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240328000230",
+    "name": "뉴로핏",
+    "listing_date": "2025-07-25",
+    "subscription_start": "2025-07-15",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20241129000242",
+    "name": "엔알비",
+    "listing_date": "2025-07-28",
+    "subscription_start": "2025-07-17",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240729000082",
+    "name": "프로티나",
+    "listing_date": "2025-07-29",
+    "subscription_start": "2025-07-18",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240521000223",
+    "name": "아이티켐",
+    "listing_date": "2025-08-07",
+    "subscription_start": "2025-07-28",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20230404000201",
+    "name": "지투지바이오",
+    "listing_date": "2025-08-14",
+    "subscription_start": "2025-08-05",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240528000091",
+    "name": "삼양컴텍",
+    "listing_date": "2025-08-18",
+    "subscription_start": "2025-08-05",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250120000139",
+    "name": "에스엔시스",
+    "listing_date": "2025-08-19",
+    "subscription_start": "2025-08-07",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240530000160",
+    "name": "한라캐스트",
+    "listing_date": "2025-08-20",
+    "subscription_start": "2025-08-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20240527000390",
+    "name": "그래피",
+    "listing_date": "2025-08-25",
+    "subscription_start": "2025-08-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20241127000471",
+    "name": "에스투더블유",
+    "listing_date": "2025-09-19",
+    "subscription_start": "2025-09-10",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250131000143",
+    "name": "노타",
+    "listing_date": "2025-11-03",
+    "subscription_start": "2025-10-23",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250327000213",
+    "name": "이노테크",
+    "listing_date": "2025-11-07",
+    "subscription_start": "2025-10-27",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250116000217",
+    "name": "큐리오시스",
+    "listing_date": "2025-11-13",
+    "subscription_start": "2025-11-04",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250324000194",
+    "name": "세나테크놀로지",
+    "listing_date": "2025-11-14",
+    "subscription_start": "2025-11-04",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250701000153",
+    "name": "그린광학",
+    "listing_date": "2025-11-17",
+    "subscription_start": "2025-11-06",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250124000310",
+    "name": "씨엠티엑스",
+    "listing_date": "2025-11-20",
+    "subscription_start": "2025-11-10",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250131000159",
+    "name": "비츠로넥스텍",
+    "listing_date": "2025-11-21",
+    "subscription_start": "2025-11-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250124000271",
+    "name": "아로마티카",
+    "listing_date": "2025-11-27",
+    "subscription_start": "2025-11-18",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250124000291",
+    "name": "에임드바이오",
+    "listing_date": "2025-12-04",
+    "subscription_start": "2025-11-21",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250124000279",
+    "name": "페스카로",
+    "listing_date": "2025-12-10",
+    "subscription_start": "2025-12-01",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250131000066",
+    "name": "이지스",
+    "listing_date": "2025-12-11",
+    "subscription_start": "2025-12-02",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250527000141",
+    "name": "쿼드메디슨",
+    "listing_date": "2025-12-12",
+    "subscription_start": "2025-12-02",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250114000444",
+    "name": "아크릴",
+    "listing_date": "2025-12-16",
+    "subscription_start": "2025-12-04",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250326000590",
+    "name": "나라스페이스테크놀로지",
+    "listing_date": "2025-12-17",
+    "subscription_start": "2025-12-08",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250131000208",
+    "name": "알지노믹스",
+    "listing_date": "2025-12-18",
+    "subscription_start": "2025-12-09",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250123000556",
+    "name": "삼진식품",
+    "listing_date": "2025-12-22",
+    "subscription_start": "2025-12-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250327000318",
+    "name": "리브스메드",
+    "listing_date": "2025-12-24",
+    "subscription_start": "2025-12-15",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250321000279",
+    "name": "세미파이브",
+    "listing_date": "2025-12-29",
+    "subscription_start": "2025-12-18",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250326000483",
+    "name": "덕양에너젠",
+    "listing_date": "2026-01-30",
+    "subscription_start": "2026-01-20",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250123000269",
+    "name": "에스팀",
+    "listing_date": "2026-03-06",
+    "subscription_start": "2026-02-23",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250804000142",
+    "name": "액스비스",
+    "listing_date": "2026-03-09",
+    "subscription_start": "2026-02-23",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250721000280",
+    "name": "카나프테라퓨틱스",
+    "listing_date": "2026-03-16",
+    "subscription_start": "2026-03-05",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250324000286",
+    "name": "아이엠바이오로직스",
+    "listing_date": "2026-03-20",
+    "subscription_start": "2026-03-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250527000093",
+    "name": "한패스",
+    "listing_date": "2026-03-25",
+    "subscription_start": "2026-03-16",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250930000346",
+    "name": "메쥬",
+    "listing_date": "2026-03-26",
+    "subscription_start": "2026-03-16",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250115000165",
+    "name": "리센스메디컬",
+    "listing_date": "2026-03-31",
+    "subscription_start": "2026-03-19",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250124000282",
+    "name": "인벤테라",
+    "listing_date": "2026-04-02",
+    "subscription_start": "2026-03-23",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250926000682",
+    "name": "폴레드",
+    "listing_date": "2026-05-14",
+    "subscription_start": "2026-05-04",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250930000202",
+    "name": "마키나락스",
+    "listing_date": "2026-05-20",
+    "subscription_start": "2026-05-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250930000252",
+    "name": "피스피스스튜디오",
+    "listing_date": "2026-06-08",
+    "subscription_start": "2026-05-26",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250124000429",
+    "name": "져스텍",
+    "listing_date": "2026-06-29",
+    "subscription_start": "2026-06-18",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250730000176",
+    "name": "스트라드비젼",
+    "listing_date": "2026-06-30",
+    "subscription_start": "2026-06-18",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250328000374",
+    "name": "매드업",
+    "listing_date": "2026-07-01",
+    "subscription_start": "2026-06-23",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250120000182",
+    "name": "레몬헬스케어",
+    "listing_date": "2026-07-06",
+    "subscription_start": "2026-06-24",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20251127000242",
+    "name": "레메디",
+    "listing_date": "2026-07-13",
+    "subscription_start": "2026-07-01",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260120000416",
+    "name": "에이치엘지노믹스",
+    "listing_date": "2026-07-24",
+    "subscription_start": "2026-07-13",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20251125000262",
+    "name": "딜리셔스",
+    "listing_date": "2026-08-12",
+    "subscription_start": "2026-08-03",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20250930000130",
+    "name": "케이앤에스아이앤씨",
+    "listing_date": "2026-08-13",
+    "subscription_start": "2026-08-04",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260129000214",
+    "name": "기도산업",
+    "listing_date": "2026-08-21",
+    "subscription_start": "2026-08-11",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20251114000430",
+    "name": "니어스랩",
+    "listing_date": "2026-08-24",
+    "subscription_start": "2026-08-12",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260123000294",
+    "name": "해치텍",
+    "listing_date": "2026-08-25",
+    "subscription_start": "2026-08-12",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20251203000592",
+    "name": "스카이랩스",
+    "listing_date": "2026-09-04",
+    "subscription_start": "2026-08-26",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260130000219",
+    "name": "네오사피엔스",
+    "listing_date": "2026-09-21",
+    "subscription_start": "2026-09-10",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260130000220",
+    "name": "와이즈플래닛컴퍼니",
+    "listing_date": "2026-09-23",
+    "subscription_start": "2026-09-14",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20251002000228",
+    "name": "빅웨이브로보틱스",
+    "listing_date": "2026-09-29",
+    "subscription_start": "2026-09-15",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20251111000317",
+    "name": "글로벌테크놀로지",
+    "listing_date": "2026-09-29",
+    "subscription_start": "2026-09-16",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20251128000485",
+    "name": "브릴스",
+    "listing_date": "2026-10-01",
+    "subscription_start": "2026-09-17",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260126000290",
+    "name": "엠에스바이오",
+    "listing_date": "2026-10-22",
+    "subscription_start": "2026-10-12",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260128000383",
+    "name": "티앤이코리아",
+    "listing_date": "2026-10-29",
+    "subscription_start": "2026-10-20",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260129000229",
+    "name": "래블업",
+    "listing_date": "2026-11-03",
+    "subscription_start": "2026-10-22",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260130000225",
+    "name": "이에스티",
+    "listing_date": "2026-11-04",
+    "subscription_start": "2026-10-22",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260330000002",
+    "name": "동원파츠",
+    "listing_date": "2026-11-10",
+    "subscription_start": "2026-11-02",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260127000100",
+    "name": "바로팜",
+    "listing_date": "2026-11-11",
+    "subscription_start": "2026-11-02",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260127000307",
+    "name": "넥스아이",
+    "listing_date": "2026-11-12",
+    "subscription_start": "2026-11-03",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260330000099",
+    "name": "영광와이케이엠씨",
+    "listing_date": "2026-11-16",
+    "subscription_start": "2026-11-04",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260304000284",
+    "name": "옵토닉스",
+    "listing_date": "2026-11-17",
+    "subscription_start": "2026-11-05",
+    "status": "RemoteDisconnected"
+  },
+  {
+    "kind_process_id": "20260130000218",
+    "name": "에이엘로봇",
+    "listing_date": "2026-11-18",
+    "subscription_start": "2026-11-06",
+    "status": "RemoteDisconnected"
+  }
+]

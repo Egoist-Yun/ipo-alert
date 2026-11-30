@@ -1,0 +1,3434 @@
+[
+  {
+    "kind_process_id": "20220208000751",
+    "name": "알멕",
+    "listing_date": "2023-06-30",
+    "subscription_start": "2023-06-20",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220729000183",
+    "name": "오픈놀",
+    "listing_date": "2023-06-30",
+    "subscription_start": "2023-06-21",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230620000044",
+        "dart_corp_code": "01585155",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-06-20",
+        "published_minute_kst": "2023-06-20T10:12:00+09:00",
+        "public_by_kst": "2023-06-20T10:13:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.06.20&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "972d72a7b0576d6d3c14011664ec57bee773ec4493a20e1cadc6a6738b15e782",
+        "retrieved_at": "2026-11-27T17:08:13.828799+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220728000312",
+    "name": "이노시뮬레이션",
+    "listing_date": "2023-07-06",
+    "subscription_start": "2023-06-27",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230626000073",
+        "dart_corp_code": "00965318",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-06-26",
+        "published_minute_kst": "2023-06-26T11:17:00+09:00",
+        "public_by_kst": "2023-06-26T11:18:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.06.26&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "082893d8b3965b3b1e97bdfb362c284222f2058068e0a26cbf3da9d25cffd557",
+        "retrieved_at": "2026-11-27T17:08:13.297047+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220727000186",
+    "name": "필에너지",
+    "listing_date": "2023-07-14",
+    "subscription_start": "2023-07-05",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230704000142",
+        "dart_corp_code": "01488320",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-04",
+        "published_minute_kst": "2023-07-04T12:14:00+09:00",
+        "public_by_kst": "2023-07-04T12:15:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.04&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "52fa08fd1b60a96ee12f161ce33ccb256302f793d933d229e89d2df4ac418eb3",
+        "retrieved_at": "2026-11-27T17:08:15.189797+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220517000377",
+    "name": "센서뷰",
+    "listing_date": "2023-07-19",
+    "subscription_start": "2023-07-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230706000211",
+        "dart_corp_code": "01593668",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-06",
+        "published_minute_kst": "2023-07-06T15:36:00+09:00",
+        "public_by_kst": "2023-07-06T15:37:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.06&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "591080eadfed86f9f68598419e813f759a69b96b29895fa8ff743c1f29778dbb",
+        "retrieved_at": "2026-11-27T17:08:15.132034+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221123000115",
+    "name": "와이랩",
+    "listing_date": "2023-07-20",
+    "subscription_start": "2023-07-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230706000314",
+        "dart_corp_code": "01406265",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-06",
+        "published_minute_kst": "2023-07-06T16:33:00+09:00",
+        "public_by_kst": "2023-07-06T16:34:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.06&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "591080eadfed86f9f68598419e813f759a69b96b29895fa8ff743c1f29778dbb",
+        "retrieved_at": "2026-11-27T17:08:15.132034+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221129000094",
+    "name": "뷰티스킨",
+    "listing_date": "2023-07-24",
+    "subscription_start": "2023-07-13",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230712000259",
+        "dart_corp_code": "01147487",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-12",
+        "published_minute_kst": "2023-07-12T15:46:00+09:00",
+        "public_by_kst": "2023-07-12T15:47:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.12&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "758ac965eeab87dd3820789f8761d7d4da889818735801b445e591bc0f7b9b87",
+        "retrieved_at": "2026-11-27T17:08:17.221577+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221128000194",
+    "name": "버넥트",
+    "listing_date": "2023-07-26",
+    "subscription_start": "2023-07-17",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20210525000414",
+    "name": "파로스아이바이오",
+    "listing_date": "2023-07-27",
+    "subscription_start": "2023-07-17",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230713000053",
+        "dart_corp_code": "01495180",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-13",
+        "published_minute_kst": "2023-07-13T10:41:00+09:00",
+        "public_by_kst": "2023-07-13T10:42:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.13&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "8a99a8c680158ce2e72dfbbc543852e1365dad11d713cd80567132bc99c3e88b",
+        "retrieved_at": "2026-11-27T17:08:17.850477+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220729000179",
+    "name": "에이엘티",
+    "listing_date": "2023-07-27",
+    "subscription_start": "2023-07-17",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230714000210",
+        "dart_corp_code": "00493325",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-14",
+        "published_minute_kst": "2023-07-14T14:07:00+09:00",
+        "public_by_kst": "2023-07-14T14:08:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.14&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "097609e3a6cede110e3033099c568fb612fa60e8f5e35cdfcee36bde4d312367",
+        "retrieved_at": "2026-11-27T17:08:19.209784+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220504000069",
+    "name": "시지트로닉스",
+    "listing_date": "2023-08-03",
+    "subscription_start": "2023-07-24",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230721000279",
+        "dart_corp_code": "01284751",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-21",
+        "published_minute_kst": "2023-07-21T14:47:00+09:00",
+        "public_by_kst": "2023-07-21T14:48:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.21&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "6501c54b2669cb82c425bc836252029d7f9aceb24dedd3cb469974bcbaaa750a",
+        "retrieved_at": "2026-11-27T17:08:20.482826+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000098",
+    "name": "엠아이큐브솔루션",
+    "listing_date": "2023-08-04",
+    "subscription_start": "2023-07-26",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000082",
+    "name": "파두",
+    "listing_date": "2023-08-07",
+    "subscription_start": "2023-07-27",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230726000458",
+        "dart_corp_code": "01292291",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-26",
+        "published_minute_kst": "2023-07-26T16:20:00+09:00",
+        "public_by_kst": "2023-07-26T16:21:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.26&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "e9e41f36b64c7a9cdf6f6f9fb633de140a69114c4b222634da25e7f450ee50cf",
+        "retrieved_at": "2026-11-27T17:08:20.500106+09:00"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "440110",
+      "open_krw": 26300,
+      "close_krw": 27600,
+      "observed_at": "2026-11-27T03:28:11.918482+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20221122000021",
+    "name": "큐리옥스바이오시스템즈",
+    "listing_date": "2023-08-10",
+    "subscription_start": "2023-08-01",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230731000302",
+        "dart_corp_code": "01498974",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-31",
+        "published_minute_kst": "2023-07-31T16:18:00+09:00",
+        "public_by_kst": "2023-07-31T16:19:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.31&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "635075533029597e72a9e3537e5ed16f6a10de03e88f1a8b1e6f0a9251cc0032",
+        "retrieved_at": "2026-11-27T17:08:21.797520+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000089",
+    "name": "코츠테크놀로지",
+    "listing_date": "2023-08-10",
+    "subscription_start": "2023-08-01",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230731000178",
+        "dart_corp_code": "00959210",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-07-31",
+        "published_minute_kst": "2023-07-31T14:25:00+09:00",
+        "public_by_kst": "2023-07-31T14:26:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.07.31&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "bf7f2322e1df39bc0ef1551d6059b3c9ac96a4be1b3fdf108278150f4d596de5",
+        "retrieved_at": "2026-11-27T17:08:23.096072+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221128000195",
+    "name": "스마트레이더시스템",
+    "listing_date": "2023-08-22",
+    "subscription_start": "2023-08-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230809000641",
+        "dart_corp_code": "01555215",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-08-09",
+        "published_minute_kst": "2023-08-09T16:58:00+09:00",
+        "public_by_kst": "2023-08-09T16:59:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.08.09&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d21d78067bf11bd6007cc9cdf433cb1843d577ed5e6f8193b4cd653f9a83a5d5",
+        "retrieved_at": "2026-11-27T17:08:21.156758+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220328000189",
+    "name": "시큐레터",
+    "listing_date": "2023-08-24",
+    "subscription_start": "2023-08-14",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230106000080",
+    "name": "인스웨이브시스템즈",
+    "listing_date": "2023-09-25",
+    "subscription_start": "2023-09-14",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230913000346",
+        "dart_corp_code": "01222113",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-09-13",
+        "published_minute_kst": "2023-09-13T16:28:00+09:00",
+        "public_by_kst": "2023-09-13T16:29:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.09.13&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d1411c6006b72e9ec8694b6a10f6159308b8bca87ecb5b8add61bb3dde10c3db",
+        "retrieved_at": "2026-11-27T17:08:23.749891+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000126",
+    "name": "밀리의서재",
+    "listing_date": "2023-09-27",
+    "subscription_start": "2023-09-18",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230915000280",
+        "dart_corp_code": "01467451",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-09-15",
+        "published_minute_kst": "2023-09-15T15:39:00+09:00",
+        "public_by_kst": "2023-09-15T15:40:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.09.15&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "4fbd951b5bef6a60baa02231d4b95d178a84182b9de74996953cb183bede0111",
+        "retrieved_at": "2026-11-27T17:08:25.747580+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230112000142",
+    "name": "한싹",
+    "listing_date": "2023-10-04",
+    "subscription_start": "2023-09-19",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230918000117",
+        "dart_corp_code": "01602638",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-09-18",
+        "published_minute_kst": "2023-09-18T13:36:00+09:00",
+        "public_by_kst": "2023-09-18T13:37:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.09.18&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "a4fe5e1c04075333e0b7e2c23704f3c43720a6502a23d52867da774cf4a8000a",
+        "retrieved_at": "2026-11-27T17:08:25.788912+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230119000267",
+    "name": "레뷰코퍼레이션",
+    "listing_date": "2023-10-06",
+    "subscription_start": "2023-09-19",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230918000162",
+        "dart_corp_code": "01468061",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-09-18",
+        "published_minute_kst": "2023-09-18T14:59:00+09:00",
+        "public_by_kst": "2023-09-18T15:00:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.09.18&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "a4fe5e1c04075333e0b7e2c23704f3c43720a6502a23d52867da774cf4a8000a",
+        "retrieved_at": "2026-11-27T17:08:25.788912+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230203000108",
+    "name": "아이엠티",
+    "listing_date": "2023-10-10",
+    "subscription_start": "2023-09-18",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20230914000342",
+        "dart_corp_code": "01546101",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-09-14",
+        "published_minute_kst": "2023-09-14T17:05:00+09:00",
+        "public_by_kst": "2023-09-14T17:06:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.09.14&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "3fc8e3021e608f456dc21cce0c1df698d3e4c330f4ba8a3c0e3b984ab6190dda",
+        "retrieved_at": "2026-11-27T17:08:23.779239+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000090",
+    "name": "신성에스티",
+    "listing_date": "2023-10-19",
+    "subscription_start": "2023-10-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231006000228",
+        "dart_corp_code": "00761183",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-06",
+        "published_minute_kst": "2023-10-06T14:36:00+09:00",
+        "public_by_kst": "2023-10-06T14:37:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.06&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "0a8ce728cc58fc8a6f4eef80c6a399da6f7e05bdd778d5f5a5d2b359e124873a",
+        "retrieved_at": "2026-11-27T17:08:27.704470+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000125",
+    "name": "워트",
+    "listing_date": "2023-10-26",
+    "subscription_start": "2023-10-16",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231013000580",
+        "dart_corp_code": "00866451",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-13",
+        "published_minute_kst": "2023-10-13T17:45:00+09:00",
+        "public_by_kst": "2023-10-13T17:46:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.13&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "0e73d9d3eb88b51ebe79f6668a2ae393ac7647cc3166578f291c0133bd3c28d9",
+        "retrieved_at": "2026-11-27T17:08:26.455420+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230125000089",
+    "name": "퀄리타스반도체",
+    "listing_date": "2023-10-27",
+    "subscription_start": "2023-10-18",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231017000136",
+        "dart_corp_code": "01584183",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-17",
+        "published_minute_kst": "2023-10-17T15:20:00+09:00",
+        "public_by_kst": "2023-10-17T15:21:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.17&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "b92e3c48b284a194bc95840aa7031548d92d767402028504b385cb18103e5b4e",
+        "retrieved_at": "2026-11-27T17:08:28.433836+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000235",
+    "name": "유진테크놀로지",
+    "listing_date": "2023-11-02",
+    "subscription_start": "2023-10-23",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230110000143",
+    "name": "쏘닉스",
+    "listing_date": "2023-11-07",
+    "subscription_start": "2023-10-26",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231025000085",
+        "dart_corp_code": "00561723",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-25",
+        "published_minute_kst": "2023-10-25T10:08:00+09:00",
+        "public_by_kst": "2023-10-25T10:09:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.25&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "4467a5888f837f92a0c73793f084cfd0f96ac2214ef860b13f42099e0c812115",
+        "retrieved_at": "2026-11-27T17:08:30.370700+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000229",
+    "name": "메가터치",
+    "listing_date": "2023-11-09",
+    "subscription_start": "2023-10-31",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231030000175",
+        "dart_corp_code": "00923516",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-30",
+        "published_minute_kst": "2023-10-30T14:32:00+09:00",
+        "public_by_kst": "2023-10-30T14:33:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.30&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "7f58ec0f2e14f46e43c847f0e2fc471febe4b4df3003d203117d64a24929f653",
+        "retrieved_at": "2026-11-27T17:08:31.697576+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000205",
+    "name": "컨텍",
+    "listing_date": "2023-11-09",
+    "subscription_start": "2023-10-31",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231030000344",
+        "dart_corp_code": "01685251",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-30",
+        "published_minute_kst": "2023-10-30T16:39:00+09:00",
+        "public_by_kst": "2023-10-30T16:40:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.30&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "3069c4b6e16bd0cd4106cebf923342e1339fe93170711071c5b02cb9299af702",
+        "retrieved_at": "2026-11-27T17:08:30.378910+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230119000280",
+    "name": "에이직랜드",
+    "listing_date": "2023-11-13",
+    "subscription_start": "2023-11-02",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231031000244",
+        "dart_corp_code": "01540453",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-31",
+        "published_minute_kst": "2023-10-31T14:37:00+09:00",
+        "public_by_kst": "2023-10-31T14:38:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.31&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "8493b974dfa3a3d05b854354478154acac21466ffb474012bdf2dd3ccc16d265",
+        "retrieved_at": "2026-11-27T17:08:33.038442+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000240",
+    "name": "에스와이스틸텍",
+    "listing_date": "2023-11-13",
+    "subscription_start": "2023-11-01",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231031000076",
+        "dart_corp_code": "01135084",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-10-31",
+        "published_minute_kst": "2023-10-31T10:30:00+09:00",
+        "public_by_kst": "2023-10-31T10:31:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.10.31&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "1811c685c314dd60957492c0dbd73b8944f37b8a74341faea636382da75e40a5",
+        "retrieved_at": "2026-11-27T17:08:33.722506+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230518000145",
+    "name": "캡스톤파트너스",
+    "listing_date": "2023-11-15",
+    "subscription_start": "2023-11-06",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20220331000037",
+    "name": "스톰테크",
+    "listing_date": "2023-11-20",
+    "subscription_start": "2023-11-09",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230106000076",
+    "name": "에코아이",
+    "listing_date": "2023-11-21",
+    "subscription_start": "2023-11-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231109000215",
+        "dart_corp_code": "01218299",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-11-09",
+        "published_minute_kst": "2023-11-09T14:06:00+09:00",
+        "public_by_kst": "2023-11-09T14:07:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.09&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "1bb7eea4a623795706981440336f67549a04da274a1937bc51da026d58614b60",
+        "retrieved_at": "2026-11-27T17:08:34.377465+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000079",
+    "name": "그린리소스",
+    "listing_date": "2023-11-24",
+    "subscription_start": "2023-11-13",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000086",
+    "name": "한선엔지니어링",
+    "listing_date": "2023-11-24",
+    "subscription_start": "2023-11-13",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231110000103",
+        "dart_corp_code": "00958451",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-11-10",
+        "published_minute_kst": "2023-11-10T10:41:00+09:00",
+        "public_by_kst": "2023-11-10T10:42:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.10&currentPage=6&maxResults=100&series=desc&sort=time",
+        "source_sha256": "8773da279f223fb61e4efbda6db1f7ce5fddc51685277ca1976fded20bcd2721",
+        "retrieved_at": "2026-11-27T17:08:38.806961+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000212",
+    "name": "에이에스텍",
+    "listing_date": "2023-11-28",
+    "subscription_start": "2023-11-16",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231115000157",
+        "dart_corp_code": "01538528",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-11-15",
+        "published_minute_kst": "2023-11-15T13:55:00+09:00",
+        "public_by_kst": "2023-11-15T13:56:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.15&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "1fd80e4bac46535f8e49e71311429b35f6a7ac4bafe37b82094beb935ac78e50",
+        "retrieved_at": "2026-11-27T17:08:35.686110+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000003",
+    "name": "에이텀",
+    "listing_date": "2023-12-01",
+    "subscription_start": "2023-11-21",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231117000115",
+        "dart_corp_code": "01444380",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-11-17",
+        "published_minute_kst": "2023-11-17T14:10:00+09:00",
+        "public_by_kst": "2023-11-17T14:11:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.17&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "97b9dad02d3c6ae2846249196ead69c30e007aa4d439daf505ac325404e5078d",
+        "retrieved_at": "2026-11-27T17:08:36.992925+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000242",
+    "name": "와이바이오로직스",
+    "listing_date": "2023-12-05",
+    "subscription_start": "2023-11-23",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231121000049",
+        "dart_corp_code": "01226234",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-11-21",
+        "published_minute_kst": "2023-11-21T10:12:00+09:00",
+        "public_by_kst": "2023-11-21T10:13:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.21&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "c09a4c1d131c11083cd9b2d741c8eae918759f941ae8e09dbdb71ca9922b81ac",
+        "retrieved_at": "2026-11-27T17:08:38.926519+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230313000292",
+    "name": "케이엔에스",
+    "listing_date": "2023-12-06",
+    "subscription_start": "2023-11-27",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231124000347",
+        "dart_corp_code": "01402995",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-11-24",
+        "published_minute_kst": "2023-11-24T15:38:00+09:00",
+        "public_by_kst": "2023-11-24T15:39:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.24&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "c5fffb89f8b944e68be0e838461be68ee0b9f22deb52c0750ddea349bf6354ee",
+        "retrieved_at": "2026-11-27T17:08:40.747823+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230330000246",
+    "name": "LS머트리얼즈",
+    "listing_date": "2023-12-12",
+    "subscription_start": "2023-12-01",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20231130001608",
+        "dart_corp_code": "01528141",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2023-11-30",
+        "published_minute_kst": "2023-11-30T16:20:00+09:00",
+        "public_by_kst": "2023-11-30T16:21:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2023.11.30&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "16366fd87ea0c078bf8b5a253ad921e77bc3b4eaf927663e4e05c6e3b90ab414",
+        "retrieved_at": "2026-11-27T17:08:40.986001+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000265",
+    "name": "블루엠텍",
+    "listing_date": "2023-12-13",
+    "subscription_start": "2023-12-04",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230524000153",
+    "name": "우진엔텍",
+    "listing_date": "2024-01-24",
+    "subscription_start": "2024-01-16",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240115000087",
+        "dart_corp_code": "01030503",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-01-15",
+        "published_minute_kst": "2024-01-15T13:26:00+09:00",
+        "public_by_kst": "2024-01-15T13:27:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.01.15&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "23615c0e21bbdec5b4ab13a8645e79a3eb5df78ffc85379b7abd0db9390be06f",
+        "retrieved_at": "2026-11-27T17:08:42.777352+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000170",
+    "name": "현대힘스",
+    "listing_date": "2024-01-26",
+    "subscription_start": "2024-01-17",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240116000199",
+        "dart_corp_code": "00667373",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-01-16",
+        "published_minute_kst": "2024-01-16T15:52:00+09:00",
+        "public_by_kst": "2024-01-16T15:53:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.01.16&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "bf4f8110e0baab50ef7b537b6355e73805b726602167deeed6f662ca9682852e",
+        "retrieved_at": "2026-11-27T17:08:42.297735+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000245",
+    "name": "포스뱅크",
+    "listing_date": "2024-01-29",
+    "subscription_start": "2024-01-17",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240115000358",
+        "dart_corp_code": "00862312",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-01-15",
+        "published_minute_kst": "2024-01-15T17:51:00+09:00",
+        "public_by_kst": "2024-01-15T17:52:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.01.15&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "ab3cbbfa393544c0675ddc7d63e1a4ca70341ee0af4fa39bc9b849c9d1befb58",
+        "retrieved_at": "2026-11-27T17:08:41.422143+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230519000102",
+    "name": "스튜디오삼익",
+    "listing_date": "2024-02-06",
+    "subscription_start": "2024-01-25",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240124000150",
+        "dart_corp_code": "01540815",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-01-24",
+        "published_minute_kst": "2024-01-24T13:32:00+09:00",
+        "public_by_kst": "2024-01-24T13:33:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.01.24&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "8d442c29ee87544c310609c3fabea15668e2c40fd9547d6496b3241803d47f9b",
+        "retrieved_at": "2026-11-27T17:08:44.193159+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000280",
+    "name": "케이웨더",
+    "listing_date": "2024-02-22",
+    "subscription_start": "2024-02-13",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230130000162",
+    "name": "이에이트",
+    "listing_date": "2024-02-23",
+    "subscription_start": "2024-02-13",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240206000477",
+        "dart_corp_code": "01516890",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-02-06",
+        "published_minute_kst": "2024-02-06T16:35:00+09:00",
+        "public_by_kst": "2024-02-06T16:36:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.02.06&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d18de149e7aecf8dd24ed7851421546375a03904ace7fa7aca0ae5d429b7ea13",
+        "retrieved_at": "2026-11-27T17:08:44.765978+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000232",
+    "name": "코셈",
+    "listing_date": "2024-02-23",
+    "subscription_start": "2024-02-13",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240206000485",
+        "dart_corp_code": "01493793",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-02-06",
+        "published_minute_kst": "2024-02-06T16:42:00+09:00",
+        "public_by_kst": "2024-02-06T16:43:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.02.06&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d18de149e7aecf8dd24ed7851421546375a03904ace7fa7aca0ae5d429b7ea13",
+        "retrieved_at": "2026-11-27T17:08:44.765978+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221129000091",
+    "name": "케이엔알시스템",
+    "listing_date": "2024-03-07",
+    "subscription_start": "2024-02-26",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230131000250",
+    "name": "오상헬스케어",
+    "listing_date": "2024-03-13",
+    "subscription_start": "2024-03-04",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230125000088",
+    "name": "삼현",
+    "listing_date": "2024-03-21",
+    "subscription_start": "2024-03-12",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240311000468",
+        "dart_corp_code": "00262266",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-03-11",
+        "published_minute_kst": "2024-03-11T15:41:00+09:00",
+        "public_by_kst": "2024-03-11T15:42:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.03.11&currentPage=7&maxResults=100&series=desc&sort=time",
+        "source_sha256": "44700e9173d25557e67681bdb4c275bdac991777ffbc84a389ba857edea4f4c3",
+        "retrieved_at": "2026-11-27T17:08:48.940650+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230727000250",
+    "name": "엔젤로보틱스",
+    "listing_date": "2024-03-26",
+    "subscription_start": "2024-03-14",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230531000158",
+    "name": "아이엠비디엑스",
+    "listing_date": "2024-04-03",
+    "subscription_start": "2024-03-25",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240322000928",
+        "dart_corp_code": "01497373",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-03-22",
+        "published_minute_kst": "2024-03-22T16:57:00+09:00",
+        "public_by_kst": "2024-03-22T16:58:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.03.22&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "4b820aa97f74f6b01ed44e4a10e71019bc356550f339b8d754e5e41fac483703",
+        "retrieved_at": "2026-11-27T17:08:46.236117+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221128000211",
+    "name": "디앤디파마텍",
+    "listing_date": "2024-05-02",
+    "subscription_start": "2024-04-22",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240419000507",
+        "dart_corp_code": "01376715",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-04-19",
+        "published_minute_kst": "2024-04-19T15:56:00+09:00",
+        "public_by_kst": "2024-04-19T15:57:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.04.19&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "0bdcf5a43451cf8a1830c0b1b00cae9fc963711cbb84657b37e646ef7f87d367",
+        "retrieved_at": "2026-11-27T17:08:48.487467+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230119000262",
+    "name": "민테크",
+    "listing_date": "2024-05-03",
+    "subscription_start": "2024-04-23",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000107",
+    "name": "코칩",
+    "listing_date": "2024-05-07",
+    "subscription_start": "2024-04-24",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240423000279",
+        "dart_corp_code": "00446901",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-04-23",
+        "published_minute_kst": "2024-04-23T13:30:00+09:00",
+        "public_by_kst": "2024-04-23T13:31:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.04.23&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "5f0fbc480773d043e6d18938a647cb65db474b1f88020938d207b5ddbe269c0c",
+        "retrieved_at": "2026-11-27T17:08:51.130622+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231017000076",
+    "name": "아이씨티케이",
+    "listing_date": "2024-05-17",
+    "subscription_start": "2024-05-07",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230126000124",
+    "name": "노브랜드",
+    "listing_date": "2024-05-23",
+    "subscription_start": "2024-05-13",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230329000271",
+    "name": "그리드위즈",
+    "listing_date": "2024-06-14",
+    "subscription_start": "2024-06-03",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240531001586",
+        "dart_corp_code": "01299203",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-05-31",
+        "published_minute_kst": "2024-05-31T14:06:00+09:00",
+        "public_by_kst": "2024-05-31T14:07:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.05.31&currentPage=17&maxResults=100&series=desc&sort=time",
+        "source_sha256": "23bbb3963e03844ad43a07d5ae607f325362aa3434dd8b2c0e014953e742fff2",
+        "retrieved_at": "2026-11-27T17:09:02.135565+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230728000169",
+    "name": "라메디텍",
+    "listing_date": "2024-06-17",
+    "subscription_start": "2024-06-05",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240603000259",
+        "dart_corp_code": "01504211",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-06-03",
+        "published_minute_kst": "2024-06-03T16:30:00+09:00",
+        "public_by_kst": "2024-06-03T16:31:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.06.03&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "82900b7af5b255d5cd48acce1984fbbed030adadee61f37eb82889b11d29785c",
+        "retrieved_at": "2026-11-27T17:08:52.485441+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000096",
+    "name": "씨어스테크놀로지",
+    "listing_date": "2024-06-19",
+    "subscription_start": "2024-06-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240604000192",
+        "dart_corp_code": "01514227",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-06-04",
+        "published_minute_kst": "2024-06-04T15:36:00+09:00",
+        "public_by_kst": "2024-06-04T15:37:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.06.04&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "3ee56f353efda24080dae651be470105ff6b3d0a7d4813dfd4857bd266ffa072",
+        "retrieved_at": "2026-11-27T17:08:53.754722+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230718000147",
+    "name": "에스오에스랩",
+    "listing_date": "2024-06-25",
+    "subscription_start": "2024-06-14",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230717000122",
+    "name": "하이젠알앤엠",
+    "listing_date": "2024-06-27",
+    "subscription_start": "2024-06-18",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230727000178",
+    "name": "이노스페이스",
+    "listing_date": "2024-07-02",
+    "subscription_start": "2024-06-20",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240619000220",
+        "dart_corp_code": "01700587",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-06-19",
+        "published_minute_kst": "2024-06-19T15:49:00+09:00",
+        "public_by_kst": "2024-06-19T15:50:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.06.19&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "17a8f5ae85ae1b05a8d133730d32cbe7b4ed987c3ab7ded2e194441d2b0be797",
+        "retrieved_at": "2026-11-27T17:08:54.998391+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000221",
+    "name": "하스",
+    "listing_date": "2024-07-03",
+    "subscription_start": "2024-06-24",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240621000067",
+        "dart_corp_code": "01663569",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-06-21",
+        "published_minute_kst": "2024-06-21T10:14:00+09:00",
+        "public_by_kst": "2024-06-21T10:15:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.06.21&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "3def6aa66b3701ed960a2a4a6701094c7052dad6696f631562bac0ad9253bfeb",
+        "retrieved_at": "2026-11-27T17:08:58.214459+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230328000196",
+    "name": "엑셀세라퓨틱스",
+    "listing_date": "2024-07-15",
+    "subscription_start": "2024-07-03",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000171",
+    "name": "피앤에스미캐닉스",
+    "listing_date": "2024-07-31",
+    "subscription_start": "2024-07-22",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240719000243",
+        "dart_corp_code": "01419205",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-07-19",
+        "published_minute_kst": "2024-07-19T15:10:00+09:00",
+        "public_by_kst": "2024-07-19T15:11:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.07.19&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "ad8336c728c5023edae5293eeb3d3624e26019cc20f5837f826be0f278887fa6",
+        "retrieved_at": "2026-11-27T17:09:00.196620+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230526000123",
+    "name": "아이빔테크놀로지",
+    "listing_date": "2024-08-06",
+    "subscription_start": "2024-07-25",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240723000178",
+        "dart_corp_code": "01678312",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-07-23",
+        "published_minute_kst": "2024-07-23T15:18:00+09:00",
+        "public_by_kst": "2024-07-23T15:19:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.07.23&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "922323daeef22b3501be0b1da3f07476780c36572679ade7a36639eb75f7347d",
+        "retrieved_at": "2026-11-27T17:09:02.192123+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231130000150",
+    "name": "뱅크웨어글로벌",
+    "listing_date": "2024-08-12",
+    "subscription_start": "2024-08-01",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240731000209",
+        "dart_corp_code": "01138595",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-07-31",
+        "published_minute_kst": "2024-07-31T10:58:00+09:00",
+        "public_by_kst": "2024-07-31T10:59:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.07.31&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "ac316bf133e9287817cec3aad0d6dfe322b9298f6c7564f63962c2616809ae23",
+        "retrieved_at": "2026-11-27T17:09:05.583018+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230530000169",
+    "name": "유라클",
+    "listing_date": "2024-08-16",
+    "subscription_start": "2024-08-06",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240805000135",
+        "dart_corp_code": "00407294",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-08-05",
+        "published_minute_kst": "2024-08-05T14:33:00+09:00",
+        "public_by_kst": "2024-08-05T14:34:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.08.05&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "f022da1f971fe9bb9e777787ea0677c76fa475a135849f4a898e18ebda959f39",
+        "retrieved_at": "2026-11-27T17:09:04.172757+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231106001281",
+    "name": "케이쓰리아이",
+    "listing_date": "2024-08-20",
+    "subscription_start": "2024-08-08",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240807000173",
+        "dart_corp_code": "01689266",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-08-07",
+        "published_minute_kst": "2024-08-07T13:35:00+09:00",
+        "public_by_kst": "2024-08-07T13:36:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.08.07&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "c3caa95936ae2b01bb9ff017ee18a18f1931c14aef5bfc0cdc151ea8c6b2a595",
+        "retrieved_at": "2026-11-27T17:09:06.149026+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230725000062",
+    "name": "티디에스팜",
+    "listing_date": "2024-08-21",
+    "subscription_start": "2024-08-09",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230531000148",
+    "name": "이엔셀",
+    "listing_date": "2024-08-23",
+    "subscription_start": "2024-08-12",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231128000145",
+    "name": "아이언디바이스",
+    "listing_date": "2024-09-23",
+    "subscription_start": "2024-09-09",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000398",
+    "name": "제닉스",
+    "listing_date": "2024-09-30",
+    "subscription_start": "2024-09-19",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20240913000388",
+        "dart_corp_code": "01293485",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-09-13",
+        "published_minute_kst": "2024-09-13T14:09:00+09:00",
+        "public_by_kst": "2024-09-13T14:10:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.09.13&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "7c71ba86acd1a4b120a98bb1ce8beb6a505db4f15981f28d6022db3c0406b9dd",
+        "retrieved_at": "2026-11-27T17:09:08.226142+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231128000060",
+    "name": "셀비온",
+    "listing_date": "2024-10-16",
+    "subscription_start": "2024-10-07",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241004000196",
+        "dart_corp_code": "01275489",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-04",
+        "published_minute_kst": "2024-10-04T15:48:00+09:00",
+        "public_by_kst": "2024-10-04T15:49:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.04&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "78402fd6640dff159130618f0e175f25ab8e200a62cd64bbf6808cd4413db501",
+        "retrieved_at": "2026-11-27T17:09:09.539509+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240123000014",
+    "name": "와이제이링크",
+    "listing_date": "2024-10-18",
+    "subscription_start": "2024-10-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241007000466",
+        "dart_corp_code": "01023211",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-07",
+        "published_minute_kst": "2024-10-07T17:09:00+09:00",
+        "public_by_kst": "2024-10-07T17:10:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.07&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "15bbddf85254742a5c1784feff251b842b10a60dbc1abafac899686cdad6979a",
+        "retrieved_at": "2026-11-27T17:09:09.871465+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240124000160",
+    "name": "인스피언",
+    "listing_date": "2024-10-18",
+    "subscription_start": "2024-10-07",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241002000231",
+        "dart_corp_code": "01284876",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-02",
+        "published_minute_kst": "2024-10-02T14:56:00+09:00",
+        "public_by_kst": "2024-10-02T14:57:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.02&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "ae58f1de1b2c6afda4493345b317f0dc2b00ec5675ee2a31c5256d14e60eb804",
+        "retrieved_at": "2026-11-27T17:09:09.217309+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000034",
+    "name": "루미르",
+    "listing_date": "2024-10-21",
+    "subscription_start": "2024-10-10",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240129000014",
+    "name": "한켐",
+    "listing_date": "2024-10-22",
+    "subscription_start": "2024-10-07",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240122000367",
+    "name": "씨메스",
+    "listing_date": "2024-10-24",
+    "subscription_start": "2024-10-15",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241011000205",
+        "dart_corp_code": "01588189",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-11",
+        "published_minute_kst": "2024-10-11T13:58:00+09:00",
+        "public_by_kst": "2024-10-11T13:59:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.11&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "bb72dd9848e9eefd15d995c49de638e20fc843d62721cc9d2cfa228035e03f36",
+        "retrieved_at": "2026-11-27T17:09:11.464510+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230728000171",
+    "name": "웨이비스",
+    "listing_date": "2024-10-25",
+    "subscription_start": "2024-10-17",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241016000084",
+        "dart_corp_code": "01270749",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-16",
+        "published_minute_kst": "2024-10-16T14:18:00+09:00",
+        "public_by_kst": "2024-10-16T14:19:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.16&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "98b768b9ac0f75a2d3fc6f0c183c576c345bf6257074a9a7ed216ca4c5457b1e",
+        "retrieved_at": "2026-11-27T17:09:13.909559+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000164",
+    "name": "클로봇",
+    "listing_date": "2024-10-28",
+    "subscription_start": "2024-10-16",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241015000370",
+        "dart_corp_code": "01784914",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-15",
+        "published_minute_kst": "2024-10-15T16:42:00+09:00",
+        "public_by_kst": "2024-10-15T16:43:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.15&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "6947578c51f7f179de9969b3f6c0b2aedd27dd96602fea0822385b65cecf2c27",
+        "retrieved_at": "2026-11-27T17:09:11.246351+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240124000181",
+    "name": "성우",
+    "listing_date": "2024-10-31",
+    "subscription_start": "2024-10-21",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241018000189",
+        "dart_corp_code": "00319272",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-18",
+        "published_minute_kst": "2024-10-18T14:15:00+09:00",
+        "public_by_kst": "2024-10-18T14:16:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.18&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "a41ce09d95a3d407a3d23f579438826f7fd3d5c0b0eb99d64223810659405bb5",
+        "retrieved_at": "2026-11-27T17:09:13.416542+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000076",
+    "name": "에이럭스",
+    "listing_date": "2024-11-01",
+    "subscription_start": "2024-10-23",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241021000237",
+        "dart_corp_code": "01641600",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-21",
+        "published_minute_kst": "2024-10-21T16:35:00+09:00",
+        "public_by_kst": "2024-10-21T16:36:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.21&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "c1df183ebd61f615afaa063d193d416a69f802b2f868a6d77cb5156a485401be",
+        "retrieved_at": "2026-11-27T17:09:14.078085+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000077",
+    "name": "탑런토탈솔루션",
+    "listing_date": "2024-11-01",
+    "subscription_start": "2024-10-23",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241022000128",
+        "dart_corp_code": "00814582",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-22",
+        "published_minute_kst": "2024-10-22T14:15:00+09:00",
+        "public_by_kst": "2024-10-22T14:16:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.22&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "13d49f651b5dbfb76f6fb6954a2c4d53ab1cae281c7308b51d9d62066b500828",
+        "retrieved_at": "2026-11-27T17:09:15.897192+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000009",
+    "name": "토모큐브",
+    "listing_date": "2024-11-07",
+    "subscription_start": "2024-10-28",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241025000261",
+        "dart_corp_code": "01573336",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-25",
+        "published_minute_kst": "2024-10-25T14:34:00+09:00",
+        "public_by_kst": "2024-10-25T14:35:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.25&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "b0c7230f5228977046a90c4fb9d246415d32abfa21567c02f9a94e9e9ccd4823",
+        "retrieved_at": "2026-11-27T17:09:17.844532+09:00"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "475960",
+      "open_krw": 12250,
+      "close_krw": 10070,
+      "observed_at": "2026-11-27T03:28:11.922372+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20240129000013",
+    "name": "에어레인",
+    "listing_date": "2024-11-08",
+    "subscription_start": "2024-10-24",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241023000152",
+        "dart_corp_code": "01663116",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-10-23",
+        "published_minute_kst": "2024-10-23T14:06:00+09:00",
+        "public_by_kst": "2024-10-23T14:07:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.10.23&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "9746611ce26b7762cfb583dea97f3997b873b80a6c84170c2a967ccdd090a456",
+        "retrieved_at": "2026-11-27T17:09:16.896455+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000003",
+    "name": "노머스",
+    "listing_date": "2024-11-12",
+    "subscription_start": "2024-11-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241101000247",
+        "dart_corp_code": "01703849",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-11-01",
+        "published_minute_kst": "2024-11-01T15:53:00+09:00",
+        "public_by_kst": "2024-11-01T15:54:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.11.01&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "e463e9ca48bf76dd58fa603b820c38afe5de1b383027d44a8c993312d0e48a05",
+        "retrieved_at": "2026-11-27T17:09:18.219285+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000176",
+    "name": "닷밀",
+    "listing_date": "2024-11-13",
+    "subscription_start": "2024-11-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241101000289",
+        "dart_corp_code": "01605282",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-11-01",
+        "published_minute_kst": "2024-11-01T16:13:00+09:00",
+        "public_by_kst": "2024-11-01T16:14:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.11.01&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "e463e9ca48bf76dd58fa603b820c38afe5de1b383027d44a8c993312d0e48a05",
+        "retrieved_at": "2026-11-27T17:09:18.219285+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240125000073",
+    "name": "쓰리빌리언",
+    "listing_date": "2024-11-14",
+    "subscription_start": "2024-11-05",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241101000139",
+        "dart_corp_code": "01506617",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-11-01",
+        "published_minute_kst": "2024-11-01T14:01:00+09:00",
+        "public_by_kst": "2024-11-01T14:02:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.11.01&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "83db839c021833aad5632d6930dd1bf5b2c695e4fd7f78145716ae9d5de8edb2",
+        "retrieved_at": "2026-11-27T17:09:19.618707+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230323000129",
+    "name": "엠오티",
+    "listing_date": "2024-11-18",
+    "subscription_start": "2024-11-07",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241106000087",
+        "dart_corp_code": "01563922",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-11-06",
+        "published_minute_kst": "2024-11-06T13:14:00+09:00",
+        "public_by_kst": "2024-11-06T13:15:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.11.06&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "8793b51b9124a670f566abd8809cd5db055d2b1fcfa7c33b098f2ee92425d350",
+        "retrieved_at": "2026-11-27T17:09:21.096254+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000175",
+    "name": "에스켐",
+    "listing_date": "2024-11-18",
+    "subscription_start": "2024-11-07",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241105000130",
+        "dart_corp_code": "01383779",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-11-05",
+        "published_minute_kst": "2024-11-05T15:48:00+09:00",
+        "public_by_kst": "2024-11-05T15:49:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.11.05&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "38e8093f6d03ed7235b4c526d38e177f7ff100e45e151ffd08bbbc4ee9a41d8d",
+        "retrieved_at": "2026-11-27T17:09:19.207770+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230927000048",
+    "name": "사이냅소프트",
+    "listing_date": "2024-11-19",
+    "subscription_start": "2024-11-08",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241106000152",
+        "dart_corp_code": "01207901",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-11-06",
+        "published_minute_kst": "2024-11-06T15:04:00+09:00",
+        "public_by_kst": "2024-11-06T15:05:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.11.06&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "8793b51b9124a670f566abd8809cd5db055d2b1fcfa7c33b098f2ee92425d350",
+        "retrieved_at": "2026-11-27T17:09:21.096254+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000181",
+    "name": "위츠",
+    "listing_date": "2024-11-20",
+    "subscription_start": "2024-11-07",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241105000117",
+        "dart_corp_code": "01445440",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-11-05",
+        "published_minute_kst": "2024-11-05T15:30:00+09:00",
+        "public_by_kst": "2024-11-05T15:31:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.11.05&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "38e8093f6d03ed7235b4c526d38e177f7ff100e45e151ffd08bbbc4ee9a41d8d",
+        "retrieved_at": "2026-11-27T17:09:19.207770+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240131000102",
+    "name": "벡트",
+    "listing_date": "2024-12-16",
+    "subscription_start": "2024-12-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241203000034",
+        "dart_corp_code": "01453944",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-12-03",
+        "published_minute_kst": "2024-12-03T10:10:00+09:00",
+        "public_by_kst": "2024-12-03T10:11:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.12.03&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "a85f061ee518eba7d8a7794442672e96d4874409e0df2c1c54ae8182d2f48393",
+        "retrieved_at": "2026-11-27T17:09:21.519366+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230728000150",
+    "name": "온코크로스",
+    "listing_date": "2024-12-18",
+    "subscription_start": "2024-12-09",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241205000549",
+        "dart_corp_code": "01423916",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-12-05",
+        "published_minute_kst": "2024-12-05T17:35:00+09:00",
+        "public_by_kst": "2024-12-05T17:36:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.12.05&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "47a367a04ea1c6ffab1922766a360c40ee62581e6a83b48be42c401d44b47bc0",
+        "retrieved_at": "2026-11-27T17:09:21.849680+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000163",
+    "name": "온코닉테라퓨틱스",
+    "listing_date": "2024-12-19",
+    "subscription_start": "2024-12-09",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241205000262",
+        "dart_corp_code": "01632912",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-12-05",
+        "published_minute_kst": "2024-12-05T14:45:00+09:00",
+        "public_by_kst": "2024-12-05T14:46:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.12.05&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "1715bd33b4e45d709f018f921d01de1c19598393a4b780b423e81d7935047fef",
+        "retrieved_at": "2026-11-27T17:09:23.195912+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000216",
+    "name": "쓰리에이로직스",
+    "listing_date": "2024-12-24",
+    "subscription_start": "2024-12-13",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241212000606",
+        "dart_corp_code": "00870065",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-12-12",
+        "published_minute_kst": "2024-12-12T17:10:00+09:00",
+        "public_by_kst": "2024-12-12T17:11:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.12.12&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "c5081ab819fb1533e1ca03c6740c9f5260836c7c8e0801176e5a8fbf425e159e",
+        "retrieved_at": "2026-11-27T17:09:22.172157+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240126000085",
+    "name": "파인메딕스",
+    "listing_date": "2024-12-26",
+    "subscription_start": "2024-12-16",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20241213000142",
+        "dart_corp_code": "01455410",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2024-12-13",
+        "published_minute_kst": "2024-12-13T12:41:00+09:00",
+        "public_by_kst": "2024-12-13T12:42:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2024.12.13&currentPage=12&maxResults=100&series=desc&sort=time",
+        "source_sha256": "57af766c728d7ca1e35da63377e801760736484689e251a615f01b34fa2c9ae0",
+        "retrieved_at": "2026-11-27T17:09:30.412511+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231130000146",
+    "name": "와이즈넛",
+    "listing_date": "2025-01-24",
+    "subscription_start": "2025-01-15",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250113000215",
+        "dart_corp_code": "00351427",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-01-13",
+        "published_minute_kst": "2025-01-13T15:56:00+09:00",
+        "public_by_kst": "2025-01-13T15:57:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.01.13&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "68aee333ab54679406506e5c2da516fad2eac82592b1ea4dd00d3fbabfad12c7",
+        "retrieved_at": "2026-11-27T17:09:24.510629+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240710000174",
+    "name": "아스테라시스",
+    "listing_date": "2025-01-24",
+    "subscription_start": "2025-01-14",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240528000123",
+    "name": "피아이이",
+    "listing_date": "2025-02-04",
+    "subscription_start": "2025-01-20",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250116000121",
+        "dart_corp_code": "01429220",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-01-16",
+        "published_minute_kst": "2025-01-16T15:08:00+09:00",
+        "public_by_kst": "2025-01-16T15:09:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.01.16&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "4e2a5dbe4c011b517e0b5100a60fb2b15cba22e9ada7466acff5685bfd2175a3",
+        "retrieved_at": "2026-11-27T17:09:25.779386+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240108000170",
+    "name": "아이에스티이",
+    "listing_date": "2025-02-12",
+    "subscription_start": "2025-02-03",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250131000259",
+        "dart_corp_code": "01208751",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-01-31",
+        "published_minute_kst": "2025-01-31T14:02:00+09:00",
+        "public_by_kst": "2025-01-31T14:03:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.01.31&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "5d2f8767e48ceaf023121ae8ec14a61577d789eea2afe69aced9bcdf1d9ed735",
+        "retrieved_at": "2026-11-27T17:09:30.257012+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000102",
+    "name": "동방메디컬",
+    "listing_date": "2025-02-13",
+    "subscription_start": "2025-02-03",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250124000579",
+        "dart_corp_code": "01073261",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-01-24",
+        "published_minute_kst": "2025-01-24T15:05:00+09:00",
+        "public_by_kst": "2025-01-24T15:06:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.01.24&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d016afa67bc9a0db2569809a5e04f31799a91779e5794c7f4bcdbbab62ca232c",
+        "retrieved_at": "2026-11-27T17:09:28.313077+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240125000387",
+    "name": "오름테라퓨틱",
+    "listing_date": "2025-02-14",
+    "subscription_start": "2025-02-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250203000294",
+        "dart_corp_code": "01658831",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-02-03",
+        "published_minute_kst": "2025-02-03T16:23:00+09:00",
+        "public_by_kst": "2025-02-03T16:24:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.02.03&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "9970eead44e371f2cfe414d9f07a8b103173a709ec83ffdc79b9606d53d8b2f1",
+        "retrieved_at": "2026-11-27T17:09:32.240687+09:00"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "475830",
+      "open_krw": 21000,
+      "close_krw": 21800,
+      "observed_at": "2026-11-27T03:28:11.923834+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20240329000378",
+    "name": "동국생명과학",
+    "listing_date": "2025-02-17",
+    "subscription_start": "2025-02-05",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240729000220",
+    "name": "엘케이켐",
+    "listing_date": "2025-02-25",
+    "subscription_start": "2025-02-13",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250212000695",
+        "dart_corp_code": "01747977",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-02-12",
+        "published_minute_kst": "2025-02-12T15:47:00+09:00",
+        "public_by_kst": "2025-02-12T15:48:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.02.12&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "1187c9ad0754a0467c3eaf3f6e0f362333e7544c63f62c6af70b31abebb64eb1",
+        "retrieved_at": "2026-11-27T17:09:33.756409+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240513000077",
+    "name": "대진첨단소재",
+    "listing_date": "2025-03-06",
+    "subscription_start": "2025-02-20",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250219001498",
+        "dart_corp_code": "01549472",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-02-19",
+        "published_minute_kst": "2025-02-19T15:49:00+09:00",
+        "public_by_kst": "2025-02-19T15:50:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.02.19&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "ccf0ca11f0422b5a8721c43295e8f65c9ab1661f8c0b919e89096db7f187fbcb",
+        "retrieved_at": "2026-11-27T17:09:34.251121+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240531000079",
+    "name": "티엑스알로보틱스",
+    "listing_date": "2025-03-20",
+    "subscription_start": "2025-03-10",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240828000359",
+    "name": "한텍",
+    "listing_date": "2025-03-20",
+    "subscription_start": "2025-03-06",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250305000408",
+        "dart_corp_code": "00404941",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-03-05",
+        "published_minute_kst": "2025-03-05T15:53:00+09:00",
+        "public_by_kst": "2025-03-05T15:54:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.03.05&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "85e74371eba907a10ec5e448d5b2b629e83dd6ad60cd84ecd1080281d8e468fb",
+        "retrieved_at": "2026-11-27T17:09:37.256033+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221121000092",
+    "name": "심플랫폼",
+    "listing_date": "2025-03-21",
+    "subscription_start": "2025-03-11",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250310000115",
+        "dart_corp_code": "01590980",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-03-10",
+        "published_minute_kst": "2025-03-10T10:35:00+09:00",
+        "public_by_kst": "2025-03-10T10:36:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.03.10&currentPage=11&maxResults=100&series=desc&sort=time",
+        "source_sha256": "e0f406f34e73a4986953e2cfa71f23b1421edc48e85aa6b7963308a256be1662",
+        "retrieved_at": "2026-11-27T17:09:41.660639+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240328000312",
+    "name": "더즌",
+    "listing_date": "2025-03-24",
+    "subscription_start": "2025-03-12",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250311000714",
+        "dart_corp_code": "01563667",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-03-11",
+        "published_minute_kst": "2025-03-11T15:39:00+09:00",
+        "public_by_kst": "2025-03-11T15:40:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.03.11&currentPage=9&maxResults=100&series=desc&sort=time",
+        "source_sha256": "25cdcc653a893f98f2d442944b10a046dc87741c752332c875bf7a3484e50c40",
+        "retrieved_at": "2026-11-27T17:09:43.485677+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240530000194",
+    "name": "에이유브랜즈",
+    "listing_date": "2025-04-03",
+    "subscription_start": "2025-03-25",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250321000213",
+        "dart_corp_code": "01803927",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-03-21",
+        "published_minute_kst": "2025-03-21T10:26:00+09:00",
+        "public_by_kst": "2025-03-21T10:27:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.03.21&currentPage=19&maxResults=100&series=desc&sort=time",
+        "source_sha256": "cbefd83632705075420122a80bfea59ec29d8023e28e773695d7f57d0b6ea92e",
+        "retrieved_at": "2026-11-27T17:09:55.923923+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20231214000275",
+    "name": "쎄크",
+    "listing_date": "2025-04-28",
+    "subscription_start": "2025-04-17",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250416000412",
+        "dart_corp_code": "00406222",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-04-16",
+        "published_minute_kst": "2025-04-16T16:31:00+09:00",
+        "public_by_kst": "2025-04-16T16:32:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.04.16&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "310b303a1d6f71e08d25e73315a788245b407e0d09d4ffc92bd736d68568d99e",
+        "retrieved_at": "2026-11-27T17:09:44.809305+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20221130000114",
+    "name": "원일티엔아이",
+    "listing_date": "2025-05-09",
+    "subscription_start": "2025-04-24",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250423000260",
+        "dart_corp_code": "00488244",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-04-23",
+        "published_minute_kst": "2025-04-23T14:36:00+09:00",
+        "public_by_kst": "2025-04-23T14:37:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.04.23&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "21b3576f97fbe9d6a1d189a8c97b5ced1610e5fc2784e384deb4fa64c4b641a0",
+        "retrieved_at": "2026-11-27T17:09:50.527740+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240129000088",
+    "name": "오가노이드사이언스",
+    "listing_date": "2025-05-09",
+    "subscription_start": "2025-04-25",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250424000315",
+        "dart_corp_code": "01626391",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-04-24",
+        "published_minute_kst": "2025-04-24T14:24:00+09:00",
+        "public_by_kst": "2025-04-24T14:25:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.04.24&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d942d7eade092d2cd68ed6de46ba4747526841291924c5e2b66b92684891cccd",
+        "retrieved_at": "2026-11-27T17:09:53.082185+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240702000197",
+    "name": "로킷헬스케어",
+    "listing_date": "2025-05-12",
+    "subscription_start": "2025-04-23",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250422000103",
+        "dart_corp_code": "01335143",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-04-22",
+        "published_minute_kst": "2025-04-22T11:28:00+09:00",
+        "public_by_kst": "2025-04-22T11:29:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.04.22&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "eee48fbd0fabad1fcc3da29a5a848758861d7ab7bfe8cd1920472d61995b935e",
+        "retrieved_at": "2026-11-27T17:09:48.532563+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240124000157",
+    "name": "이뮨온시아",
+    "listing_date": "2025-05-19",
+    "subscription_start": "2025-05-07",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250430001250",
+        "dart_corp_code": "01203659",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-04-30",
+        "published_minute_kst": "2025-04-30T16:23:00+09:00",
+        "public_by_kst": "2025-04-30T16:24:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.04.30&currentPage=7&maxResults=100&series=desc&sort=time",
+        "source_sha256": "018dbe37461323e69a2dce66b7854050eff98b5b4b43091690e82ebc6fb3902b",
+        "retrieved_at": "2026-11-27T17:09:57.933961+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240731000130",
+    "name": "바이오비쥬",
+    "listing_date": "2025-05-20",
+    "subscription_start": "2025-05-08",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240130000036",
+    "name": "인투셀",
+    "listing_date": "2025-05-23",
+    "subscription_start": "2025-05-13",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250512000686",
+        "dart_corp_code": "01374443",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-05-12",
+        "published_minute_kst": "2025-05-12T17:03:00+09:00",
+        "public_by_kst": "2025-05-12T17:04:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.12&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "21b1f05b340a854aba823a09aaeed9b9079d180596462dd2e86063fb7270554d",
+        "retrieved_at": "2026-11-27T17:09:57.183021+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240115000087",
+    "name": "키스트론",
+    "listing_date": "2025-06-02",
+    "subscription_start": "2025-05-22",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250520000280",
+        "dart_corp_code": "00204323",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-05-20",
+        "published_minute_kst": "2025-05-20T16:26:00+09:00",
+        "public_by_kst": "2025-05-20T16:27:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.20&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "3b918b59fc28e3e75be388538fc92a2d4fdce0eee3230090c34f88ac91a3ff91",
+        "retrieved_at": "2026-11-27T17:09:58.478240+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240709000303",
+    "name": "링크솔루션",
+    "listing_date": "2025-06-10",
+    "subscription_start": "2025-05-27",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250526000299",
+        "dart_corp_code": "01764099",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-05-26",
+        "published_minute_kst": "2025-05-26T15:18:00+09:00",
+        "public_by_kst": "2025-05-26T15:19:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.05.26&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "be536f1a0ce61cdb3cf63afee4ab60090825db9513ad15722baa69e299d14490",
+        "retrieved_at": "2026-11-27T17:09:59.975046+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250106000326",
+    "name": "싸이닉솔루션",
+    "listing_date": "2025-07-07",
+    "subscription_start": "2025-06-25",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240530000098",
+    "name": "아우토크립트",
+    "listing_date": "2025-07-15",
+    "subscription_start": "2025-07-03",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240523000181",
+    "name": "도우인시스",
+    "listing_date": "2025-07-23",
+    "subscription_start": "2025-07-14",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250711000117",
+        "dart_corp_code": "01380578",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-07-11",
+        "published_minute_kst": "2025-07-11T11:15:00+09:00",
+        "public_by_kst": "2025-07-11T11:16:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.07.11&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "40f523da4cccda5f2c791cf1d3523d02c9fddf6fc4d299546313e3b4e79d8612",
+        "retrieved_at": "2026-11-27T17:10:01.265646+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240328000230",
+    "name": "뉴로핏",
+    "listing_date": "2025-07-25",
+    "subscription_start": "2025-07-15",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250714000224",
+        "dart_corp_code": "01782004",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-07-14",
+        "published_minute_kst": "2025-07-14T15:51:00+09:00",
+        "public_by_kst": "2025-07-14T15:52:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.07.14&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "bb3cd05ce298c5e0977c8a8fbf4575926425f0461f122705edc8ef2877653344",
+        "retrieved_at": "2026-11-27T17:10:01.273080+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20241129000242",
+    "name": "엔알비",
+    "listing_date": "2025-07-28",
+    "subscription_start": "2025-07-17",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240729000082",
+    "name": "프로티나",
+    "listing_date": "2025-07-29",
+    "subscription_start": "2025-07-18",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250716000125",
+        "dart_corp_code": "01688568",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-07-16",
+        "published_minute_kst": "2025-07-16T14:02:00+09:00",
+        "public_by_kst": "2025-07-16T14:03:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.07.16&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "758d61c7cb03d1e76b22f77384deff56c3dcd9e0a3dbb53b23c1fa3e3fdad0fe",
+        "retrieved_at": "2026-11-27T17:10:03.273376+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240521000223",
+    "name": "아이티켐",
+    "listing_date": "2025-08-07",
+    "subscription_start": "2025-07-28",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250725000509",
+        "dart_corp_code": "00914341",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-07-25",
+        "published_minute_kst": "2025-07-25T15:14:00+09:00",
+        "public_by_kst": "2025-07-25T15:15:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.07.25&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "9dd15472d1426291124cea57610578802c0dca37191953913d14caef8fd4e658",
+        "retrieved_at": "2026-11-27T17:10:03.242497+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20230404000201",
+    "name": "지투지바이오",
+    "listing_date": "2025-08-14",
+    "subscription_start": "2025-08-05",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240528000091",
+    "name": "삼양컴텍",
+    "listing_date": "2025-08-18",
+    "subscription_start": "2025-08-05",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250801000255",
+        "dart_corp_code": "00141583",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-08-01",
+        "published_minute_kst": "2025-08-01T13:10:00+09:00",
+        "public_by_kst": "2025-08-01T13:11:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.08.01&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "ac9f370c05a4f8b26a9d8fb32208a813c5cd3c18ea39270368df4ec83a3afced",
+        "retrieved_at": "2026-11-27T17:10:05.176067+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250120000139",
+    "name": "에스엔시스",
+    "listing_date": "2025-08-19",
+    "subscription_start": "2025-08-07",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250805000193",
+        "dart_corp_code": "01294110",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-08-05",
+        "published_minute_kst": "2025-08-05T15:37:00+09:00",
+        "public_by_kst": "2025-08-05T15:38:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.08.05&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "2573f6ff6080e4199ad3ff245d029261c0b369e5179f5de939b9a0c6940b38c5",
+        "retrieved_at": "2026-11-27T17:10:04.899673+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240530000160",
+    "name": "한라캐스트",
+    "listing_date": "2025-08-20",
+    "subscription_start": "2025-08-11",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20240527000390",
+    "name": "그래피",
+    "listing_date": "2025-08-25",
+    "subscription_start": "2025-08-11",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250808000191",
+        "dart_corp_code": "01565054",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-08-08",
+        "published_minute_kst": "2025-08-08T11:47:00+09:00",
+        "public_by_kst": "2025-08-08T11:48:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.08.08&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "b5cbaa2938911410eaadb4dbe514b737cdb1e75bc7641472e4f49f56c72de2aa",
+        "retrieved_at": "2026-11-27T17:10:08.235430+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20241127000471",
+    "name": "에스투더블유",
+    "listing_date": "2025-09-19",
+    "subscription_start": "2025-09-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20250909000313",
+        "dart_corp_code": "01803635",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-09-09",
+        "published_minute_kst": "2025-09-09T17:01:00+09:00",
+        "public_by_kst": "2025-09-09T17:02:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.09.09&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "3d7f4e1dc5fb27e12a0678c1f9c0374f14df4a4f73403ea7feb8e740655481f9",
+        "retrieved_at": "2026-11-27T17:10:05.828223+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000143",
+    "name": "노타",
+    "listing_date": "2025-11-03",
+    "subscription_start": "2025-10-23",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251022000314",
+        "dart_corp_code": "01810477",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-10-22",
+        "published_minute_kst": "2025-10-22T17:06:00+09:00",
+        "public_by_kst": "2025-10-22T17:07:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.10.22&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "0b9e6243d2e2dc4271ce820d6a2fafbe54461b1a6d18bf70efcdd56ad1a97414",
+        "retrieved_at": "2026-11-27T17:10:06.538802+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250327000213",
+    "name": "이노테크",
+    "listing_date": "2025-11-07",
+    "subscription_start": "2025-10-27",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251024000268",
+        "dart_corp_code": "01745173",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-10-24",
+        "published_minute_kst": "2025-10-24T13:55:00+09:00",
+        "public_by_kst": "2025-10-24T13:56:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.10.24&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "cc1af5e88e67ed95f63de6f28bea57b1412148ac736caad7693aee0339a0feb9",
+        "retrieved_at": "2026-11-27T17:10:08.554292+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250116000217",
+    "name": "큐리오시스",
+    "listing_date": "2025-11-13",
+    "subscription_start": "2025-11-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251103000098",
+        "dart_corp_code": "01786958",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-11-03",
+        "published_minute_kst": "2025-11-03T14:26:00+09:00",
+        "public_by_kst": "2025-11-03T14:27:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.03&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "b1cba8bef350c806a73bd59de78b6dc5dcc7a5f870dbac9693f1e18685298612",
+        "retrieved_at": "2026-11-27T17:10:10.568956+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250324000194",
+    "name": "세나테크놀로지",
+    "listing_date": "2025-11-14",
+    "subscription_start": "2025-11-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251031000250",
+        "dart_corp_code": "01010615",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-10-31",
+        "published_minute_kst": "2025-10-31T15:04:00+09:00",
+        "public_by_kst": "2025-10-31T15:05:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.10.31&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "0d83fc08b8306beddba5bec6f16c2cd556fbc65e72f6d130ae7bc715cc9f1908",
+        "retrieved_at": "2026-11-27T17:10:10.899737+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250701000153",
+    "name": "그린광학",
+    "listing_date": "2025-11-17",
+    "subscription_start": "2025-11-06",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251105000064",
+        "dart_corp_code": "00677486",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-11-05",
+        "published_minute_kst": "2025-11-05T11:20:00+09:00",
+        "public_by_kst": "2025-11-05T11:21:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.05&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "7adf8f958cbf11a188f1b25b06327e48feac2b1fee6dd009de11c345aa456233",
+        "retrieved_at": "2026-11-27T17:10:12.557351+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000310",
+    "name": "씨엠티엑스",
+    "listing_date": "2025-11-20",
+    "subscription_start": "2025-11-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251107000432",
+        "dart_corp_code": "01529982",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-11-07",
+        "published_minute_kst": "2025-11-07T16:13:00+09:00",
+        "public_by_kst": "2025-11-07T16:14:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.07&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "95fb4178a726291cfc4915a2830de97516fdd1399f4e29b80302656a861f978f",
+        "retrieved_at": "2026-11-27T17:10:12.163936+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000159",
+    "name": "비츠로넥스텍",
+    "listing_date": "2025-11-21",
+    "subscription_start": "2025-11-11",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000271",
+    "name": "아로마티카",
+    "listing_date": "2025-11-27",
+    "subscription_start": "2025-11-18",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251117000056",
+        "dart_corp_code": "01381805",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-11-17",
+        "published_minute_kst": "2025-11-17T11:18:00+09:00",
+        "public_by_kst": "2025-11-17T11:19:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.17&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "e45d9d0f302d2b075f261a6eb039fef213e91d8cb39c74f5ac50c617e869c7f4",
+        "retrieved_at": "2026-11-27T17:10:14.110873+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000291",
+    "name": "에임드바이오",
+    "listing_date": "2025-12-04",
+    "subscription_start": "2025-11-21",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251120000438",
+        "dart_corp_code": "01781999",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-11-20",
+        "published_minute_kst": "2025-11-20T15:55:00+09:00",
+        "public_by_kst": "2025-11-20T15:56:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.11.20&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "5f8a53e6b4e50785af0bf259fb8a78bb3427f0982cc84056ca2f47425370f2e8",
+        "retrieved_at": "2026-11-27T17:10:13.936187+09:00"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "0009K0",
+      "open_krw": 44000,
+      "close_krw": 44000,
+      "observed_at": "2026-11-27T03:28:11.924945+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20250124000279",
+    "name": "페스카로",
+    "listing_date": "2025-12-10",
+    "subscription_start": "2025-12-01",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000066",
+    "name": "이지스",
+    "listing_date": "2025-12-11",
+    "subscription_start": "2025-12-02",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250527000141",
+    "name": "쿼드메디슨",
+    "listing_date": "2025-12-12",
+    "subscription_start": "2025-12-02",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251201000475",
+        "dart_corp_code": "01671285",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-12-01",
+        "published_minute_kst": "2025-12-01T15:06:00+09:00",
+        "public_by_kst": "2025-12-01T15:07:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.12.01&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "aebbecf008e6c9b5d132bbf7e9ed8370598ed8cc1927a89ddc0e763c3272b9fa",
+        "retrieved_at": "2026-11-27T17:10:16.560609+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250114000444",
+    "name": "아크릴",
+    "listing_date": "2025-12-16",
+    "subscription_start": "2025-12-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20251203000194",
+        "dart_corp_code": "01829819",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2025-12-03",
+        "published_minute_kst": "2025-12-03T15:30:00+09:00",
+        "public_by_kst": "2025-12-03T15:31:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2025.12.03&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "2c62d2d179f12deefe8759804717285bf3fa995932910105a3e56ffd8cca792c",
+        "retrieved_at": "2026-11-27T17:10:15.439106+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250326000590",
+    "name": "나라스페이스테크놀로지",
+    "listing_date": "2025-12-17",
+    "subscription_start": "2025-12-08",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250131000208",
+    "name": "알지노믹스",
+    "listing_date": "2025-12-18",
+    "subscription_start": "2025-12-09",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250123000556",
+    "name": "삼진식품",
+    "listing_date": "2025-12-22",
+    "subscription_start": "2025-12-11",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250327000318",
+    "name": "리브스메드",
+    "listing_date": "2025-12-24",
+    "subscription_start": "2025-12-15",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250321000279",
+    "name": "세미파이브",
+    "listing_date": "2025-12-29",
+    "subscription_start": "2025-12-18",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250326000483",
+    "name": "덕양에너젠",
+    "listing_date": "2026-01-30",
+    "subscription_start": "2026-01-20",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250123000269",
+    "name": "에스팀",
+    "listing_date": "2026-03-06",
+    "subscription_start": "2026-02-23",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260220001649",
+        "dart_corp_code": "01379563",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-02-20",
+        "published_minute_kst": "2026-02-20T15:29:00+09:00",
+        "public_by_kst": "2026-02-20T15:30:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.20&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "a384bcf4dc22d4e3575bdcb6a9e67a5b91077508c986d8edcf8f99deeeb173f2",
+        "retrieved_at": "2026-11-27T17:10:20.296944+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250804000142",
+    "name": "액스비스",
+    "listing_date": "2026-03-09",
+    "subscription_start": "2026-02-23",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260219002041",
+        "dart_corp_code": "01554508",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-02-19",
+        "published_minute_kst": "2026-02-19T15:36:00+09:00",
+        "public_by_kst": "2026-02-19T15:37:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.02.19&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "34d1b646eceb84a503a0d32214f1e77483fc39f2c6b218c672201dffdf350a4a",
+        "retrieved_at": "2026-11-27T17:10:18.083884+09:00"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "0011A0",
+      "open_krw": 46000,
+      "close_krw": 46000,
+      "observed_at": "2026-11-27T03:28:11.925998+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20250721000280",
+    "name": "카나프테라퓨틱스",
+    "listing_date": "2026-03-16",
+    "subscription_start": "2026-03-05",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260304001111",
+        "dart_corp_code": "01782183",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-03-04",
+        "published_minute_kst": "2026-03-04T15:37:00+09:00",
+        "public_by_kst": "2026-03-04T15:38:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.04&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d7c86d4f4167275ae14f03eea3d8af74aab2a23b43ba4213a5903ca9f06d313a",
+        "retrieved_at": "2026-11-27T17:10:22.554056+09:00"
+      }
+    ],
+    "archived_krx_quote": {
+      "stock_code": "0082N0",
+      "open_krw": 68100,
+      "close_krw": 50600,
+      "observed_at": "2026-11-27T03:28:11.927343+09:00"
+    }
+  },
+  {
+    "kind_process_id": "20250324000286",
+    "name": "아이엠바이오로직스",
+    "listing_date": "2026-03-20",
+    "subscription_start": "2026-03-11",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260310002450",
+        "dart_corp_code": "01859500",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-03-10",
+        "published_minute_kst": "2026-03-10T14:29:00+09:00",
+        "public_by_kst": "2026-03-10T14:30:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.10&currentPage=9&maxResults=100&series=desc&sort=time",
+        "source_sha256": "64516b4809fc3961e8b2fb2c0ce7d248db260a290e5bfd31eb50bfa7bf73bbe0",
+        "retrieved_at": "2026-11-27T17:10:26.556356+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250527000093",
+    "name": "한패스",
+    "listing_date": "2026-03-25",
+    "subscription_start": "2026-03-16",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260313000882",
+        "dart_corp_code": "01445024",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-03-13",
+        "published_minute_kst": "2026-03-13T16:01:00+09:00",
+        "public_by_kst": "2026-03-13T16:02:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.13&currentPage=8&maxResults=100&series=desc&sort=time",
+        "source_sha256": "cd4615266bf6d38a8063de264e684fb87c8271daf8091cba4dc061d89d90ae74",
+        "retrieved_at": "2026-11-27T17:10:28.349542+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000346",
+    "name": "메쥬",
+    "listing_date": "2026-03-26",
+    "subscription_start": "2026-03-16",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260313000313",
+        "dart_corp_code": "01780608",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-03-13",
+        "published_minute_kst": "2026-03-13T12:15:00+09:00",
+        "public_by_kst": "2026-03-13T12:16:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.13&currentPage=14&maxResults=100&series=desc&sort=time",
+        "source_sha256": "3de317dd5dc0913ef54909da581486896404089b5b349b7841b7e38a1f7070cd",
+        "retrieved_at": "2026-11-27T17:10:32.493404+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250115000165",
+    "name": "리센스메디컬",
+    "listing_date": "2026-03-31",
+    "subscription_start": "2026-03-19",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260318000036",
+        "dart_corp_code": "01685677",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-03-18",
+        "published_minute_kst": "2026-03-18T09:31:00+09:00",
+        "public_by_kst": "2026-03-18T09:32:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.03.18&currentPage=19&maxResults=100&series=desc&sort=time",
+        "source_sha256": "8ee0ec5fe83c3377773bc7ac66fbeea11857e9c5d3e47d7c0c813cdd661f7568",
+        "retrieved_at": "2026-11-27T17:10:40.672000+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000282",
+    "name": "인벤테라",
+    "listing_date": "2026-04-02",
+    "subscription_start": "2026-03-23",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250926000682",
+    "name": "폴레드",
+    "listing_date": "2026-05-14",
+    "subscription_start": "2026-05-04",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260430000407",
+        "dart_corp_code": "01565364",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-04-30",
+        "published_minute_kst": "2026-04-30T11:07:00+09:00",
+        "public_by_kst": "2026-04-30T11:08:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.04.30&currentPage=16&maxResults=100&series=desc&sort=time",
+        "source_sha256": "25804dd75302e2b82b730bfad8f6fd99e39073facc844233cc661ec425060795",
+        "retrieved_at": "2026-11-27T17:10:44.582613+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000202",
+    "name": "마키나락스",
+    "listing_date": "2026-05-20",
+    "subscription_start": "2026-05-11",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260508000911",
+        "dart_corp_code": "01709065",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-05-08",
+        "published_minute_kst": "2026-05-08T16:50:00+09:00",
+        "public_by_kst": "2026-05-08T16:51:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.05.08&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "6554bc46060ecc845f8559b8593e9f545a66c3b314eef0988bffda7935d4c7d9",
+        "retrieved_at": "2026-11-27T17:10:42.030829+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000252",
+    "name": "피스피스스튜디오",
+    "listing_date": "2026-06-08",
+    "subscription_start": "2026-05-26",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260522000571",
+        "dart_corp_code": "01755259",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-05-22",
+        "published_minute_kst": "2026-05-22T17:04:00+09:00",
+        "public_by_kst": "2026-05-22T17:05:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.05.22&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "46c742bd718b2603b13cd445e833fd94c8562c237c406a080aaa11659d77365d",
+        "retrieved_at": "2026-11-27T17:10:42.711540+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250124000429",
+    "name": "져스텍",
+    "listing_date": "2026-06-29",
+    "subscription_start": "2026-06-18",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250730000176",
+    "name": "스트라드비젼",
+    "listing_date": "2026-06-30",
+    "subscription_start": "2026-06-18",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260617000168",
+        "dart_corp_code": "01370517",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-06-17",
+        "published_minute_kst": "2026-06-17T13:15:00+09:00",
+        "public_by_kst": "2026-06-17T13:16:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.06.17&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "603ec7222251a68f8b7381ae23ab27afd57d5ccf8c56ab8961ad8ceadd1f833d",
+        "retrieved_at": "2026-11-27T17:10:44.653399+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250328000374",
+    "name": "매드업",
+    "listing_date": "2026-07-01",
+    "subscription_start": "2026-06-23",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250120000182",
+    "name": "레몬헬스케어",
+    "listing_date": "2026-07-06",
+    "subscription_start": "2026-06-24",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251127000242",
+    "name": "레메디",
+    "listing_date": "2026-07-13",
+    "subscription_start": "2026-07-01",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260626000241",
+        "dart_corp_code": "01501764",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-06-26",
+        "published_minute_kst": "2026-06-26T11:39:00+09:00",
+        "public_by_kst": "2026-06-26T11:40:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.06.26&currentPage=6&maxResults=100&series=desc&sort=time",
+        "source_sha256": "dc17f01503ab763e22a6055d73b87d02906055c8d190a3d18cea8e3d3d1db41f",
+        "retrieved_at": "2026-11-27T17:10:48.832030+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260120000416",
+    "name": "에이치엘지노믹스",
+    "listing_date": "2026-07-24",
+    "subscription_start": "2026-07-13",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251125000262",
+    "name": "딜리셔스",
+    "listing_date": "2026-08-12",
+    "subscription_start": "2026-08-03",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260731000443",
+        "dart_corp_code": "01461730",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-07-31",
+        "published_minute_kst": "2026-07-31T15:05:00+09:00",
+        "public_by_kst": "2026-07-31T15:06:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.07.31&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "e97eaa4ab55a7ed3a834f0e5eb6b5bba9928d702286cdbd8bfb819bf54bb9591",
+        "retrieved_at": "2026-11-27T17:10:47.957474+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20250930000130",
+    "name": "케이앤에스아이앤씨",
+    "listing_date": "2026-08-13",
+    "subscription_start": "2026-08-04",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260129000214",
+    "name": "기도산업",
+    "listing_date": "2026-08-21",
+    "subscription_start": "2026-08-11",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260810000682",
+        "dart_corp_code": "00229085",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-08-10",
+        "published_minute_kst": "2026-08-10T17:17:00+09:00",
+        "public_by_kst": "2026-08-10T17:18:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.08.10&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "334f1c73eb7610a1b9360c248fcd2f2d1efd4c89b1b0061180e18f98a12704b9",
+        "retrieved_at": "2026-11-27T17:10:48.601355+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251114000430",
+    "name": "니어스랩",
+    "listing_date": "2026-08-24",
+    "subscription_start": "2026-08-12",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260123000294",
+    "name": "해치텍",
+    "listing_date": "2026-08-25",
+    "subscription_start": "2026-08-12",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260810000663",
+        "dart_corp_code": "01947443",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-08-10",
+        "published_minute_kst": "2026-08-10T17:02:00+09:00",
+        "public_by_kst": "2026-08-10T17:03:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.08.10&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "334f1c73eb7610a1b9360c248fcd2f2d1efd4c89b1b0061180e18f98a12704b9",
+        "retrieved_at": "2026-11-27T17:10:48.601355+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251203000592",
+    "name": "스카이랩스",
+    "listing_date": "2026-09-04",
+    "subscription_start": "2026-08-26",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260825000417",
+        "dart_corp_code": "01586923",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-08-25",
+        "published_minute_kst": "2026-08-25T16:48:00+09:00",
+        "public_by_kst": "2026-08-25T16:49:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.08.25&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "9e9e610f30cbafb29efbb6184aae047e7e1a148f96d51f18995585936f1d8543",
+        "retrieved_at": "2026-11-27T17:10:49.237595+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000219",
+    "name": "네오사피엔스",
+    "listing_date": "2026-09-21",
+    "subscription_start": "2026-09-10",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260909000307",
+        "dart_corp_code": "01876251",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-09-09",
+        "published_minute_kst": "2026-09-09T15:20:00+09:00",
+        "public_by_kst": "2026-09-09T15:21:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.09.09&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "a0c503a11319882b208682eedc6643a96c38eb7523a646e4772d331baadcda40",
+        "retrieved_at": "2026-11-27T17:10:50.106098+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000220",
+    "name": "와이즈플래닛컴퍼니",
+    "listing_date": "2026-09-23",
+    "subscription_start": "2026-09-14",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20260911000209",
+        "dart_corp_code": "01867688",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-09-11",
+        "published_minute_kst": "2026-09-11T13:51:00+09:00",
+        "public_by_kst": "2026-09-11T13:52:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.09.11&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d3fa54c8d961f5e36b5bc2aecc54c2ce35eeb118b765875d5d1ae84c2af0e254",
+        "retrieved_at": "2026-11-27T17:10:51.903996+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251002000228",
+    "name": "빅웨이브로보틱스",
+    "listing_date": "2026-09-29",
+    "subscription_start": "2026-09-15",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251111000317",
+    "name": "글로벌테크놀로지",
+    "listing_date": "2026-09-29",
+    "subscription_start": "2026-09-16",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20251128000485",
+    "name": "브릴스",
+    "listing_date": "2026-10-01",
+    "subscription_start": "2026-09-17",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260126000290",
+    "name": "엠에스바이오",
+    "listing_date": "2026-10-22",
+    "subscription_start": "2026-10-12",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20261007000327",
+        "dart_corp_code": "01749559",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-10-07",
+        "published_minute_kst": "2026-10-07T15:51:00+09:00",
+        "public_by_kst": "2026-10-07T15:52:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.10.07&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "50c7f8651cae3e631bdd80683cba2f0810385d23ec62972ead7ac953d65e371c",
+        "retrieved_at": "2026-11-27T17:10:52.054420+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260128000383",
+    "name": "티앤이코리아",
+    "listing_date": "2026-10-29",
+    "subscription_start": "2026-10-20",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260129000229",
+    "name": "래블업",
+    "listing_date": "2026-11-03",
+    "subscription_start": "2026-10-22",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000225",
+    "name": "이에스티",
+    "listing_date": "2026-11-04",
+    "subscription_start": "2026-10-22",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20261021000363",
+        "dart_corp_code": "01378005",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-10-21",
+        "published_minute_kst": "2026-10-21T16:51:00+09:00",
+        "public_by_kst": "2026-10-21T16:52:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.10.21&currentPage=1&maxResults=100&series=desc&sort=time",
+        "source_sha256": "b957d97ba5a5485616e290b5d552470d8387a45e7e747306d85c51c6cd7bee3e",
+        "retrieved_at": "2026-11-27T17:10:52.559716+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260330000002",
+    "name": "동원파츠",
+    "listing_date": "2026-11-10",
+    "subscription_start": "2026-11-02",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260127000100",
+    "name": "바로팜",
+    "listing_date": "2026-11-11",
+    "subscription_start": "2026-11-02",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20261030000396",
+        "dart_corp_code": "01835829",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-10-30",
+        "published_minute_kst": "2026-10-30T15:19:00+09:00",
+        "public_by_kst": "2026-10-30T15:20:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.10.30&currentPage=5&maxResults=100&series=desc&sort=time",
+        "source_sha256": "9eb239ab218ada2c23215d731d41f0d96b96a7039c535a7354e11d85751c9c03",
+        "retrieved_at": "2026-11-27T17:10:55.947357+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260127000307",
+    "name": "넥스아이",
+    "listing_date": "2026-11-12",
+    "subscription_start": "2026-11-03",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20261030000467",
+        "dart_corp_code": "01863318",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-10-30",
+        "published_minute_kst": "2026-10-30T15:48:00+09:00",
+        "public_by_kst": "2026-10-30T15:49:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.10.30&currentPage=4&maxResults=100&series=desc&sort=time",
+        "source_sha256": "99ed70f633946ab2790f679a5edc30cf7e4995d7fcb576d088b4752141ab0c97",
+        "retrieved_at": "2026-11-27T17:10:55.304173+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260330000099",
+    "name": "영광와이케이엠씨",
+    "listing_date": "2026-11-16",
+    "subscription_start": "2026-11-04",
+    "receipt_search_status": "source_fields_unresolved",
+    "selected_filing_candidates": [],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260304000284",
+    "name": "옵토닉스",
+    "listing_date": "2026-11-17",
+    "subscription_start": "2026-11-05",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20261029000504",
+        "dart_corp_code": "01658035",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-10-29",
+        "published_minute_kst": "2026-10-29T16:21:00+09:00",
+        "public_by_kst": "2026-10-29T16:22:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.10.29&currentPage=3&maxResults=100&series=desc&sort=time",
+        "source_sha256": "15bb40eb4a3a12ebb79fe042f445950ee6df480101c830f01f7cac3b8e25cd8b",
+        "retrieved_at": "2026-11-27T17:10:54.031234+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  },
+  {
+    "kind_process_id": "20260130000218",
+    "name": "에이엘로봇",
+    "listing_date": "2026-11-18",
+    "subscription_start": "2026-11-06",
+    "receipt_search_status": "both_fields_match",
+    "selected_filing_candidates": [
+      {
+        "receipt_no": "20261104000314",
+        "dart_corp_code": "01797635",
+        "title": "[발행조건확정]증권신고서(지분증권)",
+        "filed_on": "2026-11-04",
+        "published_minute_kst": "2026-11-04T16:49:00+09:00",
+        "public_by_kst": "2026-11-04T16:50:00+09:00",
+        "source_url": "https://dart1.fss.or.kr/dsac001/mainAll.do?mdayCnt=0&selectDate=2026.11.04&currentPage=2&maxResults=100&series=desc&sort=time",
+        "source_sha256": "d4f6710c29dd96e4fdd7543ed97c1399caf746b4917378166785512edb4df2fa",
+        "retrieved_at": "2026-11-27T17:10:55.321098+09:00"
+      }
+    ],
+    "archived_krx_quote": null
+  }
+]

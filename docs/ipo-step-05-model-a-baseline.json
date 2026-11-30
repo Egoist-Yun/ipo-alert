@@ -1,0 +1,4456 @@
+{
+  "schema": "model_a_baseline_replay_v1",
+  "source_sha256": {
+    "ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "ipo-step-05-price-publications.csv": "7c064b06853a817e497e0439c4f5290a13363f7314dbba6e5d43c62fcb43d194"
+  },
+  "sample_count": 138,
+  "min_history": 20,
+  "loss_counts": {
+    "target_01": 23,
+    "target_02": 101,
+    "target_03": 39
+  },
+  "validation_start_kst": "2025-07-14T00:00:00+09:00",
+  "holdout_start_kst": "2026-03-11T00:00:00+09:00",
+  "documented_price_count": 5,
+  "scenarios": {
+    "documented_publication": {
+      "summary": {
+        "initial": {
+          "target_01": {
+            "samples": 96,
+            "scored": 0,
+            "prior_labels_min": 0,
+            "prior_labels_max": 3,
+            "metrics": null
+          },
+          "target_02": {
+            "samples": 96,
+            "scored": 0,
+            "prior_labels_min": 0,
+            "prior_labels_max": 3,
+            "metrics": null
+          },
+          "target_03": {
+            "samples": 96,
+            "scored": 0,
+            "prior_labels_min": 0,
+            "prior_labels_max": 3,
+            "metrics": null
+          }
+        },
+        "validation": {
+          "target_01": {
+            "samples": 21,
+            "scored": 0,
+            "prior_labels_min": 3,
+            "prior_labels_max": 3,
+            "metrics": null
+          },
+          "target_02": {
+            "samples": 21,
+            "scored": 0,
+            "prior_labels_min": 3,
+            "prior_labels_max": 3,
+            "metrics": null
+          },
+          "target_03": {
+            "samples": 21,
+            "scored": 0,
+            "prior_labels_min": 3,
+            "prior_labels_max": 3,
+            "metrics": null
+          }
+        },
+        "holdout": {
+          "target_01": {
+            "samples": 21,
+            "scored": 0,
+            "prior_labels_min": 4,
+            "prior_labels_max": 5,
+            "metrics": null
+          },
+          "target_02": {
+            "samples": 21,
+            "scored": 0,
+            "prior_labels_min": 4,
+            "prior_labels_max": 5,
+            "metrics": null
+          },
+          "target_03": {
+            "samples": 21,
+            "scored": 0,
+            "prior_labels_min": 4,
+            "prior_labels_max": 5,
+            "metrics": null
+          }
+        }
+      },
+      "windows": [
+        {
+          "stock_code": "440320",
+          "cutoff_kst": "2023-06-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 0,
+            "target_02": 0,
+            "target_03": 0
+          }
+        },
+        {
+          "stock_code": "274400",
+          "cutoff_kst": "2023-06-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 0,
+            "target_02": 0,
+            "target_03": 0
+          }
+        },
+        {
+          "stock_code": "378340",
+          "cutoff_kst": "2023-07-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 1,
+            "target_02": 1,
+            "target_03": 1
+          }
+        },
+        {
+          "stock_code": "321370",
+          "cutoff_kst": "2023-07-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 1,
+            "target_02": 1,
+            "target_03": 1
+          }
+        },
+        {
+          "stock_code": "432430",
+          "cutoff_kst": "2023-07-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 1,
+            "target_02": 1,
+            "target_03": 1
+          }
+        },
+        {
+          "stock_code": "406820",
+          "cutoff_kst": "2023-07-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 1,
+            "target_02": 1,
+            "target_03": 1
+          }
+        },
+        {
+          "stock_code": "172670",
+          "cutoff_kst": "2023-07-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "388870",
+          "cutoff_kst": "2023-07-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "429270",
+          "cutoff_kst": "2023-07-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "440110",
+          "cutoff_kst": "2023-07-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "445680",
+          "cutoff_kst": "2023-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "448710",
+          "cutoff_kst": "2023-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "424960",
+          "cutoff_kst": "2023-08-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "450520",
+          "cutoff_kst": "2023-09-14T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "418470",
+          "cutoff_kst": "2023-09-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "451220",
+          "cutoff_kst": "2023-09-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "430690",
+          "cutoff_kst": "2023-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "443250",
+          "cutoff_kst": "2023-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "416180",
+          "cutoff_kst": "2023-10-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "396470",
+          "cutoff_kst": "2023-10-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "432720",
+          "cutoff_kst": "2023-10-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "088280",
+          "cutoff_kst": "2023-10-26T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "446540",
+          "cutoff_kst": "2023-10-31T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "451760",
+          "cutoff_kst": "2023-10-31T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "365330",
+          "cutoff_kst": "2023-11-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "445090",
+          "cutoff_kst": "2023-11-02T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "448280",
+          "cutoff_kst": "2023-11-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "452280",
+          "cutoff_kst": "2023-11-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "453860",
+          "cutoff_kst": "2023-11-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "355690",
+          "cutoff_kst": "2023-11-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "338840",
+          "cutoff_kst": "2023-11-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "432470",
+          "cutoff_kst": "2023-11-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "417200",
+          "cutoff_kst": "2023-12-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "457550",
+          "cutoff_kst": "2024-01-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "105760",
+          "cutoff_kst": "2024-01-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "460930",
+          "cutoff_kst": "2024-01-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "415380",
+          "cutoff_kst": "2024-01-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "360350",
+          "cutoff_kst": "2024-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "418620",
+          "cutoff_kst": "2024-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "437730",
+          "cutoff_kst": "2024-03-12T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "461030",
+          "cutoff_kst": "2024-03-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "347850",
+          "cutoff_kst": "2024-04-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "126730",
+          "cutoff_kst": "2024-04-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "453450",
+          "cutoff_kst": "2024-06-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "462510",
+          "cutoff_kst": "2024-06-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "458870",
+          "cutoff_kst": "2024-06-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "462350",
+          "cutoff_kst": "2024-06-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "450330",
+          "cutoff_kst": "2024-06-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "460940",
+          "cutoff_kst": "2024-07-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "460470",
+          "cutoff_kst": "2024-07-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "199480",
+          "cutoff_kst": "2024-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "088340",
+          "cutoff_kst": "2024-08-06T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "431190",
+          "cutoff_kst": "2024-08-08T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "381620",
+          "cutoff_kst": "2024-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "308430",
+          "cutoff_kst": "2024-10-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "465480",
+          "cutoff_kst": "2024-10-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "209640",
+          "cutoff_kst": "2024-10-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "475400",
+          "cutoff_kst": "2024-10-15T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "466100",
+          "cutoff_kst": "2024-10-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "289930",
+          "cutoff_kst": "2024-10-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "458650",
+          "cutoff_kst": "2024-10-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "336680",
+          "cutoff_kst": "2024-10-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "475580",
+          "cutoff_kst": "2024-10-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "163280",
+          "cutoff_kst": "2024-10-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "475960",
+          "cutoff_kst": "2024-10-28T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "464580",
+          "cutoff_kst": "2024-11-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "473980",
+          "cutoff_kst": "2024-11-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "394800",
+          "cutoff_kst": "2024-11-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "413390",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "459100",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "475660",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "466410",
+          "cutoff_kst": "2024-11-08T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "457600",
+          "cutoff_kst": "2024-12-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "382150",
+          "cutoff_kst": "2024-12-09T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "476060",
+          "cutoff_kst": "2024-12-09T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "177900",
+          "cutoff_kst": "2024-12-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "387570",
+          "cutoff_kst": "2024-12-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "096250",
+          "cutoff_kst": "2025-01-15T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "452450",
+          "cutoff_kst": "2025-01-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "212710",
+          "cutoff_kst": "2025-02-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "240550",
+          "cutoff_kst": "2025-02-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "475830",
+          "cutoff_kst": "2025-02-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "489500",
+          "cutoff_kst": "2025-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "393970",
+          "cutoff_kst": "2025-02-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "098070",
+          "cutoff_kst": "2025-03-06T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "444530",
+          "cutoff_kst": "2025-03-11T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "462860",
+          "cutoff_kst": "2025-03-12T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "481070",
+          "cutoff_kst": "2025-03-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "081180",
+          "cutoff_kst": "2025-04-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "376900",
+          "cutoff_kst": "2025-04-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "136150",
+          "cutoff_kst": "2025-04-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "476040",
+          "cutoff_kst": "2025-04-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "424870",
+          "cutoff_kst": "2025-05-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "287840",
+          "cutoff_kst": "2025-05-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "475430",
+          "cutoff_kst": "2025-05-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "474650",
+          "cutoff_kst": "2025-05-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "484120",
+          "cutoff_kst": "2025-07-14T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "380550",
+          "cutoff_kst": "2025-07-15T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "468530",
+          "cutoff_kst": "2025-07-18T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "309710",
+          "cutoff_kst": "2025-07-28T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "484590",
+          "cutoff_kst": "2025-08-05T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "cutoff_kst": "2025-08-07T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "318060",
+          "cutoff_kst": "2025-08-11T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "488280",
+          "cutoff_kst": "2025-09-10T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "486990",
+          "cutoff_kst": "2025-10-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "469610",
+          "cutoff_kst": "2025-10-27T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "061090",
+          "cutoff_kst": "2025-11-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "494120",
+          "cutoff_kst": "2025-11-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "cutoff_kst": "2025-11-06T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "388210",
+          "cutoff_kst": "2025-11-10T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "cutoff_kst": "2025-11-18T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "cutoff_kst": "2025-11-21T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "464490",
+          "cutoff_kst": "2025-12-02T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "cutoff_kst": "2025-12-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "cutoff_kst": "2026-02-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "458350",
+          "cutoff_kst": "2026-02-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "cutoff_kst": "2026-03-05T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "493280",
+          "cutoff_kst": "2026-03-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 4,
+            "target_02": 4,
+            "target_03": 4
+          }
+        },
+        {
+          "stock_code": "0088M0",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 4,
+            "target_02": 4,
+            "target_03": 4
+          }
+        },
+        {
+          "stock_code": "408470",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 4,
+            "target_02": 4,
+            "target_03": 4
+          }
+        },
+        {
+          "stock_code": "394420",
+          "cutoff_kst": "2026-03-19T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "487580",
+          "cutoff_kst": "2026-05-04T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "477850",
+          "cutoff_kst": "2026-05-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "0117P0",
+          "cutoff_kst": "2026-05-26T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "475040",
+          "cutoff_kst": "2026-06-18T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "387690",
+          "cutoff_kst": "2026-07-01T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "483350",
+          "cutoff_kst": "2026-08-03T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "282620",
+          "cutoff_kst": "2026-08-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "0155E0",
+          "cutoff_kst": "2026-08-12T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "386380",
+          "cutoff_kst": "2026-08-26T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "0161M0",
+          "cutoff_kst": "2026-09-10T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "0010S0",
+          "cutoff_kst": "2026-09-14T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "0013Y0",
+          "cutoff_kst": "2026-10-12T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "495910",
+          "cutoff_kst": "2026-10-22T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "0153R0",
+          "cutoff_kst": "2026-11-02T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "493410",
+          "cutoff_kst": "2026-11-03T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "493260",
+          "cutoff_kst": "2026-11-05T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "471800",
+          "cutoff_kst": "2026-11-06T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        }
+      ]
+    },
+    "feed_schedule_18_10": {
+      "summary": {
+        "initial": {
+          "target_01": {
+            "samples": 96,
+            "scored": 74,
+            "prior_labels_min": 0,
+            "prior_labels_max": 94,
+            "metrics": {
+              "mae": 0.6726276041894247,
+              "brier": 0.14458410309037287,
+              "actual_losses": 12
+            }
+          },
+          "target_02": {
+            "samples": 96,
+            "scored": 74,
+            "prior_labels_min": 0,
+            "prior_labels_max": 94,
+            "metrics": {
+              "mae": 0.20169191094135078,
+              "brier": 0.1874573191748683,
+              "actual_losses": 56
+            }
+          },
+          "target_03": {
+            "samples": 96,
+            "scored": 74,
+            "prior_labels_min": 0,
+            "prior_labels_max": 94,
+            "metrics": {
+              "mae": 0.6222882890016026,
+              "brier": 0.2443932221882155,
+              "actual_losses": 25
+            }
+          }
+        },
+        "validation": {
+          "target_01": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 96,
+            "prior_labels_max": 114,
+            "metrics": {
+              "mae": 1.1034830146081007,
+              "brier": 0.05526564986396177,
+              "actual_losses": 1
+            }
+          },
+          "target_02": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 96,
+            "prior_labels_max": 114,
+            "metrics": {
+              "mae": 0.1895509537979811,
+              "brier": 0.2537281081933938,
+              "actual_losses": 13
+            }
+          },
+          "target_03": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 96,
+            "prior_labels_max": 114,
+            "metrics": {
+              "mae": 1.1449612729941407,
+              "brier": 0.10274587835697459,
+              "actual_losses": 1
+            }
+          }
+        },
+        "holdout": {
+          "target_01": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 116,
+            "prior_labels_max": 134,
+            "metrics": {
+              "mae": 1.017546127735086,
+              "brier": 0.29249134570710195,
+              "actual_losses": 8
+            }
+          },
+          "target_02": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 116,
+            "prior_labels_max": 134,
+            "metrics": {
+              "mae": 0.2751947258752577,
+              "brier": 0.20702365214952087,
+              "actual_losses": 15
+            }
+          },
+          "target_03": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 116,
+            "prior_labels_max": 134,
+            "metrics": {
+              "mae": 1.0239441975042813,
+              "brier": 0.2740408523661505,
+              "actual_losses": 9
+            }
+          }
+        }
+      },
+      "windows": [
+        {
+          "stock_code": "440320",
+          "cutoff_kst": "2023-06-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 0,
+            "target_02": 0,
+            "target_03": 0
+          }
+        },
+        {
+          "stock_code": "274400",
+          "cutoff_kst": "2023-06-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 0,
+            "target_02": 0,
+            "target_03": 0
+          }
+        },
+        {
+          "stock_code": "378340",
+          "cutoff_kst": "2023-07-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 1,
+            "target_02": 1,
+            "target_03": 1
+          }
+        },
+        {
+          "stock_code": "321370",
+          "cutoff_kst": "2023-07-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "432430",
+          "cutoff_kst": "2023-07-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "406820",
+          "cutoff_kst": "2023-07-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "172670",
+          "cutoff_kst": "2023-07-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "388870",
+          "cutoff_kst": "2023-07-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 3,
+            "target_02": 3,
+            "target_03": 3
+          }
+        },
+        {
+          "stock_code": "429270",
+          "cutoff_kst": "2023-07-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "440110",
+          "cutoff_kst": "2023-07-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 6,
+            "target_02": 6,
+            "target_03": 6
+          }
+        },
+        {
+          "stock_code": "445680",
+          "cutoff_kst": "2023-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 8,
+            "target_02": 8,
+            "target_03": 8
+          }
+        },
+        {
+          "stock_code": "448710",
+          "cutoff_kst": "2023-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 8,
+            "target_02": 8,
+            "target_03": 8
+          }
+        },
+        {
+          "stock_code": "424960",
+          "cutoff_kst": "2023-08-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 10,
+            "target_02": 10,
+            "target_03": 10
+          }
+        },
+        {
+          "stock_code": "450520",
+          "cutoff_kst": "2023-09-14T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "418470",
+          "cutoff_kst": "2023-09-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "451220",
+          "cutoff_kst": "2023-09-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "430690",
+          "cutoff_kst": "2023-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "443250",
+          "cutoff_kst": "2023-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "416180",
+          "cutoff_kst": "2023-10-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 17,
+            "target_02": 17,
+            "target_03": 17
+          }
+        },
+        {
+          "stock_code": "396470",
+          "cutoff_kst": "2023-10-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 18,
+            "target_02": 18,
+            "target_03": 18
+          }
+        },
+        {
+          "stock_code": "432720",
+          "cutoff_kst": "2023-10-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 18,
+            "target_02": 18,
+            "target_03": 18
+          }
+        },
+        {
+          "stock_code": "088280",
+          "cutoff_kst": "2023-10-26T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 19,
+            "target_02": 19,
+            "target_03": 19
+          }
+        },
+        {
+          "stock_code": "446540",
+          "cutoff_kst": "2023-10-31T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "451760",
+          "cutoff_kst": "2023-10-31T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "365330",
+          "cutoff_kst": "2023-11-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "445090",
+          "cutoff_kst": "2023-11-02T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "448280",
+          "cutoff_kst": "2023-11-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 24,
+            "target_02": 24,
+            "target_03": 24
+          }
+        },
+        {
+          "stock_code": "452280",
+          "cutoff_kst": "2023-11-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 24,
+            "target_02": 24,
+            "target_03": 24
+          }
+        },
+        {
+          "stock_code": "453860",
+          "cutoff_kst": "2023-11-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 26,
+            "target_02": 26,
+            "target_03": 26
+          }
+        },
+        {
+          "stock_code": "355690",
+          "cutoff_kst": "2023-11-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 26,
+            "target_02": 26,
+            "target_03": 26
+          }
+        },
+        {
+          "stock_code": "338840",
+          "cutoff_kst": "2023-11-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 27,
+            "target_02": 27,
+            "target_03": 27
+          }
+        },
+        {
+          "stock_code": "432470",
+          "cutoff_kst": "2023-11-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 28,
+            "target_02": 28,
+            "target_03": 28
+          }
+        },
+        {
+          "stock_code": "417200",
+          "cutoff_kst": "2023-12-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 29,
+            "target_02": 29,
+            "target_03": 29
+          }
+        },
+        {
+          "stock_code": "457550",
+          "cutoff_kst": "2024-01-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 33,
+            "target_02": 33,
+            "target_03": 33
+          }
+        },
+        {
+          "stock_code": "105760",
+          "cutoff_kst": "2024-01-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 33,
+            "target_02": 33,
+            "target_03": 33
+          }
+        },
+        {
+          "stock_code": "460930",
+          "cutoff_kst": "2024-01-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 33,
+            "target_02": 33,
+            "target_03": 33
+          }
+        },
+        {
+          "stock_code": "415380",
+          "cutoff_kst": "2024-01-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 34,
+            "target_02": 34,
+            "target_03": 34
+          }
+        },
+        {
+          "stock_code": "360350",
+          "cutoff_kst": "2024-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 37,
+            "target_02": 37,
+            "target_03": 37
+          }
+        },
+        {
+          "stock_code": "418620",
+          "cutoff_kst": "2024-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 37,
+            "target_02": 37,
+            "target_03": 37
+          }
+        },
+        {
+          "stock_code": "437730",
+          "cutoff_kst": "2024-03-12T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 39,
+            "target_02": 39,
+            "target_03": 39
+          }
+        },
+        {
+          "stock_code": "461030",
+          "cutoff_kst": "2024-03-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 40,
+            "target_02": 40,
+            "target_03": 40
+          }
+        },
+        {
+          "stock_code": "347850",
+          "cutoff_kst": "2024-04-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 41,
+            "target_02": 41,
+            "target_03": 41
+          }
+        },
+        {
+          "stock_code": "126730",
+          "cutoff_kst": "2024-04-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 41,
+            "target_02": 41,
+            "target_03": 41
+          }
+        },
+        {
+          "stock_code": "453450",
+          "cutoff_kst": "2024-06-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 43,
+            "target_02": 43,
+            "target_03": 43
+          }
+        },
+        {
+          "stock_code": "462510",
+          "cutoff_kst": "2024-06-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 43,
+            "target_02": 43,
+            "target_03": 43
+          }
+        },
+        {
+          "stock_code": "458870",
+          "cutoff_kst": "2024-06-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 43,
+            "target_02": 43,
+            "target_03": 43
+          }
+        },
+        {
+          "stock_code": "462350",
+          "cutoff_kst": "2024-06-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 46,
+            "target_02": 46,
+            "target_03": 46
+          }
+        },
+        {
+          "stock_code": "450330",
+          "cutoff_kst": "2024-06-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 46,
+            "target_02": 46,
+            "target_03": 46
+          }
+        },
+        {
+          "stock_code": "460940",
+          "cutoff_kst": "2024-07-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 48,
+            "target_02": 48,
+            "target_03": 48
+          }
+        },
+        {
+          "stock_code": "460470",
+          "cutoff_kst": "2024-07-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 48,
+            "target_02": 48,
+            "target_03": 48
+          }
+        },
+        {
+          "stock_code": "199480",
+          "cutoff_kst": "2024-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 49,
+            "target_02": 49,
+            "target_03": 49
+          }
+        },
+        {
+          "stock_code": "088340",
+          "cutoff_kst": "2024-08-06T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 49,
+            "target_02": 49,
+            "target_03": 49
+          }
+        },
+        {
+          "stock_code": "431190",
+          "cutoff_kst": "2024-08-08T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 50,
+            "target_02": 50,
+            "target_03": 50
+          }
+        },
+        {
+          "stock_code": "381620",
+          "cutoff_kst": "2024-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 53,
+            "target_02": 53,
+            "target_03": 53
+          }
+        },
+        {
+          "stock_code": "308430",
+          "cutoff_kst": "2024-10-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "465480",
+          "cutoff_kst": "2024-10-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "209640",
+          "cutoff_kst": "2024-10-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "475400",
+          "cutoff_kst": "2024-10-15T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "466100",
+          "cutoff_kst": "2024-10-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "289930",
+          "cutoff_kst": "2024-10-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 55,
+            "target_02": 55,
+            "target_03": 55
+          }
+        },
+        {
+          "stock_code": "458650",
+          "cutoff_kst": "2024-10-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 57,
+            "target_02": 57,
+            "target_03": 57
+          }
+        },
+        {
+          "stock_code": "336680",
+          "cutoff_kst": "2024-10-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 57,
+            "target_02": 57,
+            "target_03": 57
+          }
+        },
+        {
+          "stock_code": "475580",
+          "cutoff_kst": "2024-10-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 57,
+            "target_02": 57,
+            "target_03": 57
+          }
+        },
+        {
+          "stock_code": "163280",
+          "cutoff_kst": "2024-10-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 57,
+            "target_02": 57,
+            "target_03": 57
+          }
+        },
+        {
+          "stock_code": "475960",
+          "cutoff_kst": "2024-10-28T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 59,
+            "target_02": 59,
+            "target_03": 59
+          }
+        },
+        {
+          "stock_code": "464580",
+          "cutoff_kst": "2024-11-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "473980",
+          "cutoff_kst": "2024-11-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "394800",
+          "cutoff_kst": "2024-11-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "413390",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "459100",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "475660",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "466410",
+          "cutoff_kst": "2024-11-08T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 64,
+            "target_02": 64,
+            "target_03": 64
+          }
+        },
+        {
+          "stock_code": "457600",
+          "cutoff_kst": "2024-12-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "382150",
+          "cutoff_kst": "2024-12-09T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "476060",
+          "cutoff_kst": "2024-12-09T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "177900",
+          "cutoff_kst": "2024-12-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "387570",
+          "cutoff_kst": "2024-12-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "096250",
+          "cutoff_kst": "2025-01-15T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 77,
+            "target_02": 77,
+            "target_03": 77
+          }
+        },
+        {
+          "stock_code": "452450",
+          "cutoff_kst": "2025-01-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 77,
+            "target_02": 77,
+            "target_03": 77
+          }
+        },
+        {
+          "stock_code": "212710",
+          "cutoff_kst": "2025-02-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 78,
+            "target_02": 78,
+            "target_03": 78
+          }
+        },
+        {
+          "stock_code": "240550",
+          "cutoff_kst": "2025-02-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 78,
+            "target_02": 78,
+            "target_03": 78
+          }
+        },
+        {
+          "stock_code": "475830",
+          "cutoff_kst": "2025-02-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 78,
+            "target_02": 78,
+            "target_03": 78
+          }
+        },
+        {
+          "stock_code": "489500",
+          "cutoff_kst": "2025-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 80,
+            "target_02": 80,
+            "target_03": 80
+          }
+        },
+        {
+          "stock_code": "393970",
+          "cutoff_kst": "2025-02-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 82,
+            "target_02": 82,
+            "target_03": 82
+          }
+        },
+        {
+          "stock_code": "098070",
+          "cutoff_kst": "2025-03-06T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 83,
+            "target_02": 83,
+            "target_03": 83
+          }
+        },
+        {
+          "stock_code": "444530",
+          "cutoff_kst": "2025-03-11T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 84,
+            "target_02": 84,
+            "target_03": 84
+          }
+        },
+        {
+          "stock_code": "462860",
+          "cutoff_kst": "2025-03-12T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 84,
+            "target_02": 84,
+            "target_03": 84
+          }
+        },
+        {
+          "stock_code": "481070",
+          "cutoff_kst": "2025-03-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 87,
+            "target_02": 87,
+            "target_03": 87
+          }
+        },
+        {
+          "stock_code": "081180",
+          "cutoff_kst": "2025-04-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "376900",
+          "cutoff_kst": "2025-04-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "136150",
+          "cutoff_kst": "2025-04-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "476040",
+          "cutoff_kst": "2025-04-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "424870",
+          "cutoff_kst": "2025-05-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 89,
+            "target_02": 89,
+            "target_03": 89
+          }
+        },
+        {
+          "stock_code": "287840",
+          "cutoff_kst": "2025-05-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 92,
+            "target_02": 92,
+            "target_03": 92
+          }
+        },
+        {
+          "stock_code": "475430",
+          "cutoff_kst": "2025-05-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 93,
+            "target_02": 93,
+            "target_03": 93
+          }
+        },
+        {
+          "stock_code": "474650",
+          "cutoff_kst": "2025-05-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 94,
+            "target_02": 94,
+            "target_03": 94
+          }
+        },
+        {
+          "stock_code": "484120",
+          "cutoff_kst": "2025-07-14T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 96,
+            "target_02": 96,
+            "target_03": 96
+          }
+        },
+        {
+          "stock_code": "380550",
+          "cutoff_kst": "2025-07-15T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 96,
+            "target_02": 96,
+            "target_03": 96
+          }
+        },
+        {
+          "stock_code": "468530",
+          "cutoff_kst": "2025-07-18T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 96,
+            "target_02": 96,
+            "target_03": 96
+          }
+        },
+        {
+          "stock_code": "309710",
+          "cutoff_kst": "2025-07-28T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 98,
+            "target_02": 98,
+            "target_03": 98
+          }
+        },
+        {
+          "stock_code": "484590",
+          "cutoff_kst": "2025-08-05T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 99,
+            "target_02": 99,
+            "target_03": 99
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "cutoff_kst": "2025-08-07T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 99,
+            "target_02": 99,
+            "target_03": 99
+          }
+        },
+        {
+          "stock_code": "318060",
+          "cutoff_kst": "2025-08-11T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 100,
+            "target_02": 100,
+            "target_03": 100
+          }
+        },
+        {
+          "stock_code": "488280",
+          "cutoff_kst": "2025-09-10T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 103,
+            "target_02": 103,
+            "target_03": 103
+          }
+        },
+        {
+          "stock_code": "486990",
+          "cutoff_kst": "2025-10-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 104,
+            "target_02": 104,
+            "target_03": 104
+          }
+        },
+        {
+          "stock_code": "469610",
+          "cutoff_kst": "2025-10-27T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 104,
+            "target_02": 104,
+            "target_03": 104
+          }
+        },
+        {
+          "stock_code": "061090",
+          "cutoff_kst": "2025-11-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 105,
+            "target_02": 105,
+            "target_03": 105
+          }
+        },
+        {
+          "stock_code": "494120",
+          "cutoff_kst": "2025-11-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 105,
+            "target_02": 105,
+            "target_03": 105
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "cutoff_kst": "2025-11-06T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 105,
+            "target_02": 105,
+            "target_03": 105
+          }
+        },
+        {
+          "stock_code": "388210",
+          "cutoff_kst": "2025-11-10T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 106,
+            "target_02": 106,
+            "target_03": 106
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "cutoff_kst": "2025-11-18T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 109,
+            "target_02": 109,
+            "target_03": 109
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "cutoff_kst": "2025-11-21T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 110,
+            "target_02": 110,
+            "target_03": 110
+          }
+        },
+        {
+          "stock_code": "464490",
+          "cutoff_kst": "2025-12-02T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 111,
+            "target_02": 111,
+            "target_03": 111
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "cutoff_kst": "2025-12-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 111,
+            "target_02": 111,
+            "target_03": 111
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "cutoff_kst": "2026-02-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 114,
+            "target_02": 114,
+            "target_03": 114
+          }
+        },
+        {
+          "stock_code": "458350",
+          "cutoff_kst": "2026-02-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 114,
+            "target_02": 114,
+            "target_03": 114
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "cutoff_kst": "2026-03-05T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 114,
+            "target_02": 114,
+            "target_03": 114
+          }
+        },
+        {
+          "stock_code": "493280",
+          "cutoff_kst": "2026-03-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 116,
+            "target_02": 116,
+            "target_03": 116
+          }
+        },
+        {
+          "stock_code": "0088M0",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 116,
+            "target_02": 116,
+            "target_03": 116
+          }
+        },
+        {
+          "stock_code": "408470",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 116,
+            "target_02": 116,
+            "target_03": 116
+          }
+        },
+        {
+          "stock_code": "394420",
+          "cutoff_kst": "2026-03-19T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 117,
+            "target_02": 117,
+            "target_03": 117
+          }
+        },
+        {
+          "stock_code": "487580",
+          "cutoff_kst": "2026-05-04T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 121,
+            "target_02": 121,
+            "target_03": 121
+          }
+        },
+        {
+          "stock_code": "477850",
+          "cutoff_kst": "2026-05-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 121,
+            "target_02": 121,
+            "target_03": 121
+          }
+        },
+        {
+          "stock_code": "0117P0",
+          "cutoff_kst": "2026-05-26T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 123,
+            "target_02": 123,
+            "target_03": 123
+          }
+        },
+        {
+          "stock_code": "475040",
+          "cutoff_kst": "2026-06-18T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 124,
+            "target_02": 124,
+            "target_03": 124
+          }
+        },
+        {
+          "stock_code": "387690",
+          "cutoff_kst": "2026-07-01T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 125,
+            "target_02": 125,
+            "target_03": 125
+          }
+        },
+        {
+          "stock_code": "483350",
+          "cutoff_kst": "2026-08-03T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 126,
+            "target_02": 126,
+            "target_03": 126
+          }
+        },
+        {
+          "stock_code": "282620",
+          "cutoff_kst": "2026-08-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 126,
+            "target_02": 126,
+            "target_03": 126
+          }
+        },
+        {
+          "stock_code": "0155E0",
+          "cutoff_kst": "2026-08-12T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 126,
+            "target_02": 126,
+            "target_03": 126
+          }
+        },
+        {
+          "stock_code": "386380",
+          "cutoff_kst": "2026-08-26T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 129,
+            "target_02": 129,
+            "target_03": 129
+          }
+        },
+        {
+          "stock_code": "0161M0",
+          "cutoff_kst": "2026-09-10T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 130,
+            "target_02": 130,
+            "target_03": 130
+          }
+        },
+        {
+          "stock_code": "0010S0",
+          "cutoff_kst": "2026-09-14T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 130,
+            "target_02": 130,
+            "target_03": 130
+          }
+        },
+        {
+          "stock_code": "0013Y0",
+          "cutoff_kst": "2026-10-12T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 132,
+            "target_02": 132,
+            "target_03": 132
+          }
+        },
+        {
+          "stock_code": "495910",
+          "cutoff_kst": "2026-10-22T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 132,
+            "target_02": 132,
+            "target_03": 132
+          }
+        },
+        {
+          "stock_code": "0153R0",
+          "cutoff_kst": "2026-11-02T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 133,
+            "target_02": 133,
+            "target_03": 133
+          }
+        },
+        {
+          "stock_code": "493410",
+          "cutoff_kst": "2026-11-03T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 133,
+            "target_02": 133,
+            "target_03": 133
+          }
+        },
+        {
+          "stock_code": "493260",
+          "cutoff_kst": "2026-11-05T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 134,
+            "target_02": 134,
+            "target_03": 134
+          }
+        },
+        {
+          "stock_code": "471800",
+          "cutoff_kst": "2026-11-06T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 134,
+            "target_02": 134,
+            "target_03": 134
+          }
+        }
+      ]
+    },
+    "feed_plus_3_calendar_days": {
+      "summary": {
+        "initial": {
+          "target_01": {
+            "samples": 96,
+            "scored": 74,
+            "prior_labels_min": 0,
+            "prior_labels_max": 94,
+            "metrics": {
+              "mae": 0.676360129073644,
+              "brier": 0.14623567686695108,
+              "actual_losses": 12
+            }
+          },
+          "target_02": {
+            "samples": 96,
+            "scored": 74,
+            "prior_labels_min": 0,
+            "prior_labels_max": 94,
+            "metrics": {
+              "mae": 0.20217094828000437,
+              "brier": 0.1867459982014346,
+              "actual_losses": 56
+            }
+          },
+          "target_03": {
+            "samples": 96,
+            "scored": 74,
+            "prior_labels_min": 0,
+            "prior_labels_max": 94,
+            "metrics": {
+              "mae": 0.6241684741317877,
+              "brier": 0.24571024328572413,
+              "actual_losses": 25
+            }
+          }
+        },
+        "validation": {
+          "target_01": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 96,
+            "prior_labels_max": 114,
+            "metrics": {
+              "mae": 1.1086519660270522,
+              "brier": 0.055403244748367546,
+              "actual_losses": 1
+            }
+          },
+          "target_02": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 96,
+            "prior_labels_max": 114,
+            "metrics": {
+              "mae": 0.19034682094257585,
+              "brier": 0.2537055848069183,
+              "actual_losses": 13
+            }
+          },
+          "target_03": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 96,
+            "prior_labels_max": 114,
+            "metrics": {
+              "mae": 1.1462022681101358,
+              "brier": 0.10326775026060711,
+              "actual_losses": 1
+            }
+          }
+        },
+        "holdout": {
+          "target_01": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 115,
+            "prior_labels_max": 133,
+            "metrics": {
+              "mae": 1.0178912657903079,
+              "brier": 0.29288848165829257,
+              "actual_losses": 8
+            }
+          },
+          "target_02": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 115,
+            "prior_labels_max": 133,
+            "metrics": {
+              "mae": 0.2757220369527002,
+              "brier": 0.20754144146466208,
+              "actual_losses": 15
+            }
+          },
+          "target_03": {
+            "samples": 21,
+            "scored": 21,
+            "prior_labels_min": 115,
+            "prior_labels_max": 133,
+            "metrics": {
+              "mae": 1.0240445820082749,
+              "brier": 0.2741009149227183,
+              "actual_losses": 9
+            }
+          }
+        }
+      },
+      "windows": [
+        {
+          "stock_code": "440320",
+          "cutoff_kst": "2023-06-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 0,
+            "target_02": 0,
+            "target_03": 0
+          }
+        },
+        {
+          "stock_code": "274400",
+          "cutoff_kst": "2023-06-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 0,
+            "target_02": 0,
+            "target_03": 0
+          }
+        },
+        {
+          "stock_code": "378340",
+          "cutoff_kst": "2023-07-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 1,
+            "target_02": 1,
+            "target_03": 1
+          }
+        },
+        {
+          "stock_code": "321370",
+          "cutoff_kst": "2023-07-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "432430",
+          "cutoff_kst": "2023-07-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "406820",
+          "cutoff_kst": "2023-07-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "172670",
+          "cutoff_kst": "2023-07-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "388870",
+          "cutoff_kst": "2023-07-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 2,
+            "target_02": 2,
+            "target_03": 2
+          }
+        },
+        {
+          "stock_code": "429270",
+          "cutoff_kst": "2023-07-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "440110",
+          "cutoff_kst": "2023-07-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 5,
+            "target_02": 5,
+            "target_03": 5
+          }
+        },
+        {
+          "stock_code": "445680",
+          "cutoff_kst": "2023-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 8,
+            "target_02": 8,
+            "target_03": 8
+          }
+        },
+        {
+          "stock_code": "448710",
+          "cutoff_kst": "2023-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 8,
+            "target_02": 8,
+            "target_03": 8
+          }
+        },
+        {
+          "stock_code": "424960",
+          "cutoff_kst": "2023-08-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 9,
+            "target_02": 9,
+            "target_03": 9
+          }
+        },
+        {
+          "stock_code": "450520",
+          "cutoff_kst": "2023-09-14T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "418470",
+          "cutoff_kst": "2023-09-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "451220",
+          "cutoff_kst": "2023-09-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "430690",
+          "cutoff_kst": "2023-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "443250",
+          "cutoff_kst": "2023-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 13,
+            "target_02": 13,
+            "target_03": 13
+          }
+        },
+        {
+          "stock_code": "416180",
+          "cutoff_kst": "2023-10-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 17,
+            "target_02": 17,
+            "target_03": 17
+          }
+        },
+        {
+          "stock_code": "396470",
+          "cutoff_kst": "2023-10-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 18,
+            "target_02": 18,
+            "target_03": 18
+          }
+        },
+        {
+          "stock_code": "432720",
+          "cutoff_kst": "2023-10-18T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 18,
+            "target_02": 18,
+            "target_03": 18
+          }
+        },
+        {
+          "stock_code": "088280",
+          "cutoff_kst": "2023-10-26T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 19,
+            "target_02": 19,
+            "target_03": 19
+          }
+        },
+        {
+          "stock_code": "446540",
+          "cutoff_kst": "2023-10-31T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "451760",
+          "cutoff_kst": "2023-10-31T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "365330",
+          "cutoff_kst": "2023-11-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "445090",
+          "cutoff_kst": "2023-11-02T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "448280",
+          "cutoff_kst": "2023-11-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 21,
+            "target_02": 21,
+            "target_03": 21
+          }
+        },
+        {
+          "stock_code": "452280",
+          "cutoff_kst": "2023-11-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 24,
+            "target_02": 24,
+            "target_03": 24
+          }
+        },
+        {
+          "stock_code": "453860",
+          "cutoff_kst": "2023-11-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 24,
+            "target_02": 24,
+            "target_03": 24
+          }
+        },
+        {
+          "stock_code": "355690",
+          "cutoff_kst": "2023-11-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 26,
+            "target_02": 26,
+            "target_03": 26
+          }
+        },
+        {
+          "stock_code": "338840",
+          "cutoff_kst": "2023-11-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 26,
+            "target_02": 26,
+            "target_03": 26
+          }
+        },
+        {
+          "stock_code": "432470",
+          "cutoff_kst": "2023-11-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 27,
+            "target_02": 27,
+            "target_03": 27
+          }
+        },
+        {
+          "stock_code": "417200",
+          "cutoff_kst": "2023-12-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 28,
+            "target_02": 28,
+            "target_03": 28
+          }
+        },
+        {
+          "stock_code": "457550",
+          "cutoff_kst": "2024-01-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 33,
+            "target_02": 33,
+            "target_03": 33
+          }
+        },
+        {
+          "stock_code": "105760",
+          "cutoff_kst": "2024-01-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 33,
+            "target_02": 33,
+            "target_03": 33
+          }
+        },
+        {
+          "stock_code": "460930",
+          "cutoff_kst": "2024-01-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 33,
+            "target_02": 33,
+            "target_03": 33
+          }
+        },
+        {
+          "stock_code": "415380",
+          "cutoff_kst": "2024-01-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 33,
+            "target_02": 33,
+            "target_03": 33
+          }
+        },
+        {
+          "stock_code": "360350",
+          "cutoff_kst": "2024-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 37,
+            "target_02": 37,
+            "target_03": 37
+          }
+        },
+        {
+          "stock_code": "418620",
+          "cutoff_kst": "2024-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 37,
+            "target_02": 37,
+            "target_03": 37
+          }
+        },
+        {
+          "stock_code": "437730",
+          "cutoff_kst": "2024-03-12T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 39,
+            "target_02": 39,
+            "target_03": 39
+          }
+        },
+        {
+          "stock_code": "461030",
+          "cutoff_kst": "2024-03-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 40,
+            "target_02": 40,
+            "target_03": 40
+          }
+        },
+        {
+          "stock_code": "347850",
+          "cutoff_kst": "2024-04-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 41,
+            "target_02": 41,
+            "target_03": 41
+          }
+        },
+        {
+          "stock_code": "126730",
+          "cutoff_kst": "2024-04-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 41,
+            "target_02": 41,
+            "target_03": 41
+          }
+        },
+        {
+          "stock_code": "453450",
+          "cutoff_kst": "2024-06-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 43,
+            "target_02": 43,
+            "target_03": 43
+          }
+        },
+        {
+          "stock_code": "462510",
+          "cutoff_kst": "2024-06-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 43,
+            "target_02": 43,
+            "target_03": 43
+          }
+        },
+        {
+          "stock_code": "458870",
+          "cutoff_kst": "2024-06-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 43,
+            "target_02": 43,
+            "target_03": 43
+          }
+        },
+        {
+          "stock_code": "462350",
+          "cutoff_kst": "2024-06-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 44,
+            "target_02": 44,
+            "target_03": 44
+          }
+        },
+        {
+          "stock_code": "450330",
+          "cutoff_kst": "2024-06-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 46,
+            "target_02": 46,
+            "target_03": 46
+          }
+        },
+        {
+          "stock_code": "460940",
+          "cutoff_kst": "2024-07-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 48,
+            "target_02": 48,
+            "target_03": 48
+          }
+        },
+        {
+          "stock_code": "460470",
+          "cutoff_kst": "2024-07-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 48,
+            "target_02": 48,
+            "target_03": 48
+          }
+        },
+        {
+          "stock_code": "199480",
+          "cutoff_kst": "2024-08-01T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 48,
+            "target_02": 48,
+            "target_03": 48
+          }
+        },
+        {
+          "stock_code": "088340",
+          "cutoff_kst": "2024-08-06T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 49,
+            "target_02": 49,
+            "target_03": 49
+          }
+        },
+        {
+          "stock_code": "431190",
+          "cutoff_kst": "2024-08-08T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 49,
+            "target_02": 49,
+            "target_03": 49
+          }
+        },
+        {
+          "stock_code": "381620",
+          "cutoff_kst": "2024-09-19T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 53,
+            "target_02": 53,
+            "target_03": 53
+          }
+        },
+        {
+          "stock_code": "308430",
+          "cutoff_kst": "2024-10-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "465480",
+          "cutoff_kst": "2024-10-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "209640",
+          "cutoff_kst": "2024-10-10T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "475400",
+          "cutoff_kst": "2024-10-15T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "466100",
+          "cutoff_kst": "2024-10-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "289930",
+          "cutoff_kst": "2024-10-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 54,
+            "target_02": 54,
+            "target_03": 54
+          }
+        },
+        {
+          "stock_code": "458650",
+          "cutoff_kst": "2024-10-21T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 55,
+            "target_02": 55,
+            "target_03": 55
+          }
+        },
+        {
+          "stock_code": "336680",
+          "cutoff_kst": "2024-10-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 57,
+            "target_02": 57,
+            "target_03": 57
+          }
+        },
+        {
+          "stock_code": "475580",
+          "cutoff_kst": "2024-10-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 57,
+            "target_02": 57,
+            "target_03": 57
+          }
+        },
+        {
+          "stock_code": "163280",
+          "cutoff_kst": "2024-10-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 57,
+            "target_02": 57,
+            "target_03": 57
+          }
+        },
+        {
+          "stock_code": "475960",
+          "cutoff_kst": "2024-10-28T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 58,
+            "target_02": 58,
+            "target_03": 58
+          }
+        },
+        {
+          "stock_code": "464580",
+          "cutoff_kst": "2024-11-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 61,
+            "target_02": 61,
+            "target_03": 61
+          }
+        },
+        {
+          "stock_code": "473980",
+          "cutoff_kst": "2024-11-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 61,
+            "target_02": 61,
+            "target_03": 61
+          }
+        },
+        {
+          "stock_code": "394800",
+          "cutoff_kst": "2024-11-05T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "413390",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "459100",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "475660",
+          "cutoff_kst": "2024-11-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "466410",
+          "cutoff_kst": "2024-11-08T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 63,
+            "target_02": 63,
+            "target_03": 63
+          }
+        },
+        {
+          "stock_code": "457600",
+          "cutoff_kst": "2024-12-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "382150",
+          "cutoff_kst": "2024-12-09T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "476060",
+          "cutoff_kst": "2024-12-09T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "177900",
+          "cutoff_kst": "2024-12-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "387570",
+          "cutoff_kst": "2024-12-16T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 72,
+            "target_02": 72,
+            "target_03": 72
+          }
+        },
+        {
+          "stock_code": "096250",
+          "cutoff_kst": "2025-01-15T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 77,
+            "target_02": 77,
+            "target_03": 77
+          }
+        },
+        {
+          "stock_code": "452450",
+          "cutoff_kst": "2025-01-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 77,
+            "target_02": 77,
+            "target_03": 77
+          }
+        },
+        {
+          "stock_code": "212710",
+          "cutoff_kst": "2025-02-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 78,
+            "target_02": 78,
+            "target_03": 78
+          }
+        },
+        {
+          "stock_code": "240550",
+          "cutoff_kst": "2025-02-03T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 78,
+            "target_02": 78,
+            "target_03": 78
+          }
+        },
+        {
+          "stock_code": "475830",
+          "cutoff_kst": "2025-02-04T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 78,
+            "target_02": 78,
+            "target_03": 78
+          }
+        },
+        {
+          "stock_code": "489500",
+          "cutoff_kst": "2025-02-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 79,
+            "target_02": 79,
+            "target_03": 79
+          }
+        },
+        {
+          "stock_code": "393970",
+          "cutoff_kst": "2025-02-20T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 82,
+            "target_02": 82,
+            "target_03": 82
+          }
+        },
+        {
+          "stock_code": "098070",
+          "cutoff_kst": "2025-03-06T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 83,
+            "target_02": 83,
+            "target_03": 83
+          }
+        },
+        {
+          "stock_code": "444530",
+          "cutoff_kst": "2025-03-11T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 84,
+            "target_02": 84,
+            "target_03": 84
+          }
+        },
+        {
+          "stock_code": "462860",
+          "cutoff_kst": "2025-03-12T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 84,
+            "target_02": 84,
+            "target_03": 84
+          }
+        },
+        {
+          "stock_code": "481070",
+          "cutoff_kst": "2025-03-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 86,
+            "target_02": 86,
+            "target_03": 86
+          }
+        },
+        {
+          "stock_code": "081180",
+          "cutoff_kst": "2025-04-17T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "376900",
+          "cutoff_kst": "2025-04-23T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "136150",
+          "cutoff_kst": "2025-04-24T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "476040",
+          "cutoff_kst": "2025-04-25T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 88,
+            "target_02": 88,
+            "target_03": 88
+          }
+        },
+        {
+          "stock_code": "424870",
+          "cutoff_kst": "2025-05-07T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 89,
+            "target_02": 89,
+            "target_03": 89
+          }
+        },
+        {
+          "stock_code": "287840",
+          "cutoff_kst": "2025-05-13T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 91,
+            "target_02": 91,
+            "target_03": 91
+          }
+        },
+        {
+          "stock_code": "475430",
+          "cutoff_kst": "2025-05-22T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 92,
+            "target_02": 92,
+            "target_03": 92
+          }
+        },
+        {
+          "stock_code": "474650",
+          "cutoff_kst": "2025-05-27T00:00:00+09:00",
+          "stage": "initial",
+          "eligible_history": {
+            "target_01": 94,
+            "target_02": 94,
+            "target_03": 94
+          }
+        },
+        {
+          "stock_code": "484120",
+          "cutoff_kst": "2025-07-14T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 96,
+            "target_02": 96,
+            "target_03": 96
+          }
+        },
+        {
+          "stock_code": "380550",
+          "cutoff_kst": "2025-07-15T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 96,
+            "target_02": 96,
+            "target_03": 96
+          }
+        },
+        {
+          "stock_code": "468530",
+          "cutoff_kst": "2025-07-18T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 96,
+            "target_02": 96,
+            "target_03": 96
+          }
+        },
+        {
+          "stock_code": "309710",
+          "cutoff_kst": "2025-07-28T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 97,
+            "target_02": 97,
+            "target_03": 97
+          }
+        },
+        {
+          "stock_code": "484590",
+          "cutoff_kst": "2025-08-05T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 99,
+            "target_02": 99,
+            "target_03": 99
+          }
+        },
+        {
+          "stock_code": "0008Z0",
+          "cutoff_kst": "2025-08-07T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 99,
+            "target_02": 99,
+            "target_03": 99
+          }
+        },
+        {
+          "stock_code": "318060",
+          "cutoff_kst": "2025-08-11T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 100,
+            "target_02": 100,
+            "target_03": 100
+          }
+        },
+        {
+          "stock_code": "488280",
+          "cutoff_kst": "2025-09-10T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 103,
+            "target_02": 103,
+            "target_03": 103
+          }
+        },
+        {
+          "stock_code": "486990",
+          "cutoff_kst": "2025-10-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 104,
+            "target_02": 104,
+            "target_03": 104
+          }
+        },
+        {
+          "stock_code": "469610",
+          "cutoff_kst": "2025-10-27T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 104,
+            "target_02": 104,
+            "target_03": 104
+          }
+        },
+        {
+          "stock_code": "061090",
+          "cutoff_kst": "2025-11-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 104,
+            "target_02": 104,
+            "target_03": 104
+          }
+        },
+        {
+          "stock_code": "494120",
+          "cutoff_kst": "2025-11-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 104,
+            "target_02": 104,
+            "target_03": 104
+          }
+        },
+        {
+          "stock_code": "0015G0",
+          "cutoff_kst": "2025-11-06T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 104,
+            "target_02": 104,
+            "target_03": 104
+          }
+        },
+        {
+          "stock_code": "388210",
+          "cutoff_kst": "2025-11-10T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 105,
+            "target_02": 105,
+            "target_03": 105
+          }
+        },
+        {
+          "stock_code": "0015N0",
+          "cutoff_kst": "2025-11-18T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 108,
+            "target_02": 108,
+            "target_03": 108
+          }
+        },
+        {
+          "stock_code": "0009K0",
+          "cutoff_kst": "2025-11-21T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 109,
+            "target_02": 109,
+            "target_03": 109
+          }
+        },
+        {
+          "stock_code": "464490",
+          "cutoff_kst": "2025-12-02T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 111,
+            "target_02": 111,
+            "target_03": 111
+          }
+        },
+        {
+          "stock_code": "0007C0",
+          "cutoff_kst": "2025-12-04T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 111,
+            "target_02": 111,
+            "target_03": 111
+          }
+        },
+        {
+          "stock_code": "0011A0",
+          "cutoff_kst": "2026-02-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 114,
+            "target_02": 114,
+            "target_03": 114
+          }
+        },
+        {
+          "stock_code": "458350",
+          "cutoff_kst": "2026-02-23T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 114,
+            "target_02": 114,
+            "target_03": 114
+          }
+        },
+        {
+          "stock_code": "0082N0",
+          "cutoff_kst": "2026-03-05T00:00:00+09:00",
+          "stage": "validation",
+          "eligible_history": {
+            "target_01": 114,
+            "target_02": 114,
+            "target_03": 114
+          }
+        },
+        {
+          "stock_code": "493280",
+          "cutoff_kst": "2026-03-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 115,
+            "target_02": 115,
+            "target_03": 115
+          }
+        },
+        {
+          "stock_code": "0088M0",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 116,
+            "target_02": 116,
+            "target_03": 116
+          }
+        },
+        {
+          "stock_code": "408470",
+          "cutoff_kst": "2026-03-16T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 116,
+            "target_02": 116,
+            "target_03": 116
+          }
+        },
+        {
+          "stock_code": "394420",
+          "cutoff_kst": "2026-03-19T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 116,
+            "target_02": 116,
+            "target_03": 116
+          }
+        },
+        {
+          "stock_code": "487580",
+          "cutoff_kst": "2026-05-04T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 121,
+            "target_02": 121,
+            "target_03": 121
+          }
+        },
+        {
+          "stock_code": "477850",
+          "cutoff_kst": "2026-05-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 121,
+            "target_02": 121,
+            "target_03": 121
+          }
+        },
+        {
+          "stock_code": "0117P0",
+          "cutoff_kst": "2026-05-26T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 123,
+            "target_02": 123,
+            "target_03": 123
+          }
+        },
+        {
+          "stock_code": "475040",
+          "cutoff_kst": "2026-06-18T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 124,
+            "target_02": 124,
+            "target_03": 124
+          }
+        },
+        {
+          "stock_code": "387690",
+          "cutoff_kst": "2026-07-01T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 124,
+            "target_02": 124,
+            "target_03": 124
+          }
+        },
+        {
+          "stock_code": "483350",
+          "cutoff_kst": "2026-08-03T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 126,
+            "target_02": 126,
+            "target_03": 126
+          }
+        },
+        {
+          "stock_code": "282620",
+          "cutoff_kst": "2026-08-11T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 126,
+            "target_02": 126,
+            "target_03": 126
+          }
+        },
+        {
+          "stock_code": "0155E0",
+          "cutoff_kst": "2026-08-12T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 126,
+            "target_02": 126,
+            "target_03": 126
+          }
+        },
+        {
+          "stock_code": "386380",
+          "cutoff_kst": "2026-08-26T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 128,
+            "target_02": 128,
+            "target_03": 128
+          }
+        },
+        {
+          "stock_code": "0161M0",
+          "cutoff_kst": "2026-09-10T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 130,
+            "target_02": 130,
+            "target_03": 130
+          }
+        },
+        {
+          "stock_code": "0010S0",
+          "cutoff_kst": "2026-09-14T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 130,
+            "target_02": 130,
+            "target_03": 130
+          }
+        },
+        {
+          "stock_code": "0013Y0",
+          "cutoff_kst": "2026-10-12T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 132,
+            "target_02": 132,
+            "target_03": 132
+          }
+        },
+        {
+          "stock_code": "495910",
+          "cutoff_kst": "2026-10-22T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 132,
+            "target_02": 132,
+            "target_03": 132
+          }
+        },
+        {
+          "stock_code": "0153R0",
+          "cutoff_kst": "2026-11-02T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 133,
+            "target_02": 133,
+            "target_03": 133
+          }
+        },
+        {
+          "stock_code": "493410",
+          "cutoff_kst": "2026-11-03T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 133,
+            "target_02": 133,
+            "target_03": 133
+          }
+        },
+        {
+          "stock_code": "493260",
+          "cutoff_kst": "2026-11-05T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 133,
+            "target_02": 133,
+            "target_03": 133
+          }
+        },
+        {
+          "stock_code": "471800",
+          "cutoff_kst": "2026-11-06T00:00:00+09:00",
+          "stage": "holdout",
+          "eligible_history": {
+            "target_01": 133,
+            "target_02": 133,
+            "target_03": 133
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2912 @@
+[
+  {
+    "kind_process_id": "20220208000751",
+    "stock_code": "354320",
+    "listing_date": "2023-06-30",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 145400,
+      "close_krw": 99500,
+      "name_at_krx": "알멕",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230630",
+      "retrieved_at_kst": "2026-11-27T17:03:01.234097+09:00",
+      "source_sha256": "1ea80e1d5641e27441902c78e67cbcaf0894e7f11685de29b16c8d283a1cc6b4"
+    }
+  },
+  {
+    "kind_process_id": "20220729000183",
+    "stock_code": "440320",
+    "listing_date": "2023-06-30",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 13000,
+      "close_krw": 15750,
+      "name_at_krx": "오픈놀",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230630",
+      "retrieved_at_kst": "2026-11-27T17:03:01.234097+09:00",
+      "source_sha256": "1ea80e1d5641e27441902c78e67cbcaf0894e7f11685de29b16c8d283a1cc6b4"
+    }
+  },
+  {
+    "kind_process_id": "20220728000312",
+    "stock_code": "274400",
+    "listing_date": "2023-07-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 44850,
+      "close_krw": 35000,
+      "name_at_krx": "이노시뮬레이션",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230706",
+      "retrieved_at_kst": "2026-11-27T17:03:02.670990+09:00",
+      "source_sha256": "36cc8be79b872f73e87b65a78da70293ffab9dea04fc0b8c775caa2e7730e0a6"
+    }
+  },
+  {
+    "kind_process_id": "20220727000186",
+    "stock_code": "378340",
+    "listing_date": "2023-07-14",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 122600,
+      "close_krw": 114600,
+      "name_at_krx": "필에너지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230714",
+      "retrieved_at_kst": "2026-11-27T17:03:02.606961+09:00",
+      "source_sha256": "b4e0d8aa8feae106ef16f64a7712ee95c3e287233daf2843febaad4731759318"
+    }
+  },
+  {
+    "kind_process_id": "20220517000377",
+    "stock_code": "321370",
+    "listing_date": "2023-07-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12700,
+      "close_krw": 6830,
+      "name_at_krx": "센서뷰",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230719",
+      "retrieved_at_kst": "2026-11-27T17:03:04.455744+09:00",
+      "source_sha256": "661b852ae0f44a418951f32e597d20577e53f6d4480ef5e132410c056ba2683a"
+    }
+  },
+  {
+    "kind_process_id": "20221123000115",
+    "stock_code": "432430",
+    "listing_date": "2023-07-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21600,
+      "close_krw": 10350,
+      "name_at_krx": "와이랩",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230720",
+      "retrieved_at_kst": "2026-11-27T17:03:04.463606+09:00",
+      "source_sha256": "16619a87509b95a481b410b2b7bd18acdd4c4addf365daac94364e15bd970070"
+    }
+  },
+  {
+    "kind_process_id": "20221129000094",
+    "stock_code": "406820",
+    "listing_date": "2023-07-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 54500,
+      "close_krw": 32600,
+      "name_at_krx": "뷰티스킨",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230724",
+      "retrieved_at_kst": "2026-11-27T17:03:06.723725+09:00",
+      "source_sha256": "6c837a5a2dce41557578332d984c6d3a7942fffbb7f2a2b839822f246184044f"
+    }
+  },
+  {
+    "kind_process_id": "20221128000194",
+    "stock_code": "438700",
+    "listing_date": "2023-07-26",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 23600,
+      "close_krw": 11700,
+      "name_at_krx": "버넥트",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230726",
+      "retrieved_at_kst": "2026-11-27T17:03:06.421109+09:00",
+      "source_sha256": "006fc5ff9517b34384dfd7038aa35942f0da92f5b77c3f6ce9932fb89cc945a1"
+    }
+  },
+  {
+    "kind_process_id": "20210525000414",
+    "stock_code": "388870",
+    "listing_date": "2023-07-27",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12330,
+      "close_krw": 8730,
+      "name_at_krx": "파로스아이바이오",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230727",
+      "retrieved_at_kst": "2026-11-27T17:03:08.023462+09:00",
+      "source_sha256": "71d08a479c4c4992f2042f449acbe8b2663e350cb5d665824d0dbfaef83103b5"
+    }
+  },
+  {
+    "kind_process_id": "20220729000179",
+    "stock_code": "172670",
+    "listing_date": "2023-07-27",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 31600,
+      "close_krw": 22550,
+      "name_at_krx": "에이엘티",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230727",
+      "retrieved_at_kst": "2026-11-27T17:03:08.023462+09:00",
+      "source_sha256": "71d08a479c4c4992f2042f449acbe8b2663e350cb5d665824d0dbfaef83103b5"
+    }
+  },
+  {
+    "kind_process_id": "20220504000069",
+    "stock_code": "429270",
+    "listing_date": "2023-08-03",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 26350,
+      "close_krw": 23100,
+      "name_at_krx": "시지트로닉스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230803",
+      "retrieved_at_kst": "2026-11-27T17:03:08.460271+09:00",
+      "source_sha256": "590b5f8ae7cd78e30d93dc146f37cedc2c3a6acdebfa99ac4ae2dd4178b823bf"
+    }
+  },
+  {
+    "kind_process_id": "20230126000098",
+    "stock_code": "373170",
+    "listing_date": "2023-08-04",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 36900,
+      "close_krw": 26700,
+      "name_at_krx": "엠아이큐브솔루션",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230804",
+      "retrieved_at_kst": "2026-11-27T17:03:09.760852+09:00",
+      "source_sha256": "80793927eb048f16e500ee3491762ff279e943357f6b6584a2fa14e615b68542"
+    }
+  },
+  {
+    "kind_process_id": "20221130000082",
+    "stock_code": "440110",
+    "listing_date": "2023-08-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 26300,
+      "close_krw": 27600,
+      "name_at_krx": "파두",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230807",
+      "retrieved_at_kst": "2026-11-27T17:03:10.197901+09:00",
+      "source_sha256": "7750e8705d61ccfaac6a24d1335fcb121a7a2538a66d2b1d64dbcb382e3a2ca9"
+    }
+  },
+  {
+    "kind_process_id": "20221122000021",
+    "stock_code": "445680",
+    "listing_date": "2023-08-10",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 13000,
+      "close_krw": 17330,
+      "name_at_krx": "큐리옥스바이오시스템즈",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230810",
+      "retrieved_at_kst": "2026-11-27T17:03:11.772534+09:00",
+      "source_sha256": "cd808b8aae0e88ec9c09dd20313fb07e65287b852e7c1a229d447d890243c5a1"
+    }
+  },
+  {
+    "kind_process_id": "20230130000089",
+    "stock_code": "448710",
+    "listing_date": "2023-08-10",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 25000,
+      "close_krw": 20400,
+      "name_at_krx": "코츠테크놀로지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230810",
+      "retrieved_at_kst": "2026-11-27T17:03:11.772534+09:00",
+      "source_sha256": "cd808b8aae0e88ec9c09dd20313fb07e65287b852e7c1a229d447d890243c5a1"
+    }
+  },
+  {
+    "kind_process_id": "20221128000195",
+    "stock_code": "424960",
+    "listing_date": "2023-08-22",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16110,
+      "close_krw": 10470,
+      "name_at_krx": "스마트레이더시스템",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230822",
+      "retrieved_at_kst": "2026-11-27T17:03:12.011352+09:00",
+      "source_sha256": "45092aa49397c00a22fa0aa8ee37a05f28a20d368d0857561c1331377626cdb3"
+    }
+  },
+  {
+    "kind_process_id": "20220328000189",
+    "stock_code": "418250",
+    "listing_date": "2023-08-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 19000,
+      "close_krw": 24300,
+      "name_at_krx": "시큐레터",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230824",
+      "retrieved_at_kst": "2026-11-27T17:03:13.590535+09:00",
+      "source_sha256": "c4de868c2cca4dc8f80c574514150af95124111d59513465d8e50ef8384902dd"
+    }
+  },
+  {
+    "kind_process_id": "20230106000080",
+    "stock_code": "450520",
+    "listing_date": "2023-09-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 36100,
+      "close_krw": 51500,
+      "name_at_krx": "인스웨이브시스템즈",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230925",
+      "retrieved_at_kst": "2026-11-27T17:03:13.840708+09:00",
+      "source_sha256": "c9256dab99f1cbffc096de3e9650fac63af646c3bc016bc27e63bc6491e90ee9"
+    }
+  },
+  {
+    "kind_process_id": "20230130000126",
+    "stock_code": "418470",
+    "listing_date": "2023-09-27",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 41100,
+      "close_krw": 41600,
+      "name_at_krx": "밀리의서재",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20230927",
+      "retrieved_at_kst": "2026-11-27T17:03:15.123408+09:00",
+      "source_sha256": "29b31e50f83af693b5fc6d9c45484bc2fae72c0df19f6598c19d7c66ee227b1e"
+    }
+  },
+  {
+    "kind_process_id": "20230112000142",
+    "stock_code": "430690",
+    "listing_date": "2023-10-04",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 37350,
+      "close_krw": 21500,
+      "name_at_krx": "한싹",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231004",
+      "retrieved_at_kst": "2026-11-27T17:03:15.569573+09:00",
+      "source_sha256": "b32a11397df504a852ade770ca5a8d08a8c1512074b4c8dc9a2b1a84279602e2"
+    }
+  },
+  {
+    "kind_process_id": "20230119000267",
+    "stock_code": "443250",
+    "listing_date": "2023-10-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 40000,
+      "close_krw": 23000,
+      "name_at_krx": "레뷰코퍼레이션",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231006",
+      "retrieved_at_kst": "2026-11-27T17:03:17.463864+09:00",
+      "source_sha256": "6201e2ecd40f34713c4ccfb032170541ccff8978bf506b7680f40112b7974570"
+    }
+  },
+  {
+    "kind_process_id": "20230203000108",
+    "stock_code": "451220",
+    "listing_date": "2023-10-10",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 28000,
+      "close_krw": 20750,
+      "name_at_krx": "아이엠티",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231010",
+      "retrieved_at_kst": "2026-11-27T17:03:17.596866+09:00",
+      "source_sha256": "b0d8a7ef122c7a1a3481278d40ab6bce1882598a8d3d884408e7db70bf3876f9"
+    }
+  },
+  {
+    "kind_process_id": "20230130000090",
+    "stock_code": "416180",
+    "listing_date": "2023-10-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 46050,
+      "close_krw": 39050,
+      "name_at_krx": "신성에스티",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231019",
+      "retrieved_at_kst": "2026-11-27T17:03:19.211651+09:00",
+      "source_sha256": "132b6403bfc2a87633ca3f4effa152a3601e52ff0e6e42354ff3c70892634733"
+    }
+  },
+  {
+    "kind_process_id": "20230126000125",
+    "stock_code": "396470",
+    "listing_date": "2023-10-26",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 10270,
+      "close_krw": 8650,
+      "name_at_krx": "워트",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231026",
+      "retrieved_at_kst": "2026-11-27T17:03:19.333451+09:00",
+      "source_sha256": "54058f517d54cad4caee436f9e9c4bc9b6957f47f9d0795aeb85d95a1095224e"
+    }
+  },
+  {
+    "kind_process_id": "20230125000089",
+    "stock_code": "432720",
+    "listing_date": "2023-10-27",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 29200,
+      "close_krw": 20650,
+      "name_at_krx": "퀄리타스반도체",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231027",
+      "retrieved_at_kst": "2026-11-27T17:03:21.221054+09:00",
+      "source_sha256": "1f0bac24a956304fa2080a93387a8e7709eb932aef3db4de93d46273c1d50fae"
+    }
+  },
+  {
+    "kind_process_id": "20230131000235",
+    "stock_code": "240600",
+    "listing_date": "2023-11-02",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 24550,
+      "close_krw": 21200,
+      "name_at_krx": "유진테크놀로지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231102",
+      "retrieved_at_kst": "2026-11-27T17:03:21.211335+09:00",
+      "source_sha256": "bdb42806983bccbe286536e2c5e05dac27007e1385f14bf17d7e1608c3b4d313"
+    }
+  },
+  {
+    "kind_process_id": "20230110000143",
+    "stock_code": "088280",
+    "listing_date": "2023-11-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 10000,
+      "close_krw": 9430,
+      "name_at_krx": "쏘닉스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231107",
+      "retrieved_at_kst": "2026-11-27T17:03:23.095589+09:00",
+      "source_sha256": "7f7d47868cac22985885845b20815e23f2ef5a47860b8b11e44bb8ee89bd0e40"
+    }
+  },
+  {
+    "kind_process_id": "20230130000229",
+    "stock_code": "446540",
+    "listing_date": "2023-11-09",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 6960,
+      "close_krw": 5590,
+      "name_at_krx": "메가터치",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231109",
+      "retrieved_at_kst": "2026-11-27T17:03:23.044506+09:00",
+      "source_sha256": "0e6eb6a86d3e7bb4f14c87af5026b57e3aa4647e1c8bd53684149dcaaa8bba25"
+    }
+  },
+  {
+    "kind_process_id": "20230328000205",
+    "stock_code": "451760",
+    "listing_date": "2023-11-09",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 19700,
+      "close_krw": 15920,
+      "name_at_krx": "컨텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231109",
+      "retrieved_at_kst": "2026-11-27T17:03:23.044506+09:00",
+      "source_sha256": "0e6eb6a86d3e7bb4f14c87af5026b57e3aa4647e1c8bd53684149dcaaa8bba25"
+    }
+  },
+  {
+    "kind_process_id": "20230119000280",
+    "stock_code": "445090",
+    "listing_date": "2023-11-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 31800,
+      "close_krw": 30300,
+      "name_at_krx": "에이직랜드",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231113",
+      "retrieved_at_kst": "2026-11-27T17:03:24.985796+09:00",
+      "source_sha256": "0443d0e347130a72ab93e4aa6d5ad5c2133e5ebee16e18d75679d86516600e4f"
+    }
+  },
+  {
+    "kind_process_id": "20230131000240",
+    "stock_code": "365330",
+    "listing_date": "2023-11-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 3300,
+      "close_krw": 4065,
+      "name_at_krx": "에스와이스틸텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231113",
+      "retrieved_at_kst": "2026-11-27T17:03:24.985796+09:00",
+      "source_sha256": "0443d0e347130a72ab93e4aa6d5ad5c2133e5ebee16e18d75679d86516600e4f"
+    }
+  },
+  {
+    "kind_process_id": "20230518000145",
+    "stock_code": "452300",
+    "listing_date": "2023-11-15",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 7000,
+      "close_krw": 9180,
+      "name_at_krx": "캡스톤파트너스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231115",
+      "retrieved_at_kst": "2026-11-27T17:03:25.052006+09:00",
+      "source_sha256": "96c2b3f5d4d65c5eb710c0258e99c52ddd06553c06ad259663dbf4702dd5f88a"
+    }
+  },
+  {
+    "kind_process_id": "20220331000037",
+    "stock_code": "352090",
+    "listing_date": "2023-11-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 18890,
+      "close_krw": 19060,
+      "name_at_krx": "스톰테크",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231120",
+      "retrieved_at_kst": "2026-11-27T17:03:26.618993+09:00",
+      "source_sha256": "bc4fecc9dcf8a638d4c1ffd387d72b10b8b897215ca7848ad81c3db8915da571"
+    }
+  },
+  {
+    "kind_process_id": "20230106000076",
+    "stock_code": "448280",
+    "listing_date": "2023-11-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 46100,
+      "close_krw": 62300,
+      "name_at_krx": "에코아이",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231121",
+      "retrieved_at_kst": "2026-11-27T17:03:26.634253+09:00",
+      "source_sha256": "a4f937e91a51e23f691f164f06c9ce5b65fc4218ce308841d1187618258ff472"
+    }
+  },
+  {
+    "kind_process_id": "20221130000079",
+    "stock_code": "402490",
+    "listing_date": "2023-11-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 29500,
+      "close_krw": 52300,
+      "name_at_krx": "그린리소스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231124",
+      "retrieved_at_kst": "2026-11-27T17:03:28.452199+09:00",
+      "source_sha256": "2db087d8cf3d36715355d98046184a2f17281d412e5f4d218cf36599cde0d46a"
+    }
+  },
+  {
+    "kind_process_id": "20230130000086",
+    "stock_code": "452280",
+    "listing_date": "2023-11-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16600,
+      "close_krw": 18330,
+      "name_at_krx": "한선엔지니어링",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231124",
+      "retrieved_at_kst": "2026-11-27T17:03:28.452199+09:00",
+      "source_sha256": "2db087d8cf3d36715355d98046184a2f17281d412e5f4d218cf36599cde0d46a"
+    }
+  },
+  {
+    "kind_process_id": "20230328000212",
+    "stock_code": "453860",
+    "listing_date": "2023-11-28",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 85000,
+      "close_krw": 70100,
+      "name_at_krx": "에이에스텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231128",
+      "retrieved_at_kst": "2026-11-27T17:03:28.487915+09:00",
+      "source_sha256": "09d00b7a3014ee38f4584cf189d5ddb39bb1e8d8c852bf58a98fa63e6418cbb6"
+    }
+  },
+  {
+    "kind_process_id": "20230131000003",
+    "stock_code": "355690",
+    "listing_date": "2023-12-01",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 56900,
+      "close_krw": 30400,
+      "name_at_krx": "에이텀",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231201",
+      "retrieved_at_kst": "2026-11-27T17:03:30.398412+09:00",
+      "source_sha256": "608c46acc09398b88186c9e43dd540713454884a2f299c482c5af44c5403cd73"
+    }
+  },
+  {
+    "kind_process_id": "20221130000242",
+    "stock_code": "338840",
+    "listing_date": "2023-12-05",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 23450,
+      "close_krw": 12800,
+      "name_at_krx": "와이바이오로직스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231205",
+      "retrieved_at_kst": "2026-11-27T17:03:30.623786+09:00",
+      "source_sha256": "e3ec75439dba2b7ffacadb067fdc137ceaa839a0c9ae3d1dd52af02b168fd96d"
+    }
+  },
+  {
+    "kind_process_id": "20230313000292",
+    "stock_code": "432470",
+    "listing_date": "2023-12-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 71000,
+      "close_krw": 92000,
+      "name_at_krx": "케이엔에스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231206",
+      "retrieved_at_kst": "2026-11-27T17:03:32.368790+09:00",
+      "source_sha256": "ca088c74d71ca48e686b5645a83c0c912351cedd77630ce167893eae96b8cd4d"
+    }
+  },
+  {
+    "kind_process_id": "20230330000246",
+    "stock_code": "417200",
+    "listing_date": "2023-12-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 19940,
+      "close_krw": 24000,
+      "name_at_krx": "LS머트리얼즈",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231212",
+      "retrieved_at_kst": "2026-11-27T17:03:32.777358+09:00",
+      "source_sha256": "33c8b0803729684414576c9196738a1ff40224ad65ce4aae6c6b5d705b0054e5"
+    }
+  },
+  {
+    "kind_process_id": "20230131000265",
+    "stock_code": "439580",
+    "listing_date": "2023-12-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 55300,
+      "close_krw": 51000,
+      "name_at_krx": "블루엠텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20231213",
+      "retrieved_at_kst": "2026-11-27T17:03:34.359082+09:00",
+      "source_sha256": "70957dc249733a00597aac83adf143acf648ed55b0468c0283c1f3e1cc56dbfd"
+    }
+  },
+  {
+    "kind_process_id": "20230524000153",
+    "stock_code": "457550",
+    "listing_date": "2024-01-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21200,
+      "close_krw": 21200,
+      "name_at_krx": "우진엔텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240124",
+      "retrieved_at_kst": "2026-11-27T17:03:34.887080+09:00",
+      "source_sha256": "2d08ea55f6feccd36cf58075801d508aa8bd31edb07848973da3fd70b513de88"
+    }
+  },
+  {
+    "kind_process_id": "20230530000170",
+    "stock_code": "460930",
+    "listing_date": "2024-01-26",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 28950,
+      "close_krw": 29200,
+      "name_at_krx": "현대힘스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240126",
+      "retrieved_at_kst": "2026-11-27T17:03:36.046291+09:00",
+      "source_sha256": "7001766eb6e9f05c31a8e8d22a32f7fc1db2302382f34d358f5152a38f1e0e50"
+    }
+  },
+  {
+    "kind_process_id": "20230131000245",
+    "stock_code": "105760",
+    "listing_date": "2024-01-29",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 47550,
+      "close_krw": 23350,
+      "name_at_krx": "포스뱅크",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240129",
+      "retrieved_at_kst": "2026-11-27T17:03:36.687511+09:00",
+      "source_sha256": "fa14008459374fb2929dcb6df993f2d344d92fa0cff899d6aeb797f6a7164022"
+    }
+  },
+  {
+    "kind_process_id": "20230519000102",
+    "stock_code": "415380",
+    "listing_date": "2024-02-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 52000,
+      "close_krw": 39900,
+      "name_at_krx": "스튜디오삼익",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240206",
+      "retrieved_at_kst": "2026-11-27T17:03:37.804936+09:00",
+      "source_sha256": "2e0456fdbf0fc0f8c0ecd8163639efa894d2e78ecd8a33690bcc0b9f25d739fd"
+    }
+  },
+  {
+    "kind_process_id": "20230131000280",
+    "stock_code": "068100",
+    "listing_date": "2024-02-22",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 19920,
+      "close_krw": 16600,
+      "name_at_krx": "케이웨더",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240222",
+      "retrieved_at_kst": "2026-11-27T17:03:38.227969+09:00",
+      "source_sha256": "157fc3bbda6c249a0db7eef4ccc2996f1aaa1c4c93e62120a1f5f264f1f1632c"
+    }
+  },
+  {
+    "kind_process_id": "20230130000162",
+    "stock_code": "418620",
+    "listing_date": "2024-02-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 26150,
+      "close_krw": 22600,
+      "name_at_krx": "이에이트",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240223",
+      "retrieved_at_kst": "2026-11-27T17:03:39.485022+09:00",
+      "source_sha256": "ed01c0a5b7ae6a42d3e81a103b2c9a6a4af43a5359bc5e850e71f092cb77a345"
+    }
+  },
+  {
+    "kind_process_id": "20230131000232",
+    "stock_code": "360350",
+    "listing_date": "2024-02-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 42000,
+      "close_krw": 25550,
+      "name_at_krx": "코셈",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240223",
+      "retrieved_at_kst": "2026-11-27T17:03:39.485022+09:00",
+      "source_sha256": "ed01c0a5b7ae6a42d3e81a103b2c9a6a4af43a5359bc5e850e71f092cb77a345"
+    }
+  },
+  {
+    "kind_process_id": "20221129000091",
+    "stock_code": "199430",
+    "listing_date": "2024-03-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 37000,
+      "close_krw": 27050,
+      "name_at_krx": "케이엔알시스템",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240307",
+      "retrieved_at_kst": "2026-11-27T17:03:39.936714+09:00",
+      "source_sha256": "628df39234093c11632843bbcead6326d2c4acad5e4fe6a9e7c93d78d6b01e85"
+    }
+  },
+  {
+    "kind_process_id": "20230131000250",
+    "stock_code": "036220",
+    "listing_date": "2024-03-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 33250,
+      "close_krw": 29350,
+      "name_at_krx": "오상헬스케어",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240313",
+      "retrieved_at_kst": "2026-11-27T17:03:41.236474+09:00",
+      "source_sha256": "4fb50afc1ff5d8e29c84895fc7d8a94889e184a07ab8e1ade84e6f263980c65a"
+    }
+  },
+  {
+    "kind_process_id": "20230125000088",
+    "stock_code": "437730",
+    "listing_date": "2024-03-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 67000,
+      "close_krw": 47000,
+      "name_at_krx": "삼현",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240321",
+      "retrieved_at_kst": "2026-11-27T17:03:41.458111+09:00",
+      "source_sha256": "bb1fd14e9c26342c4162cc2fcb09944593636b86beac55d82034fc23351bfc64"
+    }
+  },
+  {
+    "kind_process_id": "20230727000250",
+    "stock_code": "455900",
+    "listing_date": "2024-03-26",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 50500,
+      "close_krw": 65000,
+      "name_at_krx": "엔젤로보틱스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240326",
+      "retrieved_at_kst": "2026-11-27T17:03:42.973120+09:00",
+      "source_sha256": "fa4c1928ec523839a040e9b2d4ebcbc0d4d8710616294dc1e4cca33ac2b46c09"
+    }
+  },
+  {
+    "kind_process_id": "20230531000158",
+    "stock_code": "461030",
+    "listing_date": "2024-04-03",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 28550,
+      "close_krw": 36000,
+      "name_at_krx": "아이엠비디엑스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240403",
+      "retrieved_at_kst": "2026-11-27T17:03:43.052595+09:00",
+      "source_sha256": "c0f37e9ce981f87eaae2502329fa358971845f6498527cd735fc814ede078ce4"
+    }
+  },
+  {
+    "kind_process_id": "20221128000211",
+    "stock_code": "347850",
+    "listing_date": "2024-05-02",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 49250,
+      "close_krw": 36500,
+      "name_at_krx": "디앤디파마텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240502",
+      "retrieved_at_kst": "2026-11-27T17:03:44.568227+09:00",
+      "source_sha256": "3dac952f2ba8b8d2311f4259e274c4688b47792989de1e87e7133f937f626bb6"
+    }
+  },
+  {
+    "kind_process_id": "20230119000262",
+    "stock_code": "452200",
+    "listing_date": "2024-05-03",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 14900,
+      "close_krw": 12880,
+      "name_at_krx": "민테크",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240503",
+      "retrieved_at_kst": "2026-11-27T17:03:44.773556+09:00",
+      "source_sha256": "bc59d6e81a15c172d64f1dabcc978b89d86caf3442f2ab05eaaccf8327f912f2"
+    }
+  },
+  {
+    "kind_process_id": "20230126000107",
+    "stock_code": "126730",
+    "listing_date": "2024-05-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 33000,
+      "close_krw": 28450,
+      "name_at_krx": "코칩",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240507",
+      "retrieved_at_kst": "2026-11-27T17:03:46.136356+09:00",
+      "source_sha256": "e1c65707c7d2f3dd570e1c255cf24828e18458a0288586f6c69408fdd7e8650d"
+    }
+  },
+  {
+    "kind_process_id": "20231017000076",
+    "stock_code": "456010",
+    "listing_date": "2024-05-17",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 19990,
+      "close_krw": 28700,
+      "name_at_krx": "아이씨티케이",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240517",
+      "retrieved_at_kst": "2026-11-27T17:03:46.562431+09:00",
+      "source_sha256": "127f7d575d70b7af4615f5bde554fecf88900416b66efa3389c6a017bb832d16"
+    }
+  },
+  {
+    "kind_process_id": "20230126000124",
+    "stock_code": "145170",
+    "listing_date": "2024-05-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 31000,
+      "close_krw": 54300,
+      "name_at_krx": "노브랜드",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240523",
+      "retrieved_at_kst": "2026-11-27T17:03:47.822114+09:00",
+      "source_sha256": "1485dad22d788b2633712a87a7574c952645cdaa7ca8ede917bbd7ff95c83975"
+    }
+  },
+  {
+    "kind_process_id": "20230329000271",
+    "stock_code": "453450",
+    "listing_date": "2024-06-14",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 60600,
+      "close_krw": 49500,
+      "name_at_krx": "그리드위즈",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240614",
+      "retrieved_at_kst": "2026-11-27T17:03:47.976766+09:00",
+      "source_sha256": "5a65b5bfd35084ffa4909fea4028ed72610192cabaecca00cd0fbc23e6c17dca"
+    }
+  },
+  {
+    "kind_process_id": "20230728000169",
+    "stock_code": "462510",
+    "listing_date": "2024-06-17",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 50000,
+      "close_krw": 24550,
+      "name_at_krx": "라메디텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240617",
+      "retrieved_at_kst": "2026-11-27T17:03:49.193699+09:00",
+      "source_sha256": "6a0ef72f854bed8682f45eea922fc2b4a43135e8e010f5bd20869f81b421b795"
+    }
+  },
+  {
+    "kind_process_id": "20230530000096",
+    "stock_code": "458870",
+    "listing_date": "2024-06-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 34450,
+      "close_krw": 18500,
+      "name_at_krx": "씨어스테크놀로지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240619",
+      "retrieved_at_kst": "2026-11-27T17:03:49.508166+09:00",
+      "source_sha256": "c70f961cefdd2943be5ed26ea4be6e0b3aa94566c67dd144d7085152d189f38b"
+    }
+  },
+  {
+    "kind_process_id": "20230718000147",
+    "stock_code": "464080",
+    "listing_date": "2024-06-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 20850,
+      "close_krw": 14420,
+      "name_at_krx": "에스오에스랩",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240625",
+      "retrieved_at_kst": "2026-11-27T17:03:50.724650+09:00",
+      "source_sha256": "2cd71000bc7c44861235f31fa29363056e65fadf97dbd156b19440f995cfb81c"
+    }
+  },
+  {
+    "kind_process_id": "20230717000122",
+    "stock_code": "160190",
+    "listing_date": "2024-06-27",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 18000,
+      "close_krw": 15160,
+      "name_at_krx": "하이젠알앤엠",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240627",
+      "retrieved_at_kst": "2026-11-27T17:03:51.074017+09:00",
+      "source_sha256": "71cca565928c1ee2a3c38c3e462f8fc694ce4b59b0616045269ffd0c81e2412c"
+    }
+  },
+  {
+    "kind_process_id": "20230727000178",
+    "stock_code": "462350",
+    "listing_date": "2024-07-02",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 43900,
+      "close_krw": 34450,
+      "name_at_krx": "이노스페이스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240702",
+      "retrieved_at_kst": "2026-11-27T17:03:52.267122+09:00",
+      "source_sha256": "ea786fdc4fb3d8f36d235b8e23f93e34333972954d1b6580f74f51e777c08e76"
+    }
+  },
+  {
+    "kind_process_id": "20230328000221",
+    "stock_code": "450330",
+    "listing_date": "2024-07-03",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 27600,
+      "close_krw": 17150,
+      "name_at_krx": "하스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240703",
+      "retrieved_at_kst": "2026-11-27T17:03:52.592691+09:00",
+      "source_sha256": "03d64afed02499c40bdf8ea574df8013107462200ee5d68b50c05b87f3c839cf"
+    }
+  },
+  {
+    "kind_process_id": "20230328000196",
+    "stock_code": "373110",
+    "listing_date": "2024-07-15",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12480,
+      "close_krw": 8330,
+      "name_at_krx": "엑셀세라퓨틱스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240715",
+      "retrieved_at_kst": "2026-11-27T17:03:53.800306+09:00",
+      "source_sha256": "6d4eec557d1000c9ac67c03d4241561963efead13f2c785edcbcaaec1d1a5133"
+    }
+  },
+  {
+    "kind_process_id": "20230530000171",
+    "stock_code": "460940",
+    "listing_date": "2024-07-31",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 30000,
+      "close_krw": 25050,
+      "name_at_krx": "피앤에스미캐닉스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240731",
+      "retrieved_at_kst": "2026-11-27T17:03:54.139581+09:00",
+      "source_sha256": "cd9c39c8e1ce4bf8aa0eec755e67d708981268281200bda0a723a72dee26f643"
+    }
+  },
+  {
+    "kind_process_id": "20230526000123",
+    "stock_code": "460470",
+    "listing_date": "2024-08-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 10000,
+      "close_krw": 13360,
+      "name_at_krx": "아이빔테크놀로지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240806",
+      "retrieved_at_kst": "2026-11-27T17:03:55.444135+09:00",
+      "source_sha256": "0a919e5052af9aa135e2de2b4b5045f44672ce4079d782bd65ba488a1f35b7f5"
+    }
+  },
+  {
+    "kind_process_id": "20231130000150",
+    "stock_code": "199480",
+    "listing_date": "2024-08-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 15990,
+      "close_krw": 15750,
+      "name_at_krx": "뱅크웨어글로벌",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240812",
+      "retrieved_at_kst": "2026-11-27T17:03:55.681026+09:00",
+      "source_sha256": "8c8bdc55892e6a6eb8c3c065fb67f4dba4dc18ec4528485e03c25f51b7cfebd7"
+    }
+  },
+  {
+    "kind_process_id": "20230530000169",
+    "stock_code": "088340",
+    "listing_date": "2024-08-16",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 27900,
+      "close_krw": 21000,
+      "name_at_krx": "유라클",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240816",
+      "retrieved_at_kst": "2026-11-27T17:03:57.007610+09:00",
+      "source_sha256": "85ed6f2d88a59722c064e360c28e618885887fc4399520363a39ac406d8874ca"
+    }
+  },
+  {
+    "kind_process_id": "20231106001281",
+    "stock_code": "431190",
+    "listing_date": "2024-08-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 15800,
+      "close_krw": 10550,
+      "name_at_krx": "케이쓰리아이",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240820",
+      "retrieved_at_kst": "2026-11-27T17:03:57.101039+09:00",
+      "source_sha256": "7d2f155a2d45977960e29c4164e4850a70f0aab395097606ccdfce88be706d3e"
+    }
+  },
+  {
+    "kind_process_id": "20230725000062",
+    "stock_code": "464280",
+    "listing_date": "2024-08-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 27000,
+      "close_krw": 52000,
+      "name_at_krx": "티디에스팜",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240821",
+      "retrieved_at_kst": "2026-11-27T17:03:58.606084+09:00",
+      "source_sha256": "92b4f01d9870662223cf46ee64a93af731a8d793c3a519f1af37baf752c653bd"
+    }
+  },
+  {
+    "kind_process_id": "20230531000148",
+    "stock_code": "456070",
+    "listing_date": "2024-08-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 35100,
+      "close_krw": 17200,
+      "name_at_krx": "이엔셀",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240823",
+      "retrieved_at_kst": "2026-11-27T17:03:58.664398+09:00",
+      "source_sha256": "ed3fd537d0c5315b65f2eb0c996752f540b25a9b7ce3f0d33bd1cae3402b0aba"
+    }
+  },
+  {
+    "kind_process_id": "20231128000145",
+    "stock_code": "464500",
+    "listing_date": "2024-09-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 18000,
+      "close_krw": 10900,
+      "name_at_krx": "아이언디바이스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240923",
+      "retrieved_at_kst": "2026-11-27T17:04:00.055504+09:00",
+      "source_sha256": "36488875ad33171fc2229a74d23ecc407694a3ba0537b73c64acdbdcf9cea84f"
+    }
+  },
+  {
+    "kind_process_id": "20240126000398",
+    "stock_code": "381620",
+    "listing_date": "2024-09-30",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 59000,
+      "close_krw": 46000,
+      "name_at_krx": "제닉스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20240930",
+      "retrieved_at_kst": "2026-11-27T17:04:00.120656+09:00",
+      "source_sha256": "dd2f76dc7884a27868be8f641665b2cef0bef370cae6d5b1e08e0229641f7d02"
+    }
+  },
+  {
+    "kind_process_id": "20231128000060",
+    "stock_code": "308430",
+    "listing_date": "2024-10-16",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 25400,
+      "close_krw": 20650,
+      "name_at_krx": "셀비온",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241016",
+      "retrieved_at_kst": "2026-11-27T17:04:01.605159+09:00",
+      "source_sha256": "abc20c9236cb59e4b84612aea5304e991f31b5a5a73a9dd8747196a89941b131"
+    }
+  },
+  {
+    "kind_process_id": "20240123000014",
+    "stock_code": "209640",
+    "listing_date": "2024-10-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12760,
+      "close_krw": 21800,
+      "name_at_krx": "와이제이링크",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241018",
+      "retrieved_at_kst": "2026-11-27T17:04:01.746316+09:00",
+      "source_sha256": "db72a4b455d3c1aaf6983f91ee04ee2baf8a0487f110a1b0b2701e123557695b"
+    }
+  },
+  {
+    "kind_process_id": "20240124000160",
+    "stock_code": "465480",
+    "listing_date": "2024-10-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 20000,
+      "close_krw": 15820,
+      "name_at_krx": "인스피언",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241018",
+      "retrieved_at_kst": "2026-11-27T17:04:01.746316+09:00",
+      "source_sha256": "db72a4b455d3c1aaf6983f91ee04ee2baf8a0487f110a1b0b2701e123557695b"
+    }
+  },
+  {
+    "kind_process_id": "20240130000034",
+    "stock_code": "474170",
+    "listing_date": "2024-10-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 14000,
+      "close_krw": 14910,
+      "name_at_krx": "루미르",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241021",
+      "retrieved_at_kst": "2026-11-27T17:04:03.002781+09:00",
+      "source_sha256": "1341cb8260e52d4d21e6ab555772d190c6b446b64ee18948bd0b34c241d346e4"
+    }
+  },
+  {
+    "kind_process_id": "20240129000014",
+    "stock_code": "457370",
+    "listing_date": "2024-10-22",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 32500,
+      "close_krw": 22800,
+      "name_at_krx": "한켐",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241022",
+      "retrieved_at_kst": "2026-11-27T17:04:03.192404+09:00",
+      "source_sha256": "637d22d3b71f46b339dad0c24c4b5eec77e7b71c1037b770c078420e4bd25b74"
+    }
+  },
+  {
+    "kind_process_id": "20240122000367",
+    "stock_code": "475400",
+    "listing_date": "2024-10-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 35600,
+      "close_krw": 23100,
+      "name_at_krx": "씨메스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241024",
+      "retrieved_at_kst": "2026-11-27T17:04:04.548185+09:00",
+      "source_sha256": "a5e5a5b26b3c4651a24d13a451198abb006039edb751f1da9f0d666ba6ce626f"
+    }
+  },
+  {
+    "kind_process_id": "20230728000171",
+    "stock_code": "289930",
+    "listing_date": "2024-10-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 18010,
+      "close_krw": 10890,
+      "name_at_krx": "웨이비스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241025",
+      "retrieved_at_kst": "2026-11-27T17:04:04.653867+09:00",
+      "source_sha256": "3b2f3adf4e693ca8818523d80dd53ec27cf8984f53d86cfa797654c40dfe5fef"
+    }
+  },
+  {
+    "kind_process_id": "20240131000164",
+    "stock_code": "466100",
+    "listing_date": "2024-10-28",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12500,
+      "close_krw": 10070,
+      "name_at_krx": "클로봇",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241028",
+      "retrieved_at_kst": "2026-11-27T17:04:06.004260+09:00",
+      "source_sha256": "02e93391f56a110b5dcb175375aaf6ef48c2446c7c0deeac8264e2ac115c5776"
+    }
+  },
+  {
+    "kind_process_id": "20240124000181",
+    "stock_code": "458650",
+    "listing_date": "2024-10-31",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 32000,
+      "close_krw": 28000,
+      "name_at_krx": "성우",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241031",
+      "retrieved_at_kst": "2026-11-27T17:04:06.125200+09:00",
+      "source_sha256": "1f9370c0a173f7fda4f2341bca1b7bedd1a8796a2114deaaacb7e51aa4217cf9"
+    }
+  },
+  {
+    "kind_process_id": "20240126000076",
+    "stock_code": "475580",
+    "listing_date": "2024-11-01",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12460,
+      "close_krw": 9880,
+      "name_at_krx": "에이럭스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241101",
+      "retrieved_at_kst": "2026-11-27T17:04:07.702256+09:00",
+      "source_sha256": "e60e7a4942aecabfb837e9ad8eed1ca5874e046000b4dc2725dac3bf43bfde22"
+    }
+  },
+  {
+    "kind_process_id": "20240126000077",
+    "stock_code": "336680",
+    "listing_date": "2024-11-01",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 15120,
+      "close_krw": 13740,
+      "name_at_krx": "탑런토탈솔루션",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241101",
+      "retrieved_at_kst": "2026-11-27T17:04:07.702256+09:00",
+      "source_sha256": "e60e7a4942aecabfb837e9ad8eed1ca5874e046000b4dc2725dac3bf43bfde22"
+    }
+  },
+  {
+    "kind_process_id": "20240131000009",
+    "stock_code": "475960",
+    "listing_date": "2024-11-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12250,
+      "close_krw": 10070,
+      "name_at_krx": "토모큐브",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241107",
+      "retrieved_at_kst": "2026-11-27T17:04:07.768604+09:00",
+      "source_sha256": "bfe4597aa8b43d7fa001e45ebcb72bc3aa86e1bceb54ba04c23f58c7154ca0c5"
+    }
+  },
+  {
+    "kind_process_id": "20240129000013",
+    "stock_code": "163280",
+    "listing_date": "2024-11-08",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16450,
+      "close_krw": 17590,
+      "name_at_krx": "에어레인",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241108",
+      "retrieved_at_kst": "2026-11-27T17:04:09.204211+09:00",
+      "source_sha256": "7f2d74e2e6ad9d75990803a483c6bd1628a2907c995292f202264e0f242505f2"
+    }
+  },
+  {
+    "kind_process_id": "20240131000003",
+    "stock_code": "473980",
+    "listing_date": "2024-11-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21500,
+      "close_krw": 19400,
+      "name_at_krx": "노머스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241112",
+      "retrieved_at_kst": "2026-11-27T17:04:09.152134+09:00",
+      "source_sha256": "9da1f3b0423b1111e59e2c00695aee9512013f2683e6b5c80b56a5a14446001e"
+    }
+  },
+  {
+    "kind_process_id": "20240130000176",
+    "stock_code": "464580",
+    "listing_date": "2024-11-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 9520,
+      "close_krw": 8610,
+      "name_at_krx": "닷밀",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241113",
+      "retrieved_at_kst": "2026-11-27T17:04:10.815244+09:00",
+      "source_sha256": "181e2957a75137c98b0d17b5018274270614c0a1ef9e33ff32cd452dd42d1e37"
+    }
+  },
+  {
+    "kind_process_id": "20240125000073",
+    "stock_code": "394800",
+    "listing_date": "2024-11-14",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 5410,
+      "close_krw": 4100,
+      "name_at_krx": "쓰리빌리언",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241114",
+      "retrieved_at_kst": "2026-11-27T17:04:10.752082+09:00",
+      "source_sha256": "eb71806aaec64ea468773af40cdd226f874355b21f10e8377e1d748ed861cd9d"
+    }
+  },
+  {
+    "kind_process_id": "20230323000129",
+    "stock_code": "413390",
+    "listing_date": "2024-11-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 8450,
+      "close_krw": 7800,
+      "name_at_krx": "엠오티",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241118",
+      "retrieved_at_kst": "2026-11-27T17:04:12.237650+09:00",
+      "source_sha256": "423b7b4a727e56736066e21a71070c0aa495c7f60136943cecb6934d8e024009"
+    }
+  },
+  {
+    "kind_process_id": "20240130000175",
+    "stock_code": "475660",
+    "listing_date": "2024-11-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 10730,
+      "close_krw": 7090,
+      "name_at_krx": "에스켐",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241118",
+      "retrieved_at_kst": "2026-11-27T17:04:12.237650+09:00",
+      "source_sha256": "423b7b4a727e56736066e21a71070c0aa495c7f60136943cecb6934d8e024009"
+    }
+  },
+  {
+    "kind_process_id": "20230927000048",
+    "stock_code": "466410",
+    "listing_date": "2024-11-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21000,
+      "close_krw": 18490,
+      "name_at_krx": "사이냅소프트",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241119",
+      "retrieved_at_kst": "2026-11-27T17:04:12.140064+09:00",
+      "source_sha256": "6643c5a1b3c31b37abbc18b10b5396abc2fa42524800776496f2e8fab8188edf"
+    }
+  },
+  {
+    "kind_process_id": "20240131000181",
+    "stock_code": "459100",
+    "listing_date": "2024-11-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 6780,
+      "close_krw": 14690,
+      "name_at_krx": "위츠",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241120",
+      "retrieved_at_kst": "2026-11-27T17:04:13.569817+09:00",
+      "source_sha256": "79f1c222c45d71373ffd6955ffd0862f2696186dd815da5f44137957e22c0d00"
+    }
+  },
+  {
+    "kind_process_id": "20240131000102",
+    "stock_code": "457600",
+    "listing_date": "2024-12-16",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 9960,
+      "close_krw": 7730,
+      "name_at_krx": "벡트",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241216",
+      "retrieved_at_kst": "2026-11-27T17:04:13.634332+09:00",
+      "source_sha256": "385e48f5efe979899c42b4eda97fb92df62d8e1976c6c60e104357f13f086d8e"
+    }
+  },
+  {
+    "kind_process_id": "20230728000150",
+    "stock_code": "382150",
+    "listing_date": "2024-12-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12650,
+      "close_krw": 8960,
+      "name_at_krx": "온코크로스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241218",
+      "retrieved_at_kst": "2026-11-27T17:04:15.541838+09:00",
+      "source_sha256": "8a442e2242ba586b2a3c2d8d5843dfd80f069a091a33f910a99406b7c9f17d3a"
+    }
+  },
+  {
+    "kind_process_id": "20240130000163",
+    "stock_code": "476060",
+    "listing_date": "2024-12-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 18000,
+      "close_krw": 17300,
+      "name_at_krx": "온코닉테라퓨틱스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241219",
+      "retrieved_at_kst": "2026-11-27T17:04:15.579850+09:00",
+      "source_sha256": "138fdd3aa700ea16637445a9d57dd33d0826f2a9309da56e1916000eff9aaa53"
+    }
+  },
+  {
+    "kind_process_id": "20240126000216",
+    "stock_code": "177900",
+    "listing_date": "2024-12-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 14060,
+      "close_krw": 9130,
+      "name_at_krx": "쓰리에이로직스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241224",
+      "retrieved_at_kst": "2026-11-27T17:04:16.963805+09:00",
+      "source_sha256": "9ae69cdefa3738115c219f1bb5fee8698655a8f3d7d70888db50adb27446e700"
+    }
+  },
+  {
+    "kind_process_id": "20240126000085",
+    "stock_code": "387570",
+    "listing_date": "2024-12-26",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 25300,
+      "close_krw": 16000,
+      "name_at_krx": "파인메딕스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20241226",
+      "retrieved_at_kst": "2026-11-27T17:04:16.959799+09:00",
+      "source_sha256": "f45e2c783508437bbd624924179f52f413f212bd3f97bb5b092be378f23abdf8"
+    }
+  },
+  {
+    "kind_process_id": "20231130000146",
+    "stock_code": "096250",
+    "listing_date": "2025-01-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 14020,
+      "close_krw": 10800,
+      "name_at_krx": "와이즈넛",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250124",
+      "retrieved_at_kst": "2026-11-27T17:04:18.877460+09:00",
+      "source_sha256": "5da8790a2d9fb0a46d2917b58f56aeb881e848ab4092c37292bba5eabd8df904"
+    }
+  },
+  {
+    "kind_process_id": "20240710000174",
+    "stock_code": "450950",
+    "listing_date": "2025-01-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 7770,
+      "close_krw": 6640,
+      "name_at_krx": "아스테라시스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250124",
+      "retrieved_at_kst": "2026-11-27T17:04:18.877460+09:00",
+      "source_sha256": "5da8790a2d9fb0a46d2917b58f56aeb881e848ab4092c37292bba5eabd8df904"
+    }
+  },
+  {
+    "kind_process_id": "20240528000123",
+    "stock_code": "452450",
+    "listing_date": "2025-02-04",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 5000,
+      "close_krw": 4365,
+      "name_at_krx": "피아이이",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250204",
+      "retrieved_at_kst": "2026-11-27T17:04:18.474247+09:00",
+      "source_sha256": "1497265ab3627e61fc068888d3903c37623b26d79097dcad1e0b6aa7ee726706"
+    }
+  },
+  {
+    "kind_process_id": "20240108000170",
+    "stock_code": "212710",
+    "listing_date": "2025-02-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 14430,
+      "close_krw": 22500,
+      "name_at_krx": "아이에스티이",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250212",
+      "retrieved_at_kst": "2026-11-27T17:04:20.045062+09:00",
+      "source_sha256": "fd611217301ef80a26e4bacb0423fffcbfe1df575bbfc8f578f7ce14aa564969"
+    }
+  },
+  {
+    "kind_process_id": "20240130000102",
+    "stock_code": "240550",
+    "listing_date": "2025-02-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 14730,
+      "close_krw": 9680,
+      "name_at_krx": "동방메디컬",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250213",
+      "retrieved_at_kst": "2026-11-27T17:04:20.438470+09:00",
+      "source_sha256": "3d907e73d9f746559e16ff2ee2bee90762115618f62dc3d847febfce18dbe17e"
+    }
+  },
+  {
+    "kind_process_id": "20240125000387",
+    "stock_code": "475830",
+    "listing_date": "2025-02-14",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21000,
+      "close_krw": 21800,
+      "name_at_krx": "오름테라퓨틱",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250214",
+      "retrieved_at_kst": "2026-11-27T17:04:21.425857+09:00",
+      "source_sha256": "738f33ce419929cc4535641356fba868f47dd67007a457df9afcf83acdfaa1e8"
+    }
+  },
+  {
+    "kind_process_id": "20240329000378",
+    "stock_code": "303810",
+    "listing_date": "2025-02-17",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12900,
+      "close_krw": 12530,
+      "name_at_krx": "동국생명과학",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250217",
+      "retrieved_at_kst": "2026-11-27T17:04:21.702669+09:00",
+      "source_sha256": "6bbad9b085fba947adee58bb79b99e7b2650b4323bb1fa578b27b1a254f2b25c"
+    }
+  },
+  {
+    "kind_process_id": "20240729000220",
+    "stock_code": "489500",
+    "listing_date": "2025-02-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 64300,
+      "close_krw": 58800,
+      "name_at_krx": "엘케이켐",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250225",
+      "retrieved_at_kst": "2026-11-27T17:04:22.895847+09:00",
+      "source_sha256": "381693ee1f9df22f8eb0dd2959a1b42b47e1f55b9230536497b025f57f38c227"
+    }
+  },
+  {
+    "kind_process_id": "20240513000077",
+    "stock_code": "393970",
+    "listing_date": "2025-03-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 17830,
+      "close_krw": 12110,
+      "name_at_krx": "대진첨단소재",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250306",
+      "retrieved_at_kst": "2026-11-27T17:04:23.222989+09:00",
+      "source_sha256": "f6e984b9a4a336c5accbdeafa8e7020c78e77892ac58d57f6cdeb750cacacd83"
+    }
+  },
+  {
+    "kind_process_id": "20240531000079",
+    "stock_code": "484810",
+    "listing_date": "2025-03-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21300,
+      "close_krw": 20700,
+      "name_at_krx": "티엑스알로보틱스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250320",
+      "retrieved_at_kst": "2026-11-27T17:04:24.349075+09:00",
+      "source_sha256": "01fe7cc84a50f17064ba987258e659f0feeef47215b34bcfaf9275385b73acf4"
+    }
+  },
+  {
+    "kind_process_id": "20240828000359",
+    "stock_code": "098070",
+    "listing_date": "2025-03-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 25000,
+      "close_krw": 26400,
+      "name_at_krx": "한텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250320",
+      "retrieved_at_kst": "2026-11-27T17:04:24.349075+09:00",
+      "source_sha256": "01fe7cc84a50f17064ba987258e659f0feeef47215b34bcfaf9275385b73acf4"
+    }
+  },
+  {
+    "kind_process_id": "20221121000092",
+    "stock_code": "444530",
+    "listing_date": "2025-03-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21050,
+      "close_krw": 14500,
+      "name_at_krx": "심플랫폼",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250321",
+      "retrieved_at_kst": "2026-11-27T17:04:24.609379+09:00",
+      "source_sha256": "c1c47fd159edad3e6d9fb91380362e91d1cba880a2e9b27a66a6d090d87e67ab"
+    }
+  },
+  {
+    "kind_process_id": "20240328000312",
+    "stock_code": "462860",
+    "listing_date": "2025-03-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 9270,
+      "close_krw": 8080,
+      "name_at_krx": "더즌",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250324",
+      "retrieved_at_kst": "2026-11-27T17:04:25.752584+09:00",
+      "source_sha256": "10781bc84c7337c59e72ce7cceb4a1244fba3375d4c7d48912d26a12d4eeb048"
+    }
+  },
+  {
+    "kind_process_id": "20240530000194",
+    "stock_code": "481070",
+    "listing_date": "2025-04-03",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 28000,
+      "close_krw": 18050,
+      "name_at_krx": "에이유브랜즈",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250403",
+      "retrieved_at_kst": "2026-11-27T17:04:26.373672+09:00",
+      "source_sha256": "820c9212022361cb08691b19db89fcca55a90c6e8c451cab32553f4e504e3a24"
+    }
+  },
+  {
+    "kind_process_id": "20231214000275",
+    "stock_code": "081180",
+    "listing_date": "2025-04-28",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 20200,
+      "close_krw": 13680,
+      "name_at_krx": "쎄크",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250428",
+      "retrieved_at_kst": "2026-11-27T17:04:27.434527+09:00",
+      "source_sha256": "b7c589777599cec4431e05d389aa6ced567805f149a28b42a29a0aef82463c2c"
+    }
+  },
+  {
+    "kind_process_id": "20221130000114",
+    "stock_code": "136150",
+    "listing_date": "2025-05-09",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 23600,
+      "close_krw": 35900,
+      "name_at_krx": "원일티엔아이",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250509",
+      "retrieved_at_kst": "2026-11-27T17:04:27.767103+09:00",
+      "source_sha256": "6e361084965f3fc0e43fa8efe3f1b6be6a6df7de08839b93583cc10851b7185c"
+    }
+  },
+  {
+    "kind_process_id": "20240129000088",
+    "stock_code": "476040",
+    "listing_date": "2025-05-09",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 25400,
+      "close_krw": 32000,
+      "name_at_krx": "오가노이드사이언스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250509",
+      "retrieved_at_kst": "2026-11-27T17:04:27.767103+09:00",
+      "source_sha256": "6e361084965f3fc0e43fa8efe3f1b6be6a6df7de08839b93583cc10851b7185c"
+    }
+  },
+  {
+    "kind_process_id": "20240702000197",
+    "stock_code": "376900",
+    "listing_date": "2025-05-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16860,
+      "close_krw": 14750,
+      "name_at_krx": "로킷헬스케어",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250512",
+      "retrieved_at_kst": "2026-11-27T17:04:28.840902+09:00",
+      "source_sha256": "ea28b82183f4bc89da25fe21a200167f8d517c7ccf98b43547c0b2051287ec6a"
+    }
+  },
+  {
+    "kind_process_id": "20240124000157",
+    "stock_code": "424870",
+    "listing_date": "2025-05-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 5600,
+      "close_krw": 7500,
+      "name_at_krx": "이뮨온시아",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250519",
+      "retrieved_at_kst": "2026-11-27T17:04:29.164188+09:00",
+      "source_sha256": "114afa06f8115fcc5e113c252d5339142e8ec74b6b888742b75b0c5d28cfee78"
+    }
+  },
+  {
+    "kind_process_id": "20240731000130",
+    "stock_code": "489460",
+    "listing_date": "2025-05-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 23000,
+      "close_krw": 18380,
+      "name_at_krx": "바이오비쥬",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250520",
+      "retrieved_at_kst": "2026-11-27T17:04:30.340873+09:00",
+      "source_sha256": "f75685d4d843321212c67267e9f5e45c4d5e19fbde48af21e60aa19d628325ea"
+    }
+  },
+  {
+    "kind_process_id": "20240130000036",
+    "stock_code": "287840",
+    "listing_date": "2025-05-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 37100,
+      "close_krw": 33200,
+      "name_at_krx": "인투셀",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250523",
+      "retrieved_at_kst": "2026-11-27T17:04:30.704596+09:00",
+      "source_sha256": "6a0d8a9cb2e373c5ac0c671a350a98e8deb5c701725dc00f99bf195d46a70fa2"
+    }
+  },
+  {
+    "kind_process_id": "20240115000087",
+    "stock_code": "475430",
+    "listing_date": "2025-06-02",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 10670,
+      "close_krw": 9660,
+      "name_at_krx": "키스트론",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250602",
+      "retrieved_at_kst": "2026-11-27T17:04:32.039290+09:00",
+      "source_sha256": "f4171e3646c1b672b000c383a608a7419b037cd7a763ed9d17f9c4b3fd0f9c43"
+    }
+  },
+  {
+    "kind_process_id": "20240709000303",
+    "stock_code": "474650",
+    "listing_date": "2025-06-10",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 30000,
+      "close_krw": 26250,
+      "name_at_krx": "링크솔루션",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250610",
+      "retrieved_at_kst": "2026-11-27T17:04:32.460442+09:00",
+      "source_sha256": "2dd727fc3811619a2c6bcd3c5c4f9db2a6a3f3da2f462bf114e36d67d4c21d54"
+    }
+  },
+  {
+    "kind_process_id": "20250106000326",
+    "stock_code": "234030",
+    "listing_date": "2025-07-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 10080,
+      "close_krw": 7960,
+      "name_at_krx": "싸이닉솔루션",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250707",
+      "retrieved_at_kst": "2026-11-27T17:04:34.440348+09:00",
+      "source_sha256": "dc8f352a617b3948a1330730ef7df464836820cc90c5f8b4d0692416c0eccb7b"
+    }
+  },
+  {
+    "kind_process_id": "20240530000098",
+    "stock_code": "331740",
+    "listing_date": "2025-07-15",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 31750,
+      "close_krw": 30850,
+      "name_at_krx": "아우토크립트",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250715",
+      "retrieved_at_kst": "2026-11-27T17:04:35.979010+09:00",
+      "source_sha256": "2acf6b0ddfff06a6530b4d87aee6288fced8e26ba6509818d6b634ea8999d87d"
+    }
+  },
+  {
+    "kind_process_id": "20240523000181",
+    "stock_code": "484120",
+    "listing_date": "2025-07-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 54400,
+      "close_krw": 44350,
+      "name_at_krx": "도우인시스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250723",
+      "retrieved_at_kst": "2026-11-27T17:04:36.633620+09:00",
+      "source_sha256": "6db6b6a442666b9acd70c603e784b25023a82ecf2e2fa983852463ae46272cf3"
+    }
+  },
+  {
+    "kind_process_id": "20240328000230",
+    "stock_code": "380550",
+    "listing_date": "2025-07-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 28600,
+      "close_krw": 20300,
+      "name_at_krx": "뉴로핏",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250725",
+      "retrieved_at_kst": "2026-11-27T17:04:37.924430+09:00",
+      "source_sha256": "97f7a379b90592a170e3ff5741cbdcf0b8897d279768c889b75781bbcf2b53b3"
+    }
+  },
+  {
+    "kind_process_id": "20241129000242",
+    "stock_code": "475230",
+    "listing_date": "2025-07-28",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21300,
+      "close_krw": 16660,
+      "name_at_krx": "엔알비",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250728",
+      "retrieved_at_kst": "2026-11-27T17:04:38.090744+09:00",
+      "source_sha256": "62204aabbeb0ff81a72bdfb71edb7f1b69e198ebc0b3f4fd5003deb80f49a655"
+    }
+  },
+  {
+    "kind_process_id": "20240729000082",
+    "stock_code": "468530",
+    "listing_date": "2025-07-29",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 23750,
+      "close_krw": 17550,
+      "name_at_krx": "프로티나",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250729",
+      "retrieved_at_kst": "2026-11-27T17:04:39.734808+09:00",
+      "source_sha256": "525a53cd4f3fb9e7e8214ece3e390e6d5b5ad764a3d5d6ec22577d3a2fcf99d6"
+    }
+  },
+  {
+    "kind_process_id": "20240521000223",
+    "stock_code": "309710",
+    "listing_date": "2025-08-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 38800,
+      "close_krw": 31050,
+      "name_at_krx": "아이티켐",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250807",
+      "retrieved_at_kst": "2026-11-27T17:04:39.831578+09:00",
+      "source_sha256": "bc62ec74a15941d52e0ab62fcc206e95baee3f307ade25a5e18eb15c3604149c"
+    }
+  },
+  {
+    "kind_process_id": "20230404000201",
+    "stock_code": "456160",
+    "listing_date": "2025-08-14",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 86500,
+      "close_krw": 93800,
+      "name_at_krx": "지투지바이오",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250814",
+      "retrieved_at_kst": "2026-11-27T17:04:41.536163+09:00",
+      "source_sha256": "5e952264e578425f67619b831c777ccec12903cab7bf5493d7cd0abccf486328"
+    }
+  },
+  {
+    "kind_process_id": "20240528000091",
+    "stock_code": "484590",
+    "listing_date": "2025-08-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16010,
+      "close_krw": 16640,
+      "name_at_krx": "삼양컴텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250818",
+      "retrieved_at_kst": "2026-11-27T17:04:41.288652+09:00",
+      "source_sha256": "890419f657c740770d019384b8e907b3d5e449803cba0652074c47e438c3028f"
+    }
+  },
+  {
+    "kind_process_id": "20250120000139",
+    "stock_code": "0008Z0",
+    "listing_date": "2025-08-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 51000,
+      "close_krw": 45000,
+      "name_at_krx": "에스엔시스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250819",
+      "retrieved_at_kst": "2026-11-27T17:04:42.989160+09:00",
+      "source_sha256": "e0acec1d41d11914ea848124ee4857ac36e58d2fe1ed60f041109615a2152a57"
+    }
+  },
+  {
+    "kind_process_id": "20240530000160",
+    "stock_code": "125490",
+    "listing_date": "2025-08-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 7840,
+      "close_krw": 5920,
+      "name_at_krx": "한라캐스트",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250820",
+      "retrieved_at_kst": "2026-11-27T17:04:43.211365+09:00",
+      "source_sha256": "3efa26fefbeacc04bc02ff21c8c22edd41a4d87cc78ed75ca087367cccde6a20"
+    }
+  },
+  {
+    "kind_process_id": "20240527000390",
+    "stock_code": "318060",
+    "listing_date": "2025-08-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 11600,
+      "close_krw": 11260,
+      "name_at_krx": "그래피",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250825",
+      "retrieved_at_kst": "2026-11-27T17:04:44.703735+09:00",
+      "source_sha256": "f505f1e766cd342d9d331000c52d711e7d94ed57e62b59291c99f1dbfcd202de"
+    }
+  },
+  {
+    "kind_process_id": "20241127000471",
+    "stock_code": "488280",
+    "listing_date": "2025-09-19",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 26000,
+      "close_krw": 23950,
+      "name_at_krx": "에스투더블유",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20250919",
+      "retrieved_at_kst": "2026-11-27T17:04:44.829607+09:00",
+      "source_sha256": "5a3f0739263e33f305e5bb3199cc4dc9a202dd658fc40d5a04a7b2830d2d003c"
+    }
+  },
+  {
+    "kind_process_id": "20250131000143",
+    "stock_code": "486990",
+    "listing_date": "2025-11-03",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 22500,
+      "close_krw": 31000,
+      "name_at_krx": "노타",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251103",
+      "retrieved_at_kst": "2026-11-27T17:04:46.689900+09:00",
+      "source_sha256": "17c33eb3a26b5f1f2f3ea842d1a8d25a3ca0b50bf851f9260541a0f0ae7f7117"
+    }
+  },
+  {
+    "kind_process_id": "20250327000213",
+    "stock_code": "469610",
+    "listing_date": "2025-11-07",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 50300,
+      "close_krw": 58800,
+      "name_at_krx": "이노테크",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251107",
+      "retrieved_at_kst": "2026-11-27T17:04:46.758503+09:00",
+      "source_sha256": "803be04368e88935c7fe0315eaf0f8e2fb35d4eba7c81850a94648e60c07438f"
+    }
+  },
+  {
+    "kind_process_id": "20250116000217",
+    "stock_code": "494120",
+    "listing_date": "2025-11-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 88000,
+      "close_krw": 88000,
+      "name_at_krx": "큐리오시스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251113",
+      "retrieved_at_kst": "2026-11-27T17:04:48.589476+09:00",
+      "source_sha256": "10cadfa8a814986da88b6b28437676ab6e655754b772682264760170c5fa7d45"
+    }
+  },
+  {
+    "kind_process_id": "20250324000194",
+    "stock_code": "061090",
+    "listing_date": "2025-11-14",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 122600,
+      "close_krw": 80200,
+      "name_at_krx": "세나테크놀로지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251114",
+      "retrieved_at_kst": "2026-11-27T17:04:48.622143+09:00",
+      "source_sha256": "5af14cc5e095280fbf544da041b8831aadeebc2d7472e45d211a7772207e927c"
+    }
+  },
+  {
+    "kind_process_id": "20250701000153",
+    "stock_code": "0015G0",
+    "listing_date": "2025-11-17",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 54000,
+      "close_krw": 22850,
+      "name_at_krx": "그린광학",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251117",
+      "retrieved_at_kst": "2026-11-27T17:04:50.957524+09:00",
+      "source_sha256": "eba548d63d9a0b58d13ea991dd97a2232514846b851d32770cc8016df1715ef5"
+    }
+  },
+  {
+    "kind_process_id": "20250124000310",
+    "stock_code": "388210",
+    "listing_date": "2025-11-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 152000,
+      "close_krw": 131600,
+      "name_at_krx": "씨엠티엑스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251120",
+      "retrieved_at_kst": "2026-11-27T17:04:50.674000+09:00",
+      "source_sha256": "78d836f391d33db3cb0eb20c4e61218def66fdd39eeb4f693058c183461ac0aa"
+    }
+  },
+  {
+    "kind_process_id": "20250131000159",
+    "stock_code": "488900",
+    "listing_date": "2025-11-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 12500,
+      "close_krw": 12810,
+      "name_at_krx": "비츠로넥스텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251121",
+      "retrieved_at_kst": "2026-11-27T17:04:52.541337+09:00",
+      "source_sha256": "03d40043d27d9c31ce3411465c00c71b072f2e9203b407f614b88751d0074aaf"
+    }
+  },
+  {
+    "kind_process_id": "20250124000271",
+    "stock_code": "0015N0",
+    "listing_date": "2025-11-27",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 27500,
+      "close_krw": 19920,
+      "name_at_krx": "아로마티카",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251127",
+      "retrieved_at_kst": "2026-11-27T17:04:52.753285+09:00",
+      "source_sha256": "e61f49097dcfbe0a415742c21af9d21c99751a33b540a5f1ff4581a7c0668369"
+    }
+  },
+  {
+    "kind_process_id": "20250124000291",
+    "stock_code": "0009K0",
+    "listing_date": "2025-12-04",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 44000,
+      "close_krw": 44000,
+      "name_at_krx": "에임드바이오",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251204",
+      "retrieved_at_kst": "2026-11-27T17:04:54.227378+09:00",
+      "source_sha256": "09cbc92dee467ec064f2a57b68e61193e895064ab9b2f6eba0d0d94908d3de65"
+    }
+  },
+  {
+    "kind_process_id": "20250124000279",
+    "stock_code": "0015S0",
+    "listing_date": "2025-12-10",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 45000,
+      "close_krw": 27100,
+      "name_at_krx": "페스카로",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251210",
+      "retrieved_at_kst": "2026-11-27T17:04:54.392435+09:00",
+      "source_sha256": "45e5391cf4390aa10e7d01a30011dc090a6a08b83b3db43284e61c405e0968f8"
+    }
+  },
+  {
+    "kind_process_id": "20250131000066",
+    "stock_code": "261520",
+    "listing_date": "2025-12-11",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 32000,
+      "close_krw": 20500,
+      "name_at_krx": "이지스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251211",
+      "retrieved_at_kst": "2026-11-27T17:04:56.257676+09:00",
+      "source_sha256": "e0fb2f67938742b223a3e0b44a5d67f74c6daa3414660e1827ce121f67c2cb8c"
+    }
+  },
+  {
+    "kind_process_id": "20250527000141",
+    "stock_code": "464490",
+    "listing_date": "2025-12-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 23950,
+      "close_krw": 17630,
+      "name_at_krx": "쿼드메디슨",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251212",
+      "retrieved_at_kst": "2026-11-27T17:04:56.249176+09:00",
+      "source_sha256": "fea0fb7143c6da5b6d59e5f994e04aee82dddb2e907fc07c432330e3bd7e59f8"
+    }
+  },
+  {
+    "kind_process_id": "20250114000444",
+    "stock_code": "0007C0",
+    "listing_date": "2025-12-16",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 45900,
+      "close_krw": 67000,
+      "name_at_krx": "아크릴",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251216",
+      "retrieved_at_kst": "2026-11-27T17:04:58.059812+09:00",
+      "source_sha256": "5d500cfcb4513dd00d9d46e222ce8f93c67914e6f9b95ff8422b2be80aacad0b"
+    }
+  },
+  {
+    "kind_process_id": "20250326000590",
+    "stock_code": "478340",
+    "listing_date": "2025-12-17",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 34000,
+      "close_krw": 27150,
+      "name_at_krx": "나라스페이스테크놀로지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251217",
+      "retrieved_at_kst": "2026-11-27T17:04:58.126056+09:00",
+      "source_sha256": "7e55145e7ca123339fdd19a4c7a9f7fe80292667eafe0022a8af5414f64f4192"
+    }
+  },
+  {
+    "kind_process_id": "20250131000208",
+    "stock_code": "476830",
+    "listing_date": "2025-12-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 90000,
+      "close_krw": 90000,
+      "name_at_krx": "알지노믹스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251218",
+      "retrieved_at_kst": "2026-11-27T17:04:59.691701+09:00",
+      "source_sha256": "da3c860a9a509c8965830016e86d910a6643d99dcaf01b394ddab0cf5bfd6c58"
+    }
+  },
+  {
+    "kind_process_id": "20250123000556",
+    "stock_code": "0013V0",
+    "listing_date": "2025-12-22",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 22900,
+      "close_krw": 19210,
+      "name_at_krx": "삼진식품",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251222",
+      "retrieved_at_kst": "2026-11-27T17:04:59.995150+09:00",
+      "source_sha256": "bf727edf92a9408ef03e85fc2fbb2becdd174ab28e32f45077c65744ff38e115"
+    }
+  },
+  {
+    "kind_process_id": "20250327000318",
+    "stock_code": "491000",
+    "listing_date": "2025-12-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 66000,
+      "close_krw": 49600,
+      "name_at_krx": "리브스메드",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251224",
+      "retrieved_at_kst": "2026-11-27T17:05:01.928144+09:00",
+      "source_sha256": "846dc1acf61c724b7fcce6c1ce283365d05ff3c9c87eedbdfe062a8d2cbe1202"
+    }
+  },
+  {
+    "kind_process_id": "20250321000279",
+    "stock_code": "490470",
+    "listing_date": "2025-12-29",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 41700,
+      "close_krw": 27650,
+      "name_at_krx": "세미파이브",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20251229",
+      "retrieved_at_kst": "2026-11-27T17:05:02.496402+09:00",
+      "source_sha256": "a99136adb6551601cb8c256effb417f0aed7591554edb275300a8f8a88eeb75b"
+    }
+  },
+  {
+    "kind_process_id": "20250326000483",
+    "stock_code": "0001A0",
+    "listing_date": "2026-01-30",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21050,
+      "close_krw": 34850,
+      "name_at_krx": "덕양에너젠",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260130",
+      "retrieved_at_kst": "2026-11-27T17:05:05.326073+09:00",
+      "source_sha256": "a4e7ddefea0bf99b5da62e8828b15052cfee40989e6d9f34d02a96a1c984d584"
+    }
+  },
+  {
+    "kind_process_id": "20250123000269",
+    "stock_code": "458350",
+    "listing_date": "2026-03-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 30650,
+      "close_krw": 34000,
+      "name_at_krx": "에스팀",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260306",
+      "retrieved_at_kst": "2026-11-27T17:05:05.656255+09:00",
+      "source_sha256": "c9d4d3c88393fac6cc7179026fa0edfe8cfc7360c1fce167d4635bb2ebd5b608"
+    }
+  },
+  {
+    "kind_process_id": "20250804000142",
+    "stock_code": "0011A0",
+    "listing_date": "2026-03-09",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 46000,
+      "close_krw": 46000,
+      "name_at_krx": "액스비스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260309",
+      "retrieved_at_kst": "2026-11-27T17:05:07.250658+09:00",
+      "source_sha256": "cbe3bb464e4daab378570d4048f0086b27b225f712d00f282f1f160036f5331b"
+    }
+  },
+  {
+    "kind_process_id": "20250721000280",
+    "stock_code": "0082N0",
+    "listing_date": "2026-03-16",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 68100,
+      "close_krw": 50600,
+      "name_at_krx": "카나프테라퓨틱스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260316",
+      "retrieved_at_kst": "2026-11-27T17:05:07.321404+09:00",
+      "source_sha256": "81987154b1f50f5d02751f955744d2e9124740974d0d57a0428dbfec0fa6f885"
+    }
+  },
+  {
+    "kind_process_id": "20250324000286",
+    "stock_code": "493280",
+    "listing_date": "2026-03-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 104000,
+      "close_krw": 104000,
+      "name_at_krx": "아이엠바이오로직스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260320",
+      "retrieved_at_kst": "2026-11-27T17:05:08.952561+09:00",
+      "source_sha256": "3be0d21e6f1b7773288b388699f019e69bb22d502ee51146a91af5a4ad32ec47"
+    }
+  },
+  {
+    "kind_process_id": "20250527000093",
+    "stock_code": "408470",
+    "listing_date": "2026-03-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 37100,
+      "close_krw": 27200,
+      "name_at_krx": "한패스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260325",
+      "retrieved_at_kst": "2026-11-27T17:05:09.075185+09:00",
+      "source_sha256": "edb5d432aa1ae70d3e85ca06679e7dd5a596bdc7c8def41013ce7408dedd9f96"
+    }
+  },
+  {
+    "kind_process_id": "20250930000346",
+    "stock_code": "0088M0",
+    "listing_date": "2026-03-26",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 66000,
+      "close_krw": 39000,
+      "name_at_krx": "메쥬",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260326",
+      "retrieved_at_kst": "2026-11-27T17:05:10.838919+09:00",
+      "source_sha256": "78c6f21fec46c56e611cdd2a0af2d4b6c700660e7e5bfa11423da7690dcd2e11"
+    }
+  },
+  {
+    "kind_process_id": "20250115000165",
+    "stock_code": "394420",
+    "listing_date": "2026-03-31",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 37600,
+      "close_krw": 18450,
+      "name_at_krx": "리센스메디컬",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260331",
+      "retrieved_at_kst": "2026-11-27T17:05:10.881049+09:00",
+      "source_sha256": "7cd44df84ad270f173a7871760d5d334d52113c4f0b466ea86a3e8807ca44f07"
+    }
+  },
+  {
+    "kind_process_id": "20250124000282",
+    "stock_code": "0007J0",
+    "listing_date": "2026-04-02",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 39150,
+      "close_krw": 35250,
+      "name_at_krx": "인벤테라",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260402",
+      "retrieved_at_kst": "2026-11-27T17:05:12.613430+09:00",
+      "source_sha256": "eae895fe19a4d8aab2e49df67a9fd688772f8dd3fa402e5e8e1ab127b463de3a"
+    }
+  },
+  {
+    "kind_process_id": "20250926000682",
+    "stock_code": "487580",
+    "listing_date": "2026-05-14",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 20000,
+      "close_krw": 20000,
+      "name_at_krx": "폴레드",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260514",
+      "retrieved_at_kst": "2026-11-27T17:05:13.000586+09:00",
+      "source_sha256": "b1c063fedbf3b3e5827b0202316c81114d44ebf536bf4de54ab5a7de4318dc5a"
+    }
+  },
+  {
+    "kind_process_id": "20250930000202",
+    "stock_code": "477850",
+    "listing_date": "2026-05-20",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 60000,
+      "close_krw": 60000,
+      "name_at_krx": "마키나락스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260520",
+      "retrieved_at_kst": "2026-11-27T17:05:14.612683+09:00",
+      "source_sha256": "ab6d530a9e9cdbfe84d7d9592771c9cd122e9f66c82cd6f4abcae64ec3dad57c"
+    }
+  },
+  {
+    "kind_process_id": "20250930000252",
+    "stock_code": "0117P0",
+    "listing_date": "2026-06-08",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 32000,
+      "close_krw": 13730,
+      "name_at_krx": "피스피스스튜디오",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260608",
+      "retrieved_at_kst": "2026-11-27T17:05:15.281035+09:00",
+      "source_sha256": "2987210957f4ef02c60a7e4b2d98d60a38837ea887e6ef60a428b27d43876989"
+    }
+  },
+  {
+    "kind_process_id": "20250124000429",
+    "stock_code": "153890",
+    "listing_date": "2026-06-29",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 35350,
+      "close_krw": 17530,
+      "name_at_krx": "져스텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260629",
+      "retrieved_at_kst": "2026-11-27T17:05:16.541825+09:00",
+      "source_sha256": "f0fc0b060d1779d6244a52e9559ff978f85373639d61e2ddb86c5c0c367dc1ec"
+    }
+  },
+  {
+    "kind_process_id": "20250730000176",
+    "stock_code": "475040",
+    "listing_date": "2026-06-30",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 11020,
+      "close_krw": 7200,
+      "name_at_krx": "스트라드비젼",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260630",
+      "retrieved_at_kst": "2026-11-27T17:05:17.481839+09:00",
+      "source_sha256": "b1b5ee7bf5965a6f94a0b1517649077ba92b83d8a7977dba5b2afef14b1d9f5e"
+    }
+  },
+  {
+    "kind_process_id": "20250328000374",
+    "stock_code": "0039P0",
+    "listing_date": "2026-07-01",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 22250,
+      "close_krw": 10080,
+      "name_at_krx": "매드업",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260701",
+      "retrieved_at_kst": "2026-11-27T17:05:18.426650+09:00",
+      "source_sha256": "bd7774ec8aae2722552c73c41932f92a47cdaecd102fe1371d6d2f2438a92a0a"
+    }
+  },
+  {
+    "kind_process_id": "20250120000182",
+    "stock_code": "365660",
+    "listing_date": "2026-07-06",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16560,
+      "close_krw": 9400,
+      "name_at_krx": "레몬헬스케어",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260706",
+      "retrieved_at_kst": "2026-11-27T17:05:19.593372+09:00",
+      "source_sha256": "96be96af0277f0a123f10f1bfd3244827e8296f334cdf592100d0b7a1abf00b9"
+    }
+  },
+  {
+    "kind_process_id": "20251127000242",
+    "stock_code": "387690",
+    "listing_date": "2026-07-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 30750,
+      "close_krw": 22000,
+      "name_at_krx": "레메디",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260713",
+      "retrieved_at_kst": "2026-11-27T17:05:20.523867+09:00",
+      "source_sha256": "e597f9f48ff181a1c2af25744981857fb78cd7ead16931eadd222fc70d3282d4"
+    }
+  },
+  {
+    "kind_process_id": "20260120000416",
+    "stock_code": "0156T0",
+    "listing_date": "2026-07-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21500,
+      "close_krw": 14790,
+      "name_at_krx": "에이치엘지노믹스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260724",
+      "retrieved_at_kst": "2026-11-27T17:05:21.690831+09:00",
+      "source_sha256": "24a19f73bacdcb96de7ffaf3a319b09846a00d375caf8821cd0a14f98828eb08"
+    }
+  },
+  {
+    "kind_process_id": "20251125000262",
+    "stock_code": "483350",
+    "listing_date": "2026-08-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 6000,
+      "close_krw": 5140,
+      "name_at_krx": "딜리셔스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260812",
+      "retrieved_at_kst": "2026-11-27T17:05:22.814704+09:00",
+      "source_sha256": "a9ff654537d00f91554f2ffdd567eefba4277b303f5a80e888ecfbf1b6011725"
+    }
+  },
+  {
+    "kind_process_id": "20250930000130",
+    "stock_code": "487400",
+    "listing_date": "2026-08-13",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21000,
+      "close_krw": 15380,
+      "name_at_krx": "케이앤에스아이앤씨",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260813",
+      "retrieved_at_kst": "2026-11-27T17:05:23.757643+09:00",
+      "source_sha256": "63ccbf7a2aa6fe9378c84fafd800136b8db09e3758a483198eab9a21584d62eb"
+    }
+  },
+  {
+    "kind_process_id": "20260129000214",
+    "stock_code": "282620",
+    "listing_date": "2026-08-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 28000,
+      "close_krw": 18580,
+      "name_at_krx": "기도산업",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260821",
+      "retrieved_at_kst": "2026-11-27T17:05:24.562766+09:00",
+      "source_sha256": "eb6565caa246724f3cb72c1c6c7b57fb21bb8bb56f739abbef46c1d46894e23a"
+    }
+  },
+  {
+    "kind_process_id": "20251114000430",
+    "stock_code": "417030",
+    "listing_date": "2026-08-24",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 40500,
+      "close_krw": 28650,
+      "name_at_krx": "니어스랩",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260824",
+      "retrieved_at_kst": "2026-11-27T17:05:25.680721+09:00",
+      "source_sha256": "b4dc1a13a4221cb33aa5c7923d9c296cae11d7341acd5f5997f7033a00e99f93"
+    }
+  },
+  {
+    "kind_process_id": "20260123000294",
+    "stock_code": "0155E0",
+    "listing_date": "2026-08-25",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 20500,
+      "close_krw": 13930,
+      "name_at_krx": "해치텍",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260825",
+      "retrieved_at_kst": "2026-11-27T17:05:26.372914+09:00",
+      "source_sha256": "c43939ff7c7e695543f54c15bfa6052d64cfeec55eb422db18b730b539b46c0a"
+    }
+  },
+  {
+    "kind_process_id": "20251203000592",
+    "stock_code": "386380",
+    "listing_date": "2026-09-04",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 8500,
+      "close_krw": 23500,
+      "name_at_krx": "스카이랩스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260904",
+      "retrieved_at_kst": "2026-11-27T17:05:27.748355+09:00",
+      "source_sha256": "e2bfdb2515923ab625c18ad425b2c7692be65fcc89c5ea9e03f176f417266643"
+    }
+  },
+  {
+    "kind_process_id": "20260130000219",
+    "stock_code": "0161M0",
+    "listing_date": "2026-09-21",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 25250,
+      "close_krw": 34300,
+      "name_at_krx": "네오사피엔스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260921",
+      "retrieved_at_kst": "2026-11-27T17:05:28.078984+09:00",
+      "source_sha256": "d638dce44a171060b413358eef6534c957f62e8cecce3d6e9e422f3a0bd72533"
+    }
+  },
+  {
+    "kind_process_id": "20260130000220",
+    "stock_code": "0010S0",
+    "listing_date": "2026-09-23",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 42750,
+      "close_krw": 46300,
+      "name_at_krx": "와이즈플래닛컴퍼니",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260923",
+      "retrieved_at_kst": "2026-11-27T17:05:29.527767+09:00",
+      "source_sha256": "d04816b1f154393d264803936389af005d916cfe686374a43b7a23cc00590651"
+    }
+  },
+  {
+    "kind_process_id": "20251002000228",
+    "stock_code": "0035S0",
+    "listing_date": "2026-09-29",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 56000,
+      "close_krw": 29900,
+      "name_at_krx": "빅웨이브로보틱스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260929",
+      "retrieved_at_kst": "2026-11-27T17:05:29.783849+09:00",
+      "source_sha256": "6c2e8f71759a2d6527fe27073224204b81d96dd30c0b7dd5420dbb24c340311d"
+    }
+  },
+  {
+    "kind_process_id": "20251111000317",
+    "stock_code": "486510",
+    "listing_date": "2026-09-29",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 21150,
+      "close_krw": 18220,
+      "name_at_krx": "글로벌테크놀로지",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20260929",
+      "retrieved_at_kst": "2026-11-27T17:05:29.783849+09:00",
+      "source_sha256": "6c2e8f71759a2d6527fe27073224204b81d96dd30c0b7dd5420dbb24c340311d"
+    }
+  },
+  {
+    "kind_process_id": "20251128000485",
+    "stock_code": "468670",
+    "listing_date": "2026-10-01",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 61800,
+      "close_krw": 30450,
+      "name_at_krx": "브릴스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261001",
+      "retrieved_at_kst": "2026-11-27T17:05:31.602543+09:00",
+      "source_sha256": "6e921cb014e00e3b01596d7d7d98d8242142a1a689109b803a891b3c376d8e16"
+    }
+  },
+  {
+    "kind_process_id": "20260126000290",
+    "stock_code": "0013Y0",
+    "listing_date": "2026-10-22",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16000,
+      "close_krw": 13320,
+      "name_at_krx": "엠에스바이오",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261022",
+      "retrieved_at_kst": "2026-11-27T17:05:31.521836+09:00",
+      "source_sha256": "869a98e755f4a07520414cf0f61e221e9f612af664bbb428864c3143013ece03"
+    }
+  },
+  {
+    "kind_process_id": "20260128000383",
+    "stock_code": "0053F0",
+    "listing_date": "2026-10-29",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 30350,
+      "close_krw": 21500,
+      "name_at_krx": "티앤이코리아",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261029",
+      "retrieved_at_kst": "2026-11-27T17:05:33.637010+09:00",
+      "source_sha256": "9cd700b517e430b43d886e01571bf1938fa0defe89ae75e9a14a504361037fde"
+    }
+  },
+  {
+    "kind_process_id": "20260129000229",
+    "stock_code": "0147B0",
+    "listing_date": "2026-11-03",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 19000,
+      "close_krw": 14220,
+      "name_at_krx": "래블업",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261103",
+      "retrieved_at_kst": "2026-11-27T17:05:33.626905+09:00",
+      "source_sha256": "b98a98e31f9205e6ccb4910051f76f17207484d7e7ee273fd4289485e547cfba"
+    }
+  },
+  {
+    "kind_process_id": "20260130000225",
+    "stock_code": "495910",
+    "listing_date": "2026-11-04",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 15890,
+      "close_krw": 9890,
+      "name_at_krx": "이에스티",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261104",
+      "retrieved_at_kst": "2026-11-27T17:05:35.533778+09:00",
+      "source_sha256": "97d280716bf4ec8a3ee39295a992e96bd428820ae6b08837fb9149bf15cc397c"
+    }
+  },
+  {
+    "kind_process_id": "20260330000002",
+    "stock_code": "0162D0",
+    "listing_date": "2026-11-10",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 51100,
+      "close_krw": 29400,
+      "name_at_krx": "동원파츠",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261110",
+      "retrieved_at_kst": "2026-11-27T17:05:35.183706+09:00",
+      "source_sha256": "92f4d4dd47b4d02d7169fa019358f18fd335f80e39a91855d67445e6a8a6eead"
+    }
+  },
+  {
+    "kind_process_id": "20260127000100",
+    "stock_code": "0153R0",
+    "listing_date": "2026-11-11",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16000,
+      "close_krw": 11780,
+      "name_at_krx": "바로팜",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261111",
+      "retrieved_at_kst": "2026-11-27T17:05:36.838694+09:00",
+      "source_sha256": "fde36655e8cf3014ef88807baece1ac87fd73119aa72e5ef0fe50456ec0ce766"
+    }
+  },
+  {
+    "kind_process_id": "20260127000307",
+    "stock_code": "493410",
+    "listing_date": "2026-11-12",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 7620,
+      "close_krw": 4810,
+      "name_at_krx": "넥스아이",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261112",
+      "retrieved_at_kst": "2026-11-27T17:05:37.266125+09:00",
+      "source_sha256": "a1ad3baa564e2c8dc7097f086688637d274462359b68f7833b0d97d5fb8a3c3c"
+    }
+  },
+  {
+    "kind_process_id": "20260330000099",
+    "stock_code": "345290",
+    "listing_date": "2026-11-16",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 16170,
+      "close_krw": 9200,
+      "name_at_krx": "영광와이케이엠씨",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261116",
+      "retrieved_at_kst": "2026-11-27T17:05:38.600096+09:00",
+      "source_sha256": "d3f7784f92d86446330db105f35d1b960d96aa0e35a01f1cc671925e277c173a"
+    }
+  },
+  {
+    "kind_process_id": "20260304000284",
+    "stock_code": "493260",
+    "listing_date": "2026-11-17",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 31000,
+      "close_krw": 18170,
+      "name_at_krx": "옵토닉스",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261117",
+      "retrieved_at_kst": "2026-11-27T17:05:39.132295+09:00",
+      "source_sha256": "f716bd217368b86ff7909b0e626c58d71379c983fa832a6513398cadacd38957"
+    }
+  },
+  {
+    "kind_process_id": "20260130000218",
+    "stock_code": "471800",
+    "listing_date": "2026-11-18",
+    "market": "KOSDAQ",
+    "status": "krx_daily_verified",
+    "quote": {
+      "open_krw": 15100,
+      "close_krw": 13320,
+      "name_at_krx": "에이엘로봇",
+      "url": "https://data-dbg.krx.co.kr/svc/apis/sto/ksq_bydd_trd?basDd=20261118",
+      "retrieved_at_kst": "2026-11-27T17:05:40.248440+09:00",
+      "source_sha256": "dfabe91735bba72612d219af9e8bf0889d6aa80c991b3ffc5378973cd38ad685"
+    }
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "schema": "model_b_forward_intake_v1",
+  "frozen_at_kst": "2026-11-28T19:53:53+09:00",
+  "schedule_horizon": "2026-12-31",
+  "target": "target_01",
+  "primary_metric": "paired_mae",
+  "secondary_metric": "paired_brier",
+  "minimum_history": 20,
+  "minimum_scored_for_summary": 20,
+  "label_timing": "documented_publication",
+  "numpy": "2.5.2",
+  "frozen_source_sha256": {
+    "docs/ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "docs/ipo-step-05-price-publications.csv": "7c064b06853a817e497e0439c4f5290a13363f7314dbba6e5d43c62fcb43d194",
+    "docs/ipo-step-05-model-b-price-publications.csv": "162e3a9e0675aa7b45690ba117a47cfd0f9ebd50b87b0cd36bbf7b1e926e51bc",
+    "docs/ipo-step-05-model-b-matched-cohort.json": "11fa99e010e0ebce71a41352bf92177d6aa1c208f74d0afcd90fbb98e36131c6",
+    "docs/ipo-step-05-model-b-comparison.json": "ddf9e64d3eb5cc0f117cf6b408ea447626febf48e720c6a9d7fc1c773e9df8b1",
+    "scripts/compare_model_a_inputs.py": "2501732bb8b8debac0d777622aa7e10765213ef30c5e24069563be6da320db14",
+    "scripts/evaluate_model_a_baseline.py": "3018564e96c71c44adce19c21831d3b6d19561e9bc1d54ec82490a6506cda1fe",
+    "scripts/collect_model_b_batch.py": "32b3f2ae70bb62fabb0175c57580f81b1d0fed5c163cd0499d0f56ed055adc35",
+    "scripts/record_model_a_forward_prediction.py": "b1205a534364bd3c4ed1c9a246a78bb8005318d4ae5b39ec5317dcf369fbd077",
+    "scripts/record_model_b_forward_prediction.py": "5b8cd7cded72efcceaad502746af697e1e178c348f8aee509c164b98560685a8",
+    "ipo/config.py": "19cdcdb942ba27e3936a913d1dd913baa7635165229290cc5d28bf61061e8fdb"
+  },
+  "rows": [
+    {
+      "name": "유캐스트",
+      "stock_code": "0175C0",
+      "corp_code": "01705573",
+      "market": "KOSDAQ",
+      "kind_process_id": "20260318000614",
+      "listing_date": "2026-11-30",
+      "status": "awaiting_verified_inputs",
+      "registered_at_kst": "2026-11-28T19:53:53+09:00"
+    },
+    {
+      "name": "신영스팩12호",
+      "kind_process_id": "20260806000110",
+      "listing_date": "2026-12-03",
+      "status": "excluded_spac",
+      "source_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1"
+    },
+    {
+      "name": "우리투자제1호스팩",
+      "kind_process_id": "20260730000119",
+      "listing_date": "2026-12-14",
+      "status": "excluded_spac",
+      "source_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1"
+    },
+    {
+      "name": "이노보테라퓨틱스",
+      "kind_process_id": "20260127000410",
+      "listing_date": "2026-12-16",
+      "status": "watch_pending_official_identity_and_results",
+      "source_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1"
+    },
+    {
+      "name": "씨아이에스케미칼",
+      "kind_process_id": "20260123000196",
+      "listing_date": "2026-12-22",
+      "status": "watch_pending_official_identity_and_results",
+      "source_url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1"
+    },
+    {
+      "name": "엔키화이트햇",
+      "corp_code": "01795859",
+      "listing_date": null,
+      "status": "watch_pending_kind_listing_and_results",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000343"
+    }
+  ]
+}

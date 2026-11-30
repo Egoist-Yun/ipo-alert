@@ -1,0 +1,107 @@
+/* Hallmark v2.0.0 | scope: app | surface: IPO 예측 검증 | palette: existing project blues and cool neutrals | data: local prediction ledger */
+/* critique: show waiting and completed records with the same table hierarchy and keep provenance one step away. */
+:root {
+  --ipo-canvas: #f5f7fa;
+  --ipo-paper: #fcfdff;
+  --ipo-ink: #191f28;
+  --ipo-body: #4e5968;
+  --ipo-muted: #5f6c7c;
+  --ipo-rule: #dce2eb;
+  --ipo-row: #f3f6fa;
+  --ipo-accent: #1b64da;
+  --ipo-blue-bg: #e8f3ff;
+  --ipo-wait-ink: #75440e;
+  --ipo-wait-bg: #fff2df;
+  --ipo-font: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+}
+
+html,
+body { overflow-x: clip; }
+
+body, .stApp, .stApp input, .stApp button { font-family: var(--ipo-font); }
+.stApp, [data-testid="stAppViewContainer"] { background: var(--ipo-canvas); color: var(--ipo-ink); }
+[data-testid="stHeader"] { visibility: hidden; }
+[data-testid="stMainBlockContainer"], .block-container { max-width: 1060px; padding-top: 3rem; padding-bottom: 2.5rem; }
+
+:where(.stApp a, .stApp button, .stApp input, .stApp summary, .stApp [tabindex]):focus-visible {
+  outline: 2px solid var(--ipo-accent);
+  outline-offset: 3px;
+}
+
+.ipo-masthead { padding: 0.6rem 0 0.75rem; }
+.ipo-masthead h1 { margin: 0 0 0.5rem; padding: 0; color: var(--ipo-ink); font: 740 2.25rem/1.25 var(--ipo-font); letter-spacing: -0.035em; min-width: 0; overflow-wrap: break-word; text-wrap: balance; }
+.ipo-masthead p { margin: 0; color: var(--ipo-body); font-size: 1rem; }
+
+.ipo-summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin: 0;
+  border-block: 1px solid var(--ipo-rule);
+  background: var(--ipo-paper);
+  font-variant-numeric: tabular-nums;
+}
+.ipo-summary > div { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; padding: 0.9rem 1.2rem; }
+.ipo-summary > div + div { border-left: 1px solid var(--ipo-rule); }
+.ipo-summary dt { color: var(--ipo-body); font-weight: 600; }
+.ipo-summary dd { margin: 0; color: var(--ipo-ink); font-size: 1.65rem; line-height: 1.25; font-weight: 720; white-space: nowrap; }
+.ipo-summary dd span { color: var(--ipo-muted); font-size: 0.88rem; margin-left: 0.25rem; font-weight: 500; }
+
+[data-testid="stSelectbox"] label p { color: var(--ipo-body); font: 600 0.9rem/1.4 var(--ipo-font); }
+[data-testid="stSelectbox"] [data-baseweb="select"] > div {
+  min-height: 44px;
+  background: var(--ipo-paper);
+  border-color: var(--ipo-rule);
+  color: var(--ipo-ink);
+}
+[data-testid="stSelectbox"] [data-baseweb="select"]:hover > div { border-color: var(--ipo-muted); }
+[data-testid="stSelectbox"] [data-baseweb="select"]:focus-within > div { border-color: var(--ipo-accent); }
+[data-testid="stSelectbox"] [data-baseweb="select"]:active > div { background: var(--ipo-blue-bg); }
+
+.ipo-records-title {
+  margin: 0;
+  padding: 0.75rem 0 0;
+  color: var(--ipo-ink);
+  font: 700 1.25rem/1.4 var(--ipo-font);
+  text-wrap: balance;
+}
+.ipo-records-title span { color: var(--ipo-muted); font-size: 0.9rem; margin-left: 0.35rem; font-weight: 500; }
+.ipo-record {
+  padding: 1.15rem 1.25rem;
+  color: var(--ipo-ink);
+  background: var(--ipo-paper);
+  border: 1px solid var(--ipo-rule);
+  border-radius: 12px;
+}
+.ipo-record-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.75rem; }
+.ipo-record h3 { margin: 0; padding: 0; color: var(--ipo-ink); font: 700 1.15rem/1.35 var(--ipo-font); overflow-wrap: break-word; }
+.ipo-record-head p { margin: 0.25rem 0 0; color: var(--ipo-body); font-size: 0.92rem; }
+.ipo-status { border-radius: 6px; padding: 0.3rem 0.55rem; font-size: 0.83rem; font-weight: 640; white-space: nowrap; }
+.ipo-awaiting_result { color: var(--ipo-wait-ink); background: var(--ipo-wait-bg); }
+.ipo-scored { color: var(--ipo-accent); background: var(--ipo-blue-bg); }
+.ipo-identity { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.35rem 0.6rem; margin: 0.9rem 0 0.55rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.ipo-identity span { color: var(--ipo-muted); font-size: 0.88rem; font-weight: 500; }
+.ipo-listing { margin-left: auto; }
+
+.ipo-table-scroll { overflow-x: auto; scrollbar-color: var(--ipo-muted) var(--ipo-row); }
+.ipo-table-scroll + .ipo-table-scroll { margin-top: 0.85rem; }
+.ipo-table { width: 100%; border-collapse: collapse; color: var(--ipo-ink); font-size: 0.91rem; font-variant-numeric: tabular-nums; }
+.ipo-table th, .ipo-table td { padding: 0.62rem 0.68rem; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--ipo-rule); }
+.ipo-table th:first-child { text-align: left; }
+.ipo-table thead th { background: var(--ipo-row); color: var(--ipo-body); font-weight: 600; }
+.ipo-table tbody th { font-weight: 600; }
+.ipo-table tbody tr:last-child > * { border-bottom: 0; }
+.ipo-table [scope="row"] { white-space: normal; }
+::selection { color: var(--ipo-ink); background: var(--ipo-blue-bg); }
+
+@media (max-width: 600px) {
+  [data-testid="stMainBlockContainer"], .block-container { padding-inline: 1.1rem; padding-top: 2.3rem; }
+  .ipo-masthead h1 { font-size: 1.75rem; }
+  .ipo-record { padding: 0.9rem; }
+  .ipo-summary > div { padding-inline: 0.7rem; }
+  .ipo-listing { margin-left: 0; flex-basis: 100%; }
+  .ipo-table th, .ipo-table td { padding-inline: 0.42rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stApp button, .stApp [data-baseweb="select"] > div { transition: none; }
+}
