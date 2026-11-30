@@ -1,0 +1,21 @@
+{
+  "schema": "model_a_45_forward_protocol_v1",
+  "frozen_at_kst": "2026-11-30T10:29:50+09:00",
+  "model": "model_a",
+  "target": "target_01",
+  "skip_at_or_above": 0.45,
+  "label_timing": "documented_publication",
+  "minimum_training_ipos": 20,
+  "allocation_krw": 1000000,
+  "source_sha256": {
+    "docs/ipo-step-04-official-batch-audit.json": "d98c9171109d2c036e4fcebe790fc7a3ee3182f4491dc1c7ac6f0a75f7fee8be",
+    "docs/ipo-step-05-price-publications.csv": "7c064b06853a817e497e0439c4f5290a13363f7314dbba6e5d43c62fcb43d194",
+    "docs/ipo-step-05-model-b-price-publications.csv": "162e3a9e0675aa7b45690ba117a47cfd0f9ebd50b87b0cd36bbf7b1e926e51bc",
+    "docs/ipo-step-05-model-a-2025-price-publications.csv": "eebc90924c295d93d030a1d912d8a42a23beae0a7b7e077bcdf3293295e538bf",
+    "docs/ipo-step-07-model-a-subscription-thresholds.json": "66708ccf5bfd9f7305dc5a9ccaf679929b40e0c9cb66c172be0cecaceb3318ee",
+    "scripts/evaluate_model_a_baseline.py": "3018564e96c71c44adce19c21831d3b6d19561e9bc1d54ec82490a6506cda1fe",
+    "scripts/compare_model_a_inputs.py": "2501732bb8b8debac0d777622aa7e10765213ef30c5e24069563be6da320db14",
+    "scripts/record_model_a_forward_prediction.py": "b1205a534364bd3c4ed1c9a246a78bb8005318d4ae5b39ec5317dcf369fbd077",
+    "ipo/config.py": "19cdcdb942ba27e3936a913d1dd913baa7635165229290cc5d28bf61061e8fdb"
+  }
+}
