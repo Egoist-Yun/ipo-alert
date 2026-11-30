@@ -1,0 +1,23 @@
+{
+  "schema": "model_a2_forward_protocol_v2",
+  "frozen_at_kst": "2026-11-30T16:17:31+09:00",
+  "features": [
+    "log_offer",
+    "log_institutional_competition",
+    "lockup_pct"
+  ],
+  "thresholds": [
+    0.45,
+    0.25
+  ],
+  "primary_metric": "brier",
+  "a_protocol_sha256": "2591194f9e924af205f74a5f077f8f9fc7a00b3b01966fcda06bc2e2be709e9d",
+  "supersedes_protocol_sha256": "e0e3641bab58de6af9ca8557d6acbe7b47fad5e1102b687a0c0e38575d9a5f3f",
+  "source_sha256": {
+    "docs/ipo-step-07-model-a2-lockup.csv": "fb726de1550219f0a8312c9370163611475b41280f51905fdef190273a7e797a",
+    "data/history.json": "313c760f7873a4a27f02ed1aae8031c96410f3b4a10adae66ab26f8019c2633a",
+    "scripts/run_model_a2_forward.py": "618faeacdd451b834c56939a8ef245fa2a90895fb7dd93ec11cebb8ac4ff3971",
+    "scripts/build_model_a2_lockup.py": "15e170cf6e29d93374a83ded13360991157f31ccade3fa488c7b0f070316cf3f"
+  },
+  "exploratory_note": "A2 변수는 이미 평가에 쓴 43종을 본 뒤 정했다. 예정 유통비율은 학습 117종 중 90종 결측으로 제외했고, 시장 분위기 변수는 두 표본에서 개선 방향이 엇갈려 제외했다. 이 43종 결과는 검증이 아니라 탐색이다."
+}

@@ -29,11 +29,12 @@ from record_model_a_forward_prediction import digest
 DIRECTORY = DOCS / "ipo-model-a2-forward"
 SNAPSHOT_SCHEMA = "model_a2_lockup_snapshot_v1"
 PREDICTION_SCHEMA = "model_a2_forward_prediction_v1"
-PROTOCOL =DOCS / "ipo-step-07-model-a2-forward-protocol.json"
+PROTOCOL_V1 = DOCS / "ipo-step-07-model-a2-forward-protocol.json"
+PROTOCOL = DOCS / "ipo-step-07-model-a2-forward-protocol-v2.json"
 A_PROTOCOL = DOCS / "ipo-step-07-model-a-45-forward-protocol.json"
 LOCKUP_CSV = DOCS / "ipo-step-07-model-a2-lockup.csv"
 RISK = DOCS / "ipo-step-07-model-a-subscription-risk.json"
-PROTOCOL_SCHEMA = "model_a2_forward_protocol_v1"
+PROTOCOL_SCHEMA = "model_a2_forward_protocol_v2"
 FEATURES = ["log_offer", "log_institutional_competition", "lockup_pct"]
 THRESHOLDS = [0.45, 0.25]
 SOURCES = ("docs/ipo-step-07-model-a2-lockup.csv", "data/history.json",
@@ -127,7 +128,7 @@ def freeze(path=None, now=None):
         raise ValueError("The Model A2 protocol is already frozen")
     protocol = {"schema": PROTOCOL_SCHEMA, "frozen_at_kst": (now or datetime.now(KST)).isoformat(timespec="seconds"),
                 "features": FEATURES, "thresholds": THRESHOLDS, "primary_metric": "brier",
-                "a_protocol_sha256": digest(A_PROTOCOL),
+                "a_protocol_sha256": digest(A_PROTOCOL), "supersedes_protocol_sha256": digest(PROTOCOL_V1),
                 "source_sha256": {name: digest(ROOT / name) for name in SOURCES},
                 "exploratory_note": EXPLORATORY_NOTE}
     write_immutable_json(path, protocol)
@@ -139,6 +140,8 @@ def setup():
     if (protocol["schema"], protocol["features"], protocol["thresholds"], protocol["primary_metric"]) != (
             PROTOCOL_SCHEMA, FEATURES, THRESHOLDS, "brier"):
         raise ValueError("The preregistered Model A2 rule differs")
+    if protocol["supersedes_protocol_sha256"] != digest(PROTOCOL_V1):
+        raise ValueError("The superseded Model A2 v1 protocol differs")
     if protocol["a_protocol_sha256"] != digest(A_PROTOCOL):
         raise ValueError("The Model A protocol differs from the one Model A2 was frozen against")
     # data/history.json is rewritten by the live collector; its hash is recorded at freeze time, but the frozen CSV
@@ -167,6 +170,9 @@ def capture(code, no_38, directory, a_directory, health, now=None):
         raise ValueError("38 page has no demand-forecast result yet; nothing was saved")
     if page["final_price"] != saved["offer_krw"]:
         raise ValueError("The 38 page offer price differs from the Model A forecast")
+    expected = Decimal(saved["evidence"]["matched_source_values"]["institutional_competition"]["value"])
+    if abs(Decimal(str(page["inst_competition"])) - expected) > max(Decimal("0.01"), expected / 1000):
+        raise ValueError("The 38 page institutional competition differs from the DART value in the Model A forecast")
     if page["lockup_pct"] is None:
         raise ValueError("The 38 page shows no lockup ratio; nothing was saved")
     directory.mkdir(parents=True, exist_ok=True)
@@ -186,6 +192,8 @@ def predict(a_path, snapshot_path, issued_at, protocol, health):
         raise ValueError("Lockup snapshot was fetched at or after the cutoff")
     if not kst_timestamp(protocol["frozen_at_kst"]) <= issued_at < cutoff:
         raise ValueError("A2 forecast is outside the window between preregistration and the cutoff")
+    if kst_timestamp(snapshot["fetched_at_kst"]) > issued_at:
+        raise ValueError("Lockup snapshot was fetched after the forecast was issued")
     past = eligible_history(health[1], kst_timestamp(saved["issued_at_kst"]), 0, trial.TIMING)
     if len(past) != saved["training_ipos"]:
         raise ValueError("A2 training IPOs differ from the Model A forecast")

@@ -228,3 +228,30 @@ def test_capture_saves_detail_page_value(world):
     saved = json.loads((a2_dir / f"{CODE}-lockup.json").read_bytes())
     assert saved["lockup_pct"] == 12.5
     assert saved["source_url"] == "https://www.38.co.kr/html/fund/?o=v&no=2352"
+
+
+def test_capture_rejects_other_institutional_competition(world, monkeypatch):
+    a2, a_dir, a2_dir, health, protocol, a_path = world
+    monkeypatch.setattr(a2, "get_html", detail(comp="5.50:1"))
+    with pytest.raises(ValueError, match="institutional competition"):
+        a2.capture(CODE, 2352, a2_dir, a_dir, health, now=at("2026-12-05T09:00:00+09:00"))
+    assert not list(a2_dir.glob("*"))
+    monkeypatch.setattr(a2, "get_html", detail(comp="5.01:1"))
+    a2.capture(CODE, 2352, a2_dir, a_dir, health, now=at("2026-12-05T09:00:00+09:00"))
+
+
+def test_snapshot_fetched_after_issue_rejected(world):
+    a2, a_dir, a2_dir, health, protocol, a_path = world
+    a2.capture(CODE, 2352, a2_dir, a_dir, health, now=at("2026-12-05T09:00:00+09:00"))
+    snapshot = a2_dir / f"{CODE}-lockup.json"
+    with pytest.raises(ValueError, match="after the forecast was issued"):
+        a2.predict(a_path, snapshot, at("2026-12-05T08:59:00+09:00"), protocol, health)
+    a2.predict(a_path, snapshot, at("2026-12-05T09:00:00+09:00"), protocol, health)
+
+
+def test_v2_protocol_supersedes_committed_v1(world):
+    import json
+    a2, *_ = world
+    stored = json.loads(a2.PROTOCOL.read_bytes())
+    assert stored["schema"] == "model_a2_forward_protocol_v2"
+    assert stored["supersedes_protocol_sha256"] == a2.digest(a2.PROTOCOL_V1)
