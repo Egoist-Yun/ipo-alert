@@ -4,6 +4,7 @@ tests/fixtures/* -text
 /docs/ipo-step-0[4-7]-*.json -text
 /docs/ipo-step-0[4-7]-*.csv -text
 /docs/ipo-forward-records.json -text
+/docs/ipo-model-a-45-forward/*.json -text
 /scripts/*ipo*.py text eol=lf
 /scripts/*model_a*.py text eol=lf
 /scripts/*model_b*.py text eol=lf

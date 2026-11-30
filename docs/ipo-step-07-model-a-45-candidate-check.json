@@ -1,0 +1,195 @@
+{
+  "schema": "ipo_forward_candidate_check_v1",
+  "checked_at_kst": "2026-11-30T10:30:14.719992+09:00",
+  "dart_start_date": "2026-09-01",
+  "kind_sources": [
+    {
+      "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+      "sha256": "177f3ecc77f29d03120c64a69e47695aa6cf737512c6a1d0922e76e0f9fabb34",
+      "retrieved_at_kst": "2026-11-30T10:30:15+09:00"
+    }
+  ],
+  "rows": [
+    {
+      "name": "이노보테라퓨틱스",
+      "watch_status": "watch_pending_official_identity_and_results",
+      "kind_offering": {
+        "process_id": "20260127000410",
+        "subscription_start": "2026-12-07",
+        "subscription_end": "2026-12-08",
+        "offer_price_krw": null,
+        "scheduled_listing_date": "2026-12-16",
+        "source": {
+          "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+          "sha256": "177f3ecc77f29d03120c64a69e47695aa6cf737512c6a1d0922e76e0f9fabb34",
+          "retrieved_at_kst": "2026-11-30T10:30:15+09:00"
+        }
+      },
+      "dart_source": {
+        "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%9D%B4%EB%85%B8%EB%B3%B4%ED%85%8C%EB%9D%BC%ED%93%A8%ED%8B%B1%EC%8A%A4&startDate=20260901&endDate=20261130&maxResults=100&currentPage=1",
+        "sha256": "6f561a1c85fb38bf034fbb2c724c17aa942e71fdcdfbc10015174cc3e2574063",
+        "retrieved_at": "2026-11-30T10:30:15.621479+09:00"
+      },
+      "dart_filings": [
+        {
+          "receipt_no": "20261109000160",
+          "corp_code": "01783687",
+          "filed_on": "2026-11-09",
+          "title": "[기재정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000160",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261021000153",
+          "corp_code": "01783687",
+          "filed_on": "2026-10-21",
+          "title": "증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261021000153",
+          "final_terms": false,
+          "issue_results": false
+        }
+      ],
+      "model_a_terms_found": false,
+      "model_b_issue_results_found": false
+    },
+    {
+      "name": "씨아이에스케미칼",
+      "watch_status": "watch_pending_official_identity_and_results",
+      "kind_offering": {
+        "process_id": "20260123000196",
+        "subscription_start": "2027-01-21",
+        "subscription_end": "2027-01-22",
+        "offer_price_krw": null,
+        "scheduled_listing_date": "2027-02-03",
+        "source": {
+          "url": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComSub&forward=pubofrprogcom_sub&fromDate=2026-01-01&toDate=2026-12-31&orderMode=1&orderStat=D&currentPageSize=100&pageIndex=1",
+          "sha256": "177f3ecc77f29d03120c64a69e47695aa6cf737512c6a1d0922e76e0f9fabb34",
+          "retrieved_at_kst": "2026-11-30T10:30:15+09:00"
+        }
+      },
+      "dart_source": {
+        "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%94%A8%EC%95%84%EC%9D%B4%EC%97%90%EC%8A%A4%EC%BC%80%EB%AF%B8%EC%B9%BC&startDate=20260901&endDate=20261130&maxResults=100&currentPage=1",
+        "sha256": "c6de16b545065c63618b99488f01ce68972128ae9a11021fea8e5b0bb0c44c75",
+        "retrieved_at": "2026-11-30T10:30:16.092753+09:00"
+      },
+      "dart_filings": [
+        {
+          "receipt_no": "20261127001324",
+          "corp_code": "01077540",
+          "filed_on": "2026-11-27",
+          "title": "[기재정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001324",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261111000341",
+          "corp_code": "01077540",
+          "filed_on": "2026-11-11",
+          "title": "[기재정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111000341",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261105000234",
+          "corp_code": "01077540",
+          "filed_on": "2026-11-05",
+          "title": "[기재정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261105000234",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261019000343",
+          "corp_code": "01077540",
+          "filed_on": "2026-10-19",
+          "title": "증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261019000343",
+          "final_terms": false,
+          "issue_results": false
+        }
+      ],
+      "model_a_terms_found": false,
+      "model_b_issue_results_found": false
+    },
+    {
+      "name": "엔키화이트햇",
+      "watch_status": "watch_pending_kind_listing_and_results",
+      "kind_offering": null,
+      "dart_source": {
+        "url": "https://dart.fss.or.kr/dsab007/detailSearch.ax?textCrpNm=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87&startDate=20260901&endDate=20261130&maxResults=100&currentPage=1",
+        "sha256": "b0b647b47e961545cf74b9f30c3f793b1bd4de364965f38f003ea4ebcd5771bf",
+        "retrieved_at": "2026-11-30T10:30:16.556772+09:00"
+      },
+      "dart_filings": [
+        {
+          "receipt_no": "20261125000001",
+          "corp_code": "01795859",
+          "filed_on": "2026-11-25",
+          "title": "투자설명서",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000001",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261103100030",
+          "corp_code": "01795859",
+          "filed_on": "2026-11-25",
+          "title": "효력발생안내 ( 2026.11.3. 제출 증권신고서(지분증권) )",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103100030",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261118000343",
+          "corp_code": "01795859",
+          "filed_on": "2026-11-18",
+          "title": "[기재정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118000343",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261113000615",
+          "corp_code": "01795859",
+          "filed_on": "2026-11-13",
+          "title": "[첨부정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113000615",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261103000358",
+          "corp_code": "01795859",
+          "filed_on": "2026-11-03",
+          "title": "[기재정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261103000358",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261027000363",
+          "corp_code": "01795859",
+          "filed_on": "2026-10-27",
+          "title": "[기재정정] 증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027000363",
+          "final_terms": false,
+          "issue_results": false
+        },
+        {
+          "receipt_no": "20261008000660",
+          "corp_code": "01795859",
+          "filed_on": "2026-10-08",
+          "title": "증권신고서(지분증권)",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261008000660",
+          "final_terms": false,
+          "issue_results": false
+        }
+      ],
+      "model_a_terms_found": false,
+      "model_b_issue_results_found": false
+    }
+  ]
+}
