@@ -22,7 +22,7 @@
 ## 다음 진행 순서
 
 1. **STEP 04·05·07 Model A 청약 손실 회피 검증.** 기존 최종 21종과 추가 22종에서 손실 회피와 수익 기회비용을 확인했다. 합산 표본에서는 41~46%의 손익이 가장 높았고, 앞선 18종에서 고른 25%의 이후 손익은 두 표본에서 엇갈렸다. 추가 독립 표본에서 45%를 고정해 검증한다. [고정 25% 검증](ipo-step-07-model-a-subscription-risk.md) · [임계값 비교](ipo-step-07-model-a-subscription-thresholds.md)
-2. **STEP 09·10 실시간 사전 예측 누적.** Model A 45% 규칙을 고정했다. 공식 입력이 들어오면 청약 전에 저장하고 상장일 시가와 대조한다. 채점된 신규 IPO 20종이 쌓이면 B의 실시간 사전 예측을 종합 비교한다. 같은 신규 IPO에서 확약 비율을 더한 A2의 손실 확률도 함께 저장해 Brier를 비교한다. [A 실시간 검증](ipo-step-07-model-a-45-forward.md) · [A2 병행 기록](ipo-step-07-model-a2-forward.md) · [B 과거 비교](ipo-step-07-model-b-unused-history.md)
+2. **STEP 09·10 실시간 사전 예측 누적.** Model A 45% 규칙을 고정했다. 공식 입력이 들어오면 청약 전에 저장하고 상장일 시가와 대조한다. 채점된 신규 IPO 20종이 쌓이면 B의 실시간 사전 예측을 종합 비교한다. 같은 신규 IPO에서 확약 비율을 더한 A2의 손실 확률도 함께 저장해 Brier를 비교한다. [A 실시간 검증](ipo-step-07-model-a-45-forward.md) · 모델 없이 기관 경쟁률 300 미만이면 건너뛰는 단순 규칙 R1의 판정과 청약 중 경쟁률도 병행 기록한다. [단순 규칙 기록](ipo-subscription-rule.md) · [A2 병행 기록](ipo-step-07-model-a2-forward.md) · [B 과거 비교](ipo-step-07-model-b-unused-history.md)
 3. **STEP 04·09 상장일 관측과 매도 판단을 병행.** 유캐스트와 후속 IPO는 공식 자료가 들어오는 대로 등록 설정에 따라 채점한다. 첫 5분 하락과 C·D 매도 판단에 필요한 장중 자료의 시각과 체결 근거를 확인한다. [유캐스트 오전 실측](ipo-step-04-ucast-opening-audit.json)
 
 ## 단계 표시 정정
