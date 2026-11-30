@@ -1,0 +1,10 @@
+{
+  "schema": "subscription_rule_protocol_v2",
+  "frozen_at_kst": "2026-11-30T16:29:55+09:00",
+  "r1": "inst_competition < 300 -> skip",
+  "r2": "lockup_pct < 5 and (final_price <= band_low or inst_competition < 300) -> flag",
+  "supersedes_protocol_sha256": "b26785703900f75dfb595fff46955d2ff82acc4270360d8686fe4a852624d30e",
+  "source_sha256": {
+    "scripts/run_subscription_rule.py": "b5b4daa41e00ab26eb47f3cb5ecd3c160c423f1e02ccfd0490e0773c11f8fc6f"
+  }
+}

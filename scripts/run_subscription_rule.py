@@ -14,7 +14,7 @@ from audit_ipo_cohort import ROOT
 sys.path.insert(0, str(ROOT))
 from bs4 import BeautifulSoup  # noqa: E402
 from collect_ipo_cohort import KST  # noqa: E402
-from collect_ipo_krx_daily import ENDPOINTS, provider_key, read_day  # noqa: E402
+from collect_ipo_krx_daily import BASE, ENDPOINTS, provider_key, read_day  # noqa: E402
 from evaluate_model_a_baseline import DOCS, kst_timestamp  # noqa: E402
 from export_ipo_forward_records import encode, write_immutable_json  # noqa: E402
 from ipo.collect import detail_url  # noqa: E402
@@ -24,9 +24,10 @@ from record_model_a_forward_prediction import digest  # noqa: E402
 from run_model_a_45_forward import krx_open  # noqa: E402
 from score_model_a_forward_prediction import listing_close  # noqa: E402
 
-PROTOCOL = DOCS / "ipo-subscription-rule-protocol.json"
+PROTOCOL_V1 = DOCS / "ipo-subscription-rule-protocol.json"
+PROTOCOL = DOCS / "ipo-subscription-rule-protocol-v2.json"
 DIRECTORY = DOCS / "ipo-subscription-rule"
-PROTOCOL_SCHEMA = "subscription_rule_protocol_v1"
+PROTOCOL_SCHEMA = "subscription_rule_protocol_v2"
 R1 = "inst_competition < 300 -> skip"
 R2 = "lockup_pct < 5 and (final_price <= band_low or inst_competition < 300) -> flag"
 SOURCES = ("scripts/run_subscription_rule.py",)
@@ -45,7 +46,7 @@ def freeze(path=None, now=None):
     if path.exists():
         raise ValueError("The subscription rule protocol is already frozen")
     protocol = {"schema": PROTOCOL_SCHEMA, "frozen_at_kst": (now or datetime.now(KST)).isoformat(timespec="seconds"),
-                "r1": R1, "r2": R2, "source_sha256": {name: digest(ROOT / name) for name in SOURCES}}
+                "r1": R1, "r2": R2, "supersedes_protocol_sha256": digest(PROTOCOL_V1), "source_sha256": {name: digest(ROOT / name) for name in SOURCES}}
     write_immutable_json(path, protocol)
     return protocol
 
@@ -54,6 +55,8 @@ def setup():
     protocol = json.loads(PROTOCOL.read_bytes())
     if (protocol["schema"], protocol["r1"], protocol["r2"]) != (PROTOCOL_SCHEMA, R1, R2):
         raise ValueError("The preregistered subscription rules differ")
+    if protocol["supersedes_protocol_sha256"] != digest(PROTOCOL_V1):
+        raise ValueError("The superseded subscription rule v1 protocol differs")
     if protocol["source_sha256"] != {name: digest(ROOT / name) for name in SOURCES}:
         raise ValueError("Preregistered subscription rule source differs")
     return protocol
@@ -69,9 +72,14 @@ def save(path, payload):
 def fetch_page(no_38, now=None):
     url = detail_url(no_38)
     html = get_html(url)
-    return url, html, (now or datetime.now(KST)), parse_detail(html), \
-        _label_value(BeautifulSoup(html, "html.parser"), "종목명") or "", \
-        _label_value(BeautifulSoup(html, "html.parser"), "청약경쟁률")
+    soup = BeautifulSoup(html, "html.parser")
+    return {"url": url, "html": html, "fetched": now or datetime.now(KST), "page": parse_detail(html),
+            "name": _label_value(soup, "종목명") or "", "page_code": _label_value(soup, "종목코드") or "",
+            "raw_competition": _label_value(soup, "청약경쟁률")}
+
+
+def normal_code(code):
+    return "".join(code.split()).upper()
 
 
 def start_of(day):
@@ -80,19 +88,23 @@ def start_of(day):
 
 def record_decision(code, no_38, directory, protocol, now=None):
     """Save the R1/R2 verdict from the 38 detail page once the demand-forecast result is out, before subscription."""
-    url, html, fetched, page, name, _ = fetch_page(no_38, now)
+    got = fetch_page(no_38, now)
+    page, fetched = got["page"], got["fetched"]
     needed = ("final_price", "band_low", "inst_competition", "lockup_pct", "sub_start", "sub_end", "listing_date")
-    if page["inst_competition"] is None or page["final_price"] is None:
+    if page["inst_competition"] is None or page["inst_competition"] <= 0 or page["final_price"] is None:
         raise ValueError("38 page has no demand-forecast result yet; nothing was saved")
     if any(page[key] is None for key in needed):
         raise ValueError("38 page lacks a field the rules need; nothing was saved")
+    if normal_code(got["page_code"]) != normal_code(code):
+        raise ValueError("The 38 page stock code differs from the requested stock code; nothing was saved")
     if fetched >= start_of(page["sub_start"]):
         raise ValueError("The snapshot was taken at or after the subscription start")
     directory.mkdir(parents=True, exist_ok=True)
     save(directory / f"{code}-decision.json", {
         "schema": "subscription_rule_decision_v1", "protocol_sha256": digest(PROTOCOL), "stock_code": code,
-        "no_38": no_38, "name": name, "source_url": url, "fetched_at_kst": fetched.isoformat(),
-        "html_sha256": hashlib.sha256(html.encode("utf-8")).hexdigest(),
+        "page_stock_code": normal_code(got["page_code"]), "no_38": no_38, "name": got["name"],
+        "source_url": got["url"], "fetched_at_kst": fetched.isoformat(),
+        "html_sha256": hashlib.sha256(got["html"].encode("utf-8")).hexdigest(),
         **{key: page[key] for key in needed}, **decide(page)})
 
 
@@ -108,22 +120,24 @@ def record_competition(code, label, directory, now=None):
     if label not in LABELS:
         raise ValueError(f"Unknown competition label: {label}")
     path, decision = read_decision(code, directory)
-    url, html, fetched, page, _, raw_text = fetch_page(decision["no_38"], now)
+    got = fetch_page(decision["no_38"], now)
+    fetched = got["fetched"]
     first, last = start_of(decision["sub_start"]), start_of(decision["sub_end"])
-    window = {"day1_close": (first + timedelta(hours=16), None),
+    window = {"day1_close": (first + timedelta(hours=16), last + timedelta(hours=12)),
               "day2_pm": (last + timedelta(hours=12), last + timedelta(hours=16)),
-              "final": (last + timedelta(hours=16), None)}[label]
-    if fetched < window[0] or (window[1] is not None and fetched >= window[1]):
+              "final": (last + timedelta(hours=16), start_of(decision["listing_date"]))}[label]
+    if (first == last and label != "final") or not window[0] <= fetched < window[1]:
         raise ValueError(f"{label} must be recorded inside its time window")
     save(directory / f"{code}-competition-{label}.json", {
         "schema": "subscription_competition_v1", "decision_sha256": digest(path), "label": label,
-        "fetched_at_kst": fetched.isoformat(), "html_sha256": hashlib.sha256(html.encode("utf-8")).hexdigest(),
-        "retail_competition": page["retail_competition"], "raw_text": raw_text or None})
+        "fetched_at_kst": fetched.isoformat(), "html_sha256": hashlib.sha256(got["html"].encode("utf-8")).hexdigest(),
+        "retail_competition": got["page"]["retail_competition"], "raw_text": got["raw_competition"] or None})
 
 
-def score_file(code, directory, env):
+def score_file(code, directory, env, now=None):
     path, decision = read_decision(code, directory)
-    if datetime.now(KST) < listing_close(decision["listing_date"]):
+    now = now or datetime.now(KST)
+    if now < listing_close(decision["listing_date"]):
         raise ValueError("Listing session has not closed yet")
     key = provider_key("KRX_AUTH_KEY", env)
     with TemporaryDirectory() as scratch:
@@ -133,7 +147,6 @@ def score_file(code, directory, env):
     if len(matches) != 1:
         raise ValueError("IPO must appear in exactly one KRX listing-day market")
     market, source = matches[0]
-    now = datetime.now(KST)
     opening = krx_open(listed(decision), market, source, now)
     save(directory / f"{code}-score.json", {
         "schema": "subscription_rule_score_v1", "decision_sha256": digest(path), "scored_at_kst": now.isoformat(),
