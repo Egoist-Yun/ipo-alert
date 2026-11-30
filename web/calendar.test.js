@@ -1,16 +1,365 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { runInNewContext } from 'node:vm';
+import * as calendar from './calendar.js';
+import * as brokers from './brokers.js';
 import { monthGrid, barsForMonth, listForMonth, needsRefresh, splitSegments, signalRows, evidenceLine, trustText, verdictHeader, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn, UPCOMING_DAYS } from './calendar.js';
-import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, monthShiftFromKey } from './calendar.js';
+import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, monthShiftFromKey, upcomingByWeek, defaultUpcomingWeek, pastSections } from './calendar.js';
 
 const A = { no: 77, name: 'A', sub_start: '2026-11-27', sub_end: '2026-11-30', flag_count: 2, is_spac: false };
+
+// Run the real app entry point with a minimal DOM and same-document history.
+const appScript = readFileSync(new URL('./app.js', import.meta.url), 'utf8').replace(/^import .*\r?\n/gm, '');
+const flush = () => new Promise(resolve => setImmediate(resolve));
+
+function appFixture(initialHash = '', { now = '2026-11-25T03:00:00Z', saved = {} } = {}) {
+  let focused;
+  class Element extends EventTarget {
+    nodeType = 1;
+    children = [];
+    dataset = {};
+    attributes = {};
+    classList = { add() {}, remove() {} };
+    constructor(tag) { super(); this.tag = tag; }
+    get textContent() { return this.children.length ? this.children.map(child => child.textContent).join('') : this.text ?? ''; }
+    set textContent(text) { this.text = text; this.children = []; }
+    append(...children) { this.children.push(...children); }
+    replaceChildren(...children) { this.children = children; }
+    setAttribute(name, value) { this.attributes[name] = value; }
+    getAttribute(name) { return this.attributes[name]; }
+    removeAttribute(name) { delete this.attributes[name]; }
+    focus() { focused = this; }
+    querySelector(selector) { return this.querySelectorAll(selector)[0] ?? null; }
+    querySelectorAll(selector) {
+      const matches = el => {
+        if (selector.startsWith('.')) return el.className?.split(' ').includes(selector.slice(1));
+        if (selector.startsWith('#')) return el.getAttribute('id') === selector.slice(1);
+        return el.tag === selector;
+      };
+      return this.children.flatMap(el => [...(matches(el) ? [el] : []), ...el.querySelectorAll(selector)]);
+    }
+    click(detail = 1) { this.dispatchEvent(Object.assign(new Event('click', { cancelable: true }), { detail })); }
+  }
+  const elements = new Map();
+  const get = id => {
+    if (!elements.has(id)) elements.set(id, new Element('div'));
+    return elements.get(id);
+  };
+  const tabs = Object.fromEntries(['list', 'past', 'record'].map(view => {
+    const link = new Element('a');
+    link.dataset.view = view;
+    link.setAttribute('href', view === 'list' ? '#' : `#${view}`);
+    get('bottom-nav').append(link);
+    const title = new Element('h1');
+    title.className = 'title';
+    get(`v-${view}`).append(title);
+    return [view, link];
+  }));
+  get('v-sub').hidden = true;
+  const callbacks = new Map();
+  const plugin = {
+    addListener: (name, callback) => callbacks.set(name, callback),
+    getPending: async () => ({}), createChannel: async () => {}, checkPermissions: async () => ({ receive: 'denied' }),
+  };
+  const storage = new Map(Object.entries(saved));
+  const window = Object.assign(new EventTarget(), {
+    matchMedia: () => ({ matches: true }), scrollTo() {},
+    localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value), removeItem: key => storage.delete(key) },
+    Capacitor: { isNativePlatform: () => true, Plugins: { LocalNotifications: plugin, PushNotifications: plugin } },
+  });
+  const entries = [{ hash: initialHash, state: null }];
+  let index = 0;
+  const write = (state, url, replace) => {
+    const hash = url == null ? entries[index].hash : new URL(url, 'https://app.test/index.html').hash;
+    entries.splice(replace ? index : ++index, replace ? 1 : entries.length, { hash, state });
+  };
+  const notify = () => {
+    window.dispatchEvent(new Event('popstate'));
+    window.dispatchEvent(new Event('hashchange'));
+  };
+  const history = {
+    get state() { return entries[index].state; },
+    replaceState: (state, _, url) => write(state, url, true),
+    pushState: (state, _, url) => write(state, url, false),
+    go: delta => setImmediate(() => {
+      if (entries[index + delta]) { index += delta; notify(); }
+    }),
+    back: () => history.go(-1),
+    forward: () => history.go(1),
+  };
+  const location = {
+    pathname: '/index.html', search: '',
+    get hash() { return entries[index].hash; },
+    set hash(value) {
+      const hash = value.startsWith('#') ? value : `#${value}`;
+      if (hash === this.hash) return;
+      write(null, hash, false);
+      notify();
+    },
+  };
+  const document = Object.assign(new EventTarget(), {
+    getElementById: id => get('list').querySelector(`#${id}`) ?? get(id), createElement: tag => new Element(tag),
+    createTextNode: text => Object.assign(new Element('#text'), { textContent: text }),
+  });
+  Object.defineProperty(document, 'activeElement', { get: () => focused });
+  const { promise, resolve } = Promise.withResolvers();
+  class AppDate extends Date {
+    constructor(...args) { super(...(args.length ? args : [now])); }
+  }
+  runInNewContext(appScript, { ...calendar, ...brokers, window, document, history, location, console, Date: AppDate,
+    kstToday: () => calendar.kstToday(new AppDate()), fetch: () => promise });
+  return {
+    get, tabs, location, history, storage, hashes: () => entries.map(e => e.hash), focused: () => focused,
+    alarm: no => callbacks.get('localNotificationActionPerformed')({ notification: { extra: { no } } }),
+    push: no => callbacks.get('pushNotificationActionPerformed')({ notification: { data: { url: `https://app.test/#${no}` } } }),
+    async load(ipos = [
+        { no: 77, name: 'A', final_price: 10000, first_close: 9000 },
+        { no: 88, name: 'B', final_price: 10000, first_close: 11000 },
+    ]) {
+      resolve({ ok: true, json: async () => ({ ipos }) });
+      await flush();
+    },
+  };
+}
+
+for (const back of ['screen', 'system']) {
+  test(`external detail replaces the previous detail above the originating tab (${back} Back)`, async () => {
+    const app = appFixture();
+    await app.load();
+    app.tabs.past.click();
+    app.get('closed-list').querySelector('button').click();
+    assert.equal(app.location.hash, '#88');
+    app.location.hash = '#77';
+    await flush();
+    assert.equal(app.get('topbar-title').textContent, 'A');
+    assert.deepEqual(app.hashes(), ['', '#past', '#77']);
+    if (back === 'screen') app.get('back').click();
+    else app.history.back();  // MainActivity calls WebView.goBack().
+    await flush();
+    assert.equal(app.location.hash, '#past');
+    assert.equal(app.get('v-past').hidden, false);
+    assert.equal(app.get('v-sub').hidden, true);
+    app.history.forward();
+    await flush();
+    assert.equal(app.get('topbar-title').textContent, 'A');
+  });
+}
+
+for (const source of ['hash', 'local alarm']) {
+  test(`a ${source} before fetch finishes leaves just one calendar entry`, async () => {
+    const app = appFixture();
+    if (source === 'hash') app.location.hash = '#77';
+    else app.alarm(77);
+    await app.load();
+    assert.deepEqual(app.hashes(), ['', '#77']);
+    assert.equal(app.get('topbar-title').textContent, 'A');
+    app.get('back').click();
+    await flush();
+    assert.equal(app.location.hash, '');
+    assert.equal(app.get('v-list').hidden, false);
+    assert.equal(app.get('v-sub').hidden, true);
+  });
+}
+
+test('direct links, JS alarms, and back/forward keep the stock detail above its tab', async () => {
+  const direct = appFixture('#77');
+  await direct.load();
+  assert.deepEqual(direct.hashes(), ['', '#77']);
+  const app = appFixture('#record');
+  await app.load();
+  app.alarm(77);
+  app.push(88);
+  assert.deepEqual(app.hashes(), ['', '#record', '#88']);
+  app.history.back();
+  await flush();
+  assert.equal(app.get('v-record').hidden, false);
+  assert.equal(app.get('v-sub').hidden, true);
+  app.history.back();
+  await flush();
+  assert.equal(app.get('v-list').hidden, false);
+  app.history.forward();
+  await flush();
+  assert.equal(app.get('v-record').hidden, false);
+  app.history.forward();
+  await flush();
+  assert.equal(app.get('topbar-title').textContent, 'B');
+});
+
+test('only keyboard tab activation moves focus to the destination heading', async () => {
+  const app = appFixture();
+  await app.load();
+  app.tabs.past.click(0);
+  assert.equal(app.focused(), app.get('v-past').querySelector('h1'));
+  app.tabs.list.click(0);
+  await flush();
+  assert.equal(app.focused(), app.get('v-list').querySelector('h1'));
+  app.history.forward();
+  await flush();
+  assert.equal(app.focused(), app.get('v-list').querySelector('h1'));
+  app.tabs.record.click();
+  assert.equal(app.focused(), app.get('v-list').querySelector('h1'));
+});
+
+test('calendar renders month continuation classes and keeps their accessible names and filter row', async () => {
+  const app = appFixture();
+  await app.load([{ ...A, is_spac: true, sub_start: '2026-11-30', sub_end: '2026-12-02' }]);
+  const november = app.get('weeks').querySelector('.cont-r');
+  assert.match(november.getAttribute('aria-label'), /A.*청약 11\/30~12\/2/);
+  const list = app.get('list');
+  assert.equal(list.children[0].className, 'upcoming-title');
+  assert.equal(list.children[1].className, 'list-filters');
+  assert.equal(list.children[2].children[0].tag, 'summary');
+  const filter = list.children[1].querySelector('button');
+  assert.equal(filter.getAttribute('id'), 'filter-noSpac');
+  assert.equal(list.querySelectorAll('.filter-chip').length, 1);
+  filter.click();
+  assert.deepEqual(list.children[1].children.map(child => child.textContent), ['스팩 숨기기']);
+  assert.equal(list.querySelector('.msg').textContent, '필터에 맞는 종목이 없어요.');
+  assert.equal(app.get('weeks').querySelector('.cont-r'), november);
+  app.get('next').click();
+  const december = app.get('weeks').querySelector('.cont-l');
+  assert.equal(december.getAttribute('aria-label'), november.getAttribute('aria-label'));
+});
+
+test('calendar returns across the KST year boundary and moves focus to the month heading', async () => {
+  const app = appFixture('', { now: '2026-12-31T15:00:00Z', saved: { 'ipo-filter-nospac': '1' } });
+  await app.load([{ ...A, sub_start: '2027-01-01', sub_end: '2027-01-02' }]);
+  const month = app.get('month');
+  const current = app.get('current-month');
+  const list = app.get('list');
+  const week = list.querySelector('details');
+  const filter = list.querySelector('.filter-chip');
+  assert.equal(month.textContent, '2027년 1월');
+  assert.equal(current.hidden, true);
+  assert.equal(list.querySelectorAll('.upcoming-title').length, 1);
+  assert.equal(list.querySelector('.upcoming-title').textContent, '오늘부터 30일');
+  assert.equal(filter.getAttribute('aria-pressed'), 'true');
+  app.get('prev').click();
+  assert.equal(month.textContent, '2026년 12월');
+  assert.equal(current.hidden, false);
+  current.focus();
+  current.click(0);
+  assert.equal(month.textContent, '2027년 1월');
+  assert.equal(current.hidden, true);
+  assert.equal(app.focused(), month);
+  assert.equal(list.querySelector('details'), week);
+  assert.equal(list.querySelector('.filter-chip'), filter);
+});
+
+test('applied rows stay visible while each filter independently restores upcoming rows', async () => {
+  const app = appFixture('', { saved: {
+    'ipo-applied': '[77]', 'ipo-my-brokers': '["NH투자증권"]', 'ipo-filter-mine': '1', 'ipo-filter-nospac': '1',
+  } });
+  await app.load([{ ...A, is_spac: true }, { ...A, no: 88, is_spac: true, underwriters: ['NH투자증권'] }, { ...A, no: 99 }]);
+  const list = app.get('list');
+  assert.match(list.children[0].textContent, /^신청한 청약 · 1개/);
+  assert.equal(list.children[1].className, 'upcoming-title');
+  assert.equal(list.children[2].className, 'list-filters');
+  assert.equal(list.querySelector('details'), null);
+  assert.equal(list.querySelector('.msg').textContent, '필터에 맞는 종목이 없어요.');
+  assert.deepEqual(list.children[2].children.map(child => child.textContent), ['내 증권사만', '스팩 숨기기']);
+  list.querySelector('#filter-noSpac').click(0);
+  assert.equal(list.querySelector('.msg'), null);
+  assert.equal(list.querySelectorAll('.row').length, 2);
+  assert.equal(list.querySelector('#filter-mine').getAttribute('aria-pressed'), 'true');
+  assert.equal(app.focused(), list.querySelector('#filter-noSpac'));
+  assert.deepEqual(calendar.readListFilters({ getItem: key => app.storage.get(key) }), { mine: true, noSpac: false });
+  list.querySelector('#filter-mine').click(0);
+  assert.equal(list.querySelectorAll('.row').length, 3);
+  assert.ok(list.querySelectorAll('.filter-chip').every(chip => chip.getAttribute('aria-pressed') === 'false'));
+  assert.equal(app.focused(), list.querySelector('#filter-mine'));
+  assert.deepEqual(calendar.readListFilters({ getItem: key => app.storage.get(key) }), { mine: false, noSpac: false });
+});
+
+test('an active filter keeps the ordinary empty message when there are no upcoming subscriptions', async () => {
+  const app = appFixture('', { saved: { 'ipo-filter-nospac': '1' } });
+  await app.load([{ ...A, is_spac: true, sub_start: '2027-01-05', sub_end: '2027-01-06' }]);
+  const list = app.get('list');
+  assert.equal(list.querySelector('.msg').textContent, '30일 안에 청약이 없어요.');
+  assert.equal(list.querySelector('#filter-noSpac').getAttribute('aria-pressed'), 'true');
+  list.querySelector('#filter-noSpac').click(0);
+  assert.equal(list.querySelector('.msg').textContent, '30일 안에 청약이 없어요.');
+});
+
+test('filter buttons keep their labels and focus while a manually closed week disappears and returns', async () => {
+  const app = appFixture('', { saved: { 'ipo-my-brokers': '["NH투자증권"]' } });
+  await app.load([{ ...A, is_spac: true, underwriters: ['NH투자증권'] }]);
+  const list = app.get('list');
+  const week = list.querySelector('details');
+  week.open = false;
+  week.dispatchEvent(new Event('toggle'));
+
+  for (const [id, label, storageKey] of [
+    ['filter-mine', '내 증권사만', 'ipo-filter-mine'],
+    ['filter-noSpac', '스팩 숨기기', 'ipo-filter-nospac'],
+  ]) {
+    const button = list.querySelector(`#${id}`);
+    assert.equal(button.tag, 'button');
+    assert.equal(button.textContent, label);
+    assert.equal(button.getAttribute('aria-pressed'), 'false');
+    assert.equal(button.querySelector('.filter-check').getAttribute('aria-hidden'), 'true');
+    button.click(0);
+    const updated = list.querySelector(`#${id}`);
+    assert.equal(updated.textContent, label);
+    assert.equal(updated.getAttribute('aria-pressed'), 'true');
+    assert.equal(app.focused(), updated);
+    assert.equal(app.storage.get(storageKey), '1');
+  }
+  assert.equal(list.querySelector('details'), null);
+  assert.equal(list.querySelector('.msg').textContent, '필터에 맞는 종목이 없어요.');
+  list.querySelector('#filter-noSpac').click(0);
+  assert.equal(list.querySelector('details').getAttribute('open'), undefined);
+  assert.equal(list.querySelector('#filter-mine').getAttribute('aria-pressed'), 'true');
+  assert.equal(list.querySelector('#filter-noSpac').getAttribute('aria-pressed'), 'false');
+});
+
+test('past result rows show listing dates below their name and the return at the end', async () => {
+  const app = appFixture('#past');
+  await app.load([
+    { ...A, name: '래블업', sub_start: '2026-10-22', sub_end: '2026-10-23', listing_date: '2026-11-03', first_close: 14170, final_price: 19000 },
+    { ...A, no: 88, first_close: 10000, final_price: 10000 },
+  ]);
+  const results = app.get('closed-list');
+  assert.deepEqual(results.querySelectorAll('.result-month').map(m => m.textContent), ['2026년 11월 · 1개', '상장일 미정 · 1개']);
+  const rows = results.querySelectorAll('.row');
+  assert.deepEqual(rows.map(row => row.querySelector('.meta').textContent), ['11/3 상장', '상장일 미정']);
+  assert.equal(rows[0].children.at(-1).textContent, '-25%');
+});
+
+test('detail shows a single explanation after the signal table when several values are missing', async () => {
+  const app = appFixture('#77');
+  await app.load([{ ...A, sub_start: '2026-11-23', sub_end: '2026-11-24', inst_competition: 850, signals: [
+    sig('lockup', '의무보유확약', null, null, '5% 미만'),
+    sig('float', '유통가능물량', null, null, '35% 이상'),
+  ] }]);
+  const detail = app.get('detail');
+  const table = detail.querySelector('.sig');
+  const section = detail.querySelectorAll('.sec').find(s => s.children.includes(table));
+  assert.deepEqual(table.querySelectorAll('.rule').map(cell => cell.textContent), ['5% 미만', '35% 이상']);
+  const notes = detail.querySelectorAll('.signal-note');
+  assert.equal(notes.length, 1);
+  const [note] = notes;
+  assert.equal(note.textContent, '‘확인 불가’는 공개 자료에서 값을 찾지 못한 항목이에요.');
+  assert.equal(section.children.at(-1), note);
+});
 
 test('bar spans month boundary', () => {
   assert.deepEqual(barsForMonth([A], 2026, 11).map(b => [b.start, b.end]), [['2026-11-27', '2026-11-30']]);
   const dec = [{ ...A, sub_end: '2026-12-01' }];
   assert.deepEqual(barsForMonth(dec, 2026, 11).map(b => [b.start, b.end]), [['2026-11-27', '2026-11-30']]);
   assert.deepEqual(barsForMonth(dec, 2026, 12).map(b => [b.start, b.end]), [['2026-12-01', '2026-12-01']]);
+});
+
+test('bar segments keep continuation edges at month and week boundaries', () => {
+  const span = [{ ...A, sub_start: '2026-11-30', sub_end: '2026-12-02' }];
+  const edges = (ipos, month, week) => calendar.barsForWeek(barsForMonth(ipos, 2026, month), monthGrid(2026, month).at(week))
+    .map(({ c0, c1, contL, contR }) => [c0, c1, contL, contR]);
+  assert.deepEqual(edges(span, 11, -1), [[0, 0, false, true]]);
+  assert.deepEqual(edges(span, 12, 0), [[1, 2, true, false]]);
+  assert.deepEqual(edges([A], 11, -2), [[4, 6, false, true]]);
+  assert.deepEqual(edges([A], 11, -1), [[0, 0, true, false]]);
+  assert.deepEqual(edges([{ ...A, sub_start: A.sub_end }], 11, -1), [[0, 0, false, false]]);
 });
 
 test('bar carries display fields', () => {
@@ -56,31 +405,32 @@ test('badgeInfo: mostly unknown is grey, never "no signal"', () => {
 test('badgeInfo: caution starts at two risk signals without a warning', () => {
   assert.deepEqual(badgeInfo({ ...base, flag_count: 1, unknown_count: 1 }), { text: '신호 1개', tone: 'wait' });
   assert.deepEqual(badgeInfo({ ...base, flag_count: 2, unknown_count: 1 }), { text: '신호 2개', tone: 'caution' });
-  assert.deepEqual(badgeInfo({ ...base, flag_count: 5, warning: 'warn' }), { text: '하락 경고', tone: 'risk' });
+  assert.deepEqual(badgeInfo({ ...base, flag_count: 5, warning: 'warn' }), { text: '⚠ 하락 경고', tone: 'risk' });
 });
 test('badgeInfo: waiting and spac', () => {
-  assert.deepEqual(badgeInfo({ ...base, inst_competition: null }), { text: '대기 중', tone: 'wait' });
+  assert.deepEqual(badgeInfo({ ...base, inst_competition: null }), { text: null, tone: 'none', schedule: null });
   assert.deepEqual(badgeInfo({ ...base, is_spac: true }), { text: '스팩', tone: 'spac' });
 });
 
-test('badgeInfo: a pending demand forecast shows its KST schedule', () => {
+test('badgeInfo: a pending demand forecast supplies a KST schedule note without a badge', () => {
   const ipo = { ...base, inst_competition: null, demand_start: '2026-12-02', demand_end: '2026-12-08' };
-  assert.deepEqual(badgeInfo(ipo, '2026-11-24'), { text: '수요예측 12/2', tone: 'wait' });
+  assert.deepEqual(badgeInfo(ipo, '2026-12-01'), { text: null, tone: 'none', schedule: '수요예측 12/2' });
   for (const today of ['2026-12-02', '2026-12-05', '2026-12-08']) {
-    assert.deepEqual(badgeInfo(ipo, today), { text: '수요예측 중', tone: 'wait' });
+    assert.deepEqual(badgeInfo(ipo, today), { text: null, tone: 'none', schedule: '수요예측 중' });
   }
-  assert.equal(badgeInfo(ipo, '2026-12-09').text, '대기 중');
-  assert.equal(badgeInfo(ipo).text, '대기 중');
+  assert.deepEqual(badgeInfo(ipo, '2026-12-09'), { text: null, tone: 'none', schedule: '대기 중' });
+  assert.deepEqual(badgeInfo(ipo), { text: null, tone: 'none', schedule: null });
   assert.equal(badgeInfo({ ...ipo, inst_competition: 100 }, '2026-11-24').text, '신호 없음');
 });
 
-test('badgeInfo: missing or invalid demand dates fall back to waiting when needed', () => {
+test('badgeInfo: omit the schedule without any valid demand date', () => {
   const ipo = { ...base, inst_competition: null, demand_start: '2026-12-02', demand_end: '2026-12-08' };
   for (const demand_start of [null, '2026-12-2', '2027-02-30', '미정']) {
-    assert.equal(badgeInfo({ ...ipo, demand_start }, '2026-11-24').text, '대기 중');
+    assert.equal(badgeInfo({ ...ipo, demand_start, demand_end: null }, '2026-11-24').schedule, null);
   }
-  assert.equal(badgeInfo({ ...ipo, demand_end: null }, '2026-11-24').text, '수요예측 12/2');
-  assert.equal(badgeInfo({ ...ipo, demand_end: '2026-12-32' }, '2026-12-05').text, '대기 중');
+  assert.equal(badgeInfo({ ...ipo, demand_end: null }, '2026-11-24').schedule, '수요예측 12/2');
+  assert.equal(badgeInfo({ ...ipo, demand_end: '2026-12-32' }, '2026-12-05').schedule, '대기 중');
+  assert.equal(badgeInfo({ ...ipo, demand_start: null }, '2026-12-05').schedule, '대기 중');
 });
 test('staleHours counts whole hours since update', () => {
   assert.equal(staleHours('2026-11-17T08:00:00+09:00', Date.parse('2026-11-18T00:00:00+09:00')), 16);
@@ -89,9 +439,9 @@ test('staleHours counts whole hours since update', () => {
 
 test('badgeInfo: model warning shows even when signals are few', () => {
   const warn = { ...base, flag_count: 1, prediction: { prob: { warn: true } } };
-  assert.deepEqual(badgeInfo(warn), { text: '하락 경고', tone: 'risk' });
+  assert.deepEqual(badgeInfo(warn), { text: '⚠ 하락 경고', tone: 'risk' });
   const openWarn = { ...base, prediction: { prob: { warn: false }, open_down: { warn: true } } };
-  assert.deepEqual(badgeInfo(openWarn), { text: '하락 경고', tone: 'risk' });
+  assert.deepEqual(badgeInfo(openWarn), { text: '⚠ 하락 경고', tone: 'risk' });
 });
 
 test('badgeInfo: after subscription the open-price judgment replaces the pre-subscription one', () => {
@@ -100,8 +450,8 @@ test('badgeInfo: after subscription the open-price judgment replaces the pre-sub
 });
 
 test('badgeInfo: warning level from the data wins', () => {
-  assert.deepEqual(badgeInfo({ ...base, warning: 'strong' }), { text: '강한 하락 경고', tone: 'risk' });
-  assert.deepEqual(badgeInfo({ ...base, warning: 'warn', prediction: { prob: { warn: true } } }), { text: '하락 경고', tone: 'risk' });
+  assert.deepEqual(badgeInfo({ ...base, warning: 'strong' }), { text: '⚠ 강한 하락 경고', tone: 'risk' });
+  assert.deepEqual(badgeInfo({ ...base, warning: 'warn', prediction: { prob: { warn: true } } }), { text: '⚠ 하락 경고', tone: 'risk' });
 });
 
 test('needsRefresh: only after the page has been loaded for 30 minutes or more', () => {
@@ -165,10 +515,15 @@ test('recordRows: enough declines drops the too-early note', () => {
 
 import { verdictInfo } from './calendar.js';
 
-test('badgeInfo: a listed stock shows its actual first-day return', () => {
+test('badgeInfo: first-day results distinguish a gain, a loss and exactly zero', () => {
   assert.deepEqual(badgeInfo({ ...base, first_close: 6000, final_price: 10000, flag_count: 3 }), { text: '-40%', tone: 'loss' });
-  assert.deepEqual(badgeInfo({ ...base, first_close: 16500, final_price: 10000 }), { text: '+65%', tone: 'done' });
-  assert.deepEqual(badgeInfo({ ...base, first_close: 10000, final_price: 10000 }), { text: '+0%', tone: 'done' });
+  assert.deepEqual(badgeInfo({ ...base, first_close: 16500, final_price: 10000 }), { text: '+65%', tone: 'gain' });
+  assert.deepEqual(badgeInfo({ ...base, first_close: 10000, final_price: 10000 }), { text: '0%', tone: 'done' });
+});
+
+test('badgeInfo: a listed SPAC shows its result and a missing offer price never shows a warning', () => {
+  assert.deepEqual(badgeInfo({ ...base, is_spac: true, first_close: 2200, final_price: 2000 }), { text: '+10%', tone: 'gain' });
+  assert.deepEqual(badgeInfo({ ...base, warning: 'strong', first_close: 6000, final_price: null }), { text: '수익률 확인 불가', tone: 'done' });
 });
 
 const waiting = { ...base, inst_competition: null };
@@ -222,6 +577,11 @@ test('parseRoute: #record opens the live record', () => {
   assert.deepEqual(parseRoute('#record', []), { view: 'record', no: null });
 });
 
+test('parseRoute: #past opens closed subscriptions with or without any data', () => {
+  assert.deepEqual(parseRoute('#past', stocks), { view: 'past', no: null });
+  assert.deepEqual(parseRoute('#past', []), { view: 'past', no: null });
+});
+
 test('parseRoute: malformed values never open a detail', () => {
   for (const bad of ['#abc', '#2352abc', '#-5', '#1.5', '#0x10', '#2352/x', '#RECORD', 'record', '#%E0%A4%A']) {
     assert.deepEqual(parseRoute(bad, stocks), { view: 'list', no: null }, bad);
@@ -247,41 +607,19 @@ const SET = [
 const nos = list => list.map(i => i.no);
 const APPLIED = new Set([1, 2, 8]);
 
-test('groupForList: applied and not yet listed come first, whatever month is shown, by listing date', () => {
-  assert.deepEqual(nos(groupForList(SET, 2026, 11, TODAY, APPLIED).applied), [1, 8]);
-  assert.deepEqual(nos(groupForList(SET, 2026, 12, TODAY, APPLIED).applied), [1, 8]);
-  assert.deepEqual(nos(groupForList(SET, 2027, 3, TODAY, APPLIED).applied), [1, 8]);
-});
-
-test('groupForList: an applied stock that already listed belongs to the finished group', () => {
-  const g = groupForList(SET, 2026, 11, TODAY, APPLIED);
-  assert.ok(nos(g.done).includes(2) && !nos(g.applied).includes(2));
-});
-
-test('groupForList: a closed, unlisted stock that was not applied for is finished; the deadline day is still upcoming', () => {
-  const g = groupForList(SET, 2026, 11, TODAY, APPLIED);
-  assert.ok(nos(g.done).includes(3));
-  assert.ok(nos(g.upcoming).includes(4));  // sub_end === today: no closing time in the data, so it counts as running
+test('groupForList: applied stocks that have not listed are ordered by listing date', () => {
+  assert.deepEqual(nos(groupForList(SET, TODAY, APPLIED).applied), [1, 8]);
 });
 
 test('groupForList: upcoming is sorted by subscription start, spacs included, applied stocks excluded', () => {
-  assert.deepEqual(nos(groupForList(SET, 2026, 11, TODAY, APPLIED).upcoming), [4, 5, 6, 7]);
-});
-
-test('groupForList: finished is most recent first', () => {
-  assert.deepEqual(nos(groupForList(SET, 2026, 11, TODAY, APPLIED).done), [3, 2]);
-});
-
-test('groupForList: a stock spanning two months shows in both months', () => {
-  assert.ok(nos(groupForList(SET, 2026, 12, TODAY, APPLIED).upcoming).includes(7));
-  assert.deepEqual(nos(groupForList(SET, 2026, 12, TODAY, APPLIED).done), []);
+  assert.deepEqual(nos(groupForList(SET, TODAY, APPLIED).upcoming), [4, 5, 6, 7]);
 });
 
 test('groupForList: empty groups are empty arrays; applied without a listing date goes last', () => {
-  assert.deepEqual(groupForList([], 2026, 11, TODAY, new Set()), { applied: [], upcoming: [], done: [] });
-  const g = groupForList([mk(9, '2026-11-16', '2026-11-17'), mk(1, '2026-11-16', '2026-11-17', { listing_date: '2026-11-26' })], 2026, 11, TODAY, new Set([9, 1]));
+  assert.deepEqual(groupForList([], TODAY, new Set()), { applied: [], upcoming: [] });
+  const g = groupForList([mk(9, '2026-11-16', '2026-11-17'), mk(1, '2026-11-16', '2026-11-17', { listing_date: '2026-11-26' })], TODAY, new Set([9, 1]));
   assert.deepEqual(nos(g.applied), [1, 9]);
-  assert.deepEqual(groupForList([{ no: 1, name: 'x' }], 2026, 11, TODAY, new Set()).upcoming, []);
+  assert.deepEqual(groupForList([{ no: 1, name: 'x' }], TODAY, new Set()).upcoming, []);
 });
 
 function memStore() {
@@ -405,7 +743,7 @@ test('barLabel: risk adds a warning mark, applied adds a check mark in front of 
   assert.equal(barLabel({ name: '유캐스트', risk: false, applied: true }), '✓ 유캐스트');
 });
 
-test('barLabel: a one-day continuation piece carries the name too (the bar ellipsis cuts it), same marks as any bar', () => {
+test('barLabel: continuation uses the same text before CSS decides whether to show it', () => {
   assert.equal(barLabel({ name: '유캐스트', risk: true, applied: true, continuationOneDay: true }), '✓ ⚠ 유캐스트');   // the old argument is ignored
 });
 
@@ -806,7 +1144,8 @@ test('verdictHeader: a model-only warning still uses a warning box with no price
   const ipo = { ...UCAST, warning: null, signals: [], prediction: { prob: { warn: true } } };
   const verdict = verdictHeader(ipo);
   assert.equal(verdict.kind, 'warn');
-  assert.equal(verdict.title, badgeInfo(ipo).text);
+  assert.equal(verdict.title, '하락 경고');
+  assert.equal(badgeInfo(ipo).text, `⚠ ${verdict.title}`);
   assert.equal(verdict.predictionConflict, null);
 });
 
@@ -922,6 +1261,23 @@ test('resultGrid: price, open and first close with changes, and the listing day'
   assert.equal(resultGrid({ final_price: 10000, open_price: null, first_close: 9000 }).length, 2);   // no open price, no listing day: just two cells
 });
 
+test('resultGrid and badgeInfo report unavailable returns for invalid offer prices', () => {
+  for (const final_price of [null, undefined, 0, -1, NaN, Infinity, '', '10000']) {
+    const ipo = { final_price, open_price: 12000, first_close: 9000 };
+    const [offer, open, close] = resultGrid(ipo);
+    assert.equal(offer.v, '확인 불가');
+    assert.equal(offer.unknown, true);
+    assert.deepEqual([open.v, close.v], ['12,000원', '9,000원']);
+    assert.deepEqual([open.s, close.s], ['수익률 확인 불가', '수익률 확인 불가']);
+    assert.deepEqual(badgeInfo(ipo), { text: '수익률 확인 불가', tone: 'done' });
+  }
+});
+
+test('resultGrid keeps an available close when the opening price is invalid', () => {
+  const [, open, close] = resultGrid({ final_price: 10000, open_price: Infinity, first_close: 9000 });
+  assert.deepEqual([open.v, open.s, close.v, close.s], ['확인 불가', '수익률 확인 불가', '9,000원', '-10%']);
+});
+
 test('signalRows: equal severities (0) keep the original order and the price position at the bottom sorts last among risks', () => {
   const rows = signalRows({ signals: [
     sig('price_position', 'A', 19000, true, '하단 이하', 0),
@@ -1009,10 +1365,10 @@ test('withdrawn: badge, bar tone, day status and verdict', () => {
 
 test('withdrawn: list groups, alarms and listing marks', () => {
   const ipos = [WD, S(8, '정상', { sub_start: '2026-11-23', sub_end: '2026-11-24' })];
-  const g = groupForList(ipos, 2026, 11, '2026-11-20', new Set());
+  const g = groupForList(ipos, '2026-11-20', new Set());
   assert.deepEqual(g.upcoming.map(i => i.no), [8]);
-  assert.deepEqual(g.done.map(i => i.no), [7]);                        // not applied: with the finished ones
-  const mine = groupForList(ipos, 2026, 11, '2026-11-20', new Set([7]));
+  assert.deepEqual(nos(pastSections(ipos, '2026-11-20').find(g => g.key === 'withdrawn').rows), [7]);
+  const mine = groupForList(ipos, '2026-11-20', new Set([7]));
   assert.deepEqual(mine.applied.map(i => i.no), [7]);                  // applied: stays in "신청한 청약"
   assert.deepEqual(listingAlarms(ipos, new Set([7, 8]), '2026-11-20T00:00:00Z'), []);
   assert.deepEqual(listingMarks(ipos, new Set([7]), 2026, 12), []);
@@ -1049,7 +1405,7 @@ test('listingMarks: risk is true for a not-yet-listed stock with a decline warni
   assert.deepEqual(marks.map(m => [m.no, m.risk]), [[3, false], [1, true], [2, false]]);
 });
 
-test('groupForList upcoming: the same for every shown month, from today to 30 days ahead, running stocks included', () => {
+test('groupForList upcoming: from today to 30 days ahead, running stocks included', () => {
   const T = '2026-11-18';
   const ipos = [
     mk(1, '2026-11-16', '2026-11-18'),                       // deadline today: running
@@ -1057,17 +1413,14 @@ test('groupForList upcoming: the same for every shown month, from today to 30 da
     mk(3, '2026-12-19', '2026-12-20'),                       // 31 days: out
     mk(4, '2026-12-02', '2026-12-03'), mk(5, '2026-11-17', '2026-11-17'),   // 5 is over
   ];
-  const up = (y, m) => nos(groupForList(ipos, y, m, T, new Set()).upcoming);
   assert.equal(UPCOMING_DAYS, 30);
-  assert.deepEqual(up(2026, 11), [1, 4, 2]);
-  assert.deepEqual(up(2026, 12), [1, 4, 2]);
-  assert.deepEqual(up(2027, 5), [1, 4, 2]);
+  assert.deepEqual(nos(groupForList(ipos, T, new Set()).upcoming), [1, 4, 2]);
 });
 
 test('groupForList upcoming: applied and withdrawn stocks stay out', () => {
   const T = '2026-11-18';
   const ipos = [mk(1, '2026-11-20', '2026-11-21'), mk(2, '2026-11-20', '2026-11-21', { withdrawn: '2026-11-19' }), mk(3, '2026-11-22', '2026-11-23')];
-  assert.deepEqual(nos(groupForList(ipos, 2026, 11, T, new Set([1])).upcoming), [3]);
+  assert.deepEqual(nos(groupForList(ipos, T, new Set([1])).upcoming), [3]);
 });
 
 test('countMarksIn: my listing marks inside a date range', () => {
@@ -1094,11 +1447,17 @@ test('GLOSSARY: every tappable term has a short plain explanation', () => {
   }
 });
 
-test('signalRows: explain absent values while keeping the risk rule', () => {
-  const rows = signalRows({ signals: [sig('float', '유통가능물량', 20, false, '35% 이상'), sig('lockup', '확약', null, null, '5% 미만')] });
-  assert.equal(rows[0].rule, '5% 미만');
-  assert.equal(rows[0].reason, '공개 자료에서 값을 확인하지 못했어요');
-  assert.equal(rows[1].reason, null);
+test('signal table: one note explains missing values and leaves each risk rule intact', () => {
+  const reported = sig('float', '유통가능물량', 0, false);
+  const rows = signalRows({ signals: [reported, sig('lockup', '확약', null, null, '5% 미만'),
+    sig('below_band', '하단 미만 신청', null, null, '20% 이상')] });
+  assert.deepEqual(rows.map(r => [r.text, r.rule]), [
+    ['확인 불가', '5% 미만'], ['확인 불가', '20% 이상'], ['0%', '확인 불가'],
+  ]);
+  assert.ok(rows.every(r => !r.reason));
+  assert.equal(calendar.signalTableNote(rows), '‘확인 불가’는 공개 자료에서 값을 찾지 못한 항목이에요.');
+  assert.equal(calendar.signalTableNote(signalRows({ signals: [reported] })), null);
+  assert.equal(calendar.signalTableNote([]), null);
 });
 
 test('minimumDeposit: use the confirmed price or the top of the band, with a known deposit rate', () => {
@@ -1110,17 +1469,97 @@ test('minimumDeposit: use the confirmed price or the top of the band, with a kno
   assert.equal(minimumDeposit({ ...ipo, retail_deposit_pct: 0 }), '0원');
 });
 
-test('filterListGroups: intersect both filters, keeping group order and counting only hidden list rows', () => {
-  const groups = { applied: [{ no: 1, underwriters: ['NH투자증권'] }], upcoming: [
+test('filterListGroups: all filter combinations affect only upcoming rows', () => {
+  const groups = { applied: [{ no: 1, is_spac: true }, { no: 5 }], upcoming: [
     { no: 2, is_spac: true, underwriters: ['NH투자증권'] }, { no: 3 }, { no: 4, underwriters: ['NH투자증권'] },
-  ], done: [{ no: 5, underwriters: ['NH투자증권'] }, { no: 6, underwriters: ['한국투자증권'] }] };
+  ] };
   const mine = new Set(['NH투자증권']);
+  for (const [opts, visible] of [
+    [{ mine: false, noSpac: false }, [2, 3, 4]],
+    [{ mine: true, noSpac: false }, [2, 4]],
+    [{ mine: false, noSpac: true }, [3, 4]],
+    [{ mine: true, noSpac: true }, [4]],
+  ]) {
+    const result = filterListGroups(groups, opts, mine);
+    assert.deepEqual([nos(result.applied), nos(result.upcoming)], [[1, 5], visible]);
+  }
   const opts = { mine: true, noSpac: true };
-  let result = filterListGroups(groups, opts, mine);
-  assert.deepEqual([nos(result.applied), nos(result.upcoming), nos(result.done), result.hidden], [[1], [4], [5], 3]);
-  result = filterListGroups(groups, opts, new Set());
-  assert.deepEqual([nos(result.upcoming), result.hidden], [[3, 4], 1]);
-  assert.deepEqual(filterListGroups(groups, { mine: false, noSpac: false }, mine), { ...groups, hidden: 0 });
+  const result = filterListGroups(groups, opts, new Set());
+  assert.deepEqual(nos(result.upcoming), [3, 4]);
+});
+
+test('filterListGroups: keep applied rows when every upcoming row is filtered out', () => {
+  const groups = { applied: [{ no: 1, is_spac: true }], upcoming: [
+    { no: 2, is_spac: true, underwriters: ['NH투자증권'] }, { no: 3 },
+  ] };
+  const mine = new Set(['NH투자증권']);
+  assert.deepEqual(filterListGroups(groups, { mine: true, noSpac: true }, mine),
+    { applied: groups.applied, upcoming: [] });
+  assert.deepEqual(filterListGroups(groups, { mine: false, noSpac: false }, mine), groups);
+});
+
+test('upcomingByWeek: Monday starts a new week and subscriptions in progress stay in this week', () => {
+  const rows = [mk(1, '2026-11-21', '2026-11-25'), mk(2, '2026-11-29', '2026-11-29'),
+    mk(3, '2026-11-30', '2026-12-01'), mk(4, '2026-12-06', '2026-12-07'), mk(5, '2026-12-07', '2026-12-08')];
+  const groups = today => upcomingByWeek(rows, today).map(g => [g.key, nos(g.rows)]);
+  assert.deepEqual(groups('2026-11-22'), [['this', [1]], ['next', [2]], ['later', [3, 4, 5]]]);
+  assert.deepEqual(groups('2026-11-23'), [['this', [1, 2]], ['next', [3, 4]], ['later', [5]]]);
+});
+
+test('upcomingByWeek: omit empty weeks after the 30-day window and list filters are applied', () => {
+  const rows = [mk(1, '2026-12-01', '2026-12-02', { is_spac: true }),
+    mk(2, '2026-12-23', '2026-12-24', { underwriters: ['NH투자증권'] }),
+    mk(3, '2026-12-24', '2026-12-25', { underwriters: ['NH투자증권'] })];
+  const groups = groupForList(rows, '2026-11-23', new Set());
+  assert.deepEqual(nos(groups.upcoming), [1, 2]);
+  const filtered = filterListGroups(groups, { mine: true, noSpac: true }, new Set(['NH투자증권']));
+  assert.deepEqual(upcomingByWeek(filtered.upcoming, '2026-11-23'), [{ key: 'later', rows: [rows[1]] }]);
+  assert.deepEqual(upcomingByWeek([], '2026-11-23'), []);
+});
+
+test('defaultUpcomingWeek: prefer this week, then the first visible week, then none', () => {
+  const thisWeek = { key: 'this', rows: [mk(1, '2026-11-25', '2026-11-26')] };
+  const nextWeek = { key: 'next', rows: [mk(2, '2026-11-30', '2026-12-01')] };
+  const later = { key: 'later', rows: [mk(3, '2026-12-07', '2026-12-08')] };
+  assert.equal(defaultUpcomingWeek([thisWeek, nextWeek, later]), 'this');
+  assert.equal(defaultUpcomingWeek([nextWeek, later]), 'next');
+  assert.equal(defaultUpcomingWeek([later]), 'later');
+  assert.equal(defaultUpcomingWeek([]), null);
+});
+
+test('pastSections: waiting, results and withdrawn are disjoint and waiting uses listing dates', () => {
+  const rows = [mk(1, '2026-11-09', '2026-11-10'), mk(2, '2026-11-11', '2026-11-12', { listing_date: '2026-11-26' }),
+    mk(3, '2026-11-18', '2026-11-19', { listing_date: '2026-11-23' }), mk(4, '2026-11-20', '2026-11-23'),
+    mk(5, '2026-11-24', '2026-11-25', { withdrawn: '2026-11-23', first_close: 2200 }),
+    mk(6, '2026-11-12', '2026-11-13', { first_close: 0 })];
+  const groups = pastSections(rows, '2026-11-23');
+  assert.deepEqual(groups.map(g => [g.key, g.count]), [['waiting', 3], ['results', 1], ['withdrawn', 1]]);
+  assert.deepEqual(nos(groups[0].rows), [3, 2, 1]);
+  assert.equal(dayStatus(groups[0].rows[0], '2026-11-23'), '오늘 상장');
+  assert.deepEqual(nos(groups[1].months[0].rows), [6]);
+  assert.deepEqual(nos(groups[2].rows), [5]);
+});
+
+test('pastSections: results use descending listing months and days, with undated results last', () => {
+  const rows = [mk(1, '2026-10-22', '2026-10-23', { name: '래블업', first_close: 14170, listing_date: '2026-11-03' }),
+    mk(2, '2026-12-22', '2026-12-23', { first_close: 15000, listing_date: '2027-01-04' }),
+    mk(3, '2026-10-20', '2026-10-21', { first_close: 18000, is_spac: true, listing_date: '2026-11-13' }),
+    mk(4, null, null, { first_close: 21000, listing_date: '2026-12-02' }),
+    mk(5, '2027-01-05', '2027-01-06', { first_close: 23000 })];
+  const groups = pastSections(rows, '2027-01-10');
+  assert.deepEqual(groups.map(g => [g.key, g.count]), [['results', 5]]);
+  assert.deepEqual(groups[0].months.map(g => [g.month, nos(g.rows)]),
+    [['2027-01', [2]], ['2026-12', [4]], ['2026-11', [3, 1]], [null, [5]]]);
+});
+
+test('pastSections: omit empty sections', () => {
+  assert.deepEqual(pastSections([], '2026-11-23'), []);
+  assert.deepEqual(pastSections([mk(6, '2026-11-23', '2026-11-24')], '2026-11-23'), []);
+});
+
+test('KST calendar date changes month and year at 15:00 UTC on December 31', () => {
+  assert.equal(calendar.kstToday(new Date('2026-12-31T14:59:59Z')), '2026-12-31');
+  assert.equal(calendar.kstToday(new Date('2026-12-31T15:00:00Z')), '2027-01-01');
 });
 
 test('list filter settings persist independently and safely fall back if storage is blocked', () => {

@@ -1,10 +1,11 @@
 import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
-import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, monthShiftFromKey } from './calendar.js';
+import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, monthShiftFromKey, upcomingByWeek, defaultUpcomingWeek, pastSections, parseRouteHash, barsForWeek } from './calendar.js';
+import { kstToday, signalTableNote, UPCOMING_DAYS } from './calendar.js';
 import { brokerLinks, showBrokerButtons, isAndroid, brokerAction, isNativeApp, normalizeBroker, readMyBrokers, saveMyBrokers, toggleMyBroker, myBrokerMatches } from './brokers.js';
 
 const $ = id => document.getElementById(id);
 const loadedAt = Date.now();
-const state = { ipos: [], accuracyNote: null, year: 0, month: 0, selected: null, ledger: null, routed: false, applied: new Set(), myBrokers: new Set(), hintNo: null, canApply: false, alarmOff: false, doneOpen: false, pastOpen: false, pastKey: '', push: { perm: null }, load: 'idle', filters: null };
+const state = { ipos: [], year: 0, month: 0, selected: null, ledger: null, routed: false, tab: 'list', applied: new Set(), myBrokers: new Set(), hintNo: null, canApply: false, alarmOff: false, weekOpen: {}, withdrawnOpen: false, pastOpen: false, pastKey: '', push: { perm: null }, load: 'idle', filters: null };
 
 function h(tag, props, ...kids) {
   const el = document.createElement(tag);
@@ -25,32 +26,58 @@ const md = iso => `${Number(iso.slice(5, 7))}/${Number(iso.slice(8, 10))}`;
 const won = n => `${Number(n).toLocaleString('ko-KR')}원`;
 const pct = (r, digits = 0) => `${r >= 0 ? '+' : ''}${(r * 100).toFixed(digits)}%`;
 
-function kstToday() {
-  const parts = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul' }).format(new Date());
-  return parts; // YYYY-MM-DD
-}
+const calendarUrl = () => location.pathname + location.search;
+const TAB_VIEWS = { list: 'v-list', past: 'v-past', record: 'v-record' };
+let lastEntry = { view: 'list', tab: 'list' };
+let pendingDetail;
+let invalidDetail;
+let focusTab;
 
-// Screens are chosen by the URL hash (#<no> detail, #record, none = list). Moves made inside the app push a history
-// entry marked {app: true}, so "← 달력" and the phone's back key return to the list exactly as it was left.
-function go(hash) {
-  history.pushState({ app: true }, '', hash ? `#${hash}` : location.pathname + location.search);
+// Keep one history entry above the calendar for either secondary tab.
+function selectTab(view, hash, keyboard) {
+  if (state.view === view) return;
+  focusTab = keyboard ? view : null;
+  if (view === 'list') { goBack(); return; }
+  if (state.view === 'list') history.pushState({ app: true }, '', hash);
+  else history.replaceState({ app: true }, '', hash);
   route();
 }
 
-function select(no) { go(String(no)); }
+function select(no) {
+  if (!state.routed) { location.hash = String(no); return; }
+  const hash = `#${no}`;
+  if (parseRoute(hash, state.ipos).view !== 'detail' || state.selected === Number(no)) return;
+  const entry = { app: true, tab: state.tab };
+  if (state.view === 'detail') history.replaceState(entry, '', hash);
+  else history.pushState(entry, '', hash);
+  route();
+}
 
 function goBack() {
-  if (history.state && history.state.app) { history.back(); return; }
-  history.replaceState(null, '', location.pathname + location.search);  // opened by a link: no list entry before it
+  if (state.view !== 'list' && !pendingDetail) history.back();
+}
+
+// Mark the initial entry before fetching. A hash added during fetch already has that entry underneath.
+function seedHistory() {
+  if (!history.state?.app) {
+    const hash = location.hash;
+    history.replaceState({ app: true }, '', calendarUrl());
+    if (parseRouteHash(hash).view !== 'list') history.pushState({ app: true }, '', hash);
+  }
   route();
 }
 
-function renderCalendar() {
+function renderCalendar(today = kstToday()) {
   const { year, month } = state;
-  $('month').textContent = `${year}년 ${month}월`;
+  const title = $('month');
+  const returnButton = $('current-month');
+  const current = year === Number(today.slice(0, 4)) && month === Number(today.slice(5, 7));
+  const restoreFocus = current && document.activeElement === returnButton;
+  title.textContent = `${year}년 ${month}월`;
+  returnButton.hidden = current;
+  if (restoreFocus) title.focus({ preventScroll: true });
   const bars = barsForMonth(state.ipos, year, month);
   const marks = listingMarks(state.ipos, state.applied, year, month);  // listing days of the stocks I applied for
-  const today = kstToday();
   const weeks = $('weeks');
   weeks.replaceChildren();
   const grid = monthGrid(year, month);
@@ -67,12 +94,7 @@ function renderCalendar() {
   }
   for (const [wi, week] of grid.entries()) {
     if (wi < past.count && !state.pastOpen) continue;
-    const real = week.filter(Boolean);
-    const lo = real[0], hi = real[real.length - 1];
-    const barSegs = bars
-      .map(b => ({ b, s: b.start < lo ? lo : b.start, e: b.end > hi ? hi : b.end }))
-      .filter(x => x.s <= x.e)
-      .map(x => ({ ...x, c0: week.indexOf(x.s), c1: week.indexOf(x.e) }));
+    const barSegs = barsForWeek(bars, week);
     // A listing mark is "dot + name": it starts in its own listing-day cell and runs right over the free cells (layoutWeek), placed after the bars.
     const markSegs = marks.filter(m => week.includes(m.date)).map(m => ({ mark: m, c0: week.indexOf(m.date) }));
     const { items } = layoutWeek(barSegs, markSegs);
@@ -80,6 +102,8 @@ function renderCalendar() {
       week.map(d => d
         ? h('div', { class: `day${d === today ? ' today' : ''}`, role: 'img', 'aria-label': dayAriaLabel(d) }, Number(d.slice(8)))
         : h('div', { class: 'day empty', 'aria-hidden': 'true' })));
+    const todayColumn = week.indexOf(today);
+    if (todayColumn >= 0) el.append(h('span', { class: 'today-column', 'aria-hidden': 'true', style: `grid-column:${todayColumn + 1} / ${todayColumn + 2}` }));
     for (const { seg, lane, c0, c1 } of items) {
       const place = `grid-column:${c0 + 1} / ${c1 + 2};grid-row:${lane + 2}`;
       if (seg.mark) {
@@ -98,14 +122,15 @@ function renderCalendar() {
       const ipo = state.ipos.find(i => i.no === seg.b.no);
       const bt = barTone(ipo, today);  // a subscription that is over is "done" (and carries no warning mark)
       const label = barLabel({ name: seg.b.name, risk: bt === 'risk', applied: state.applied.has(ipo.no) });
-      // A bar that crosses a week edge is cut square on that side and runs to the cell edge: it reads as "continues".
-      const contL = seg.s > seg.b.start ? ' cont-l' : '';
-      const contR = seg.e < seg.b.end ? ' cont-r' : '';
+      const badge = badgeInfo(ipo, today);
+      const status = badge.schedule ?? badge.text?.replace(/^⚠ /, '') ?? '대기 중';
+      const contL = seg.contL ? ' cont-l' : '';
+      const contR = seg.contR ? ' cont-r' : '';
       el.append(h('button', {
         class: `bar ${bt}${seg.b.withdrawn ? ' withdrawn' : ''}${contL}${contR}${state.selected === seg.b.no ? ' selected' : ''}`,
         type: 'button',
         style: place,
-        'aria-label': `${state.applied.has(ipo.no) ? '청약 신청함, ' : ''}${seg.b.withdrawn ? '청약 철회, ' : ''}${seg.b.name}, ${badgeInfo(ipo, today).text}, 청약 ${md(ipo.sub_start)}~${md(ipo.sub_end)}`,
+        'aria-label': `${state.applied.has(ipo.no) ? '청약 신청함, ' : ''}${seg.b.withdrawn ? '청약 철회, ' : ''}${seg.b.name}, ${status}, 청약 ${md(ipo.sub_start)}~${md(ipo.sub_end)}`,
         onclick: () => select(seg.b.no),
       }, h('span', { class: 'bar-label' }, label)));
     }
@@ -117,45 +142,39 @@ function localStore() {
   try { return window.localStorage; } catch (e) { return undefined; }
 }
 
-function listRow(ipo, { big, applied } = {}) {
-  const sub = `청약 ${md(ipo.sub_start)}~${md(ipo.sub_end)}`;
+function listRow(ipo, { big, applied, result } = {}) {
+  const sub = !ipo.sub_end ? '' : ipo.sub_start ? `청약 ${md(ipo.sub_start)}~${md(ipo.sub_end)}` : `청약 마감 ${md(ipo.sub_end)}`;
   const listed = ipo.first_close != null;
   // Applied rows: the stock name leads, the sell day (listing date) is the second line; the subscription period is left out.
   // A today/tomorrow note (오늘 마감, 내일 상장 ...) comes first; for applied rows a listing note takes the place of the date.
   const today = kstToday();
   const ds = dayStatus(ipo, today);
-  const rest = ipo.withdrawn && big ? '청약 철회 · 상장 취소'
+  const rest = result ? listingLabel(ipo)
+    : ipo.withdrawn && big ? '청약 철회 · 상장 취소'
     : big ? `${ds && ds.endsWith('상장') ? '' : `${listingLabel(ipo)} · `}시초가 매도`
-    : (listed || !ipo.listing_date ? sub : `${sub} · ${listingLabel(ipo)}`);
+    : [sub, (!listed || !sub) && ipo.listing_date && listingLabel(ipo)].filter(Boolean).join(' · ');
   const title = `${applied ? '✓ ' : ''}${ipo.name}`;
   const mine = !listed && !ipo.withdrawn ? myBrokerMatches(ipo, state.myBrokers).join(', ') : '';
   const badge = badgeInfo(ipo, today);
   const deposit = listed ? null : minimumDeposit(ipo);
-  const meta = deposit ? `${rest} · 최소 증거금 ${deposit}` : rest;
+  const meta = [rest, badge.schedule, deposit && `최소 증거금 ${deposit}`].filter(Boolean).join(' · ');
   return h('button', { class: 'row', type: 'button', onclick: () => select(ipo.no) },
     h('span', {}, h('span', { class: `name${big ? ' big' : ''}` }, title),
-      h('span', { class: 'meta' }, ds && h('span', { class: ds === '오늘 마감' ? 'deadline' : 'today' }, ds), ds && ' · ', segs(meta, mine))),
-    h('span', { class: `badge ${badge.tone}` }, badge.text));
+      h('span', { class: 'meta' }, ds && h('span', { class: ds === '오늘 마감' ? 'deadline' : 'today' }, ds), ds && meta && ' · ', segs(meta, mine, '수요예측 중'))),
+    badge.text && h('span', { class: `badge ${badge.tone}` }, badge.text));
 }
 
-function filterControls(hidden) {
-  const update = (filters, focusId) => {
-    state.filters = filters;
-    saveListFilters(localStore(), filters);
-    renderList();
-    $(focusId).focus();
-  };
+function filterControls() {
   const chip = (key, text) => h('button', {
     class: 'filter-chip', id: `filter-${key}`, type: 'button', 'aria-pressed': String(state.filters[key]),
-    onclick: () => update({ ...state.filters, [key]: !state.filters[key] }, `filter-${key}`),
-  }, text);
-  const chips = h('div', { class: 'list-filters' }, state.myBrokers.size > 0 && chip('mine', '내 증권사만'), chip('noSpac', '스팩 숨기기'));
-  const feedback = hidden > 0 && h('div', { class: 'filter-feedback' },
-    h('span', { class: 'filter-count', role: 'status' }, `필터로 ${hidden}개 숨김`),
-    h('button', { class: 'filter-chip', type: 'button',
-      onclick: () => update({ mine: false, noSpac: false }, 'filter-noSpac'),
-    }, '필터 해제'));
-  return { chips, feedback };
+    onclick: () => {
+      state.filters = { ...state.filters, [key]: !state.filters[key] };
+      saveListFilters(localStore(), state.filters);
+      renderList();
+      $(`filter-${key}`).focus();
+    },
+  }, h('span', { class: 'filter-check', 'aria-hidden': 'true' }), text);
+  return h('div', { class: 'list-filters' }, state.myBrokers.size > 0 && chip('mine', '내 증권사만'), chip('noSpac', '스팩 숨기기'));
 }
 
 function renderList() {
@@ -167,29 +186,59 @@ function renderList() {
     return;
   }
   $('list-status').textContent = '';
-  const groups = groupForList(state.ipos, state.year, state.month, kstToday(), state.applied);
+  const today = kstToday();
+  const groups = groupForList(state.ipos, today, state.applied);
   const g = filterListGroups(groups, state.filters, state.myBrokers);
   const parts = [];
   // The applied group is the first of the list (just below the calendar), whatever month is shown.
   if (g.applied.length) {
     parts.push(h('section', { class: 'group' }, h('h3', {}, `신청한 청약 · ${g.applied.length}개`), g.applied.map(i => listRow(i, { big: true }))));
   }
-  const filters = filterControls(g.hidden);
-  parts.push(h('section', { class: 'group' },
-    h('div', { class: 'group-head' }, h('h3', {}, `다가오는 청약 · ${g.upcoming.length}개`), filters.chips),
-    filters.feedback, g.upcoming.map(i => listRow(i))));
-  if (g.done.length) {
-    // Closed on every app start; opening it keeps it open only while the app stays open (month changes, back from a detail).
-    const box = h('details', { class: 'drop done-group', open: state.doneOpen },
-      h('summary', {}, h('span', {}, `청약 마감 · ${g.done.length}개`)),
-      g.done.map(i => listRow(i, { applied: state.applied.has(i.no) })));
-    box.addEventListener('toggle', () => { state.doneOpen = box.open; });
-    parts.push(box);
-  }
-  if (!g.applied.length && !g.upcoming.length && !g.done.length) {
-    parts.push(h('p', { class: 'msg' }, g.hidden ? '필터에 맞는 종목이 없어요.' : '30일 안에 청약이 없어요.'));
+  const weeks = upcomingByWeek(g.upcoming, today);
+  const defaultOpen = defaultUpcomingWeek(weeks);
+  parts.push(h('h2', { class: 'upcoming-title' }, `오늘부터 ${UPCOMING_DAYS}일`), filterControls(),
+    ...weeks.map(group => upcomingGroup(group, group.key === defaultOpen)));
+  if (!weeks.length) {
+    parts.push(h('p', { class: 'msg' }, groups.upcoming.length ? '필터에 맞는 종목이 없어요.' : '30일 안에 청약이 없어요.'));
   }
   list.replaceChildren(...parts);
+}
+
+const WEEK_LABELS = { this: '이번 주', next: '다음 주', later: '그 이후' };
+
+function listGroupFold(title, rows, open, onToggle) {
+  let shownOpen = open;
+  const fold = h('details', { class: 'drop list-group-fold', open }, h('summary', {}, h('span', {}, title)), rows);
+  fold.addEventListener('toggle', () => {
+    // An initially open details also fires toggle. Remember changes made after rendering only.
+    if (fold.open === shownOpen) return;
+    shownOpen = fold.open;
+    onToggle(shownOpen);
+  });
+  return fold;
+}
+
+function upcomingGroup({ key, rows }, defaultOpen) {
+  return listGroupFold(`${WEEK_LABELS[key]} · ${rows.length}개`, rows.map(i => listRow(i)), state.weekOpen[key] ?? defaultOpen,
+    open => { state.weekOpen[key] = open; });
+}
+
+function renderPast() {
+  const sections = pastSections(state.ipos, kstToday());
+  const labels = { waiting: '상장 대기', results: '상장 결과', withdrawn: '철회' };
+  const pastRows = (rows, result = false) => rows.map(i => listRow(i, { applied: state.applied.has(i.no), result }));
+  const groups = sections.map(section => {
+    const title = `${labels[section.key]} · ${section.count}개`;
+    if (section.key === 'withdrawn') {
+      return listGroupFold(title, pastRows(section.rows), state.withdrawnOpen, open => { state.withdrawnOpen = open; });
+    }
+    const items = section.key === 'results' ? section.months.map(({ month, rows }) => {
+      const date = month ? `${month.slice(0, 4)}년 ${Number(month.slice(5))}월` : '상장일 미정';
+      return h('section', { class: 'group' }, h('h3', { class: 'result-month' }, `${date} · ${rows.length}개`), pastRows(rows, true));
+    }) : pastRows(section.rows);
+    return h('section', { class: 'group' }, h('h2', {}, title), items);
+  });
+  $('closed-list').replaceChildren(...(groups.length ? groups : [h('p', { class: 'msg' }, '지난 청약이 없어요.')]));
 }
 
 // A short message that fades in at the bottom and goes away by itself (extension: TDS lists a Toast but gives no spec here).
@@ -324,11 +373,14 @@ function brokerButton(link) {
 }
 
 // A text whose "·" pieces each stay on one line: the line may break only at a dot. Without a dot it is plain text.
-function segs(text, mine) {
+function segs(text, mine, demandNow) {
   const parts = splitSegments(text);
   if (mine) parts.push(mine);
   if (parts.length < 2) return text;
-  return parts.flatMap((p, i) => [i ? ' · ' : '', h('span', { class: mine && i === parts.length - 1 ? 'seg mine' : 'seg' }, p)]);
+  return parts.flatMap((p, i) => {
+    const highlight = mine && i === parts.length - 1 ? ' mine' : p === demandNow ? ' demand-now' : '';
+    return [i ? ' · ' : '', h('span', { class: `seg${highlight}` }, p)];
+  });
 }
 
 // A dotted-underline term: pressing it (or its whole row/cell, see the panel click handler) opens the one speech bubble.
@@ -506,8 +558,10 @@ function signalNodes(ipo) {
     h('thead', {}, h('tr', {}, h('th', {}, '신호'), h('th', {}, '이 종목'), h('th', {}, '위험 기준'))),
     h('tbody', {}, rows.map(r => h('tr', { class: GLOSSARY[r.key] ? 'has-tip' : null }, h('td', {}, term(r.label, r.key)),
       h('td', { class: `${r.tone === 'risk' ? 'hit' : r.tone === 'unknown' ? 'unk' : ''}${/[원%]$/.test(r.text) ? ' numeric' : ''}` }, r.text),
-      h('td', { class: 'rule' }, r.rule, r.reason && h('small', { class: 'signal-reason' }, r.reason))))));
-  return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, `${rows.length}개 중 ${ipo.flag_count || 0}개`)), table)];
+      h('td', { class: 'rule' }, r.rule)))));
+  const note = signalTableNote(rows);
+  return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, `${rows.length}개 중 ${ipo.flag_count || 0}개`)), table,
+    note && h('p', { class: 'signal-note' }, note))];
 }
 
 function patternNodes(ipo) {
@@ -606,7 +660,7 @@ async function initPush() {
     PN.addListener('registrationError', e => console.error(e));
     PN.addListener('pushNotificationActionPerformed', ev => {
       const no = pushTargetNo(ev && ev.notification && ev.notification.data && ev.notification.data.url);
-      if (no) location.hash = String(no);
+      if (no) select(no);
     });
     // Android does not show a push that arrives while the app is open: say it with the toast.
     PN.addListener('pushNotificationReceived', n => { if (n && (n.title || n.body)) showToast(n.title || n.body); });
@@ -639,8 +693,7 @@ function render() {
   renderList();
 }
 
-// Detail / record open as a layer that slides in from the right over the list (push navigation) and slides back out.
-// The list stays rendered and scrolled where it was underneath, so going back needs no scroll bookkeeping.
+// Detail slides over the current tab, which stays mounted at its scroll position.
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let subToken = 0;
 
@@ -648,14 +701,14 @@ function openSub(animate) {
   const sub = $('v-sub');
   subToken++;
   sub.classList.remove('sub-in', 'sub-out');
-  $('v-list').classList.remove('list-away', 'list-back');
+  $('v-main').classList.remove('list-away', 'list-back');
   sub.hidden = false;
   sub.scrollTop = 0;
-  $('v-list').inert = true;
+  $('v-main').inert = true;
   if (animate && !reduceMotion()) {
     void sub.offsetWidth;  // restart the animation when the layer was already animating
     sub.classList.add('sub-in');
-    $('v-list').classList.add('list-away');  // parallax: the list slides left a little while the layer comes in
+    $('v-main').classList.add('list-away');  // parallax while the layer comes in
   }
 }
 
@@ -663,45 +716,80 @@ function closeSub() {
   const sub = $('v-sub');
   if (sub.hidden) return;
   const token = ++subToken;
-  $('v-list').inert = false;
+  $('v-main').inert = false;
   if (reduceMotion()) { sub.hidden = true; return; }
   sub.classList.remove('sub-in');
   sub.classList.add('sub-out');
-  $('v-list').classList.remove('list-away');
+  $('v-main').classList.remove('list-away');
   void sub.offsetWidth;
-  $('v-list').classList.add('list-back');  // ...and slides back from the left while the layer leaves
+  $('v-main').classList.add('list-back');
   setTimeout(() => {
     if (token !== subToken) return;  // opened again meanwhile
     sub.hidden = true;
     sub.classList.remove('sub-out');
-    $('v-list').classList.remove('list-back');
+    $('v-main').classList.remove('list-back');
   }, 290);
 }
 
 function route() {
-  const r = parseRoute(location.hash, state.ipos);
-  const wasOpen = state.view && state.view !== 'list';
+  if (pendingDetail) {
+    if (location.hash !== pendingDetail.origin) return;
+    history.pushState({ app: true, tab: pendingDetail.tab }, '', pendingDetail.hash);
+    pendingDetail = null;
+  }
+  const hash = location.hash;
+  const address = parseRouteHash(hash);
+  const ready = state.load === 'ready';
+  const r = ready ? parseRoute(hash, state.ipos) : address;
+  if (r.view !== address.view) {
+    if (invalidDetail !== hash) {
+      invalidDetail = hash;
+      history.back();
+    }
+    return;
+  }
+  invalidDetail = null;
+  if (!history.state?.app) {
+    if (r.view === 'detail' && lastEntry.view === 'detail') {
+      // Android added a fragment entry above a detail. Go to its tab and push once to discard both detail entries.
+      const { tab } = lastEntry;
+      pendingDetail = { hash, tab, origin: tab === 'list' ? '' : `#${tab}` };
+      history.go(-2);
+      return;
+    }
+    history.replaceState(r.view === 'detail' ? { app: true, tab: lastEntry.tab } : { app: true }, '');
+  }
+  const detail = r.view === 'detail';
+  lastEntry = { view: r.view, tab: detail ? history.state.tab ?? 'list' : r.view };
+  if (!ready) return;
+  if (state.view === r.view && state.selected === r.no) return;  // Back can fire both popstate and hashchange
+  const wasDetail = state.view === 'detail';
+  const changedTab = !detail && state.tab !== r.view;
+  state.tab = lastEntry.tab;
   state.view = r.view;
-  state.selected = r.view === 'detail' ? r.no : null;
-  state.hintNo = r.view === 'detail' && !state.myBrokers.size ? r.no : null;
-  $('detail').hidden = r.view !== 'detail';
-  $('record').hidden = r.view !== 'record';
-  $('topbar-title').hidden = r.view !== 'detail';
-  $('record-title').hidden = r.view !== 'record';
-  if (r.view !== 'detail') watchStockName(null);
-  const ipo = state.ipos.find(i => i.no === r.no);
-  if (ipo && ipo.sub_start) {  // the list comes back on this stock's month
-    state.year = Number(ipo.sub_start.slice(0, 4));
-    state.month = Number(ipo.sub_start.slice(5, 7));
+  state.selected = r.no;
+  state.hintNo = detail && !state.myBrokers.size ? r.no : null;
+  for (const [tab, id] of Object.entries(TAB_VIEWS)) $(id).hidden = tab !== state.tab;
+  const nav = $('bottom-nav');
+  nav.hidden = detail;
+  for (const link of nav.querySelectorAll('a')) {
+    if (link.dataset.view === state.tab) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
   }
-  render();  // keep the list current underneath (applied marks may have changed)
-  if (r.view === 'list') {
-    closeSub();
+  if (state.routed && changedTab) window.scrollTo(0, 0);
+  if (state.tab === 'list') render();
+  else if (state.tab === 'past') renderPast();
+  else renderRecord();
+  if (detail) {
+    $('topbar-title').textContent = state.ipos.find(i => i.no === r.no).name;
+    openSub(state.routed && !wasDetail);
+    renderDetail();
   } else {
-    if (ipo) $('topbar-title').textContent = ipo.name;
-    openSub(state.routed && !wasOpen);
-    if (r.view === 'detail') renderDetail(); else renderRecord();
+    watchStockName(null);
+    closeSub();
+    if (focusTab === r.view) $(TAB_VIEWS[r.view]).querySelector('.title').focus({ preventScroll: true });
   }
+  focusTab = null;
   state.routed = true;
 }
 
@@ -709,7 +797,12 @@ function shift(delta) {
   let m = state.month + delta, y = state.year;
   if (m < 1) { m = 12; y--; } else if (m > 12) { m = 1; y++; }
   state.year = y; state.month = m;
-  render();
+  renderCalendar();
+}
+
+function setCalendarMonth(today) {
+  state.year = Number(today.slice(0, 4));
+  state.month = Number(today.slice(5, 7));
 }
 
 // A kept-alive app (or a tab left in the background) would keep showing old data: reload when it comes back after 30+ minutes.
@@ -720,12 +813,20 @@ document.addEventListener('visibilitychange', reloadWhenStale);
 window.addEventListener('pageshow', reloadWhenStale);
 
 function init() {
+  seedHistory();
+  window.addEventListener('hashchange', route);
+  window.addEventListener('popstate', route);
   $('prev').addEventListener('click', () => shift(-1));
   $('next').addEventListener('click', () => shift(1));
+  $('current-month').addEventListener('click', () => {
+    const today = kstToday();
+    setCalendarMonth(today);
+    renderCalendar(today);
+  });
   const LN = notifier();
   if (LN) LN.addListener('localNotificationActionPerformed', ev => {
     const no = ev.notification && ev.notification.extra && ev.notification.extra.no;
-    if (no) location.hash = String(no);
+    if (no) select(no);
   });
   state.canApply = appliedAvailable(localStore());
   state.applied = state.canApply ? readApplied(localStore()) : new Set();
@@ -756,10 +857,14 @@ function init() {
     closeTip();
     if (state.view === 'detail') watchStockName($('detail').querySelector('h1'));
   });
-  $('record-link').addEventListener('click', ev => { ev.preventDefault(); go('record'); });
-  const today = kstToday();
-  state.year = Number(today.slice(0, 4));
-  state.month = Number(today.slice(5, 7));
+  for (const link of $('bottom-nav').querySelectorAll('a')) {
+    link.addEventListener('click', ev => {
+      if (ev.button || ev.altKey || ev.ctrlKey || ev.metaKey || ev.shiftKey) return;
+      ev.preventDefault();
+      selectTab(link.dataset.view, link.getAttribute('href'), ev.detail === 0);
+    });
+  }
+  setCalendarMonth(kstToday());
   loadIpos();
 }
 
@@ -774,19 +879,18 @@ async function loadIpos() {
     if (!Array.isArray(data?.ipos)) throw new Error('Invalid IPO data');
     state.ipos = data.ipos;
     state.ledger = data.ledger || null;
-    $('record-link').hidden = !state.ledger;
     const t = new Date(data.updated_at);
     $('updated').textContent = Number.isNaN(t.getTime()) ? '' : `마지막 갱신 ${t.toLocaleString('ko-KR', { timeZone: 'Asia/Seoul', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' })}`;
     const hrs = staleHours(data.updated_at, Date.now());
-    if (hrs != null && hrs >= 14) $('stale').textContent = `데이터가 ${hrs}시간 전 기준이에요. 최신이 아닐 수 있어요.`;
+    if (hrs != null && hrs >= 14) {
+      for (const banner of document.querySelectorAll('.stale')) banner.textContent = `데이터가 ${hrs}시간 전 기준이에요. 최신이 아닐 수 있어요.`;
+    }
   } catch (e) {
     state.load = 'failed';
     renderList();
     return;
   }
   state.load = 'ready';
-  window.addEventListener('hashchange', route);
-  window.addEventListener('popstate', route);
   route();
   if (!alarmBridge()) syncListingAlarms();
   initPush();

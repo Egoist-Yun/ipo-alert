@@ -39,11 +39,23 @@ export function barsForMonth(ipos, year, month) {
     name: i.name,
     start: i.sub_start < first ? first : i.sub_start,
     end: i.sub_end > last ? last : i.sub_end,
+    contL: i.sub_start < first,
+    contR: i.sub_end > last,
     flagCount: i.flag_count ?? 0,
     isSpac: !!i.is_spac,
     hasResult: i.inst_competition != null,
     withdrawn: !!i.withdrawn,
   }));
+}
+
+export function barsForWeek(bars, week) {
+  const real = week.filter(Boolean);
+  const lo = real[0], hi = real.at(-1);
+  return bars.filter(b => b.start <= hi && b.end >= lo).map(b => {
+    const s = b.start < lo ? lo : b.start;
+    const e = b.end > hi ? hi : b.end;
+    return { b, c0: week.indexOf(s), c1: week.indexOf(e), contL: b.contL || s > b.start, contR: b.contR || e < b.end };
+  });
 }
 
 export function listForMonth(ipos, year, month) {
@@ -56,25 +68,29 @@ function declineWarning(ipo) {
   return (p.open_down ? p.open_down.warn : p.prob?.warn) ? 'warn' : null;
 }
 
-function demandBadgeText(ipo, todayIso) {
+function demandSchedule(ipo, todayIso) {
   const { demand_start: start, demand_end: end } = ipo;
-  if (!validIsoDate(todayIso) || !validIsoDate(start)) return '대기 중';
-  if (start > todayIso) return `수요예측 ${monthDay(start)}`;
-  return validIsoDate(end) && todayIso <= end ? '수요예측 중' : '대기 중';
+  const hasStart = validIsoDate(start);
+  const hasEnd = validIsoDate(end);
+  if (!validIsoDate(todayIso) || (!hasStart && !hasEnd)) return null;
+  if (hasStart && start > todayIso) return `수요예측 ${monthDay(start)}`;
+  return hasStart && hasEnd && todayIso <= end ? '수요예측 중' : '대기 중';
 }
 
 export function badgeInfo(ipo, todayIso) {
   if (ipo.withdrawn) return { text: '철회', tone: 'done' };  // the offering was called off: grey, nothing else applies
-  if (ipo.is_spac) return { text: '스팩', tone: 'spac' };
-  if (ipo.first_close != null && ipo.final_price) {  // already listed: what actually happened beats any signal
-    const r = ipo.first_close / ipo.final_price - 1;
-    return { text: `${r >= 0 ? '+' : ''}${(r * 100).toFixed(0)}%`, tone: r < 0 ? 'loss' : 'done' };  // losses use danger text on grey
+  if (ipo.first_close != null) {  // Korean market colours: gains red, losses blue, flat grey
+    const r = priceChange(ipo.first_close, ipo.final_price);
+    if (r == null) return { text: UNKNOWN_RETURN, tone: 'done' };
+    return { text: `${r > 0 ? '+' : ''}${r.toFixed(0)}%`, tone: r > 0 ? 'gain' : r < 0 ? 'loss' : 'done' };
   }
-  if (ipo.inst_competition == null) return { text: demandBadgeText(ipo, todayIso), tone: 'wait' };
+  if (ipo.is_spac) return { text: '스팩', tone: 'spac' };
+  // Demand forecast dates belong in the schedule line so the badge area stays reserved for judgments.
+  if (ipo.inst_competition == null) return { text: null, tone: 'none', schedule: demandSchedule(ipo, todayIso) };
   const flags = ipo.flag_count ?? 0;
   const unknown = ipo.unknown_count ?? 0;
   const warning = declineWarning(ipo);
-  if (warning) return { text: warning === 'strong' ? '강한 하락 경고' : '하락 경고', tone: 'risk' };
+  if (warning) return { text: warning === 'strong' ? '⚠ 강한 하락 경고' : '⚠ 하락 경고', tone: 'risk' };  // the icon distinguishes a warning from a red gain
   if (flags > 0) return { text: `신호 ${flags}개`, tone: flags >= CAUTION_FLAGS ? 'caution' : 'wait' };  // 2+ signals use danger text on grey
   if (unknown >= 2) return { text: `확인 불가 ${unknown}`, tone: 'wait' };
   return { text: unknown ? `신호 없음 · 확인 불가 ${unknown}` : '신호 없음', tone: '' };
@@ -143,15 +159,26 @@ export function verdictInfo(ipo) {
   return { text: unknown ? `하락 경고 없음 · 확인 불가 ${unknown}개` : '하락 경고 없음', tone: '' };
 }
 
-// Which screen a location hash asks for: the list (default), one stock's detail (#<no>) or the live record (#record).
-export function parseRoute(hash, ipos) {
+// Route to a top-level tab or a stock detail.
+export function parseRouteHash(hash) {
   const h = typeof hash === 'string' && hash.startsWith('#') ? hash.slice(1) : '';
-  if (h === 'record') return { view: 'record', no: null };
-  if (/^\d+$/.test(h)) {
-    const no = Number(h);
-    if ((ipos || []).some(i => i.no === no)) return { view: 'detail', no };
-  }
+  if (h === 'past' || h === 'record') return { view: h, no: null };
+  if (/^\d+$/.test(h)) return { view: 'detail', no: Number(h) };
   return { view: 'list', no: null };
+}
+
+export function parseRoute(hash, ipos) {
+  const route = parseRouteHash(hash);
+  return route.view === 'detail' && !ipos?.some(i => i.no === route.no) ? { view: 'list', no: null } : route;
+}
+
+const kstDate = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
+});
+
+export function kstToday(now = new Date()) {
+  const { year, month, day } = Object.fromEntries(kstDate.formatToParts(now).map(({ type, value }) => [type, value]));
+  return `${year}-${month}-${day}`;
 }
 
 export function monthShiftFromKey(ev, view) {
@@ -161,34 +188,63 @@ export function monthShiftFromKey(ev, view) {
   return ev.key === 'ArrowLeft' ? -1 : 1;
 }
 
-// The list screen's groups. `applied` (the user marked a subscription and the stock has not listed yet) ignores the shown month.
-// `upcoming` = not applied, not withdrawn, subscription not over and starting within UPCOMING_DAYS of today (or already running),
-// whatever month is shown; `done` = shown month, subscription over, already listed or withdrawn.
 // The data has no closing time, so on the deadline day itself (sub_end === today) a stock still counts as running.
+const runningSubscription = (ipo, todayIso) => ipo.first_close == null && ipo.sub_end >= todayIso && !ipo.withdrawn;
+const waitingForListing = (ipo, applied) => applied.has(ipo.no) && ipo.first_close == null;
+const byListingDate = (a, b) => (a.listing_date || '9999').localeCompare(b.listing_date || '9999') || a.no - b.no;
+
 export const UPCOMING_DAYS = 30;
-export function groupForList(ipos, year, month, todayIso, applied) {
-  const waiting = i => applied.has(i.no) && i.first_close == null;
-  const running = i => i.first_close == null && i.sub_end >= todayIso && !i.withdrawn;  // a withdrawn offering is never "running"
-  const mine = ipos.filter(waiting)
-    .sort((a, b) => (a.listing_date || '9999').localeCompare(b.listing_date || '9999') || a.no - b.no);
-  const rest = listForMonth(ipos, year, month).filter(i => !waiting(i));
+export function groupForList(ipos, todayIso, applied) {
+  const waiting = i => waitingForListing(i, applied);
+  const mine = ipos.filter(waiting).sort(byListingDate);
   const horizon = addDays(todayIso, UPCOMING_DAYS);
   return {
     applied: mine,
-    upcoming: ipos.filter(i => !waiting(i) && running(i) && i.sub_start && i.sub_start <= horizon)
+    upcoming: ipos.filter(i => !waiting(i) && runningSubscription(i, todayIso) && i.sub_start && i.sub_start <= horizon)
       .sort((a, b) => a.sub_start.localeCompare(b.sub_start) || a.no - b.no),
-    done: rest.filter(i => !running(i)).sort((a, b) => b.sub_end.localeCompare(a.sub_end) || b.no - a.no),
   };
+}
+
+// The input already excludes closed rows, so starts before this week are still running today.
+export function upcomingByWeek(upcoming, todayIso) {
+  const day = new Date(`${todayIso}T00:00:00Z`).getUTCDay();
+  const thisSunday = addDays(todayIso, (7 - day) % 7);
+  const nextSunday = addDays(thisSunday, 7);
+  const rows = { this: [], next: [], later: [] };
+  for (const ipo of upcoming) {
+    const key = ipo.sub_start <= thisSunday ? 'this' : ipo.sub_start <= nextSunday ? 'next' : 'later';
+    rows[key].push(ipo);
+  }
+  return Object.entries(rows).filter(([, items]) => items.length).map(([key, rows]) => ({ key, rows }));
+}
+
+export function defaultUpcomingWeek(visibleWeeks) {
+  return visibleWeeks.some(week => week.key === 'this') ? 'this' : visibleWeeks[0]?.key ?? null;
+}
+
+export function pastSections(ipos, todayIso) {
+  const waiting = ipos.filter(i => !i.withdrawn && i.first_close == null && i.sub_end && i.sub_end < todayIso).sort(byListingDate);
+  const results = ipos.filter(i => !i.withdrawn && i.first_close != null)
+    .sort((a, b) => (b.listing_date || '').localeCompare(a.listing_date || '') || b.no - a.no);
+  const withdrawn = ipos.filter(i => i.withdrawn).sort((a, b) => (b.sub_end || '').localeCompare(a.sub_end || '') || b.no - a.no);
+  const months = new Map();
+  for (const ipo of results) {
+    const month = ipo.listing_date?.slice(0, 7) || null;
+    if (!months.has(month)) months.set(month, []);
+    months.get(month).push(ipo);
+  }
+  return [
+    { key: 'waiting', count: waiting.length, rows: waiting },
+    { key: 'results', count: results.length, months: Array.from(months, ([month, rows]) => ({ month, rows })) },
+    { key: 'withdrawn', count: withdrawn.length, rows: withdrawn },
+  ].filter(section => section.count > 0);
 }
 
 export function filterListGroups(groups, filters, myBrokers) {
   const mine = filters.mine && myBrokers.size > 0;
   const matches = ipo => (!filters.noSpac || !ipo.is_spac) && (!mine || myBrokerMatches(ipo, myBrokers).length > 0);
-  const applied = groups.applied.filter(matches);
   const upcoming = groups.upcoming.filter(matches);
-  const done = groups.done.filter(matches);
-  const hidden = groups.applied.length - applied.length + groups.upcoming.length - upcoming.length + groups.done.length - done.length;
-  return { applied, upcoming, done, hidden };
+  return { applied: groups.applied, upcoming };
 }
 
 const FILTER_MINE = 'ipo-filter-mine';
@@ -310,7 +366,7 @@ export function nativeAlarms(ipos, applied, myBrokers, nowIso) {
 
 // Text of a calendar bar: the name, "⚠ " in front for a risk stock, "✓ " in front of that when marked as applied.
 // State words (대기 중, 스팩, 경고, 결과 %, 신호 개수) stay out of the bar: the colour and the list below already say them.
-// A one-day continuation piece (the bar began in an earlier week) carries the name too: the bar's ellipsis cuts what does not fit.
+// Text is also available for wide continuation pieces. CSS hides it on narrow pieces.
 export function barLabel({ name, risk, applied }) {  // a withdrawn stock is shown by tone (grey) and strikethrough, not by words
   return `${applied ? '✓ ' : ''}${risk ? '⚠ ' : ''}${name}`;
 }
@@ -370,6 +426,14 @@ const eok = mil => {
   return `${fmtN(Math.round(v))}억 원`;
 };
 const UNKNOWN = '확인 불가';
+const UNKNOWN_RETURN = '수익률 확인 불가';
+const validPrice = price => Number.isFinite(price) && price > 0;
+
+function priceChange(price, offer) {
+  if (!validPrice(price) || !validPrice(offer)) return null;
+  const change = (price / offer - 1) * 100;
+  return Number.isFinite(change) ? change : null;
+}
 
 // The three facts needed to subscribe: price (with the band), the minimum amount, the refund day. Values that are not known
 // say 확인 불가 and are never guessed (no assumed deposit rate). The minimum assumes 10 shares: the page does not show it.
@@ -458,12 +522,15 @@ function signalText(s) {
 export function signalRows(ipo) {
   const rows = (ipo.signals || []).map((s, i) => ({
     key: s.key, label: s.label, text: signalText(s), rule: s.rule || UNKNOWN, severity: s.severity ?? null, i,
-    reason: s.value == null ? '공개 자료에서 값을 확인하지 못했어요' : null,
     tone: s.flag === true ? 'risk' : s.flag == null ? 'unknown' : 'ok',
   }));
   const order = { risk: 0, unknown: 1, ok: 2 };
   rows.sort((a, b) => order[a.tone] - order[b.tone] || (a.tone === 'risk' ? (b.severity ?? -1) - (a.severity ?? -1) : 0) || a.i - b.i);
   return rows.map(({ i, ...r }) => r);
+}
+
+export function signalTableNote(rows) {
+  return rows.some(r => r.text === UNKNOWN) ? '‘확인 불가’는 공개 자료에서 값을 찾지 못한 항목이에요.' : null;
 }
 
 const EVIDENCE = {
@@ -625,10 +692,14 @@ export function factGrid(ipo, todayIso) {
 // A listed stock: the result instead of the verdict (price, open, first close with their changes, listing day).
 export function resultGrid(ipo) {
   const base = ipo.final_price;
-  const change = p => `${p >= base ? '+' : ''}${((p / base - 1) * 100).toFixed(0)}%`;
-  const cells = [{ k: '공모가', v: `${fmtN(base)}원`, s: '' }];
-  if (ipo.open_price != null) cells.push({ k: '시초가', v: `${fmtN(ipo.open_price)}원`, s: change(ipo.open_price), tip: 'open_price' });
-  cells.push({ k: '첫날 종가', v: `${fmtN(ipo.first_close)}원`, s: change(ipo.first_close) });
+  const priceCell = (k, p, s) => validPrice(p) ? { k, v: `${fmtN(p)}원`, s } : { k, v: UNKNOWN, s, unknown: true };
+  const change = p => {
+    const r = priceChange(p, base);
+    return r == null ? UNKNOWN_RETURN : `${r >= 0 ? '+' : ''}${r.toFixed(0)}%`;
+  };
+  const cells = [priceCell('공모가', base, '')];
+  if (ipo.open_price != null) cells.push({ ...priceCell('시초가', ipo.open_price, change(ipo.open_price)), tip: 'open_price' });
+  cells.push(priceCell('첫날 종가', ipo.first_close, change(ipo.first_close)));
   if (ipo.listing_date) cells.push({ k: '상장일', v: monthDay(ipo.listing_date), s: '' });
   return cells;
 }

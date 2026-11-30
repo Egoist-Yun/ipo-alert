@@ -14,9 +14,10 @@
 </head>
 <body>
   <main class="page">
+  <div id="v-main">
    <div id="v-list">
     <header class="head">
-      <h1 class="title">공모주 청약 달력</h1>
+      <h1 class="title" tabindex="-1">공모주 청약 달력</h1>
     </header>
 
     <section class="today-strip" id="today-strip" aria-label="오늘 할 일" hidden></section>
@@ -26,36 +27,64 @@
     <section class="cal" aria-label="월별 청약 일정">
       <div class="cal-nav">
         <button class="nav-btn prev" id="prev" type="button" aria-label="이전 달"></button>
-        <h2 class="month" id="month" aria-live="polite"></h2>
+        <div class="cal-month">
+          <h2 class="month" id="month" aria-live="polite" tabindex="-1"></h2>
+          <button class="btn-small" id="current-month" type="button" hidden>이번 달로</button>
+        </div>
         <button class="nav-btn next" id="next" type="button" aria-label="다음 달"></button>
       </div>
       <div class="dow" aria-hidden="true"><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span><span>일</span></div>
       <div id="weeks"></div>
     </section>
 
-    <section class="list" aria-label="이번 달 청약 목록">
+    <section class="list" aria-label="다가오는 청약 목록">
       <p id="list-status" class="msg list-status" role="status"></p>
       <div id="list" tabindex="-1"></div>
     </section>
-    <a class="btn-medium record-link" id="record-link" href="#record" hidden>실전 성적 보기</a>
-
     <footer class="foot">
       <p id="updated"></p>
     </footer>
    </div>
 
+   <div id="v-past" hidden>
+    <header class="head"><h1 class="title" tabindex="-1">지난 청약</h1></header>
+    <p class="stale" role="status"></p>
+    <div id="closed-list"></div>
+   </div>
+
+   <div id="v-record" hidden>
+    <header class="head"><h1 class="title" tabindex="-1">실전 성적</h1></header>
+    <p class="stale" role="status"></p>
+    <section class="record" id="record" aria-label="실전 성적"></section>
+   </div>
+  </div>
+
    <div id="v-sub" hidden>
     <div class="sub-inner">
     <div class="topbar">
-     <button class="back-btn" id="back" type="button" aria-label="달력으로 돌아가기"></button>
+     <button class="back-btn" id="back" type="button" aria-label="이전 화면으로 돌아가기"></button>
      <p class="topbar-title" id="topbar-title" aria-hidden="true"></p>
-     <h1 class="topbar-title" id="record-title" hidden>실전 성적</h1>
     </div>
-    <section class="detail" id="detail" aria-live="polite" hidden></section>
-    <section class="record" id="record" aria-label="실전 성적" hidden></section>
+    <section class="detail" id="detail" aria-live="polite"></section>
     </div>
    </div>
   </main>
+  <nav class="tab-bar" id="bottom-nav" aria-label="주요 화면" hidden>
+    <div class="tab-strip">
+      <a class="tab" href="#" data-view="list" aria-current="page">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 5h2m4 0h2"/></svg>
+        <span>청약 달력</span>
+      </a>
+      <a class="tab" href="#past" data-view="past">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16m-13-9v6"/></svg>
+        <span>지난 청약</span>
+      </a>
+      <a class="tab" href="#record" data-view="record">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4v16h16M8 16l4-5 3 2 5-6"/></svg>
+        <span>실전 성적</span>
+      </a>
+    </div>
+  </nav>
   <script type="module" src="app.js"></script>
 </body>
 </html>
