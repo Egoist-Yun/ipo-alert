@@ -9,3 +9,9 @@ tests/fixtures/* -text
 /scripts/*model_a*.py text eol=lf
 /scripts/*model_b*.py text eol=lf
 /ipo/config.py text eol=crlf
+
+# Frozen-protocol hashes cover these exact bytes (scripts were frozen as CRLF; JSON records as LF), so no line-ending conversion.
+/scripts/run_model_a2_forward.py -text
+/scripts/run_subscription_rule.py -text
+/docs/ipo-subscription-rule-protocol*.json -text
+/docs/ipo-subscription-rule/*.json -text
