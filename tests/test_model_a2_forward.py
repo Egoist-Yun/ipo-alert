@@ -90,7 +90,7 @@ def detail(price="10,000", comp="5.00:1", lock="12.50%"):
     return lambda url: DETAIL_HTML.format(price=price, comp=comp, lock=lock)
 
 
-def synthetic_a_forecast(directory):
+def synthetic_a_forecast(directory, competition="5.00"):
     import json
     import run_model_a_45_forward as trial
     from record_model_a_forward_prediction import DEFAULT_REGISTRY
@@ -113,7 +113,7 @@ def synthetic_a_forecast(directory):
                                     **{key: "a" * 64 for key in ("dart_time_sha256", "kind_sha256", "dart_document_sha256",
                                                                   "opendart_search_sha256")}},
                 "matched_source_values": {"offer_price": {**location, "value": "10000", "unit": "KRW"},
-                                          "institutional_competition": {**location, "value": "5.00", "unit": "ratio"}}}
+                                          "institutional_competition": {**location, "value": competition, "unit": "ratio"}}}
     saved = trial.forecast(registry, evidence, trial.kst_timestamp("2026-12-04T10:02:00+09:00"), *health)
     directory.mkdir()
     trial.write_immutable_json(directory / f"{CODE}-prediction.json", saved)
@@ -122,10 +122,14 @@ def synthetic_a_forecast(directory):
 
 @pytest.fixture
 def world(tmp_path, monkeypatch):
+    return make_world(tmp_path, monkeypatch)
+
+
+def make_world(tmp_path, monkeypatch, competition="5.00"):
     import run_model_a2_forward as a2
 
     a_dir, a2_dir = tmp_path / "a", tmp_path / "a2"
-    health = synthetic_a_forecast(a_dir)
+    health = synthetic_a_forecast(a_dir, competition)
     monkeypatch.setattr(a2, "PROTOCOL", tmp_path / "protocol.json")
     a2.freeze(now=dt.datetime.fromisoformat("2026-12-01T00:00:00+09:00"))
     monkeypatch.setattr(a2, "get_html", detail())
@@ -255,3 +259,20 @@ def test_v2_protocol_supersedes_committed_v1(world):
     stored = json.loads(a2.PROTOCOL.read_bytes())
     assert stored["schema"] == "model_a2_forward_protocol_v2"
     assert stored["supersedes_protocol_sha256"] == a2.digest(a2.PROTOCOL_V1)
+
+
+@pytest.mark.parametrize("expected, observed, accepted", [
+    ("5.00", "5.01", True), ("5.00", "5.02", False),
+    ("5.01", "5.02", True), ("5.01", "5.03", False),
+    ("500.00", "500.5", True), ("500.00", "501", False),
+])
+def test_capture_tolerance_boundaries(tmp_path, monkeypatch, expected, observed, accepted):
+    a2, a_dir, a2_dir, health, protocol, a_path = make_world(tmp_path, monkeypatch, expected)
+    monkeypatch.setattr(a2, "get_html", detail(comp=f"{observed}:1"))
+    if accepted:
+        a2.capture(CODE, 2352, a2_dir, a_dir, health, now=at("2026-12-05T09:00:00+09:00"))
+        assert (a2_dir / f"{CODE}-lockup.json").exists()
+    else:
+        with pytest.raises(ValueError, match="institutional competition"):
+            a2.capture(CODE, 2352, a2_dir, a_dir, health, now=at("2026-12-05T09:00:00+09:00"))
+        assert not list(a2_dir.glob("*"))

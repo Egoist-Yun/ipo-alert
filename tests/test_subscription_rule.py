@@ -192,14 +192,6 @@ def test_report_detects_changed_files(rule, tmp_path, monkeypatch):
         rule.report(directory, rule.setup())
 
 
-def test_score_requires_closed_listing_session(rule, tmp_path, monkeypatch):
-    directory = tmp_path / "out"
-    monkeypatch.setattr(rule, "get_html", page(code="111111"))
-    rule.record_decision("111111", 1, directory, rule.setup(), now=at("2026-11-30T20:00:00+09:00"))
-    with pytest.raises(ValueError, match="not closed"):
-        rule.score_file("111111", directory, None)
-
-
 def test_decision_rejects_page_for_other_stock(rule, tmp_path):
     with pytest.raises(ValueError, match="stock code"):
         rule.record_decision("9999X0", 1, tmp_path / "out", rule.setup(), now=at("2026-11-30T20:00:00+09:00"))
@@ -295,3 +287,77 @@ def test_score_rejects_missing_row(rule, monkeypatch, tmp_path):
     fake_days(rule, monkeypatch, {"KOSDAQ": [("333333", 5000)]})
     with pytest.raises(ValueError, match="exactly one"):
         rule.score_file("111111", directory, None, now=NOW)
+
+
+def test_score_requires_closed_listing_session_fixed_clock(rule, monkeypatch, tmp_path):
+    directory = decided_one(rule, monkeypatch, tmp_path)
+    fake_days(rule, monkeypatch, {})
+    with pytest.raises(ValueError, match="not closed"):
+        rule.score_file("111111", directory, None, now=at("2026-12-10T15:29:59+09:00"))
+    with pytest.raises(ValueError, match="exactly one"):  # at 15:30:00 the close check passes; the empty KRX data stops it next
+        rule.score_file("111111", directory, None, now=at("2026-12-10T15:30:00+09:00"))
+    assert not (directory / "111111-score.json").exists()
+
+
+def test_score_rejects_name_mismatch_row(rule, monkeypatch, tmp_path):
+    directory = decided_one(rule, monkeypatch, tmp_path)
+    fake_days(rule, monkeypatch, {"KOSDAQ": [("111111", 11700)]})
+    inner = rule.read_day
+
+    def renamed(day, market, key, cache):
+        source = inner(day, market, key, cache)
+        for row in source["rows"]:
+            row["ISU_NM"] = "Another Company"
+        return source
+    monkeypatch.setattr(rule, "read_day", renamed)
+    with pytest.raises(ValueError, match="issuer differs"):
+        rule.score_file("111111", directory, None, now=NOW)
+    assert not (directory / "111111-score.json").exists()
+
+
+def test_score_rejects_source_retrieved_before_close(rule, monkeypatch, tmp_path):
+    directory = decided_one(rule, monkeypatch, tmp_path)
+    fake_days(rule, monkeypatch, {"KOSDAQ": [("111111", 11700)]})
+    inner = rule.read_day
+
+    def early(day, market, key, cache):
+        source = inner(day, market, key, cache)
+        source["retrieved_at_kst"] = "2026-12-10T15:29:59+09:00"
+        return source
+    monkeypatch.setattr(rule, "read_day", early)
+    with pytest.raises(ValueError, match="after listing-day close"):
+        rule.score_file("111111", directory, None, now=NOW)
+    assert not (directory / "111111-score.json").exists()
+
+
+def test_score_twice_rejected(rule, monkeypatch, tmp_path):
+    directory = decided_one(rule, monkeypatch, tmp_path)
+    fake_days(rule, monkeypatch, {"KOSDAQ": [("111111", 11700)]})
+    rule.score_file("111111", directory, None, now=NOW)
+    first = (directory / "111111-score.json").read_bytes()
+    with pytest.raises(ValueError, match="already"):
+        rule.score_file("111111", directory, None, now=at("2026-12-10T18:00:00+09:00"))
+    assert (directory / "111111-score.json").read_bytes() == first
+
+
+def test_day2_pm_rejects_at_16_00(decided):
+    rule, directory = decided
+    with pytest.raises(ValueError, match="window"):
+        rule.record_competition("999990", "day2_pm", directory, now=at("2026-12-02T16:00:00+09:00"))
+    assert not (directory / "999990-competition-day2_pm.json").exists()
+    rule.record_competition("999990", "day2_pm", directory, now=at("2026-12-02T15:59:59+09:00"))
+
+
+def test_decision_rejects_blank_page_stock_code(rule, monkeypatch, tmp_path):
+    monkeypatch.setattr(rule, "get_html", page(code=""))
+    with pytest.raises(ValueError, match="stock code"):
+        rule.record_decision("999990", 1, tmp_path / "out", rule.setup(), now=at("2026-11-30T20:00:00+09:00"))
+    assert not list((tmp_path / "out").glob("*"))
+
+
+@pytest.mark.xfail(strict=True, reason="report() reads only the three known labels, so a stray label file is ignored")
+def test_report_rejects_unknown_competition_label_file(decided):
+    rule, directory = decided
+    (directory / "999990-competition-day3.json").write_text("{}", encoding="utf-8")
+    with pytest.raises(ValueError):
+        rule.report(directory, rule.setup())
