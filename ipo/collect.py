@@ -40,6 +40,8 @@ def apply_detail(ipo: Ipo, detail: dict) -> None:
     ipo.market = detail["market"]
     ipo.industry = detail["industry"]
     ipo.below_band_pct = detail["below_band_pct"]
+    ipo.below_band_min_pct = detail["below_band_min_pct"]
+    ipo.below_band_max_pct = detail["below_band_max_pct"]
     ipo.float_pct = detail["float_pct"]
     for key in ("revenue_mil", "net_income_mil", "capital_mil", "par_value", "old_share_pct", "inst_count",
                 "retail_competition"):

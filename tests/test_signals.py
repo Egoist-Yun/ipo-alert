@@ -119,3 +119,22 @@ def test_every_signal_key_has_a_glossary_entry_in_the_web_app():
     keys = set(_by_key(NEXI, 0.6))
     assert keys == {"price_position", "inst_competition", "lockup", "below_band", "float", "mood"}
     assert keys <= glossary
+
+
+def test_below_band_ceiling_under_the_threshold_settles_the_signal_without_a_value():
+    def below(ceiling):
+        scored = score(Ipo(no=1, name="a", url="u", below_band_max_pct=ceiling), None)
+        return next(s for s in scored.signals if s["key"] == "below_band"), scored.unknown_count
+
+    settled, fewer = below(0.63)
+    open_, all_unknown = below(40.0)
+    assert (settled["flag"], settled["value"], settled["max"]) == (False, None, 0.63)
+    assert open_["flag"] is None and "max" not in open_
+    assert fewer == all_unknown - 1
+
+
+def test_below_band_floor_over_the_threshold_flags_the_signal_without_a_value():
+    scored = score(Ipo(no=1, name="a", url="u", below_band_min_pct=25.0, below_band_max_pct=60.0), None)
+    got = next(s for s in scored.signals if s["key"] == "below_band")
+    assert (got["flag"], got["value"], got["min"], got["severity"] > 0) == (True, None, 25.0, True)
+    assert scored.flag_count == 1

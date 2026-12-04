@@ -226,6 +226,15 @@ def test_float_pct_is_unknown_when_a_reversed_table_does_not_add_up():
     assert parse_detail(page)["float_pct"] is None
 
 
+def test_float_pct_reversed_order_with_a_prefixed_header():
+    page = _float_page("합계", (100, 100, 35.91, 64.09), order=("유통가능물량", "공모 후 매각제한물량"))
+    assert parse_detail(page)["float_pct"] == 35.91
+
+
+def test_float_pct_is_unknown_when_the_total_ratio_is_the_whole():
+    assert parse_detail(_float_page("합계", (100, 100, 100, 100)))["float_pct"] is None
+
+
 def _price_page(*rows, total="1,000,000", band="14,000 ~ 17,000 원"):
     body = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
     return (f"<table><tr><td>희망공모가액</td><td>{band}</td></tr></table><table><tr><td>구분</td><td>참여건수</td><td>신청주식수</td><td>비율(%)</td></tr>"
@@ -261,3 +270,54 @@ def test_below_band_accepts_a_range_row_written_without_a_tilde():
                        ("14,000원 초과 17,000원 미만", "1", "19,500", "2%"), ("14,000원", "-", "-", "-"),
                        ("14,000원 미만", "1", "500", "-"))
     assert parse_detail(page)["below_band_pct"] == 0.05
+
+
+def _bids(*rows, band="14,000 ~ 17,000 원", total=None):
+    """A demand price table from (label, shares) pairs; the stated ratio is left blank so the value must come from the shares."""
+    n = sum(s for _, s in rows)
+    return _price_page(*[(label, "1", f"{s:,}", "%") for label, s in rows], total=f"{n if total is None else total:,}", band=band)
+
+
+def _below_band(*rows, **kw):
+    got = parse_detail(_bids(*rows, **kw))
+    return got["below_band_pct"], got["below_band_max_pct"]
+
+
+def test_below_band_adds_up_every_row_under_the_band_bottom():
+    assert _below_band(("17,000원 초과", 5), ("17,000원 (밴드상단)", 15), ("14,000원 초과 ~ 17,000원 미만", 10), ("14,000원 (밴드하단)", 52),
+                       ("13,000원 이상 ~ 14,000원 미만", 12), ("11,000원 이상 13,000원 미만", 3), ("11,000원 미만", 1), ("가격 미제시", 2)) == (16.0, None)
+
+
+def test_below_band_counts_a_single_price_and_a_row_without_a_space():
+    assert _below_band(("17,000원", 94), ("13,000원", 5), ("13,000원미만", 1)) == (6.0, None)
+    assert _below_band(("미제시", 10), ("17,000원이상", 80), ("17000원미만-14,000원초과", 4), ("밴드하단미만", 6)) == (6.0, None)
+
+
+def test_below_band_reads_a_period_used_as_the_thousands_separator():
+    assert _below_band(("17.000원(상단)", 60), ("14,000원(하단) 초과 ~ 17,000원(상단) 미만", 10), ("14,000원", 10), ("14,000원(하단) 미만", 20)) == (20.0, None)
+
+
+def test_below_band_gives_only_bounds_when_a_row_straddles_the_band_bottom():
+    assert _below_band(("17,000원", 970), ("17,000원 미만", 30)) == (None, 3.0)
+    got = parse_detail(_bids(("17,000원", 40), ("13,000원", 25), ("17,000원 미만", 35)))
+    assert (got["below_band_pct"], got["below_band_min_pct"], got["below_band_max_pct"]) == (None, 25.0, 60.0)
+
+
+def test_below_band_stated_percentage_wins_over_rounding_but_not_over_further_rows_under_the_band():
+    top, low = ("17,000원", "1", "800", "80%"), ("14,000원(하단) 미만", "1", "104", "10%")
+    assert parse_detail(_price_page(top, ("14,000원", "1", "96", "10%"), low, total="1,000"))["below_band_pct"] == 10.0
+    more = ("11,000원 이상 13,000원 미만", "1", "96", "10%")
+    assert parse_detail(_price_page(top, more, low, total="1,000"))["below_band_pct"] == 20.0
+
+
+def test_below_band_is_unknown_for_a_row_it_cannot_read_or_a_total_that_does_not_match():
+    assert _below_band(("17,000원", 90), ("기타", 10)) == (None, None)
+    assert _below_band(("17,000원", 90), ("15원 ~ 800원", 10)) == (None, None)   # far below the band: a misread, not an order
+    assert _below_band(("17,000원", 90), ("13,000원", 10), total=101) == (None, None)
+
+
+def test_below_band_uses_the_summary_share_count_when_the_total_row_is_broken():
+    page = _bids(("17,000원", 90), ("13,000원", 10), total=0)
+    summary = "<table><tr><td>참여건수</td><td>신청주식수</td><td>단순경쟁</td></tr><tr><td>5</td><td>100</td><td>2:1</td></tr></table>"
+    assert parse_detail(page + summary)["below_band_pct"] == 10.0
+    assert parse_detail(page + summary.replace(">100<", ">101<"))["below_band_pct"] is None

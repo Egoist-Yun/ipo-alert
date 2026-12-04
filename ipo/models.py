@@ -21,6 +21,8 @@ class Ipo:
     inst_competition: float | None = None
     lockup_pct: float | None = None
     below_band_pct: float | None = None
+    below_band_min_pct: float | None = None   # only bounds are known when a price row straddles the band bottom
+    below_band_max_pct: float | None = None
     float_pct: float | None = None
     revenue_mil: int | None = None
     net_income_mil: int | None = None

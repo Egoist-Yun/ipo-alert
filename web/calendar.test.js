@@ -2001,3 +2001,15 @@ test('verdictHeader: waiting for the demand forecast, the box says when it runs'
   assert.equal(wait({ demand_start: '2026-11-25' }), '수요예측 11/25부터');
   assert.equal(wait({}), null);
 });
+
+test('signalRows: a share known only by its ceiling says so and counts as normal', () => {
+  const [row] = signalRows({ signals: [{ key: 'below_band', label: '하단 미만 신청', value: null, max: 0.63, flag: false, rule: '20% 이상' }] });
+  assert.equal(row.text, '0.63% 이하');
+  assert.equal(row.tone, 'ok');
+});
+
+test('signalRows: a share known only by its floor says so and counts as risk', () => {
+  const [row] = signalRows({ signals: [{ key: 'below_band', label: '하단 미만 신청', value: null, min: 25, flag: true, rule: '20% 이상', severity: 0.25 }] });
+  assert.equal(row.text, '25% 이상');
+  assert.equal(row.tone, 'risk');
+});

@@ -54,6 +54,14 @@ def score(ipo: Ipo, mood: float | None) -> Ipo:
                 f"{round(config.MOOD_BAD_RATIO * config.MOOD_WINDOW)}/{config.MOOD_WINDOW} 이상",
                 _at_least(config.MOOD_BAD_RATIO, mood)),
     ]
+    floor, ceiling = ipo.below_band_min_pct, ipo.below_band_max_pct
+    if ipo.below_band_pct is None:
+        # the share itself stays unknown, but its bounds can still settle which side of the threshold it is on
+        below = next(s for s in signals if s["key"] == "below_band")
+        if floor is not None and floor >= config.MAX_BELOW_BAND_PCT:
+            below.update(flag=True, min=floor, severity=_at_least(config.MAX_BELOW_BAND_PCT, floor))
+        elif ceiling is not None and ceiling < config.MAX_BELOW_BAND_PCT:
+            below.update(flag=False, max=ceiling)
     return replace(
         ipo,
         signals=signals,

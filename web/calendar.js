@@ -558,7 +558,10 @@ const moodDenominator = rule => { const m = /\/(\d+)/.exec(rule || ''); return m
 
 function signalText(s) {
   const v = s.value;
-  if (v == null) return UNKNOWN;
+  if (v == null) {   // only a bound is known: the data marks which one settles the signal
+    if (s.min != null) return `${s.min}% 이상`;
+    return s.max != null ? `${s.max}% 이하` : UNKNOWN;
+  }
   if (s.key === 'price_position') return s.flag === true ? '하단 확정' : `${fmtN(v)}원`;
   if (s.key === 'inst_competition') return `${Math.round(v)}대 1`;
   if (s.key === 'mood') {

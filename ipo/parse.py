@@ -223,28 +223,77 @@ def _shares(cell: str) -> int | None:
     return int(digits) if digits.isdigit() else None
 
 
-def _demand_below_band(rows: list[list[str]], band_low: int | None) -> float | None:
-    """The below-band share of one demand-price table when no row states it as a percentage: worked out from the share counts
-    of a "(하단) 미만" row whose ratio is "-", or 0 when the rows add up to the total and none of them is under the band."""
+def _demand_summary_shares(soup) -> int | None:
+    """The share count of the (참여건수, 신청주식수, 단순경쟁) summary table."""
+    for table in soup.find_all("table"):
+        if table.find("table"):
+            continue
+        rows = [[_text(c) for c in tr.find_all(["td", "th"])] for tr in table.find_all("tr")]
+        if len(rows) >= 2 and len(rows[0]) == 3 and "신청주식수" in rows[0][1] and len(rows[1]) == 3:
+            return _shares(rows[1][1])
+    return None
+
+
+def _price_range(label: str, band_low: int) -> tuple[float, float] | str | None:
+    """The prices [low, high) a demand-table row covers, "none" for orders without a price, None when the label is not understood."""
+    text = re.sub(r"\s|[(][^)]*[)]|밴드", "", label)
+    if "미제시" in text:
+        return "none"
+    if text in ("미만", "하단미만") and re.search(r"하단", label):
+        return (0, band_low)
+    text = re.sub(r"(?<=\d)[.,](?=\d{3}(?!\d))", "", text)   # some pages write 15.800원
+    one = r"(\d+)원?(초과|이상|미만|이하)?"
+    m = re.fullmatch(one + r"(?:[~-]?" + one + r")?", text)
+    if not m:
+        return None
+    a, first, b, second = m.groups()
+    prices = [int(p) for p in (a, b) if p]
+    if any(p < band_low / 3 for p in prices):
+        return None   # nobody bids that far under the band: the label was misread
+    if b:
+        return (min(prices), max(prices)) if first or second or "~" in text else None
+    price = prices[0]
+    if first in ("초과", "이상"):
+        return (price, float("inf"))
+    if first == "미만":
+        return (0, price)
+    if first == "이하":
+        return (0, price + 1)
+    return (price, price + 1)
+
+
+def _demand_below_band(rows: list[list[str]], band_low: int | None, summary_shares: int | None) -> tuple[float | None, float | None, float | None]:
+    """(below-band share, floor, ceiling) of one demand-price table, worked out from the share counts of its price rows. The
+    share is given when every row is clearly under or not under the band bottom; floor and ceiling only when some row straddles it.
+    Nothing unless the rows add up to the total row (or, when that row is broken, to the summary table's count)."""
     total_row = next((r for r in rows if r and re.sub(r"\s", "", r[0]) == "합계" and len(r) >= 4), None)
     total = _shares(total_row[2]) if total_row else None
-    if not band_low or not total:
-        return None
-    counted = 0
+    if not band_low or total_row is None:
+        return None, None, None
+    counted = under = straddling = 0
     for cells in rows[1:]:
         if cells is total_row or len(cells) < 4:
             continue
         shares = _shares(cells[2])
         if shares is None:
-            return None
-        if _is_below_band_row(cells[0], band_low):
-            return round(shares / total * 100, 2) if cells[3] == "-" else None
-        label = re.sub(r"\s", "", cells[0])
-        price = re.fullmatch(r"([\d,]+)원?(?:\([^)]*\))?(?:(?:초과|이상).*)?", label)
-        if not label.startswith("가격미제시") and not (price and int(price.group(1).replace(",", "")) >= band_low):
-            return None  # a row that may hide orders under the band
+            return None, None, None
+        if shares == 0:
+            continue
+        span = _price_range(cells[0], band_low)
+        if span is None:
+            return None, None, None
         counted += shares
-    return 0.0 if counted == total else None
+        if span == "none":
+            continue
+        if span[1] <= band_low:
+            under += shares
+        elif span[0] < band_low:
+            straddling += shares
+    if not counted or counted != (total or summary_shares):
+        return None, None, None
+    if straddling:
+        return None, round(under / counted * 100, 2), round((under + straddling) / counted * 100, 2)
+    return round(under / counted * 100, 2), None, None
 
 
 def _float_pct(rows: list[list[str]]) -> float | None:
@@ -258,10 +307,11 @@ def _float_pct(rows: list[list[str]]) -> float | None:
     if not ratios:
         return None
     headers = [re.sub(r"\s", "", c) for r in rows for c in r]
-    free = next((i for i, c in enumerate(headers) if re.match(r"유통가능(물량|주식)", c)), None)
-    locked = next((i for i, c in enumerate(headers) if re.match(r"매각제한(물량|주식)", c)), None)
-    if free is None or locked is None or free > locked:
-        return ratios[-1]
+    free = next((i for i, c in enumerate(headers) if re.search(r"유통가능(물량|주식)", c)), None)
+    locked = next((i for i, c in enumerate(headers) if re.search(r"매각제한(물량|주식)", c)), None)
+    if free is None or locked is None or free >= locked:
+        # 100 here means the percentages are shares of each column (or of nothing but the total), not the free float
+        return ratios[-1] if ratios[-1] is None or ratios[-1] < 100 else None
     # free float first: it is the second to last ratio, trusted only when the two add up to the whole
     pair = ratios[-2:]
     return pair[0] if len(pair) == 2 and None not in pair and abs(sum(pair) - 100) <= 0.5 else None
@@ -283,19 +333,24 @@ def parse_detail(html: str) -> dict:
     lock = _label_value(soup, "의무보유확약") or ""
     band_low = int(band[0].replace(",", "")) if band else None
 
-    below_band = None
+    below_band = below_min = below_max = stated_below = None
     float_pct = None
+    summary_shares = _demand_summary_shares(soup)
     for table in soup.find_all("table"):
         if table.find("table"):
             continue
         rows = [[_text(c) for c in tr.find_all(["td", "th"])] for tr in table.find_all("tr")]
         for cells in rows:
-            if cells and below_band is None and _is_below_band_row(cells[0], band_low):
-                below_band = _last_pct(cells)
-        if below_band is None and "신청주식수" in _text(table):
-            below_band = _demand_below_band(rows, band_low)
+            if cells and stated_below is None and _is_below_band_row(cells[0], band_low):
+                stated_below = _last_pct(cells)
+        if below_band is None and below_max is None and "신청주식수" in _text(table):
+            below_band, below_min, below_max = _demand_below_band(rows, band_low, summary_shares)
         if float_pct is None and "유통가능" in _text(table):
             float_pct = _float_pct(rows)
+
+    # the page's own percentage wins over the sum of share counts unless the two are clearly different rows
+    if stated_below is not None and (below_band is None or abs(below_band - stated_below) <= 0.6):
+        below_band, below_min, below_max = stated_below, None, None
 
     return {
         "market": _label_value(soup, "시장구분"),
@@ -310,6 +365,8 @@ def parse_detail(html: str) -> dict:
         "inst_competition": _num(_label_value(soup, "기관경쟁률") or ""),
         "lockup_pct": _num(lock) if "%" in lock else None,
         "below_band_pct": below_band,
+        "below_band_min_pct": below_min,
+        "below_band_max_pct": below_max,
         "float_pct": float_pct,
         "revenue_mil": _int(_label_value(soup, "매출액") or ""),
         "net_income_mil": _int(_label_value(soup, "순이익") or ""),
