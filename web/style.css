@@ -174,6 +174,9 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .brokers .broker:only-child { grid-column: 1 / -1; }
 .brokers .nm { font-size: 0.9375rem; font-weight: 600; }
 .brokers .sub { color: var(--muted); font-size: 0.8125rem; }
+/* subscription open: the broker buttons are the leading action (TDS xlarge: 56px, 16px radius) */
+.brokers.primary .broker { height: 56px; border-radius: 16px; background: var(--weak-bg); color: var(--weak-fg); }
+.brokers.primary .sub { color: var(--weak-fg); }
 /* number grid: two equal columns, no cards, a rule on top */
 .facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg); margin-top: var(--space-lg); padding: var(--space-lg) 0; border-top: 1px solid var(--border); }
 .fact .k { color: var(--muted); font-size: 0.8125rem; }
@@ -235,6 +238,8 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .kv .v.unknown { color: var(--muted); font-weight: 400; }
 .p { text-wrap: pretty; color: var(--foreground); font-size: 0.9375rem; line-height: 1.5; }
 .btn-large { display: flex; align-items: center; justify-content: center; width: 100%; height: 48px; margin: var(--space-md) 0 0; border-radius: 14px; background: var(--weak-bg); color: var(--weak-fg); font-size: 1rem; font-weight: 600; }
+.btn-large.secondary { background: var(--surface); color: var(--body); }
+.opens { margin-top: var(--space-lg); color: var(--foreground); font-size: 0.9375rem; font-weight: 600; }
 .today { color: var(--weak-fg); font-weight: 600; }
 .btn-medium { display: inline-flex; align-items: center; justify-content: center; height: 38px; margin-top: var(--space-xl); padding: 0 var(--space-lg); border-radius: 10px; background: var(--weak-bg); color: var(--weak-fg); font-size: 0.9375rem; font-weight: 600; text-decoration: none; }
 

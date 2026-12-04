@@ -317,6 +317,21 @@ export function showApplyButton(ipo, applied) {
   return !ipo.withdrawn || applied.has(ipo.no);
 }
 
+// Which action leads on the detail screen. Before the subscription opens there is nothing to report yet; while it is open
+// the broker buttons (when on screen) lead, unless a decline warning or an existing mark means nothing should be pushed.
+export function subscribeActions(ipo, applied, todayIso, hasBrokers) {
+  const on = applied.has(ipo.no);
+  const live = ipo.first_close == null && !ipo.withdrawn;
+  const notStarted = live && Boolean(ipo.sub_start && ipo.sub_start > todayIso);
+  const open = live && Boolean(ipo.sub_start && ipo.sub_start <= todayIso && ipo.sub_end >= todayIso);
+  return {
+    opensOn: notStarted ? ipo.sub_start : null,
+    showApply: showApplyButton(ipo, applied) && (on || !notStarted),
+    applySecondary: on || hasBrokers,
+    promoteBrokers: hasBrokers && open && !on && badgeInfo(ipo, todayIso).tone !== 'risk',
+  };
+}
+
 // Local alarm for each stock the user marked as applied: 08:30 KST on its listing day (pre-market orders open then).
 // Pure: the app schedules exactly this list and cancels anything else it had scheduled.
 export function listingAlarms(ipos, applied, nowIso) {

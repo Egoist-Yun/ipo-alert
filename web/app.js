@@ -1,4 +1,4 @@
-import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, signalCountText, moodReference, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
+import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, signalCountText, moodReference, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, subscribeActions, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
 import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, similarBasis, monthShiftFromKey, upcomingByWeek, defaultUpcomingWeek, pastSections, parseRouteHash, barsForWeek } from './calendar.js';
 import { kstToday, signalTableNote, UPCOMING_DAYS } from './calendar.js';
 import { brokerLinks, showBrokerButtons, isAndroid, brokerAction, isNativeApp, normalizeBroker, readMyBrokers, saveMyBrokers, toggleMyBroker, myBrokerMatches } from './brokers.js';
@@ -320,11 +320,11 @@ function alarmNodes(ipo) {
   return state.alarmOff ? [h('p', { class: 'p' }, '알림이 꺼져 있어요')] : [];
 }
 
-function appliedNodes(ipo) {
-  if (!state.canApply || !showApplyButton(ipo, state.applied)) return [];
+function appliedNodes(ipo, actions) {
+  if (!state.canApply || !actions.showApply) return [];
   const on = state.applied.has(ipo.no);
   return [h('button', {
-    class: 'btn-large', type: 'button', 'aria-pressed': on ? 'true' : 'false',
+    class: actions.applySecondary ? 'btn-large secondary' : 'btn-large', type: 'button', 'aria-pressed': on ? 'true' : 'false',
     onclick: async () => {
       state.applied = toggleApplied(state.applied, ipo.no);
       saveApplied(localStore(), state.applied);
@@ -500,7 +500,11 @@ function renderDetail() {
   }
   // conclusion -> action -> numbers -> evidence
   nodes.push(...(listed ? factNodes(resultGrid(ipo), 'result') : verdictNodes(ipo)));
-  nodes.push(...appliedNodes(ipo), ...alarmNodes(ipo), ...brokerNodes(ipo));
+  const brokerRow = brokerNodes(ipo);
+  const actions = subscribeActions(ipo, state.applied, kstToday(), brokerRow.length > 0);
+  if (actions.opensOn) nodes.push(h('p', { class: 'opens' }, `${md(actions.opensOn)}부터 청약할 수 있어요`));
+  if (actions.promoteBrokers) brokerRow[0].classList.add('primary');
+  nodes.push(...brokerRow, ...appliedNodes(ipo, actions), ...alarmNodes(ipo));
   if (!listed) nodes.push(...factNodes(factGrid(ipo, kstToday()), 'subscribe'));
   // The rest of the offering information is folded (closed by default); rows without a value are not shown.
   const offerRows = offerInfoRows(ipo);
