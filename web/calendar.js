@@ -620,7 +620,7 @@ export const GLOSSARY = {
   below_band: '기관 주문 중 희망 가격 범위의 최저가보다 낮게 써낸 비율이에요. 높으면 기관들이 이 가격을 비싸다고 본다는 뜻이에요.',
   price_position: '공모가가 희망 가격 범위의 어디서 정해졌는지예요. 상단 이상이면 수요가 강했고, 하단 이하면 수요가 약했다는 뜻이에요.',
   float: '상장 첫날 바로 팔 수 있는 주식 비율이에요. 높으면 파는 물량이 몰려 가격이 내려가기 쉽고, 낮으면 그 부담이 적어요.',
-  mood: '최근 상장한 공모주 가운데 첫날 공모가 아래로 끝난 비율이에요. 높으면 공모주 시장이 식어 있다는 뜻이에요.',
+  mood: '최근 상장한 공모주 가운데 첫날 공모가 아래로 끝난 비율이에요. 높으면 공모주 시장이 식어 있다는 뜻이에요. 위험 신호 개수에는 넣지 않아요.',
   retail_competition: '개인이 신청한 주식이 배정 물량의 몇 배인지예요. 높으면 인기가 많다는 뜻이지만, 그만큼 받는 주식 수는 줄어요.',
   demand: '청약 전에 기관들이 원하는 가격과 수량을 써내는 절차예요. 이 결과로 공모가가 정해져요.',
   open_price: '상장 첫날 처음 거래된 가격이에요. 공모가보다 낮으면 손해를 보고 시작해요.',
@@ -637,12 +637,13 @@ const LEVEL = { strong: '강한 하락 경고', warn: '하락 경고', none: '�
 const CAUTION_FLAGS = 2;
 
 // After the subscription closes the judgment follows the open-price model and can differ from the pre-subscription one:
-// a before → now line says so (shown only when both are known and differ; data from before warning_pre existed shows nothing).
+// a line saying what it was before says so (shown only when both are known and differ; data from before warning_pre existed shows nothing).
 function judgmentShift(ipo, warning) {
   if (!(ipo.prediction || {}).open_down || ipo.warning_pre === undefined) return null;
   if (warning === (ipo.warning_pre || null)) return null;
   const retail = ipo.retail_competition != null ? `일반청약 ${Math.round(ipo.retail_competition)}대 1` : '일반청약 경쟁률';
-  return { change: `청약 전: ${LEVEL[ipo.warning_pre || 'none']} → 지금: ${LEVEL[warning || 'none']}`, note: `${retail} 반영` };
+  // The title above already says what the judgment is now: this line only says what it was.
+  return { change: `청약 전: ${LEVEL[ipo.warning_pre || 'none']}에서 바뀜`, note: `${retail} 반영` };
 }
 
 // The big number and bar under the title: how likely the stock is to start/close below the offer price, and where the
@@ -651,7 +652,11 @@ function probabilityGauge(ipo) {
   const p = ipo.prediction || {};
   const [what, model] = p.open_down ? ['시작할', p.open_down] : ['마칠', p.prob || {}];
   if (!Number.isFinite(model.p_down) || !Number.isFinite(model.threshold)) return null;
-  return { p: Math.round(model.p_down * 100), t: Math.round(model.threshold * 100), label: `첫날 공모가보다 낮게 ${what} 확률` };
+  const t = Math.round(model.threshold * 100);
+  // 29.6% must not print as 30% next to "30%부터 경고" while no warning is given.
+  const rounded = Math.round(model.p_down * 100);
+  const shown = model.p_down < model.threshold ? Math.min(rounded, t - 1) : rounded;
+  return { p: shown, t, label: `첫날 공모가보다 낮게 ${what} 확률` };
 }
 
 function predictionConflict(prediction) {
@@ -664,12 +669,18 @@ function predictionConflict(prediction) {
   return `가격 예측은 +${gain}%지만 하락 경고와 엇갈려요`;
 }
 
+// When the demand forecast runs, for a stock still waiting for its result.
+function demandDates({ demand_start: start, demand_end: end }) {
+  if (!validIsoDate(start)) return null;
+  return validIsoDate(end) ? `수요예측 ${monthDay(start)}~${monthDay(end)}` : `수요예측 ${monthDay(start)}부터`;
+}
+
 // The verdict header: kind 'warn' (red box), 'caution' (grey box: no warning but 2+ risk signals), 'ok' (plain line),
 // 'wait' (no demand forecast yet); null for listed stocks and spacs.
 export function verdictHeader(ipo) {
   if (ipo.withdrawn) return { kind: 'wait', title: '청약이 철회됐어요', gauge: null, trust: null, conflict: false, shift: null, predictionConflict: null };
   if (ipo.is_spac || ipo.first_close != null) return null;
-  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', gauge: null, trust: null, conflict: false, shift: null, predictionConflict: null };
+  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', gauge: null, trust: demandDates(ipo), conflict: false, shift: null, predictionConflict: null };
   const p = ipo.prediction || {};
   // The detail box follows the list badge when the warning comes only from the model.
   const warning = declineWarning(ipo);

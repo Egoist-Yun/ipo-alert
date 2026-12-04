@@ -1140,7 +1140,7 @@ test('verdictHeader: warning box, no-warning line, waiting, spac and listed stoc
   const calm = verdictHeader({ ...UCAST, warning: null, signals: [sig('lockup', '확약', 9, false, '5% 미만', 0.5)], prediction: {} });
   assert.deepEqual(calm, { kind: 'ok', title: '하락 경고 없음', gauge: null, trust: null, conflict: false, shift: null, predictionConflict: null });
   assert.equal(verdictHeader({ ...UCAST, warning: null, prediction: { conflict: true } }).conflict, true);
-  assert.deepEqual(verdictHeader({ ...UCAST, inst_competition: null }), { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', gauge: null, trust: null, conflict: false, shift: null, predictionConflict: null });
+  assert.deepEqual(verdictHeader({ ...UCAST, inst_competition: null }), { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', gauge: null, trust: '수요예측 11/9~11/13', conflict: false, shift: null, predictionConflict: null });
   assert.equal(verdictHeader({ ...UCAST, first_close: 21000 }), null);
   assert.equal(verdictHeader({ ...UCAST, is_spac: true }), null);
 });
@@ -1229,17 +1229,17 @@ const SHIFT = { ...UCAST, warning: null, warning_pre: 'strong', retail_competiti
 test('verdictHeader: the judgment changed after the subscription (strong warning before, none now)', () => {
   const v = verdictHeader(SHIFT);
   assert.equal(v.kind, 'caution');   // UCAST carries 5 counted risk signals (+ the market mood reference)
-  assert.deepEqual(v.shift, { change: '청약 전: 강한 하락 경고 → 지금: 경고 없음', note: '일반청약 172대 1 반영' });
+  assert.deepEqual(v.shift, { change: '청약 전: 강한 하락 경고에서 바뀜', note: '일반청약 172대 1 반영' });
   assert.deepEqual(v.gauge, { p: 21, t: 25, label: '첫날 공모가보다 낮게 시작할 확률' });
 });
 
 test('verdictHeader: the judgment changed the other way (none before, warning now)', () => {
   const v = verdictHeader({ ...SHIFT, warning: 'warn', warning_pre: null, prediction: { open_down: { p_down: 0.31, threshold: 0.25, warn: true, warned: 16, caught: 10 } } });
   assert.equal(v.kind, 'warn');
-  assert.deepEqual(v.shift, { change: '청약 전: 경고 없음 → 지금: 하락 경고', note: '일반청약 172대 1 반영' });
+  assert.deepEqual(v.shift, { change: '청약 전: 경고 없음에서 바뀜', note: '일반청약 172대 1 반영' });
   assert.deepEqual(v.gauge, { p: 31, t: 25, label: '첫날 공모가보다 낮게 시작할 확률' });
   const sw = verdictHeader({ ...SHIFT, warning: 'warn', warning_pre: 'strong', prediction: SHIFT.prediction });   // strong before, plain warning now: also a change
-  assert.equal(sw.shift.change, '청약 전: 강한 하락 경고 → 지금: 하락 경고');
+  assert.equal(sw.shift.change, '청약 전: 강한 하락 경고에서 바뀜');
 });
 
 test('verdictHeader: no transition lines when both judgments agree, without an open-price model, or in old data', () => {
@@ -1880,7 +1880,7 @@ test('detail: the verdict box shows the probability as a big number with a bar a
   assert.equal(box.querySelector('.gauge-fill').getAttribute('style'), 'width:16%');
   assert.equal(box.querySelector('.gauge-mark').getAttribute('style'), 'left:30%');
   assert.equal(box.querySelector('.gauge-rule').textContent, '30%부터 경고');
-  assert.equal(box.querySelector('.shift').textContent, '청약 전: 하락 경고 → 지금: 경고 없음');
+  assert.equal(box.querySelector('.shift').textContent, '청약 전: 하락 경고에서 바뀜');
   assert.equal(box.querySelector('.shift-note').textContent, '일반청약 524대 1 반영');
 });
 
@@ -1980,4 +1980,24 @@ test('past screen: says what the percentage is, and a closed subscription no lon
   assert.equal(list.querySelector('.result-note').textContent, '%는 공모가와 비교한 첫날 마지막 가격');
   assert.ok(list.querySelector('.result-note').className.includes('signal-note'));
   assert.ok(!list.textContent.includes('최소 증거금'));
+});
+
+// ---- small wording and rounding fixes ----
+test('gauge: a probability just under the threshold is not rounded up onto the warning line', () => {
+  const at = (p_down, threshold) => verdictHeader({ no: 1, inst_competition: 900, prediction: { open_down: { p_down, threshold, warn: p_down >= threshold } } }).gauge;
+  assert.equal(at(0.296, 0.3).p, 29);
+  assert.equal(at(0.301, 0.304).p, 29);
+  assert.equal(at(0.3, 0.3).p, 30);
+  assert.equal(at(0.16, 0.3).p, 16);
+});
+
+test('mood help says the line is not one of the counted risk signals', () => {
+  assert.ok(calendar.GLOSSARY.mood.endsWith('위험 신호 개수에는 넣지 않아요.'));
+});
+
+test('verdictHeader: waiting for the demand forecast, the box says when it runs', () => {
+  const wait = o => verdictHeader({ no: 1, inst_competition: null, ...o }).trust;
+  assert.equal(wait({ demand_start: '2026-11-25', demand_end: '2026-12-01' }), '수요예측 11/25~12/1');
+  assert.equal(wait({ demand_start: '2026-11-25' }), '수요예측 11/25부터');
+  assert.equal(wait({}), null);
 });
