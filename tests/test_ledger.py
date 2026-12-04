@@ -148,3 +148,25 @@ def test_ledger_file_round_trip_and_missing_file(tmp_path):
     assert load_ledger(p) == {}
     save_ledger(p, {"1": {"name": "A"}})
     assert load_ledger(p) == {"1": {"name": "A"}}
+
+
+def test_summary_lists_each_resolved_judgment_newest_listing_first():
+    led = {"1": {**entry("strong", True, True), "name": "A", "listing_date": "2026-11-24"},
+           "2": {**entry(None, False, True), "name": "B", "listing_date": "2026-11-30"},
+           "3": {**entry("warn", True, True), "name": "C", "listing_date": "2026-12-02", "result": None}}
+    led["1"]["result"].update(open_return=-0.2, close_return=-0.3)
+    led["2"]["result"].update(open_return=0.1, close_return=-0.05)
+    s = summarize(led)
+    assert s["post"]["items"] == [
+        {"no": 2, "name": "B", "listing_date": "2026-11-30", "judgment": "none", "down": False, "change": 0.1},
+        {"no": 1, "name": "A", "listing_date": "2026-11-24", "judgment": "strong", "down": True, "change": -0.2},
+    ]
+    assert [(i["no"], i["down"], i["change"]) for i in s["pre"]["items"]] == [(2, True, -0.05), (1, True, -0.3)]
+
+
+def test_summary_items_leave_out_pre_records_made_after_the_subscription_started():
+    led = {"1": {**entry("strong", True, True), "name": "A"}}
+    led["1"]["pre"]["sub_start"] = "2026-11-18"  # saved on the opening day itself
+    s = summarize(led)
+    assert s["pre"]["items"] == []
+    assert [i["no"] for i in s["post"]["items"]] == [1]

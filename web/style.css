@@ -150,7 +150,7 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 [hidden] { display: none !important; }
 .record:empty { display: none; }
 .panel { padding: var(--space-xl) 0 0; border-top: 1px solid var(--border); }
-.panel .name { color: var(--foreground); font-size: 1.25rem; font-weight: 700; line-height: 1.5; text-wrap: balance; }
+.panel h1.name { color: var(--foreground); font-size: 1.25rem; font-weight: 700; line-height: 1.5; text-wrap: balance; }
 .chips { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-sm); margin: var(--space-md) 0 0; }
 .chips .badge { background: var(--surface); color: var(--body); }
 .chips .broker-chip { position: relative; }
@@ -197,7 +197,8 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 /* signal table: signal | this stock | the rule that makes it a risk */
 .sec { margin-top: var(--space-md); padding-top: var(--space-lg); border-top: 1px solid var(--border); }
 .sec h2 { color: var(--foreground); font-size: 1rem; font-weight: 600; text-wrap: balance; }
-.sec h2 span { color: var(--danger); }
+.sec h2 span { color: var(--muted); }
+.sec h2 span.risk { color: var(--danger); }
 .sig { width: 100%; table-layout: fixed; margin-top: var(--space-sm); border-collapse: collapse; font-size: 0.875rem; }
 .sig th { padding: var(--space-sm) 0; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 0.8125rem; font-weight: 400; text-align: right; }
 .sig th:first-child { width: 42%; }

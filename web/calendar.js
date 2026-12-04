@@ -137,6 +137,26 @@ const RECORD_MODELS = {
   post: { title: '청약 마감 뒤 판단', rule: '첫날 시작 가격이 공모가보다 낮으면 하락' },
 };
 
+// The row names the price its percentage compares: the past list shows the closing one for the same stock.
+const RECORD_PRICE = { pre: '첫날 마지막 가격', post: '첫날 시작 가격' };
+
+function recordItem({ no, name, judgment, change }, key) {
+  const r = Number.isFinite(change) ? Number((change * 100).toFixed(0)) : null;
+  return { no, name, text: `${LEVEL[judgment]} · ${RECORD_PRICE[key]}`, badge: r == null ? null : `${r > 0 ? '+' : ''}${r}%`, tone: r > 0 ? 'gain' : r < 0 ? 'loss' : 'done' };
+}
+
+// A listed stock: the judgment saved before its listing (the after-subscription one first) and what then happened.
+export function listedVerdict(ipo, ledger) {
+  if (ipo.first_close == null) return null;
+  for (const [key, did] of [['post', '시작'], ['pre', '마감']]) {
+    const item = ledger?.[key]?.items?.find(i => i.no === ipo.no);
+    if (!item) continue;
+    return { kind: item.judgment === 'none' ? 'ok' : 'warn', when: RECORD_MODELS[key].title, title: LEVEL[item.judgment],
+      actual: `실제: 공모가${item.down ? '보다 낮게' : ' 이상에서'} ${did}` };
+  }
+  return null;
+}
+
 export function recordRows(ledger) {
   if (!ledger) return null;
   const models = [];
@@ -154,7 +174,8 @@ export function recordRows(ledger) {
       rows.push(['하락을 미리 알린 횟수', m.n_down ? `하락 ${m.n_down}번 중 ${m.caught}번` : '하락한 종목 없음']);
     }
     if (m.pending) rows.push(['결과를 기다리는 종목', `${m.pending}개`]);
-    models.push({ ...text, rows });
+    const items = (m.items || []).map(i => recordItem(i, key));
+    models.push({ ...text, rows, ...(items.length && { items }) });
     resolved += done;
     pending += m.pending ?? 0;
     if (m.early) early = true;
@@ -565,6 +586,11 @@ export function signalCountText(ipo) {
   return `${signalRows(ipo).length}개 중 ${riskCount(ipo)}개`;
 }
 
+// Red only when there is something to heed: a decline warning, or enough risk signals (the same line as the list badge).
+export function signalCountTone(ipo) {
+  return declineWarning(ipo) || riskCount(ipo) >= CAUTION_FLAGS ? 'risk' : '';
+}
+
 // The market mood as one reference line under the table (not counted): null when the value is unknown.
 export function moodReference(ipo) {
   const s = (ipo.signals || []).find(x => x.key === MOOD_KEY);
@@ -740,7 +766,8 @@ export function factGrid(ipo, todayIso) {
 
   const listing = { k: '상장 · 환불', v: ipo.listing_date ? monthDay(ipo.listing_date) : '미정',
     s: ipo.refund_date ? `환불 ${monthDay(ipo.refund_date)}` : '환불일 확인 불가', unknown: !ipo.listing_date, today: false };
-  return [price, deposit, subscription, listing];
+  // A withdrawn offering has nothing to pay, list or refund by the old schedule.
+  return ipo.withdrawn ? [price, subscription] : [price, deposit, subscription, listing];
 }
 
 // A listed stock: the result instead of the verdict (price, open, first close with their changes, listing day).

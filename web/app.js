@@ -1,4 +1,4 @@
-import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, signalCountText, moodReference, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, subscribeActions, pushPanelState, pushTargetNo, countMarksIn, laterWeeks } from './calendar.js';
+import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, signalCountText, moodReference, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, subscribeActions, pushPanelState, pushTargetNo, countMarksIn, laterWeeks, listedVerdict, signalCountTone } from './calendar.js';
 import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, similarBasis, monthShiftFromKey, upcomingByWeek, defaultUpcomingWeek, pastSections, parseRouteHash, barsForWeek } from './calendar.js';
 import { kstToday, signalTableNote, UPCOMING_DAYS } from './calendar.js';
 import { brokerLinks, showBrokerButtons, isAndroid, brokerAction, isNativeApp, normalizeBroker, readMyBrokers, saveMyBrokers, toggleMyBroker, myBrokerMatches } from './brokers.js';
@@ -163,7 +163,8 @@ function listRow(ipo, { big, applied, result } = {}) {
   const title = `${applied ? '✓ ' : ''}${ipo.name}`;
   const mine = !listed && !ipo.withdrawn ? myBrokerMatches(ipo, state.myBrokers).join(', ') : '';
   const badge = badgeInfo(ipo, today);
-  const deposit = listed ? null : minimumDeposit(ipo);
+  const closed = ipo.sub_end && ipo.sub_end < today;
+  const deposit = listed || closed || ipo.withdrawn ? null : minimumDeposit(ipo);
   const meta = [rest, badge.schedule, deposit && `최소 증거금 ${deposit}`].filter(Boolean).join(' · ');
   return h('button', { class: 'row', type: 'button', onclick: () => select(ipo.no) },
     h('span', {}, h('span', { class: `name${big ? ' big' : ''}` }, title),
@@ -243,7 +244,8 @@ function renderPast() {
       const date = month ? `${month.slice(0, 4)}년 ${Number(month.slice(5))}월` : '상장일 미정';
       return h('section', { class: 'group' }, h('h3', { class: 'result-month' }, `${date} · ${rows.length}개`), pastRows(rows, true));
     }) : pastRows(section.rows);
-    return h('section', { class: 'group' }, h('h2', {}, title), items);
+    const note = section.key === 'results' && h('p', { class: 'signal-note result-note' }, '%는 공모가와 비교한 첫날 마지막 가격');
+    return h('section', { class: 'group' }, h('h2', {}, title), note, items);
   });
   $('closed-list').replaceChildren(...(groups.length ? groups : [h('p', { class: 'msg' }, '지난 청약이 없어요.')]));
 }
@@ -506,7 +508,7 @@ function renderDetail() {
     nodes.push(h('p', { class: 'broker-hint' }, hint));
   }
   // conclusion -> action -> numbers -> evidence
-  nodes.push(...(listed ? factNodes(resultGrid(ipo), 'result') : verdictNodes(ipo)));
+  nodes.push(...(listed ? [...listedNodes(ipo), ...factNodes(resultGrid(ipo), 'result')] : verdictNodes(ipo)));
   const brokerRow = brokerNodes(ipo);
   const actions = subscribeActions(ipo, state.applied, kstToday(), brokerRow.length > 0);
   if (actions.opensOn) nodes.push(h('p', { class: 'opens' }, `${md(actions.opensOn)}부터 청약할 수 있어요`));
@@ -554,6 +556,11 @@ function verdictNodes(ipo) {
   return [box, v.conflict && h('p', { class: 'p' }, '가격 예측은 오를 것으로 보지만, 위험 신호가 많아요.')].filter(Boolean);
 }
 
+function listedNodes(ipo) {
+  const v = listedVerdict(ipo, state.ledger);
+  return v ? [h('div', { class: `verdict ${v.kind}` }, h('p', { class: 'shift-note' }, v.when), h('h2', {}, v.title), h('p', { class: 'trust' }, v.actual))] : [];
+}
+
 // A range like 18,000~25,000원 has no spaces: let it break after the "~" (never inside a number) when the cell is too narrow.
 function breakAtTilde(text) {
   const parts = String(text).split('~');
@@ -582,7 +589,7 @@ function signalNodes(ipo) {
       h('td', { class: 'rule' }, r.rule)))));
   const note = signalTableNote(rows);
   const mood = moodReference(ipo);   // the market mood: a reference under the table, not one of the counted signals
-  return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, signalCountText(ipo))), table,
+  return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', { class: signalCountTone(ipo) }, signalCountText(ipo))), table,
     note && h('p', { class: 'signal-note' }, note),
     mood && h('p', { class: 'p mood-ref has-tip' }, term(mood.text, 'mood')))];
 }
@@ -604,11 +611,13 @@ function probabilityNodes(ipo) {
     return [h('p', { class: 'p' }, `예측을 만들지 못했어요. ${why}`)];
   }
   const nodes = [];
-  if (p.prob) {
-    nodes.push(h('h2', { class: 'model-heading' }, '청약 전 모델: 공모가 아래로 끝날 확률'));
+  // The number in the verdict box is not repeated here.
+  const shown = verdictHeader(ipo)?.gauge ? (p.open_down ? 'open_down' : 'prob') : null;
+  if (p.prob && shown !== 'prob') {
+    nodes.push(h('h2', { class: 'model-heading' }, '청약 전 판단: 첫날 공모가보다 낮게 마칠 확률'));
     nodes.push(kv('첫날 종가 기준', `${(p.prob.p_down * 100).toFixed(0)}%`, p.prob.warn ? 'flag' : ''));
   }
-  if (p.open_down) {
+  if (p.open_down && shown !== 'open_down') {
     nodes.push(h('h2', { class: 'model-heading' }, '청약 마감 후 참고: 시초가가 공모가 아래일 확률'));
     nodes.push(kv('일반청약 경쟁률 반영', `${(p.open_down.p_down * 100).toFixed(0)}%`, p.open_down.warn ? 'flag' : ''));
   }
@@ -652,7 +661,7 @@ function referenceNodes(ipo) {
       more.length ? h('details', { class: 'drop' }, h('summary', {}, h('span', {}, `나머지 ${more.length}개 보기`)), more.map(stockRow)) : null));
   }
   const e = p.open || p.close;
-  const title = e ? ['참고: 가격 예측', ...averageErrorTerm(e.mae)] : ['참고: 비슷했던 과거 공모주'];
+  const title = e ? '참고: 가격 예측' : '참고: 비슷했던 과거 공모주';
   return [h('h2', { class: 'model-heading' }, title), ...inner];
 }
 
@@ -671,13 +680,21 @@ function renderRecord() {
   else if (!r.models.length) nodes.push(h('p', { class: 'p' }, '아직 저장해 둔 판단이 없어요.'));
   else {
     if (ledger.since) nodes.push(h('p', { class: 'record-since' }, `${md(ledger.since)}부터 상장 전에 저장해 둔 판단이 실제로 맞았는지 세어요.`));
-    for (const { title, rule, rows } of r.models) {
+    for (const { title, rule, rows, items } of r.models) {
       nodes.push(h('h2', { class: 'record-model' }, title), h('p', { class: 'record-rule' }, rule));
       for (const [label, value] of rows) nodes.push(kv(label, value));
+      for (const item of items || []) nodes.push(recordRow(item));
     }
     if (r.early) nodes.push(h('p', { class: 'p record-early' }, '아직 사례가 적어서 잘 맞는지 판단하기 일러요.'));
   }
   $('record').replaceChildren(h('div', { class: 'panel' }, nodes), ...pushPanelNodes());
+}
+
+// One counted stock under its model: the judgment saved before listing and the result.
+function recordRow({ no, name, text, badge, tone }) {
+  return h('button', { class: 'row', type: 'button', onclick: () => select(no) },
+    h('span', {}, h('span', { class: 'name' }, name), h('span', { class: 'meta' }, text)),
+    badge && h('span', { class: `badge ${tone}` }, badge));
 }
 
 // App push (FCM): only in the Android app whose build has the plugin; an older APK and any browser do nothing here.

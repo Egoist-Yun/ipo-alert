@@ -121,6 +121,14 @@ def fill_results(ledger: dict, ipos: list[Ipo], now: datetime) -> int:
     return filled
 
 
+def _item(no: str, entry: dict, phase: str, target: str) -> dict:
+    """One resolved judgment as the screens show it: what was said before the listing and what happened."""
+    rec, result = entry[phase], entry["result"]
+    judgment = "none" if not rec.get("warn") else "strong" if rec.get("level") == "strong" else "warn"
+    return {"no": int(no), "name": entry.get("name"), "listing_date": entry.get("listing_date"), "judgment": judgment,
+            "down": result[target], "change": result.get("open_return" if target == "open_down" else "close_return")}
+
+
 def summarize(ledger: dict, subscription_starts: dict[str, str] | None = None) -> dict:
     """Score pre records only when their save time is provably before subscription day."""
     subscription_starts = subscription_starts or {}
@@ -129,13 +137,15 @@ def summarize(ledger: dict, subscription_starts: dict[str, str] | None = None) -
         saved = [e for no, e in ledger.items() if key in e and not e.get("withdrawn")
                  and (key != "pre" or _eligible_pre(e[key], subscription_starts.get(no)))]
         done = [e for e in saved if (e.get("result") or {}).get(target) is not None]
+        items = [_item(no, e, key, target) for no, e in ledger.items() if e in done]
+        items.sort(key=lambda i: (i["listing_date"] or "", i["no"]), reverse=True)
         warned = [e for e in done if e[key].get("warn")]
         strong = [e for e in warned if e[key].get("level") == "strong"]
         n_down = sum(1 for e in done if e["result"][target])
         out[key] = {"saved": len(saved), "resolved": len(done), "pending": len(saved) - len(done),
                     "warned": len(warned), "caught": sum(1 for e in warned if e["result"][target]),
                     "strong_warned": len(strong), "strong_caught": sum(1 for e in strong if e["result"][target]),
-                    "n_down": n_down, "early": n_down < config.LEDGER_MIN_DOWNS}
+                    "n_down": n_down, "early": n_down < config.LEDGER_MIN_DOWNS, "items": items}
     return out
 
 

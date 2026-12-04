@@ -1380,7 +1380,7 @@ test('withdrawn: badge, bar tone, day status and verdict', () => {
   assert.equal(barTone(WD, '2026-11-20'), 'done');
   assert.equal(dayStatus({ ...WD, listing_date: '2026-11-20' }, '2026-11-20'), null);
   assert.deepEqual(verdictHeader(WD), { kind: 'wait', title: '청약이 철회됐어요', gauge: null, trust: null, conflict: false, shift: null, predictionConflict: null });
-  assert.equal(factGrid(WD, '2026-11-20')[2].s, '철회됨');
+  assert.equal(factGrid(WD, '2026-11-20')[1].s, '철회됨');
 });
 
 test('withdrawn: list groups, alarms and listing marks', () => {
@@ -1900,4 +1900,84 @@ test('detail: how often this warning was right sits directly under the warning t
     prediction: { open_down: { p_down: 0.62, threshold: 0.3, warn: true, strong_warned: 9, strong_caught: 7 } } }]);
   const box = app.get('detail').querySelector('.verdict');
   assert.deepEqual(box.children.map(el => el.className || el.tag), ['has-tip', 'trust', 'gauge']);
+});
+
+// ---- Listed stocks keep the judgment saved before listing; screen cleanup ----
+const judged = (o = {}) => ({ no: 77, name: 'A', listing_date: '2026-11-30', judgment: 'strong', down: true, change: -0.26, ...o });
+const LEDGER = { since: '2026-11-18', post: model({ items: [judged()] }), pre: model({ items: [judged({ no: 88, name: 'B', judgment: 'none', down: false, change: 0.06 })] }) };
+
+test('listedVerdict: the saved judgment next to what really happened, the after-subscription one first', () => {
+  const listed = no => ({ no, first_close: 9000 });
+  assert.deepEqual(calendar.listedVerdict(listed(77), LEDGER), { kind: 'warn', when: '청약 마감 뒤 판단', title: '강한 하락 경고', actual: '실제: 공모가보다 낮게 시작' });
+  assert.deepEqual(calendar.listedVerdict(listed(88), LEDGER), { kind: 'ok', when: '청약 전 판단', title: '경고 없음', actual: '실제: 공모가 이상에서 마감' });
+  const both = { post: LEDGER.post, pre: { items: [judged({ judgment: 'none' })] } };
+  assert.equal(calendar.listedVerdict(listed(77), both).when, '청약 마감 뒤 판단');
+  assert.equal(calendar.listedVerdict({ no: 77 }, LEDGER), null);       // not listed yet
+  assert.equal(calendar.listedVerdict(listed(5), LEDGER), null);        // nothing saved
+  assert.equal(calendar.listedVerdict(listed(77), null), null);
+  assert.equal(calendar.listedVerdict(listed(77), { post: model() }), null);  // data from before items existed
+});
+
+test('detail: a listed stock shows the saved judgment above its result numbers', async () => {
+  const app = appFixture('#77');
+  await app.load(undefined, LEDGER);
+  const box = app.get('detail').querySelector('.verdict');
+  assert.equal(box.className, 'verdict warn');
+  assert.equal(box.textContent, '청약 마감 뒤 판단강한 하락 경고실제: 공모가보다 낮게 시작');
+  const order = app.get('detail').querySelector('.panel').children.map(el => el.className);
+  assert.ok(order.indexOf('verdict warn') < order.indexOf('facts result'));
+});
+
+test('record screen lists which stocks each count came from, and a row opens the stock', async () => {
+  const app = appFixture('#record');
+  await app.load(undefined, LEDGER);
+  const rows = app.get('record').querySelectorAll('.row');
+  assert.deepEqual(rows.map(el => el.textContent), ['B경고 없음 · 첫날 마지막 가격+6%', 'A강한 하락 경고 · 첫날 시작 가격-26%']);
+  assert.deepEqual(rows.map(el => el.querySelector('.badge').className), ['badge gain', 'badge loss']);
+  rows[1].click();
+  assert.equal(app.location.hash, '#77');
+});
+
+test('signalCountTone: red only with a warning or two or more risk signals', () => {
+  assert.equal(calendar.signalCountTone({ flag_count: 1, inst_competition: 9 }), '');
+  assert.equal(calendar.signalCountTone({ flag_count: 0, inst_competition: 9 }), '');
+  assert.equal(calendar.signalCountTone({ flag_count: 2, inst_competition: 9 }), 'risk');
+  assert.equal(calendar.signalCountTone({ flag_count: 1, inst_competition: 9, warning: 'warn' }), 'risk');
+});
+
+test('factGrid: a withdrawn stock shows no deposit and no listing or refund day', () => {
+  const g = factGrid({ ...WD, final_price: 10000, retail_deposit_pct: 50, refund_date: '2026-11-27' }, '2026-11-20');
+  assert.deepEqual(g.map(c => c.k), ['공모가', '청약']);
+});
+
+test('detail: the model fold does not repeat the probability already shown in the box', async () => {
+  const app = appFixture('#2343', { now: '2026-12-05T03:00:00Z' });
+  const prob = { p_down: 0.4, threshold: 0.35, warn: true };
+  await app.load([{ ...ENKI, warning: null, prediction: { ...PRICE_PREDICTION, prob, open_down: { p_down: 0.16, threshold: 0.3, warn: false } } }]);
+  const text = modelBlock(app.get('detail')).textContent;
+  assert.ok(!text.includes('16%'));
+  assert.ok(text.includes('청약 전 판단: 첫날 공모가보다 낮게 마칠 확률'));
+  assert.ok(text.includes('40%'));
+  const headings = modelBlock(app.get('detail')).querySelectorAll('.model-heading').map(el => el.textContent);
+  assert.ok(headings.includes('참고: 가격 예측'));  // the error margin stays on the rows only
+});
+
+test('detail: when the box shows the pre-subscription probability, the fold has no probability section', async () => {
+  const app = appFixture('#2343', { now: '2026-12-05T03:00:00Z' });
+  await app.load([{ ...ENKI, prediction: { ...PRICE_PREDICTION, prob: { p_down: 0.4, threshold: 0.35, warn: true }, open_down: null } }]);
+  assert.ok(!modelBlock(app.get('detail')).textContent.includes('확률'));
+});
+
+test('past screen: says what the percentage is, and a closed subscription no longer shows its deposit', async () => {
+  const app = appFixture('#past');
+  const money = { final_price: 10000, retail_deposit_pct: 50 };
+  await app.load([
+    { no: 1, name: '대기주', sub_start: '2026-11-18', sub_end: '2026-11-19', listing_date: '2026-12-02', inst_competition: 100, ...money },
+    { no: 2, name: '상장주', first_close: 9000, listing_date: '2026-11-20', ...money },
+    { no: 3, name: '철회주', withdrawn: '2026-11-20', sub_start: '2026-11-30', sub_end: '2026-12-01', ...money },
+  ]);
+  const list = app.get('closed-list');
+  assert.equal(list.querySelector('.result-note').textContent, '%는 공모가와 비교한 첫날 마지막 가격');
+  assert.ok(list.querySelector('.result-note').className.includes('signal-note'));
+  assert.ok(!list.textContent.includes('최소 증거금'));
 });
