@@ -694,7 +694,7 @@ export function verdictHeader(ipo) {
   const gauge = probabilityGauge(ipo);
   const conflict = !!p.conflict;
   if (risks >= CAUTION_FLAGS) {
-    return { kind: 'caution', title: `하락 경고는 아니에요 · 위험\u00a0신호\u00a0${risks}개`, gauge, trust: null, conflict, shift, predictionConflict: null };
+    return { kind: 'caution', title: `하락 경고 아님 · 위험\u00a0신호\u00a0${risks}개`, gauge, trust: null, conflict, shift, predictionConflict: null };
   }
   return { kind: 'ok', title: '하락 경고 없음', gauge, trust: null, conflict, shift, predictionConflict: null };
 }

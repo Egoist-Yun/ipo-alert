@@ -1209,7 +1209,7 @@ test('patternSummary: an unknown close rate stays a dash, and zero is a measured
 test('verdictHeader: no warning but 2+ risk signals gives a grey caution box with the count in the title, never listing the signals', () => {
   const v = verdictHeader({ ...UCAST, warning: null, prediction: {} });
   assert.equal(v.kind, 'caution');
-  assert.equal(v.title, '하락 경고는 아니에요 · 위험\u00a0신호\u00a05개');   // six flagged signals, but the market mood is not counted
+  assert.equal(v.title, '하락 경고 아님 · 위험\u00a0신호\u00a05개');   // six flagged signals, but the market mood is not counted
   const one = verdictHeader({ ...UCAST, warning: null, signals: [UCAST_SIGNALS[0], { ...UCAST_SIGNALS[1], flag: false }], prediction: {} });
   assert.equal(one.kind, 'ok');
   assert.equal(one.title, '하락 경고 없음');
@@ -1218,7 +1218,7 @@ test('verdictHeader: no warning but 2+ risk signals gives a grey caution box wit
 test('verdictHeader: the caution box starts at exactly 2 risk signals', () => {
   const two = verdictHeader({ ...UCAST, warning: null, signals: [UCAST_SIGNALS[0], UCAST_SIGNALS[1]], prediction: {} });
   assert.equal(two.kind, 'caution');
-  assert.equal(two.title, '하락 경고는 아니에요 · 위험\u00a0신호\u00a02개');
+  assert.equal(two.title, '하락 경고 아님 · 위험\u00a0신호\u00a02개');
   assert.equal(verdictHeader({ ...UCAST, warning: null, signals: [UCAST_SIGNALS[0]], prediction: {} }).kind, 'ok');
 });
 
