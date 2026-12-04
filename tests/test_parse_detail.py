@@ -198,3 +198,66 @@ def test_is_missing_page_recognises_the_alert_only_page_and_nothing_else():
     assert is_missing_page("<html><body>점검 중입니다</body></html>") is False               # short but not the "no such page" message
     assert is_missing_page(alert + " " * 1000) is False                                      # a long page that merely contains the words
     assert is_missing_page("") is False
+
+
+# ---- real table variants that used to read as "확인 불가" (pages 2331, 2332, 2338, 2339, 2342, 2343) ----
+def _float_page(total_label, ratios, order=("매각제한물량", "유통가능물량"), percent="%"):
+    head = "".join(f"<td>{h}</td>" for h in ("구분", "공모 전", "공모 후", *order, "매각제한 기간"))
+    row = f"<td>{total_label}</td>" + "".join(f"<td>1,000</td><td>{r}{percent}</td>" for r in ratios) + "<td>-</td>"
+    return f"<table><tr><td>시장구분</td><td>코스닥</td></tr></table><table><tr>{head}</tr><tr>{row}</tr></table>"
+
+
+def test_float_pct_reads_the_total_row_however_it_is_spelled():
+    for label in ("합계", "총계", "합 계", "총 계", "공모 후 합계"):
+        assert parse_detail(_float_page(label, (100, 100, 62.05, 37.95)))["float_pct"] == 37.95, label
+
+
+def test_float_pct_follows_the_column_headers_when_the_free_float_comes_first():
+    page = _float_page("총계", (100, 100, 35.01, 64.99), order=("유통가능물량", "매각제한물량"))
+    assert parse_detail(page)["float_pct"] == 35.01
+
+
+def test_float_pct_without_percent_signs():
+    assert parse_detail(_float_page("합계", (100, 100, 77.29, 22.71), percent=""))["float_pct"] == 22.71
+
+
+def test_float_pct_is_unknown_when_a_reversed_table_does_not_add_up():
+    page = _float_page("합계", (100, 100, "-", 64.99), order=("유통가능물량", "매각제한물량"))
+    assert parse_detail(page)["float_pct"] is None
+
+
+def _price_page(*rows, total="1,000,000", band="14,000 ~ 17,000 원"):
+    body = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in rows)
+    return (f"<table><tr><td>희망공모가액</td><td>{band}</td></tr></table><table><tr><td>구분</td><td>참여건수</td><td>신청주식수</td><td>비율(%)</td></tr>"
+            f"{body}<tr><td>합계</td><td>10건</td><td>{total}주</td><td>100%</td></tr></table>")
+
+
+ABOVE = [("가격 미제시", "2", "10,000", "1%"), ("17000원(상단)", "7", "970,000", "97%"),
+         ("14000원 초과 ~ 17000원 미만", "-", "-", "-")]
+
+
+def test_below_band_is_zero_when_a_complete_table_has_no_row_under_the_band_bottom():
+    page = _price_page(*ABOVE, ("14000(하단)", "1", "20,000", "2%"))
+    assert parse_detail(page)["below_band_pct"] == 0.0
+
+
+def test_below_band_is_zero_when_nobody_bid_at_the_bottom_either():
+    assert parse_detail(_price_page(("가격미제시", "2", "30,000", "3%"), ("17,000원 (상단)", "7", "970,000", "97%")))["below_band_pct"] == 0.0
+
+
+def test_below_band_stays_unknown_when_the_rows_do_not_add_up_or_lump_lower_prices():
+    assert parse_detail(_price_page(*ABOVE, ("14000(하단)", "1", "5,000", "0.5%")))["below_band_pct"] is None
+    lumped = _price_page(("17,000원", "7", "970,000", "97%"), ("17,000원 미만", "3", "30,000", "3%"))
+    assert parse_detail(lumped)["below_band_pct"] is None
+
+
+def test_below_band_row_with_a_dash_ratio_is_worked_out_from_the_shares():
+    page = _price_page(*ABOVE, ("14,000원(하단)", "1", "19,500", "2%"), ("14,000원(하단) 미만", "1", "500", "-"))
+    assert parse_detail(page)["below_band_pct"] == 0.05
+
+
+def test_below_band_accepts_a_range_row_written_without_a_tilde():
+    page = _price_page(("17,000원 초과", "1", "10,000", "1%"), ("17,000원", "7", "970,000", "97%"),
+                       ("14,000원 초과 17,000원 미만", "1", "19,500", "2%"), ("14,000원", "-", "-", "-"),
+                       ("14,000원 미만", "1", "500", "-"))
+    assert parse_detail(page)["below_band_pct"] == 0.05

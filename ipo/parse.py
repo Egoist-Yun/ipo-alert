@@ -215,6 +215,58 @@ def _is_below_band_row(label: str, band_low: int | None) -> bool:
     return bool(m and band_low and int(m.group(1).replace(",", "")) == band_low)
 
 
+def _shares(cell: str) -> int | None:
+    """A share count cell of the demand table: "-" means none."""
+    digits = re.sub(r"[,주\s]", "", cell)
+    if digits == "-":
+        return 0
+    return int(digits) if digits.isdigit() else None
+
+
+def _demand_below_band(rows: list[list[str]], band_low: int | None) -> float | None:
+    """The below-band share of one demand-price table when no row states it as a percentage: worked out from the share counts
+    of a "(하단) 미만" row whose ratio is "-", or 0 when the rows add up to the total and none of them is under the band."""
+    total_row = next((r for r in rows if r and re.sub(r"\s", "", r[0]) == "합계" and len(r) >= 4), None)
+    total = _shares(total_row[2]) if total_row else None
+    if not band_low or not total:
+        return None
+    counted = 0
+    for cells in rows[1:]:
+        if cells is total_row or len(cells) < 4:
+            continue
+        shares = _shares(cells[2])
+        if shares is None:
+            return None
+        if _is_below_band_row(cells[0], band_low):
+            return round(shares / total * 100, 2) if cells[3] == "-" else None
+        label = re.sub(r"\s", "", cells[0])
+        price = re.fullmatch(r"([\d,]+)원?(?:\([^)]*\))?(?:(?:초과|이상).*)?", label)
+        if not label.startswith("가격미제시") and not (price and int(price.group(1).replace(",", "")) >= band_low):
+            return None  # a row that may hide orders under the band
+        counted += shares
+    return 0.0 if counted == total else None
+
+
+def _float_pct(rows: list[list[str]]) -> float | None:
+    """The free-float ratio of the shareholder table. The column order differs between pages, so the headers decide."""
+    total = next((r for r in rows if r and re.fullmatch(r"(공모후)?(합계|총계)", re.sub(r"\s", "", r[0]))), None)
+    if total is None:
+        return None
+    ratios = [_num(c) for c in total[1:] if "%" in c]
+    if not ratios and len(total) >= 9:  # a table printed without percent signs: (shares, ratio) x 4
+        ratios = [_num(total[i]) for i in (2, 4, 6, 8)]
+    if not ratios:
+        return None
+    headers = [re.sub(r"\s", "", c) for r in rows for c in r]
+    free = next((i for i, c in enumerate(headers) if re.match(r"유통가능(물량|주식)", c)), None)
+    locked = next((i for i, c in enumerate(headers) if re.match(r"매각제한(물량|주식)", c)), None)
+    if free is None or locked is None or free > locked:
+        return ratios[-1]
+    # free float first: it is the second to last ratio, trusted only when the two add up to the whole
+    pair = ratios[-2:]
+    return pair[0] if len(pair) == 2 and None not in pair and abs(sum(pair) - 100) <= 0.5 else None
+
+
 # Labels every real detail page has (checked on 900+ cached pages from 2015 on). If none is found the page layout changed (or the
 # page is not a detail page): fail loudly instead of returning an all-empty record that looks like valid data.
 DETAIL_ANCHORS = ("시장구분", "공모청약일", "희망공모가액")
@@ -236,14 +288,14 @@ def parse_detail(html: str) -> dict:
     for table in soup.find_all("table"):
         if table.find("table"):
             continue
-        for tr in table.find_all("tr"):
-            cells = [_text(c) for c in tr.find_all(["td", "th"])]
-            if not cells:
-                continue
-            if below_band is None and _is_below_band_row(cells[0], band_low):
+        rows = [[_text(c) for c in tr.find_all(["td", "th"])] for tr in table.find_all("tr")]
+        for cells in rows:
+            if cells and below_band is None and _is_below_band_row(cells[0], band_low):
                 below_band = _last_pct(cells)
-            if float_pct is None and re.fullmatch(r"(공모\s*후\s*)?합계", cells[0]) and "유통가능" in _text(table):
-                float_pct = _last_pct(cells)
+        if below_band is None and "신청주식수" in _text(table):
+            below_band = _demand_below_band(rows, band_low)
+        if float_pct is None and "유통가능" in _text(table):
+            float_pct = _float_pct(rows)
 
     return {
         "market": _label_value(soup, "시장구분"),
