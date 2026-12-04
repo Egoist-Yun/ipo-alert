@@ -815,6 +815,20 @@ export function pastWeeks(weeks, todayIso, year, month) {
   return { count: over.length, from: over[0][0], to: over[over.length - 1].slice(-1)[0] };
 }
 
+// The current month shows this week and the next one; the weeks after them fold into one line. Counts the subscriptions that
+// start there (one already on screen that runs into it is not new) and my listing days. Nothing there: nothing folds.
+export function laterWeeks(weeks, bars, marks, todayIso, year, month) {
+  const none = { fromIndex: weeks.length, from: null, to: null, count: 0, mine: 0 };
+  if (todayIso.slice(0, 7) !== `${year}-${pad(month)}`) return none;
+  const fromIndex = weeks.findIndex(week => week.includes(todayIso)) + 2;
+  const days = weeks.slice(fromIndex).flat().filter(Boolean);
+  if (!days.length) return none;
+  const from = days[0], to = days[days.length - 1];
+  const count = new Set(bars.filter(b => b.start >= from && b.start <= to).map(b => b.no)).size;
+  const mine = countMarksIn(marks, from, to);
+  return count || mine ? { fromIndex, from, to, count, mine } : none;
+}
+
 // How many different calendar bars touch a date range (for the "지난 청약 N건" line).
 export function countBarsIn(bars, from, to) {
   return bars.filter(b => b.start <= to && b.end >= from).length;
