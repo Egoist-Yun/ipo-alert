@@ -1,11 +1,11 @@
-import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, signalCountText, moodReference, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, subscribeActions, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
+import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, signalCountText, moodReference, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, subscribeActions, pushPanelState, pushTargetNo, countMarksIn, laterWeeks } from './calendar.js';
 import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, similarBasis, monthShiftFromKey, upcomingByWeek, defaultUpcomingWeek, pastSections, parseRouteHash, barsForWeek } from './calendar.js';
 import { kstToday, signalTableNote, UPCOMING_DAYS } from './calendar.js';
 import { brokerLinks, showBrokerButtons, isAndroid, brokerAction, isNativeApp, normalizeBroker, readMyBrokers, saveMyBrokers, toggleMyBroker, myBrokerMatches } from './brokers.js';
 
 const $ = id => document.getElementById(id);
 const loadedAt = Date.now();
-const state = { ipos: [], year: 0, month: 0, selected: null, ledger: null, routed: false, tab: 'list', applied: new Set(), myBrokers: new Set(), hintNo: null, canApply: false, alarmOff: false, weekOpen: {}, withdrawnOpen: false, pastOpen: false, pastKey: '', push: { perm: null }, load: 'idle', filters: null };
+const state = { ipos: [], year: 0, month: 0, selected: null, ledger: null, routed: false, tab: 'list', applied: new Set(), myBrokers: new Set(), hintNo: null, canApply: false, alarmOff: false, weekOpen: {}, withdrawnOpen: false, pastOpen: false, laterOpen: false, pastKey: '', push: { perm: null }, load: 'idle', filters: null };
 
 function h(tag, props, ...kids) {
   const el = document.createElement(tag);
@@ -82,7 +82,7 @@ function renderCalendar(today = kstToday()) {
   weeks.replaceChildren();
   const grid = monthGrid(year, month);
   // The weeks of the shown month that are already over fold into one line (only in the month that contains today).
-  if (state.pastKey !== `${year}-${month}`) { state.pastKey = `${year}-${month}`; state.pastOpen = false; }
+  if (state.pastKey !== `${year}-${month}`) { state.pastKey = `${year}-${month}`; state.pastOpen = false; state.laterOpen = false; }
   const past = pastWeeks(grid, today, year, month);
   if (past.count) {
     const n = countBarsIn(bars, past.from, past.to);
@@ -92,8 +92,10 @@ function renderCalendar(today = kstToday()) {
       h('span', {}, `${md(past.from)}~${md(past.to)} 지난 청약 `, h('b', {}, `${n}건`), mine ? ` · 내 종목 ${mine}` : ''));
     weeks.append(fold);
   }
+  const later = laterWeeks(grid, bars, marks, today, year, month);
   for (const [wi, week] of grid.entries()) {
     if (wi < past.count && !state.pastOpen) continue;
+    if (wi >= later.fromIndex && !state.laterOpen) continue;
     const barSegs = barsForWeek(bars, week);
     // A listing mark is "dot + name": it starts in its own listing-day cell and runs right over the free cells (layoutWeek), placed after the bars.
     const markSegs = marks.filter(m => week.includes(m.date)).map(m => ({ mark: m, c0: week.indexOf(m.date) }));
@@ -135,6 +137,11 @@ function renderCalendar(today = kstToday()) {
       }, h('span', { class: 'bar-label' }, label)));
     }
     weeks.append(el);
+  }
+  if (later.from) {
+    weeks.append(h('button', { class: 'past later', type: 'button', 'aria-expanded': String(state.laterOpen),
+      onclick: () => { state.laterOpen = !state.laterOpen; renderCalendar(); $('weeks').querySelector('.later')?.focus(); } },
+      h('span', {}, `${md(later.from)}~${md(later.to)} 이후 청약 `, h('b', {}, `${later.count}건`), later.mine ? ` · 내 종목 ${later.mine}` : '')));
   }
 }
 
@@ -196,7 +203,7 @@ function renderList() {
   }
   const weeks = upcomingByWeek(g.upcoming, today);
   const defaultOpen = defaultUpcomingWeek(weeks);
-  parts.push(h('h2', { class: 'upcoming-title' }, `오늘부터 ${UPCOMING_DAYS}일`), filterControls(),
+  parts.push(h('div', { class: 'upcoming-head' }, h('h2', { class: 'upcoming-title' }, `오늘부터 ${UPCOMING_DAYS}일`), filterControls()),
     ...weeks.map(group => upcomingGroup(group, group.key === defaultOpen)));
   if (!weeks.length) {
     parts.push(h('p', { class: 'msg' }, groups.upcoming.length ? '필터에 맞는 종목이 없어요.' : '30일 안에 청약이 없어요.'));

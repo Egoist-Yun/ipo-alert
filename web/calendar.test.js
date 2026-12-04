@@ -207,14 +207,14 @@ test('calendar renders month continuation classes and keeps their accessible nam
   const november = app.get('weeks').querySelector('.cont-r');
   assert.match(november.getAttribute('aria-label'), /A.*청약 11\/30~12\/2/);
   const list = app.get('list');
-  assert.equal(list.children[0].className, 'upcoming-title');
-  assert.equal(list.children[1].className, 'list-filters');
-  assert.equal(list.children[2].children[0].tag, 'summary');
-  const filter = list.children[1].querySelector('button');
+  const head = () => list.children[0];
+  assert.deepEqual(head().children.map(child => child.className), ['upcoming-title', 'list-filters']);
+  assert.equal(list.children[1].children[0].tag, 'summary');
+  const filter = head().children[1].querySelector('button');
   assert.equal(filter.getAttribute('id'), 'filter-noSpac');
   assert.equal(list.querySelectorAll('.filter-chip').length, 1);
   filter.click();
-  assert.deepEqual(list.children[1].children.map(child => child.textContent), ['스팩 숨기기']);
+  assert.deepEqual(head().children[1].children.map(child => child.textContent), ['스팩 숨기기']);
   assert.equal(list.querySelector('.msg').textContent, '필터에 맞는 종목이 없어요.');
   assert.equal(app.get('weeks').querySelector('.cont-r'), november);
   app.get('next').click();
@@ -254,11 +254,10 @@ test('applied rows stay visible while each filter independently restores upcomin
   await app.load([{ ...A, is_spac: true }, { ...A, no: 88, is_spac: true, underwriters: ['NH투자증권'] }, { ...A, no: 99 }]);
   const list = app.get('list');
   assert.match(list.children[0].textContent, /^신청한 청약 · 1개/);
-  assert.equal(list.children[1].className, 'upcoming-title');
-  assert.equal(list.children[2].className, 'list-filters');
+  assert.deepEqual(list.children[1].children.map(child => child.className), ['upcoming-title', 'list-filters']);
   assert.equal(list.querySelector('details'), null);
   assert.equal(list.querySelector('.msg').textContent, '필터에 맞는 종목이 없어요.');
-  assert.deepEqual(list.children[2].children.map(child => child.textContent), ['내 증권사만', '스팩 숨기기']);
+  assert.deepEqual(list.children[1].children[1].children.map(child => child.textContent), ['내 증권사만', '스팩 숨기기']);
   list.querySelector('#filter-noSpac').click(0);
   assert.equal(list.querySelector('.msg'), null);
   assert.equal(list.querySelectorAll('.row').length, 2);
@@ -1799,4 +1798,54 @@ test('subscribeActions: after the deadline the mark button leads again; listed a
   assert.equal(acts({ withdrawn: true }, { today: '2026-12-08', hasBrokers: false }).showApply, false);
   assert.equal(acts({ withdrawn: true }, { today: '2026-12-08', hasBrokers: false }).opensOn, null);
   assert.equal(acts({ withdrawn: true }, { applied: true, hasBrokers: false }).showApply, true);
+});
+
+// The current month shows this week and the next one; the weeks after that fold into one line.
+const DEC = monthGrid(2026, 12);
+const BAR = (no, start, end = start) => ({ no, name: `s${no}`, start, end });
+const later = (bars, today, marks = [], year = 2026, month = 12) => calendar.laterWeeks(monthGrid(year, month), bars, marks, today, year, month);
+
+test('laterWeeks: from the first week, everything after next week folds', () => {
+  assert.deepEqual(later([BAR(1, '2026-12-15')], '2026-12-04'), { fromIndex: 2, from: '2026-12-14', to: '2026-12-31', count: 1, mine: 0 });
+});
+
+test('laterWeeks: counts only subscriptions that start in the folded range, not one already shown that runs into it', () => {
+  assert.equal(later([BAR(1, '2026-12-11', '2026-12-14'), BAR(2, '2026-12-14', '2026-12-15')], '2026-12-04').count, 1);
+});
+
+test('laterWeeks: mid-month the fold starts two weeks after today', () => {
+  assert.deepEqual(later([BAR(1, '2026-12-29')], '2026-12-16'), { fromIndex: 4, from: '2026-12-28', to: '2026-12-31', count: 1, mine: 0 });
+});
+
+test('laterWeeks: a listing day of mine alone keeps the fold and is counted', () => {
+  const l = later([], '2026-12-04', [{ no: 9, date: '2026-12-18' }, { no: 8, date: '2026-12-08' }]);
+  assert.equal(l.fromIndex, 2);
+  assert.equal(l.count, 0);
+  assert.equal(l.mine, 1);
+});
+
+test('laterWeeks: nothing folds with nothing there, near the month end, or in another month', () => {
+  const none = { fromIndex: DEC.length, from: null, to: null, count: 0, mine: 0 };
+  assert.deepEqual(later([BAR(1, '2026-12-08')], '2026-12-04'), none);
+  assert.deepEqual(later([BAR(1, '2026-12-29')], '2026-12-23'), none);
+  assert.deepEqual(later([BAR(1, '2026-12-29')], '2026-12-30'), none);
+  assert.equal(later([BAR(1, '2027-01-20')], '2026-12-04', [], 2027, 1).fromIndex, monthGrid(2027, 1).length);
+});
+
+test('calendar: the later weeks open and close from one line, and fold again after leaving the month', async () => {
+  const app = appFixture('', { now: '2026-12-04T03:00:00Z' });
+  await app.load([{ no: 1, name: 'L', sub_start: '2026-12-21', sub_end: '2026-12-22' }]);
+  const weeks = () => app.get('weeks').querySelectorAll('.week').length;
+  const fold = () => app.get('weeks').querySelector('.later');
+  assert.equal(weeks(), 2);
+  assert.equal(fold().getAttribute('aria-expanded'), 'false');
+  const label = fold().textContent;
+  fold().click();
+  assert.equal(weeks(), 5);
+  assert.equal(fold().getAttribute('aria-expanded'), 'true');
+  assert.equal(fold().textContent, label);
+  assert.equal(app.focused(), fold());
+  app.get('next').click();
+  app.get('prev').click();
+  assert.equal(weeks(), 2);
 });
