@@ -116,8 +116,8 @@ function appFixture(initialHash = '', { now = '2026-11-25T03:00:00Z', saved = {}
     async load(ipos = [
         { no: 77, name: 'A', final_price: 10000, first_close: 9000 },
         { no: 88, name: 'B', final_price: 10000, first_close: 11000 },
-    ]) {
-      resolve({ ok: true, json: async () => ({ ipos }) });
+    ], ledger = null) {
+      resolve({ ok: true, json: async () => ({ ipos, ledger }) });
       await flush();
     },
   };
@@ -482,34 +482,68 @@ import { recordRows } from './calendar.js';
 
 const model = (o = {}) => ({ saved: 3, resolved: 2, pending: 1, warned: 2, caught: 1, strong_warned: 1, strong_caught: 1, n_down: 2, early: true, ...o });
 
-test('recordRows: counts only, per model, with a pending row and the too-early note', () => {
+test('recordRows: one group per saved model with a plain-word title, rule and counts', () => {
   const r = recordRows({ since: '2026-11-18', pre: model(), post: model({ saved: 0, resolved: 0, pending: 0, warned: 0, caught: 0, n_down: 0 }) });
-  assert.deepEqual(r.rows, [
-    ['청약 전 모델 (종가 기준)', '경고 2개 중 1개 적중 · 하락 2개 중 1개 포착'],
-    ['청약 전 모델 강한 하락 경고', '1개 중 1개 적중'],
-    ['청약 전 모델 결과 대기', '1개'],
-  ]);
+  assert.deepEqual(r.models, [{
+    title: '청약 전 판단',
+    rule: '첫날 마지막 가격이 공모가보다 낮으면 하락',
+    rows: [
+      ['하락 경고가 맞은 횟수', '경고 2번 중 1번'],
+      ['강한 하락 경고가 맞은 횟수', '경고 1번 중 1번'],
+      ['하락을 미리 알린 횟수', '하락 2번 중 1번'],
+      ['결과를 기다리는 종목', '1개'],
+    ],
+  }]);
   assert.equal(r.early, true);
-  assert.ok(r.rows.every(([, v]) => !v.includes('%')));
+});
+
+test('recordRows: no warning and no decline are stated in words, not as zero out of zero', () => {
+  const post = model({ pending: 0, warned: 0, caught: 0, strong_warned: 0, strong_caught: 0, n_down: 0 });
+  const [group] = recordRows({ post }).models;
+  assert.equal(group.title, '청약 마감 뒤 판단');
+  assert.equal(group.rule, '첫날 시작 가격이 공모가보다 낮으면 하락');
+  assert.deepEqual(group.rows, [
+    ['하락 경고가 맞은 횟수', '경고한 적 없음'],
+    ['하락을 미리 알린 횟수', '하락한 종목 없음'],
+  ]);
 });
 
 test('recordRows: nothing saved yet, or no ledger at all', () => {
   const none = model({ saved: 0, resolved: 0, pending: 0, warned: 0, caught: 0, strong_warned: 0, strong_caught: 0, n_down: 0 });
-  assert.deepEqual(recordRows({ since: '2026-11-18', pre: none, post: none }).rows, []);
+  assert.deepEqual(recordRows({ since: '2026-11-18', pre: none, post: none }).models, []);
   assert.equal(recordRows(null), null);
 });
 
 test('recordRows: unresolved predictions produce a pending total and no score rows', () => {
   const pre = model({ saved: 2, resolved: 0, pending: 2, warned: 0, caught: 0, n_down: 0 });
   const post = model({ saved: 1, resolved: 0, pending: 1, warned: 0, caught: 0, n_down: 0 });
-  assert.deepEqual(recordRows({ pre, post }), { rows: [], early: true, waiting: 3 });
+  assert.deepEqual(recordRows({ pre, post }), { models: [], early: true, waiting: 3 });
   const mixed = recordRows({ pre: model(), post });
   assert.equal(mixed.waiting, 0);
-  assert.deepEqual(mixed.rows.filter(([label]) => label.startsWith('청약 마감 후')), [['청약 마감 후 모델 결과 대기', '1개']]);
+  assert.deepEqual(mixed.models[1].rows, [['결과를 기다리는 종목', '1개']]);
 });
 
 test('recordRows: enough declines drops the too-early note', () => {
   assert.equal(recordRows({ since: 'x', pre: model({ n_down: 10, early: false }), post: model({ saved: 0, early: false }) }).early, false);
+});
+
+test('record screen explains what is counted and shows each model under its own heading', async () => {
+  const app = appFixture('#record');
+  await app.load(undefined, { since: '2026-11-18', pre: model(), post: model() });
+  const record = app.get('record');
+  assert.equal(record.querySelector('.record-since').textContent, '11/18부터 상장 전에 저장해 둔 판단이 실제로 맞았는지 세어요.');
+  assert.deepEqual(record.querySelectorAll('.record-model').map(el => el.textContent), ['청약 전 판단', '청약 마감 뒤 판단']);
+  assert.equal(record.querySelectorAll('.record-rule').length, 2);
+  assert.ok(record.textContent.includes('아직 사례가 적어서 잘 맞는지 판단하기 일러요.'));
+});
+
+test('record screen uses the same plain words when no result is in yet or nothing is saved', async () => {
+  const waiting = appFixture('#record');
+  await waiting.load(undefined, { pre: model({ saved: 2, resolved: 0, pending: 2 }) });
+  assert.ok(waiting.get('record').textContent.includes('아직 결과가 나온 종목이 없어요 · 결과를 기다리는 종목 2개'));
+  const empty = appFixture('#record');
+  await empty.load(undefined, { pre: model({ saved: 0 }) });
+  assert.ok(empty.get('record').textContent.includes('아직 저장해 둔 판단이 없어요.'));
 });
 
 import { verdictInfo } from './calendar.js';
