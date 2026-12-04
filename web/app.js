@@ -575,7 +575,8 @@ function factNodes(cells, kind) {
     return h('div', { class: `fact${tip ? ' has-tip' : ''}` },
     h('p', { class: 'k' }, term(c.k, tip)),
     h('p', { class: `v${c.unknown ? ' unknown' : ''}${c.v.endsWith('원') ? ' numeric' : ''}` }, breakAtTilde(c.v)),
-    c.s && h('p', { class: `s${status}${kind === 'result' ? ' numeric' : ''}` }, c.s)); }))];
+    c.s && h('p', { class: `s${status}${kind === 'result' ? ' numeric' : ''}` }, c.s),
+    c.extra && h('p', { class: 's' }, c.extra)); }))];
 }
 
 // The risk signals as a 3-column table: signal | this stock | the rule that makes it a risk.

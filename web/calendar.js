@@ -487,7 +487,7 @@ function priceChange(price, offer) {
   return Number.isFinite(change) ? change : null;
 }
 
-// The three facts needed to subscribe: price (with the band), the minimum amount, the refund day. Values that are not known
+// The facts needed to subscribe: price (with the band), the minimum amount, the period with its refund day, the listing day. Values that are not known
 // say 확인 불가 and are never guessed (no assumed deposit rate). The minimum assumes 10 shares: the page does not show it.
 // A text cut at " · " so each piece can be kept whole on one line (the screen wraps only at the dots).
 export function splitSegments(text) {
@@ -778,8 +778,10 @@ export function factGrid(ipo, todayIso) {
   const period = ipo.sub_start && ipo.sub_end ? `${monthDay(ipo.sub_start)}~${monthDay(ipo.sub_end)}` : null;
   const subscription = { k: '청약', v: period || UNKNOWN, s: period ? sub : '', unknown: !period, today: !!ds };
 
-  const listing = { k: '상장 · 환불', v: ipo.listing_date ? monthDay(ipo.listing_date) : '미정',
-    s: ipo.refund_date ? `환불 ${monthDay(ipo.refund_date)}` : '환불일 확인 불가', unknown: !ipo.listing_date, today: false };
+  // The refund is money back from the subscription, so its day belongs to that cell, on a line of its own.
+  if (!ipo.withdrawn) subscription.extra = ipo.refund_date ? `환불 ${monthDay(ipo.refund_date)}` : '환불일 확인 불가';
+
+  const listing = { k: '상장', v: ipo.listing_date ? monthDay(ipo.listing_date) : '미정', s: '', unknown: !ipo.listing_date, today: false };
   // A withdrawn offering has nothing to pay, list or refund by the old schedule.
   return ipo.withdrawn ? [price, subscription] : [price, deposit, subscription, listing];
 }

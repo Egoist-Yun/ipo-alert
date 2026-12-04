@@ -1255,8 +1255,8 @@ test('factGrid: four cells with real values, sub text and unknowns', () => {
   assert.deepEqual(factGrid(UC2, '2026-11-19'), [
     { k: '공모가', v: '19,000원', s: '희망 19,000~23,000원', unknown: false, today: false },
     { k: '최소 증거금', v: '95,000원', s: '10주 기준, 증거금 50%', unknown: false, today: false, tip: 'deposit' },
-    { k: '청약', v: '11/18~11/19', s: '오늘 마감', unknown: false, today: true },
-    { k: '상장 · 환불', v: '11/30', s: '환불 11/23', unknown: false, today: false },
+    { k: '청약', v: '11/18~11/19', s: '오늘 마감', extra: '환불 11/23', unknown: false, today: true },
+    { k: '상장', v: '11/30', s: '', unknown: false, today: false },
   ]);
 });
 
@@ -1268,7 +1268,16 @@ test('factGrid: before the price is fixed, unknown values and the subscription s
   assert.equal(factGrid(UC2, '2026-11-25')[2].s, '청약 마감');
   const u = factGrid({ no: 1, name: 'x', sub_start: '2026-11-18', sub_end: '2026-11-19' }, '2026-11-18');
   assert.deepEqual(u.map(x => [x.v, x.unknown]), [['확인 불가', true], ['확인 불가', true], ['11/18~11/19', false], ['미정', true]]);
-  assert.equal(u[3].s, '환불일 확인 불가');
+  assert.equal(u[2].extra, '환불일 확인 불가');
+  assert.equal(u[3].s, '');
+});
+
+test('detail: the refund day sits on its own line in the subscription cell, without the status colour', async () => {
+  const app = appFixture('#2343');
+  await app.load([{ ...UC2, no: 2343 }]);
+  const facts = app.get('detail').textContent;
+  assert.ok(facts.includes('환불 11/23'));
+  assert.ok(!facts.includes('상장 · 환불'));
 });
 
 test('resultGrid: price, open and first close with changes, and the listing day', () => {
@@ -1948,6 +1957,7 @@ test('signalCountTone: red only with a warning or two or more risk signals', () 
 test('factGrid: a withdrawn stock shows no deposit and no listing or refund day', () => {
   const g = factGrid({ ...WD, final_price: 10000, retail_deposit_pct: 50, refund_date: '2026-11-27' }, '2026-11-20');
   assert.deepEqual(g.map(c => c.k), ['공모가', '청약']);
+  assert.ok(!g[1].extra);
 });
 
 test('detail: the model fold does not repeat the probability already shown in the box', async () => {
