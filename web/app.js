@@ -141,7 +141,7 @@ function renderCalendar(today = kstToday()) {
   if (later.from) {
     weeks.append(h('button', { class: 'past later', type: 'button', 'aria-expanded': String(state.laterOpen),
       onclick: () => { state.laterOpen = !state.laterOpen; renderCalendar(); $('weeks').querySelector('.later')?.focus(); } },
-      h('span', {}, `${md(later.from)}~${md(later.to)} 이후 청약 `, h('b', {}, `${later.count}건`), later.mine ? ` · 내 종목 ${later.mine}` : '')));
+      h('span', {}, `${md(later.from)}~${md(later.to)} 청약 `, h('b', {}, `${later.count}건`), later.mine ? ` · 내 종목 ${later.mine}` : '')));
   }
 }
 

@@ -1874,6 +1874,7 @@ test('calendar: the later weeks open and close from one line, and fold again aft
   assert.equal(weeks(), 2);
   assert.equal(fold().getAttribute('aria-expanded'), 'false');
   const label = fold().textContent;
+  assert.equal(label, '12/14~12/31 청약 1건');
   fold().click();
   assert.equal(weeks(), 5);
   assert.equal(fold().getAttribute('aria-expanded'), 'true');
