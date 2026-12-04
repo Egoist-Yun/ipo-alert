@@ -1765,3 +1765,38 @@ test('detail: the folded similar IPOs still render without the model inputs list
   assert.equal(similar.children.filter(el => el.tag === 'p').length, 0);
   assert.equal(similar.querySelector('details'), null);
 });
+
+// Detail action order: which buttons the detail screen shows, and which one leads, depends on the subscription period.
+const OPEN = { no: 31, name: '청약주', sub_start: '2026-12-09', sub_end: '2026-12-10', underwriters: ['한국투자증권'] };
+const acts = (over, { applied = false, today = '2026-12-09', hasBrokers = true } = {}) =>
+  calendar.subscribeActions({ ...OPEN, ...over }, new Set(applied ? [31] : []), today, hasBrokers);
+
+test('subscribeActions: before the subscription opens there is nothing to report, only the opening date', () => {
+  assert.deepEqual(acts({}, { today: '2026-12-08' }), { opensOn: '2026-12-09', showApply: false, applySecondary: true, promoteBrokers: false });
+  assert.equal(acts({}, { today: '2026-12-08', applied: true }).showApply, true);  // an earlier mark can still be removed
+});
+
+test('subscribeActions: while open the broker buttons lead and the mark button steps back, first and last day alike', () => {
+  for (const today of ['2026-12-09', '2026-12-10']) {
+    assert.deepEqual(acts({}, { today }), { opensOn: null, showApply: true, applySecondary: true, promoteBrokers: true });
+  }
+});
+
+test('subscribeActions: with no broker button on screen the mark button stays the leading one', () => {
+  assert.deepEqual(acts({}, { hasBrokers: false }), { opensOn: null, showApply: true, applySecondary: false, promoteBrokers: false });
+});
+
+test('subscribeActions: a decline warning or an existing mark promotes nothing', () => {
+  for (const over of [{ inst_competition: 100, warning: 'warn' }, { inst_competition: 100, warning: 'strong' }]) {
+    assert.deepEqual(acts(over), { opensOn: null, showApply: true, applySecondary: true, promoteBrokers: false });
+  }
+  assert.deepEqual(acts({}, { applied: true }), { opensOn: null, showApply: true, applySecondary: true, promoteBrokers: false });
+});
+
+test('subscribeActions: after the deadline the mark button leads again; listed and withdrawn keep their old rules', () => {
+  assert.deepEqual(acts({}, { today: '2026-12-11', hasBrokers: false }), { opensOn: null, showApply: true, applySecondary: false, promoteBrokers: false });
+  assert.equal(acts({ first_close: 5000 }, { applied: true, hasBrokers: false }).showApply, false);
+  assert.equal(acts({ withdrawn: true }, { today: '2026-12-08', hasBrokers: false }).showApply, false);
+  assert.equal(acts({ withdrawn: true }, { today: '2026-12-08', hasBrokers: false }).opensOn, null);
+  assert.equal(acts({ withdrawn: true }, { applied: true, hasBrokers: false }).showApply, true);
+});
