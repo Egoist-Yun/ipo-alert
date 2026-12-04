@@ -131,29 +131,35 @@ export function warnText(w, strong) {
 }
 
 // Live record: predictions saved before listing, scored afterwards. Counts only (no percentages): the sample is small.
-const RECORD_LABELS = { pre: '청약 전 모델 (종가 기준)', post: '청약 마감 후 모델 (시초가 기준)' };
+// The rules mirror ipo/ledger.py: a price equal to the offer price is not a decline.
+const RECORD_MODELS = {
+  pre: { title: '청약 전 판단', rule: '첫날 마지막 가격이 공모가보다 낮으면 하락' },
+  post: { title: '청약 마감 뒤 판단', rule: '첫날 시작 가격이 공모가보다 낮으면 하락' },
+};
 
 export function recordRows(ledger) {
   if (!ledger) return null;
-  const rows = [];
+  const models = [];
   let early = false;
   let resolved = 0;
   let pending = 0;
-  for (const key of ['pre', 'post']) {
+  for (const [key, text] of Object.entries(RECORD_MODELS)) {
     const m = ledger[key];
     if (!m || !m.saved) continue;
-    const label = RECORD_LABELS[key];
+    const rows = [];
     const done = m.resolved ?? (m.saved - (m.pending ?? 0));
     if (done > 0) {
-      rows.push([label, `경고 ${m.warned}개 중 ${m.caught}개 적중 · 하락 ${m.n_down}개 중 ${m.caught}개 포착`]);
-      if (m.strong_warned) rows.push([`${label.split(' (')[0]} 강한 하락 경고`, `${m.strong_warned}개 중 ${m.strong_caught}개 적중`]);
+      rows.push(['하락 경고가 맞은 횟수', m.warned ? `경고 ${m.warned}번 중 ${m.caught}번` : '경고한 적 없음']);
+      if (m.strong_warned) rows.push(['강한 하락 경고가 맞은 횟수', `경고 ${m.strong_warned}번 중 ${m.strong_caught}번`]);
+      rows.push(['하락을 미리 알린 횟수', m.n_down ? `하락 ${m.n_down}번 중 ${m.caught}번` : '하락한 종목 없음']);
     }
-    if (m.pending) rows.push([`${label.split(' (')[0]} 결과 대기`, `${m.pending}개`]);
+    if (m.pending) rows.push(['결과를 기다리는 종목', `${m.pending}개`]);
+    models.push({ ...text, rows });
     resolved += done;
     pending += m.pending ?? 0;
     if (m.early) early = true;
   }
-  return resolved ? { rows, early, waiting: 0 } : { rows: [], early, waiting: pending };
+  return resolved ? { models, early, waiting: 0 } : { models: [], early, waiting: pending };
 }
 
 // The one-line conclusion at the top of the detail panel. Listed stocks and spacs have none (they show the result / nothing).

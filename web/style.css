@@ -227,6 +227,9 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .mood-note { margin: var(--space-xs) 0 var(--space-md); text-wrap: pretty; }
 .panel .model-heading, .panel .record-since { margin: var(--space-xl) 0 var(--space-sm); color: var(--foreground); font-size: 1rem; font-weight: 600; text-wrap: balance; }
 .panel .record-since { margin-top: 0; }
+.panel .record-early { margin-top: var(--space-xl); }
+.panel .record-model { margin: var(--space-xl) 0 0; color: var(--foreground); font-size: 1.0625rem; font-weight: 700; }
+.panel .record-rule { margin: var(--space-xs) 0 var(--space-md); color: var(--muted); font-size: 0.8125rem; }
 .kv { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: var(--space-lg); row-gap: var(--space-xs); padding: var(--space-md) 0; border-top: 1px solid var(--border); font-size: 0.9375rem; }
 .kv .k { flex: 1 1 auto; color: var(--body); text-wrap: balance; }
 .kv .v { flex: 0 1 auto; margin-left: auto; color: var(--foreground); font-weight: 600; text-align: right; }  /* a value that does not fit moves whole to the next line, right-aligned */

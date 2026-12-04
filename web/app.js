@@ -648,12 +648,15 @@ function renderRecord() {
   const r = recordRows(ledger);
   const nodes = [];
   if (!r) nodes.push(h('p', { class: 'p' }, '아직 기록이 없어요.'));
-  else if (r.waiting) nodes.push(h('p', { class: 'p' }, `아직 판단하기 일러요 · 결과 대기 ${r.waiting}개`));
-  else if (!r.rows.length) nodes.push(h('p', { class: 'p' }, '아직 저장된 예측이 없어요.'));
+  else if (r.waiting) nodes.push(h('p', { class: 'p' }, `아직 결과가 나온 종목이 없어요 · 결과를 기다리는 종목 ${r.waiting}개`));
+  else if (!r.models.length) nodes.push(h('p', { class: 'p' }, '아직 저장해 둔 판단이 없어요.'));
   else {
-    if (ledger.since) nodes.push(h('p', { class: 'record-since' }, `${md(ledger.since)} 이후 상장 전에 저장한 예측`));
-    for (const [label, value] of r.rows) nodes.push(kv(label, value));
-    if (r.early) nodes.push(h('p', { class: 'p' }, '아직 판단하기 일러요.'));
+    if (ledger.since) nodes.push(h('p', { class: 'record-since' }, `${md(ledger.since)}부터 상장 전에 저장해 둔 판단이 실제로 맞았는지 세어요.`));
+    for (const { title, rule, rows } of r.models) {
+      nodes.push(h('h2', { class: 'record-model' }, title), h('p', { class: 'record-rule' }, rule));
+      for (const [label, value] of rows) nodes.push(kv(label, value));
+    }
+    if (r.early) nodes.push(h('p', { class: 'p record-early' }, '아직 사례가 적어서 잘 맞는지 판단하기 일러요.'));
   }
   $('record').replaceChildren(h('div', { class: 'panel' }, nodes), ...pushPanelNodes());
 }
