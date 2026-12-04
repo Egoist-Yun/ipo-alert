@@ -531,6 +531,15 @@ function renderDetail() {
   watchStockName(heading);
 }
 
+// The bar only repeats the number and the warning line written next to it, so it is hidden from screen readers.
+function gaugeNode({ p, t, label }) {
+  return h('div', { class: 'gauge' },
+    h('p', { class: 'gauge-value' }, h('b', {}, `${p}%`), h('span', {}, label)),
+    h('div', { class: 'gauge-track', 'aria-hidden': 'true' },
+      h('span', { class: 'gauge-fill', style: `width:${p}%` }), h('span', { class: 'gauge-mark', style: `left:${t}%` })),
+    h('p', { class: 'gauge-rule', style: `margin-left:${t}%` }, `${t}%부터 경고`));
+}
+
 // The verdict box. The note about a price prediction that disagrees with the warning is not here: it sits under the
 // price estimate it talks about (see referenceNodes).
 function verdictNodes(ipo) {
@@ -538,11 +547,11 @@ function verdictNodes(ipo) {
   if (!v) return [];
   const title = v.kind === 'warn' ? h('h2', { class: 'has-tip' }, term(v.title, 'warning')) : h('h2', {}, v.title);
   const box = h('div', { class: `verdict ${v.kind}` }, title,
-    v.probability && h('p', { class: 'shift' }, v.probability),
-    v.why && h('p', { class: 'why' }, v.why), v.trust && h('p', { class: 'trust' }, v.trust),
-    v.shift && v.shift.map((t, i) => h('p', { class: i ? 'shift-note' : 'shift' }, t)));
+    v.trust && h('p', { class: 'trust' }, v.trust),
+    v.gauge && gaugeNode(v.gauge),
+    v.shift && [h('p', { class: 'shift' }, v.shift.change), h('p', { class: 'shift-note' }, v.shift.note)]);
   // no warning, but the signals and the price prediction disagree
-  return [box, v.conflict && h('p', { class: 'p' }, '예측은 오를 쪽을 보지만, 위험 신호가 많아요.')].filter(Boolean);
+  return [box, v.conflict && h('p', { class: 'p' }, '가격 예측은 오를 것으로 보지만, 위험 신호가 많아요.')].filter(Boolean);
 }
 
 // A range like 18,000~25,000원 has no spaces: let it break after the "~" (never inside a number) when the cell is too narrow.
@@ -575,8 +584,7 @@ function signalNodes(ipo) {
   const mood = moodReference(ipo);   // the market mood: a reference under the table, not one of the counted signals
   return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, signalCountText(ipo))), table,
     note && h('p', { class: 'signal-note' }, note),
-    mood && h('p', { class: 'p mood-ref has-tip' }, term(mood.text, 'mood')),
-    mood && h('p', { class: 'signal-note mood-note' }, mood.note))];
+    mood && h('p', { class: 'p mood-ref has-tip' }, term(mood.text, 'mood')))];
 }
 
 function patternNodes(ipo) {

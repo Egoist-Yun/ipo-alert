@@ -534,7 +534,6 @@ export function layoutWeek(barSegs, markSegs) {
 // ---- Detail screen: verdict header, signal table, fact grid ----
 
 const moodDenominator = rule => { const m = /\/(\d+)/.exec(rule || ''); return m ? Number(m[1]) : null; };
-const oneDecimal = v => Number(Number(v).toFixed(1));
 
 function signalText(s) {
   const v = s.value;
@@ -572,36 +571,20 @@ export function moodReference(ipo) {
   if (!s || s.value == null) return null;
   const n = moodDenominator(s.rule);
   const text = n ? `최근 공모주 ${n}개 중 ${Math.round(s.value * n)}개 하락` : `최근 공모주 ${Math.round(s.value * 100)}% 하락`;
-  return { text: `참고 · ${text}`, note: '과거 검증에서 하락 위험을 뚜렷하게 높이지 않아 위험 신호 개수에는 넣지 않았어요.' };
+  return { text: `참고 · ${text}` };
 }
 
 export function signalTableNote(rows) {
   return rows.some(r => r.text === UNKNOWN) ? '‘확인 불가’는 공개 자료에서 값을 찾지 못한 항목이에요.' : null;
 }
 
-const EVIDENCE = {
-  below_band: s => `기관 주문 ${Math.round(s.value)}%⁠가 희망가 하단 아래`,  // ⁠ (word joiner): the line may not break between the % and the particle
-  lockup: s => `의무보유확약 ${oneDecimal(s.value)}%`,
-  inst_competition: s => `기관 경쟁률 ${Math.round(s.value)}대 1`,
-  price_position: () => '공모가가 희망 하단에 확정',
-  float: s => `유통가능물량 ${Math.round(s.value)}%`,
-  mood: s => { const n = moodDenominator(s.rule); return n ? `최근 공모주 ${n}개 중 ${Math.round(s.value * n)}개 하락` : '최근 공모주 시장 분위기가 나빠요'; },
-};
-
-// One line saying why: the two most severe risk signals.
-export function evidenceLine(ipo) {
-  const flagged = new Map((ipo.signals || []).map(s => [s.key, s]));
-  return signalRows(ipo).filter(r => r.tone === 'risk').slice(0, 2)
-    .map(r => EVIDENCE[r.key] ? EVIDENCE[r.key](flagged.get(r.key)) : r.label).join(', ');
-}
-
 // How often this kind of warning was right in the past, as a sentence.
 export function trustText(w, strong) {
   const caught = strong ? w.strong_caught : w.caught;
   const warned = strong ? w.strong_warned : w.warned;
-  if (caught != null && warned != null) return `과거 이 경고 ${warned}번 중 ${caught}번이 실제로 하락했어요`;
+  if (caught != null && warned != null) return `과거에 이 경고가 나온 ${warned}번 중 ${caught}번은 실제로 하락했어요`;
   const p = strong ? w.strong_precision : w.precision;
-  return p != null ? `과거 이 경고의 ${Math.round(p * 100)}%가 실제로 하락했어요` : null;
+  return p != null ? `과거에 이 경고가 나온 경우의 ${Math.round(p * 100)}%는 실제로 하락했어요` : null;
 }
 
 // Plain-words help for terms on the detail screen.
@@ -622,35 +605,27 @@ export const GLOSSARY = {
   deposit: '청약을 신청할 때 미리 맡기는 돈이에요. 여기서는 10주를 신청할 때 필요한 금액을 보여줘요.',
 };
 
-// Whole phrases per level, so the Korean particles are always right ("경고" + 로, "없음" + 으로).
-const BEFORE = { strong: '강한 하락 경고였지만', warn: '하락 경고였지만', none: '경고가 없었지만' };
-const AFTER = { strong: '강한 하락 경고로', warn: '하락 경고로', none: '경고 없음으로' };
+const LEVEL = { strong: '강한 하락 경고', warn: '하락 경고', none: '경고 없음' };
 // Risk signals needed for the grey "caution" box when there is no warning: 2+ signals started below the offer price
 // in 42~53% of past stocks vs 9% for 0~1 (883 stocks, measured 2026-11-24).
 const CAUTION_FLAGS = 2;
 
 // After the subscription closes the judgment follows the open-price model and can differ from the pre-subscription one:
-// two lines say so (shown only when both are known and differ; data from before warning_pre existed shows nothing).
+// a before → now line says so (shown only when both are known and differ; data from before warning_pre existed shows nothing).
 function judgmentShift(ipo, warning) {
-  const od = (ipo.prediction || {}).open_down;
-  if (!od || ipo.warning_pre === undefined) return null;
+  if (!(ipo.prediction || {}).open_down || ipo.warning_pre === undefined) return null;
   if (warning === (ipo.warning_pre || null)) return null;
-  const retail = ipo.retail_competition != null ? `일반청약 경쟁률 ${Math.round(ipo.retail_competition)}대 1을` : '일반청약 경쟁률을';
-  const pre = ipo.warning_pre || 'none';
-  const now = warning || 'none';
-  return [`시초가가 공모가보다 낮을 확률 ${Math.round(od.p_down * 100)}% (경고\u00a0기준\u00a0${Math.round(od.threshold * 100)}%)`,   // non-breaking spaces keep the bracket in one piece
-    `청약 전엔 ${BEFORE[pre]}, ${retail} 반영해 ${AFTER[now]} 바뀌었어요.`];
+  const retail = ipo.retail_competition != null ? `일반청약 ${Math.round(ipo.retail_competition)}대 1` : '일반청약 경쟁률';
+  return { change: `청약 전: ${LEVEL[ipo.warning_pre || 'none']} → 지금: ${LEVEL[warning || 'none']}`, note: `${retail} 반영` };
 }
 
-// One line under the title: how likely the stock is to start/close below the offer price, next to the warning threshold.
-// Before the subscription closes it is the closing model, afterwards the open-price model. When the judgment changed, the
-// first transition line already says the same sentence, so it is not repeated.
-function probabilityLine(ipo, shift) {
-  if (shift) return null;
+// The big number and bar under the title: how likely the stock is to start/close below the offer price, and where the
+// warning starts. Before the subscription closes it is the closing model, afterwards the open-price model.
+function probabilityGauge(ipo) {
   const p = ipo.prediction || {};
-  const [what, model] = p.open_down ? ['시초가가', p.open_down] : ['첫날 종가가', p.prob || {}];
+  const [what, model] = p.open_down ? ['시작할', p.open_down] : ['마칠', p.prob || {}];
   if (!Number.isFinite(model.p_down) || !Number.isFinite(model.threshold)) return null;
-  return `${what} 공모가보다 낮을 확률 ${Math.round(model.p_down * 100)}% (경고\u00a0기준\u00a0${Math.round(model.threshold * 100)}%)`;   // non-breaking spaces keep the bracket in one piece
+  return { p: Math.round(model.p_down * 100), t: Math.round(model.threshold * 100), label: `첫날 공모가보다 낮게 ${what} 확률` };
 }
 
 function predictionConflict(prediction) {
@@ -666,27 +641,25 @@ function predictionConflict(prediction) {
 // The verdict header: kind 'warn' (red box), 'caution' (grey box: no warning but 2+ risk signals), 'ok' (plain line),
 // 'wait' (no demand forecast yet); null for listed stocks and spacs.
 export function verdictHeader(ipo) {
-  if (ipo.withdrawn) return { kind: 'wait', title: '청약이 철회됐어요', probability: null, why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
+  if (ipo.withdrawn) return { kind: 'wait', title: '청약이 철회됐어요', gauge: null, trust: null, conflict: false, shift: null, predictionConflict: null };
   if (ipo.is_spac || ipo.first_close != null) return null;
-  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', probability: null, why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
+  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', gauge: null, trust: null, conflict: false, shift: null, predictionConflict: null };
   const p = ipo.prediction || {};
   // The detail box follows the list badge when the warning comes only from the model.
   const warning = declineWarning(ipo);
   const shift = judgmentShift(ipo, warning);
   if (warning) {
     const strong = warning === 'strong';
-    return { kind: 'warn', title: strong ? '강한 하락 경고' : '하락 경고', probability: probabilityLine(ipo, shift), why: evidenceLine(ipo),
-      trust: trustText(p.open_down || p.prob || {}, strong), conflict: false, shift, predictionConflict: predictionConflict(p) };
+    return { kind: 'warn', title: strong ? '강한 하락 경고' : '하락 경고', gauge: probabilityGauge(ipo), trust: trustText(p.open_down || p.prob || {}, strong), conflict: false, shift, predictionConflict: predictionConflict(p) };
   }
   // no warning: the risk signals are not the reason for anything here, only counted
   const risks = riskCount(ipo);
-  const probability = probabilityLine(ipo, shift);
+  const gauge = probabilityGauge(ipo);
   const conflict = !!p.conflict;
   if (risks >= CAUTION_FLAGS) {
-    return { kind: 'caution', title: `하락 경고는 아니에요 · 위험\u00a0신호\u00a0${risks}개`, probability, why: '', trust: null, conflict, shift, predictionConflict: null };
+    return { kind: 'caution', title: `하락 경고는 아니에요 · 위험\u00a0신호\u00a0${risks}개`, gauge, trust: null, conflict, shift, predictionConflict: null };
   }
-  const why = shift || !risks ? '' : `위험 신호 ${risks}개, 모델 기준으로는 경고 아님`;
-  return { kind: 'ok', title: '하락 경고 없음', probability, why, trust: null, conflict, shift, predictionConflict: null };
+  return { kind: 'ok', title: '하락 경고 없음', gauge, trust: null, conflict, shift, predictionConflict: null };
 }
 
 export function patternSummary(patterns = []) {

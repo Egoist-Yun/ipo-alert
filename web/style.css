@@ -160,13 +160,20 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 /* verdict header: a red box for a warning, a grey box for no warning but 2+ risk signals, otherwise a plain line */
 .verdict { margin-top: var(--space-lg); }
 .verdict h2 { color: var(--foreground); font-size: 1.25rem; font-weight: 700; line-height: 1.4; }
-.verdict .why { margin-top: var(--space-sm); color: var(--foreground); font-size: 0.9375rem; font-weight: 600; text-wrap: pretty; }
 .verdict .trust { margin-top: var(--space-xs); color: var(--body); font-size: 0.8125rem; }
 .verdict.warn { padding: var(--space-lg); border-radius: 14px; background: var(--danger-weak); }
 .verdict.warn h2 { color: var(--danger); font-size: 1.625rem; line-height: 1.35; }
-.verdict.caution { padding: var(--space-lg); border-radius: 14px; background: var(--surface); }
+.verdict.caution, .verdict.ok { padding: var(--space-lg); border-radius: 14px; background: var(--surface); }
+.verdict .gauge { margin-top: var(--space-lg); }
+.verdict .gauge-value { display: flex; align-items: baseline; gap: var(--space-sm); color: var(--body); font-size: 0.8125rem; }
+.verdict .gauge-value b { color: var(--foreground); font-size: 1.5rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.verdict .gauge-track { position: relative; height: 8px; margin-top: var(--space-sm); border-radius: 4px; background: var(--canvas); }
+.verdict .gauge-fill { display: block; height: 100%; border-radius: 4px; background: var(--body); }
+.verdict.warn .gauge-fill { background: var(--danger); }
+.verdict .gauge-mark { position: absolute; top: -4px; bottom: -4px; width: 2px; margin-left: -1px; background: var(--foreground); }
+.verdict .gauge-rule { width: max-content; margin-top: var(--space-md); transform: translateX(-50%); color: var(--body); font-size: 0.8125rem; }
 .verdict.wait h2 { color: var(--muted); font-size: 1rem; font-weight: 600; }
-.verdict .shift { margin-top: var(--space-sm); color: var(--foreground); font-size: 0.9375rem; font-weight: 600; }
+.verdict .shift { margin-top: var(--space-lg); color: var(--foreground); font-size: 0.875rem; font-weight: 600; }
 .verdict .shift-note { margin-top: var(--space-xs); color: var(--body); font-size: 0.8125rem; text-wrap: pretty; }
 .verdict + .p { margin-top: var(--space-md); }
 /* broker app buttons: two equal columns, name over "앱 열기" */
@@ -228,8 +235,7 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .sig td.unk { color: var(--muted); }
 .sig td.rule { padding-left: var(--space-md); color: var(--muted); }
 .signal-note { margin-top: var(--space-md); color: var(--muted); font-size: 0.8125rem; line-height: 1.5; }
-.mood-ref { margin-top: var(--space-md); }
-.mood-note { margin: var(--space-xs) 0 var(--space-md); text-wrap: pretty; }
+.mood-ref { margin: var(--space-md) 0; }
 .panel .model-heading, .panel .record-since { margin: var(--space-xl) 0 var(--space-sm); color: var(--foreground); font-size: 1rem; font-weight: 600; text-wrap: balance; }
 .panel .record-since { margin-top: 0; }
 .panel .record-early { margin-top: var(--space-xl); }
