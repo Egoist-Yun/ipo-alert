@@ -1,5 +1,5 @@
-import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
-import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, monthShiftFromKey, upcomingByWeek, defaultUpcomingWeek, pastSections, parseRouteHash, barsForWeek } from './calendar.js';
+import { monthGrid, barsForMonth, badgeInfo, staleHours, needsRefresh, recordRows, parseRoute, groupForList, listingLabel, readApplied, saveApplied, appliedAvailable, toggleApplied, listingAlarms, barLabel, markToast, dayStatus, listingMarks, barTone, offerInfoRows, layoutWeek, splitSegments, signalRows, signalCountText, moodReference, verdictHeader, patternSummary, GLOSSARY, factGrid, resultGrid, todayStrip, pastWeeks, countBarsIn, showApplyButton, pushPanelState, pushTargetNo, countMarksIn } from './calendar.js';
+import { dayAriaLabel, filterListGroups, readListFilters, saveListFilters, minimumDeposit, predictionRangeLabel, splitSimilarStocks, similarBasis, monthShiftFromKey, upcomingByWeek, defaultUpcomingWeek, pastSections, parseRouteHash, barsForWeek } from './calendar.js';
 import { kstToday, signalTableNote, UPCOMING_DAYS } from './calendar.js';
 import { brokerLinks, showBrokerButtons, isAndroid, brokerAction, isNativeApp, normalizeBroker, readMyBrokers, saveMyBrokers, toggleMyBroker, myBrokerMatches } from './brokers.js';
 
@@ -520,15 +520,16 @@ function renderDetail() {
   watchStockName(heading);
 }
 
-// Keep the explanation of a conflicting price prediction inside the warning.
+// The verdict box. The note about a price prediction that disagrees with the warning is not here: it sits under the
+// price estimate it talks about (see referenceNodes).
 function verdictNodes(ipo) {
   const v = verdictHeader(ipo);
   if (!v) return [];
   const title = v.kind === 'warn' ? h('h2', { class: 'has-tip' }, term(v.title, 'warning')) : h('h2', {}, v.title);
   const box = h('div', { class: `verdict ${v.kind}` }, title,
+    v.probability && h('p', { class: 'shift' }, v.probability),
     v.why && h('p', { class: 'why' }, v.why), v.trust && h('p', { class: 'trust' }, v.trust),
-    v.shift && v.shift.map((t, i) => h('p', { class: i ? 'shift-note' : 'shift' }, t)),
-    v.predictionConflict && h('p', { class: 'trust' }, v.predictionConflict));
+    v.shift && v.shift.map((t, i) => h('p', { class: i ? 'shift-note' : 'shift' }, t)));
   // no warning, but the signals and the price prediction disagree
   return [box, v.conflict && h('p', { class: 'p' }, '예측은 오를 쪽을 보지만, 위험 신호가 많아요.')].filter(Boolean);
 }
@@ -560,8 +561,11 @@ function signalNodes(ipo) {
       h('td', { class: `${r.tone === 'risk' ? 'hit' : r.tone === 'unknown' ? 'unk' : ''}${/[원%]$/.test(r.text) ? ' numeric' : ''}` }, r.text),
       h('td', { class: 'rule' }, r.rule)))));
   const note = signalTableNote(rows);
-  return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, `${rows.length}개 중 ${ipo.flag_count || 0}개`)), table,
-    note && h('p', { class: 'signal-note' }, note))];
+  const mood = moodReference(ipo);   // the market mood: a reference under the table, not one of the counted signals
+  return [h('section', { class: 'sec' }, h('h2', {}, '위험 신호 ', h('span', {}, signalCountText(ipo))), table,
+    note && h('p', { class: 'signal-note' }, note),
+    mood && h('p', { class: 'p mood-ref has-tip' }, term(mood.text, 'mood')),
+    mood && h('p', { class: 'signal-note mood-note' }, mood.note))];
 }
 
 function patternNodes(ipo) {
@@ -600,23 +604,33 @@ function referenceNodes(ipo) {
   const p = ipo.prediction;
   if (!p || (!p.open && !p.close && !p.knn)) return [];
   const inner = [];
+  // The warning said one thing and the price estimate another: say so under the estimate the warning was weighed against
+  // (the same one verdictHeader picks: the open-price estimate, else the first-day close).
+  const conflict = (verdictHeader(ipo) || {}).predictionConflict;
+  const conflictKey = p.open ? 'open' : 'close';
   for (const [key, label] of [['open', '시초가 예상'], ['close', '첫날 종가 예상']]) {
     const e = p[key];
     if (!e) continue;
     const title = key === 'open' ? h('span', { class: 'has-tip' }, term(label, 'open_price')) : label;
     const name = h('span', {}, title, e.uses_retail ? ' · 일반청약 반영' : '', ...averageErrorTerm(e.mae));
     inner.push(kv(name, `${won(e.price)} (${pct(e.return)})`, e.return < 0 ? 'flag' : ''));
+    if (conflict && key === conflictKey) inner.push(h('p', { class: 'model-note' }, conflict));
     if (e.price_low != null) inner.push(kv(predictionRangeLabel(e.range_coverage), `${won(e.price_low)} ~ ${won(e.price_high)}`));
   }
   if (p.knn) {
     const k = p.knn;
-    inner.push(h('p', { class: 'p' }, `비슷했던 과거 공모주 ${k.n}개 중 ${k.down_count}개가 첫날 공모가 아래로 마감했어요.`));
-    inner.push(kv('비슷한 종목의 가운데 절반 범위', `${won(k.price_low)} ~ ${won(k.price_high)}`));
-    inner.push(kv('가운데 값', pct(k.median)));
+    const basis = similarBasis(p, k.n);
     const { first, more } = splitSimilarStocks(k.items || []);
     const stockRow = it => kv(it.name, pct(it.return));
-    inner.push(...first.map(stockRow));
-    if (more.length) inner.push(h('details', { class: 'drop' }, h('summary', {}, h('span', {}, `나머지 ${more.length}개 보기`)), more.map(stockRow)));
+    // Folded: the count in the summary is the answer most people need; the criteria and the stocks open below it.
+    inner.push(h('details', { class: 'drop similar' },
+      h('summary', {}, h('span', {}, `비슷했던 과거 공모주 ${k.n}개 중 ${k.down_count}개가 첫날 공모가 아래로 마감했어요`)),
+      basis && h('p', { class: 'p' }, basis.basis),
+      basis && h('p', { class: 'model-note' }, basis.note),
+      kv('비슷한 종목의 가운데 절반 범위', `${won(k.price_low)} ~ ${won(k.price_high)}`),
+      kv('가운데 값', pct(k.median)),
+      first.map(stockRow),
+      more.length ? h('details', { class: 'drop' }, h('summary', {}, h('span', {}, `나머지 ${more.length}개 보기`)), more.map(stockRow)) : null));
   }
   const e = p.open || p.close;
   const title = e ? ['참고: 가격 예측', ...averageErrorTerm(e.mae)] : ['참고: 비슷했던 과거 공모주'];

@@ -193,7 +193,9 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .sig th:last-child { width: 34%; }
 .term { padding: 0; font: inherit; color: inherit; text-align: inherit; cursor: pointer;
   text-decoration: underline dotted var(--muted); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
-.badge .term, .verdict h2 .term { text-decoration: none; }
+.badge .term { text-decoration: none; }
+.verdict h2 .term { text-decoration-color: var(--muted); text-underline-offset: 6px; }
+.model-note { margin: var(--space-xs) 0 var(--space-sm); color: var(--body); font-size: 0.8125rem; line-height: 1.5; text-wrap: pretty; }
 .sig td:first-child .term { text-decoration-color: var(--grey500); text-decoration-thickness: 1px; }
 .pattern-help { padding-bottom: var(--space-md); }
 .term:active { transform: none; opacity: 0.6; }
@@ -221,6 +223,8 @@ button:focus-visible, a:focus-visible { outline: none; box-shadow: 0 0 0 1px var
 .sig td.unk { color: var(--muted); }
 .sig td.rule { padding-left: var(--space-md); color: var(--muted); }
 .signal-note { margin-top: var(--space-md); color: var(--muted); font-size: 0.8125rem; line-height: 1.5; }
+.mood-ref { margin-top: var(--space-md); }
+.mood-note { margin: var(--space-xs) 0 var(--space-md); text-wrap: pretty; }
 .panel .model-heading, .panel .record-since { margin: var(--space-xl) 0 var(--space-sm); color: var(--foreground); font-size: 1rem; font-weight: 600; text-wrap: balance; }
 .panel .record-since { margin-top: 0; }
 .kv { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: var(--space-lg); row-gap: var(--space-xs); padding: var(--space-md) 0; border-top: 1px solid var(--border); font-size: 0.9375rem; }

@@ -41,7 +41,7 @@ export function barsForMonth(ipos, year, month) {
     end: i.sub_end > last ? last : i.sub_end,
     contL: i.sub_start < first,
     contR: i.sub_end > last,
-    flagCount: i.flag_count ?? 0,
+    flagCount: riskCount(i),
     isSpac: !!i.is_spac,
     hasResult: i.inst_competition != null,
     withdrawn: !!i.withdrawn,
@@ -60,6 +60,16 @@ export function barsForWeek(bars, week) {
 
 export function listForMonth(ipos, year, month) {
   return overlapping(ipos, year, month).sort((a, b) => a.sub_start.localeCompare(b.sub_start) || a.no - b.no);
+}
+
+const MOOD_KEY = 'mood';
+
+// Risk signals as the screen counts them. The market mood is left out: in the 2017~2023-06 check (412 stocks) it was not
+// linked to a first-day decline (the direction was even opposite), so it is shown as a reference line instead. Data
+// without a signals list (old data) keeps the stored flag_count.
+export function riskCount(ipo) {
+  if (!Array.isArray(ipo.signals)) return ipo.flag_count ?? 0;
+  return ipo.signals.filter(s => s.flag === true && s.key !== MOOD_KEY).length;
 }
 
 function declineWarning(ipo) {
@@ -87,7 +97,7 @@ export function badgeInfo(ipo, todayIso) {
   if (ipo.is_spac) return { text: '스팩', tone: 'spac' };
   // Demand forecast dates belong in the schedule line so the badge area stays reserved for judgments.
   if (ipo.inst_competition == null) return { text: null, tone: 'none', schedule: demandSchedule(ipo, todayIso) };
-  const flags = ipo.flag_count ?? 0;
+  const flags = riskCount(ipo);
   const unknown = ipo.unknown_count ?? 0;
   const warning = declineWarning(ipo);
   if (warning) return { text: warning === 'strong' ? '⚠ 강한 하락 경고' : '⚠ 하락 경고', tone: 'risk' };  // the icon distinguishes a warning from a red gain
@@ -517,16 +527,31 @@ function signalText(s) {
   return `${v}%`;
 }
 
-// The signal table rows: risk first (largest severity first), then unknown, then normal. The rule column comes from the data
+// The signal table rows: risk first (largest severity first), then normal, then unknown (a reassuring value must not sink
+// below "확인 불가" rows). The market mood is not a row (see moodReference). The rule column comes from the data
 // (ipo/signals.py is its only source); data written before the rule existed says 확인 불가 there.
 export function signalRows(ipo) {
-  const rows = (ipo.signals || []).map((s, i) => ({
+  const rows = (ipo.signals || []).filter(s => s.key !== MOOD_KEY).map((s, i) => ({
     key: s.key, label: s.label, text: signalText(s), rule: s.rule || UNKNOWN, severity: s.severity ?? null, i,
     tone: s.flag === true ? 'risk' : s.flag == null ? 'unknown' : 'ok',
   }));
-  const order = { risk: 0, unknown: 1, ok: 2 };
+  const order = { risk: 0, ok: 1, unknown: 2 };
   rows.sort((a, b) => order[a.tone] - order[b.tone] || (a.tone === 'risk' ? (b.severity ?? -1) - (a.severity ?? -1) : 0) || a.i - b.i);
   return rows.map(({ i, ...r }) => r);
+}
+
+// The table title: "<rows> out of which flagged", the market mood excluded on both sides.
+export function signalCountText(ipo) {
+  return `${signalRows(ipo).length}개 중 ${riskCount(ipo)}개`;
+}
+
+// The market mood as one reference line under the table (not counted): null when the value is unknown.
+export function moodReference(ipo) {
+  const s = (ipo.signals || []).find(x => x.key === MOOD_KEY);
+  if (!s || s.value == null) return null;
+  const n = moodDenominator(s.rule);
+  const text = n ? `최근 공모주 ${n}개 중 ${Math.round(s.value * n)}개 하락` : `최근 공모주 ${Math.round(s.value * 100)}% 하락`;
+  return { text: `참고 · ${text}`, note: '과거 검증에서 하락 위험을 뚜렷하게 높이지 않아 위험 신호 개수에는 넣지 않았어요.' };
 }
 
 export function signalTableNote(rows) {
@@ -596,6 +621,17 @@ function judgmentShift(ipo, warning) {
     `청약 전엔 ${BEFORE[pre]}, ${retail} 반영해 ${AFTER[now]} 바뀌었어요.`];
 }
 
+// One line under the title: how likely the stock is to start/close below the offer price, next to the warning threshold.
+// Before the subscription closes it is the closing model, afterwards the open-price model. When the judgment changed, the
+// first transition line already says the same sentence, so it is not repeated.
+function probabilityLine(ipo, shift) {
+  if (shift) return null;
+  const p = ipo.prediction || {};
+  const [what, model] = p.open_down ? ['시초가가', p.open_down] : ['첫날 종가가', p.prob || {}];
+  if (!Number.isFinite(model.p_down) || !Number.isFinite(model.threshold)) return null;
+  return `${what} 공모가보다 낮을 확률 ${Math.round(model.p_down * 100)}% (경고\u00a0기준\u00a0${Math.round(model.threshold * 100)}%)`;   // non-breaking spaces keep the bracket in one piece
+}
+
 function predictionConflict(prediction) {
   const point = prediction.open || prediction.close;
   if (!point || !(point.return > 0)) return null;
@@ -609,26 +645,27 @@ function predictionConflict(prediction) {
 // The verdict header: kind 'warn' (red box), 'caution' (grey box: no warning but 2+ risk signals), 'ok' (plain line),
 // 'wait' (no demand forecast yet); null for listed stocks and spacs.
 export function verdictHeader(ipo) {
-  if (ipo.withdrawn) return { kind: 'wait', title: '청약이 철회됐어요', why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
+  if (ipo.withdrawn) return { kind: 'wait', title: '청약이 철회됐어요', probability: null, why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
   if (ipo.is_spac || ipo.first_close != null) return null;
-  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
+  if (ipo.inst_competition == null) return { kind: 'wait', title: '기관 수요예측 결과가 아직 없어요', probability: null, why: '', trust: null, conflict: false, shift: null, predictionConflict: null };
   const p = ipo.prediction || {};
   // The detail box follows the list badge when the warning comes only from the model.
   const warning = declineWarning(ipo);
   const shift = judgmentShift(ipo, warning);
   if (warning) {
     const strong = warning === 'strong';
-    return { kind: 'warn', title: strong ? '강한 하락 경고' : '하락 경고', why: evidenceLine(ipo),
+    return { kind: 'warn', title: strong ? '강한 하락 경고' : '하락 경고', probability: probabilityLine(ipo, shift), why: evidenceLine(ipo),
       trust: trustText(p.open_down || p.prob || {}, strong), conflict: false, shift, predictionConflict: predictionConflict(p) };
   }
   // no warning: the risk signals are not the reason for anything here, only counted
-  const risks = signalRows(ipo).filter(r => r.tone === 'risk').length;
+  const risks = riskCount(ipo);
+  const probability = probabilityLine(ipo, shift);
   const conflict = !!p.conflict;
   if (risks >= CAUTION_FLAGS) {
-    return { kind: 'caution', title: `하락 경고는 아니에요 · 위험\u00a0신호\u00a0${risks}개`, why: '', trust: null, conflict, shift, predictionConflict: null };
+    return { kind: 'caution', title: `하락 경고는 아니에요 · 위험\u00a0신호\u00a0${risks}개`, probability, why: '', trust: null, conflict, shift, predictionConflict: null };
   }
   const why = shift || !risks ? '' : `위험 신호 ${risks}개, 모델 기준으로는 경고 아님`;
-  return { kind: 'ok', title: '하락 경고 없음', why, trust: null, conflict, shift, predictionConflict: null };
+  return { kind: 'ok', title: '하락 경고 없음', probability, why, trust: null, conflict, shift, predictionConflict: null };
 }
 
 export function patternSummary(patterns = []) {
@@ -654,6 +691,29 @@ export function predictionRangeLabel(coverage) {
 
 export function splitSimilarStocks(items = []) {
   return { first: items.slice(0, 5), more: items.slice(5) };
+}
+
+// What "similar" means for the similar past IPOs: the model's own chosen inputs (ipo.prediction.features, the keys of
+// ipo/predict.py FEATURES), compared one by one after scaling, closest first. A key this app does not know is left out
+// rather than guessed. Competition among institutions is named when it is NOT one of the inputs, because it is the number
+// people most expect to be matched.
+const FEATURE_LABELS = {
+  comp: '기관 경쟁률', lockup: '의무보유확약 비율', price_pos: '공모가 위치', below_band: '하단 미만 신청 비율',
+  float: '유통가능물량', mood: '최근 시장 분위기', heat: '최근 시장 열기', offer_amt: '공모금액', kospi: '코스피 여부',
+  bio: '바이오 여부', old_share: '구주매출 비율', loss: '적자 여부', revenue: '매출액', mcap: '시가총액(공모가 기준)',
+  offer_ratio: '시가총액 대비 공모금액', psr: '시가총액 대비 매출', inst_count: '기관 참여 수',
+};
+
+export function similarBasis(prediction, count) {
+  const features = Array.isArray((prediction || {}).features) ? prediction.features : [];
+  const labels = features.map(key => FEATURE_LABELS[key]).filter(Boolean);
+  if (!labels.length) return null;
+  const picked = Number.isFinite(count) ? `${count}개를` : '가장 가까운 종목을';
+  const missing = features.includes('comp') ? '' : ' 기관 경쟁률은 비교에 쓰지 않아요.';
+  return {
+    basis: `고른 기준: ${labels.join(', ')}`,
+    note: `최근 상장 종목 중에서 이 값들의 차이를 같은 비중으로 합쳐 가까운 순서로 ${picked} 골랐어요.${missing}`,
+  };
 }
 
 // Use the same 10-share assumption in the list and detail.
