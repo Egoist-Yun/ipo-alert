@@ -1,0 +1,9 @@
+{
+  "schema": "subscription_competition_v1",
+  "decision_sha256": "be73a2ae053d5222ac32f0d5e854e69f3b8a7da4dbb8185c218ca09022ceb1e0",
+  "label": "final",
+  "fetched_at_kst": "2026-12-04T11:10:57.748332+09:00",
+  "html_sha256": "c68679fa32d0a2fb6589dcacb130cd9874ae5737b638009d2f345d8bbae59f5d",
+  "retail_competition": 523.63,
+  "raw_text": "523.63:1 (비례 1047:1)"
+}
